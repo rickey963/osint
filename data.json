@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-30T20:14:43Z",
+  "last_updated": "2026-11-30T20:15:30Z",
   "poland": [
     {
       "title": "Prawniczka o wetach ws. aborcji: Argumenty prezydenta są bezzasadne",
@@ -1008,6 +1008,14 @@
   ],
   "technology": [
     {
+      "title": "Amazon takes another shot at productivity software, this time with AI agents",
+      "url": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/",
+      "date": "2026-11-30T20:13:36Z",
+      "source": "Ars Technica",
+      "confirmed_by": 1,
+      "summary": "AI agents can make edits, leave comments on documents, spreadsheets, presentations."
+    },
+    {
       "title": "Sources: House GOP excluded the Intelligence Committee from Tuesday's closed-door Jensen Huang briefing, limiting it to Foreign Affairs and China Select panels (Axios)",
       "url": "https://www.techmeme.com/261130/p41#a261130p41",
       "date": "2026-11-30T20:10:02Z",
@@ -1032,6 +1040,14 @@
       "summary": "Google ugięło się po głośnej wpadce. Będzie częściej wysyłać SMS-y."
     },
     {
+      "title": "CrowdGPT – A Collaboratively Trained AI",
+      "url": "https://www.crowdgpt.net/",
+      "date": "2026-11-30T19:48:01Z",
+      "source": "Hacker News",
+      "confirmed_by": 1,
+      "summary": "Article URL: https://www.crowdgpt.net/ Comments URL: https://news.ycombinator.com/item?id=50705136 Points: 5 # Comments: 0."
+    },
+    {
       "title": "The best Black Friday deals Ars could find, updated for Cyber Monday",
       "url": "https://arstechnica.com/shopping/2026/11/the-best-black-friday-deals-ars-could-find/",
       "date": "2026-11-30T19:45:37Z",
@@ -1053,7 +1069,7 @@
       "date": "2026-11-30T19:38:04Z",
       "source": "Hacker News",
       "confirmed_by": 1,
-      "summary": "Article URL: https://scottaaronson.blog/?p=10405 Comments URL: https://news.ycombinator.com/item?id=50704958 Points: 5 # Comments: 0."
+      "summary": "Article URL: https://scottaaronson.blog/?p=10405 Comments URL: https://news.ycombinator.com/item?id=50704958 Points: 10 # Comments: 1."
     },
     {
       "title": "Disney+ w grudniu: te premiery zepsują wam plany na Święta",
@@ -1069,7 +1085,7 @@
       "date": "2026-11-30T19:18:14Z",
       "source": "Hacker News",
       "confirmed_by": 1,
-      "summary": "Article URL: https://devicedaw.github.io/ Comments URL: https://news.ycombinator.com/item?id=50704595 Points: 5 # Comments: 1."
+      "summary": "Article URL: https://devicedaw.github.io/ Comments URL: https://news.ycombinator.com/item?id=50704595 Points: 8 # Comments: 1."
     },
     {
       "title": "Philip Emanuel Weidmann, developer of Heretic, found dead",
@@ -1077,7 +1093,7 @@
       "date": "2026-11-30T19:15:22Z",
       "source": "Hacker News",
       "confirmed_by": 1,
-      "summary": "Article URL: https://www.reddit.com/r/LocalLLaMA/comments/1y9gsrf/philip_emanuel_weidmann_developer_of_heretic/ Comments URL: https://news.ycombinator.com/item?id=50704546 Points: 70 # Comments: 13."
+      "summary": "Article URL: https://www.reddit.com/r/LocalLLaMA/comments/1y9gsrf/philip_emanuel_weidmann_developer_of_heretic/ Comments URL: https://news.ycombinator.com/item?id=50704546 Points: 100 # Comments: 24."
     },
     {
       "title": "OpenAI proposes principles to keep human control of superintelligence: evolving limits on how smart it can get relative to people and shared safety standards (OpenAI)",
@@ -1093,7 +1109,7 @@
       "date": "2026-11-30T18:56:37Z",
       "source": "Hacker News",
       "confirmed_by": 1,
-      "summary": "Article URL: https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da Comments URL: https://news.ycombinator.com/item?id=50704184 Points: 26 # Comments: 8."
+      "summary": "Article URL: https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da Comments URL: https://news.ycombinator.com/item?id=50704184 Points: 37 # Comments: 19."
     },
     {
       "title": "George Hotz says Astra 6.2, Gemini Neon, and Fable 5.2 outperformed him at some tasks and expects local AI \"that's clearly smarter than me\" in a year or two (George Hotz/the singularity is nearer)",
@@ -1133,7 +1149,7 @@
       "date": "2026-11-30T18:28:15Z",
       "source": "Hacker News",
       "confirmed_by": 1,
-      "summary": "Article URL: https://piyh.github.io/transistor-history-vs-flagship-devices/ Comments URL: https://news.ycombinator.com/item?id=50703799 Points: 160 # Comments: 58."
+      "summary": "Article URL: https://piyh.github.io/transistor-history-vs-flagship-devices/ Comments URL: https://news.ycombinator.com/item?id=50703799 Points: 174 # Comments: 66."
     },
     {
       "title": "Nvidia pressured to release Trump transcript before Congress grills Jensen Huang",
@@ -1181,15 +1197,7 @@
       "date": "2026-11-30T18:13:02Z",
       "source": "Hacker News",
       "confirmed_by": 1,
-      "summary": "Article URL: https://twitter.com/andrewjscott/status/2127358922671497266 Comments URL: https://news.ycombinator.com/item?id=50703573 Points: 100 # Comments: 42."
-    },
-    {
-      "title": "DoorDash reduced LLM search costs by 98% without losing accuracy",
-      "url": "https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/",
-      "date": "2026-11-30T18:11:45Z",
-      "source": "Hacker News",
-      "confirmed_by": 1,
-      "summary": "Article URL: https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/ Comments URL: https://news.ycombinator.com/item?id=50703563 Points: 62 # Comments: 25."
+      "summary": "Article URL: https://twitter.com/andrewjscott/status/2127358922671497266 Comments URL: https://news.ycombinator.com/item?id=50703573 Points: 107 # Comments: 48."
     },
     {
       "title": "Researchers: UltraMob, a government spyware tool developed by Italy's Robco remained on Apple's App Store for six months, disguised as a network utility app (Lorenzo Franceschi-Bicchierai/404 Media)",
@@ -1206,14 +1214,6 @@
       "source": "Antyweb",
       "confirmed_by": 1,
       "summary": "KFC zrobiło z Doktora Dooma twarz całej akcji - w polskich restauracjach KFC i w dostawie działa już limitowane menu \"Avengers: Doomsday\"."
-    },
-    {
-      "title": "Google backtracks on its AI training policy, giving users granular controls to decouple their search history from the data that is used for AI training (Sarah Perez/TechCrunch)",
-      "url": "https://www.techmeme.com/261130/p34#a261130p34",
-      "date": "2026-11-30T17:50:03Z",
-      "source": "Techmeme",
-      "confirmed_by": 1,
-      "summary": "Sarah Perez / TechCrunch: Google backtracks on its AI training policy, giving users granular controls to decouple their search history from the data that is used for AI training &mdash; Google is backing away from a controversial policy change announced earlier this year that allowed the tech giant to train its AI models &hellip;."
     },
     {
       "title": "Google announces expansion of SMS verification to unlock suspended accounts",
@@ -1724,20 +1724,20 @@
       "summary": "Inflacja hamuje szybciej, niż przewidywali ekonomiści, a polska gospodarka rozwija się w wolniejszym tempie niż jeszcze kilka miesięcy temu. Według danych GUS inflacja konsumencka wyniosła w listopadzie 3,1 proc., natomiast PKB urósł w III kwartale o 3,5 proc. Najnowsze odczyty przemawiają za utrzymaniem stóp procentowych na dotychczasowym poziomie podczas grudniowego posiedzenia Rady Polityki Pieniężnej (RPP)."
     },
     {
-      "title": "Komunikat EBI Medcamp SA (medcamp): Powołanie osoby zarządzającej lub nadzorującej - StockWatch.pl",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQaTdTbFhfenBwUU5LeHhLRlBvMkM4b3RQUnZ2UXN2OVlkRFgtUXF6MnhBeEV0cmRLdDRBcU9IZzdpODVyb01JXzh1ekhhYjlSaWV5cGhtOTNIMnN2WnNUbVhZQkV3eE1wQjBUcHlxRmxoRGo2RFJvTlhUM2YxT3dyV2FjdGlmS2c5dWlETVJtUjByeVdDWlZtUHVUYlRoUWN4ZkpaSmRCNE93d1VBRUNTNW9tSEpTMi0xOEQ1b3V5Z2d1SFpfWHltUTVRUDI1OF9mczdNbDZn?oc=5",
-      "date": "2026-11-30T19:28:24Z",
-      "source": "StockWatch.pl",
-      "confirmed_by": 2,
-      "summary": "Komunikat EBI Medcamp SA (medcamp): Powołanie osoby zarządzającej lub nadzorującej StockWatch.pl."
-    },
-    {
       "title": "To już koniec z takim boczkiem, żeberkami, stekami i kiełbasą. Unia Europejska zdecydowanie wkroczyła do akcji - Forsal.pl",
       "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQUmlETFFfdE50Uk9RVE5oQ0N1OG9wbkxlQy1FSUZfQkxkVmF6aWk5TjVSbWZiZGY3cVVyb25nQlI4N0tISXk5MEp6Tlh5VHpIdlhKOFozcDVLLWQ0THdFbjFibGVTTUdHRGJCQ0k3RGR3ZC13UXRGZWtFNm9PZDRLa2c1cDAyVzQ5WTlLRmM4Qk1vN1lPQWNoTFFUTXFoUDdFYTB3OVF0Snh3Vk84VXFPRTdZWk0zbE9qS1lyN0N2T0Jmelk0Zlg3a2lsM0FpNnEtOC1vdDJtTE81TkRSTGUtTTY5Y2hmX0xxTnFCMEhJYzFnbTZWRTdzV2FNZjV4Q05L?oc=5",
       "date": "2026-11-30T19:27:37Z",
       "source": "Forsal.pl",
       "confirmed_by": 1,
       "summary": "To już koniec z takim boczkiem, żeberkami, stekami i kiełbasą. Unia Europejska zdecydowanie wkroczyła do akcji Forsal.pl."
+    },
+    {
+      "title": "Znacząco powiększony portfel zamówień zabezpiecza skalę działalności TORPOLU na kolejne okresy - BiznesRadar",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPOC1YSmUtUndVWmRMME52VUpqX2Utd21aRWdxZ1RoM3p6VGhiSEg5RXlHMnpqQnJnbXY0UWc0SExqckMtRkpqaEdwQWVoX0Q4UTFuS25tTE9ING54aURYZVpkc0xUcThBMXVMZmVEbk1IZVpaSldlYjN5UU9PMGQtLWJ4TE9QMWFQN2xFblpiTWlWc3E0Q0ZfUnlOYXMtOEZKZFlaYnZDWmVMY1B0LS00MUtONnFadUNnal82SFlfeVZITVBNZXNMZmZn?oc=5",
+      "date": "2026-11-30T19:09:00Z",
+      "source": "Biznesradar",
+      "confirmed_by": 1,
+      "summary": "Znacząco powiększony portfel zamówień zabezpiecza skalę działalności TORPOLU na kolejne okresy BiznesRadar."
     },
     {
       "title": "Tak narodził się gigant wart biliony. ChatGPT kończy cztery lata",
@@ -1828,14 +1828,6 @@
       "summary": "Polski transport drogowy powoli wychodzi z dołka. W pierwszych dziewięciu miesiącach 2026 roku przewozy ładunków wzrosły o 1,9 proc. rok do roku, ale przewoźnicy niekoniecznie odczuwają poprawę sytuacji finansowej."
     },
     {
-      "title": "Powrót Grupy Compremum do zysków i generowania gotówki dzięki płynnej realizacji kolejowego kontraktu GSM-R - BiznesRadar",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPUWozSXR6b1BRYVFxa1BuRV9xZ0hoWFZldTRRQ1B6RFdoRGJoc3pxN05SSUpDeG51RlRub0VsZnRjSW92ajJDb2M5d1NJbV8yM051T2RESWtqUGhfVlZINm53bl9TeVo0MGFTMFY2T0kzaG9MUWZ4VlQyeWlhM0lqbGx2bmtnaVFQLVJudlduSFdUcHBjNjgybkgzTGFIc19YT3hzMEF3OVBuMFBOSjJpOEYzZVhlNmY1NGk5OEpENTR5OUxTUHdwNkhSaVJIdEFnTG1JWDAtZnNpaFk?oc=5",
-      "date": "2026-11-30T17:26:00Z",
-      "source": "Biznesradar",
-      "confirmed_by": 1,
-      "summary": "Powrót Grupy Compremum do zysków i generowania gotówki dzięki płynnej realizacji kolejowego kontraktu GSM-R BiznesRadar."
-    },
-    {
       "title": "CITY SERVICE SE Raport okresowy kwartalny skonsolidowany 3/2026 QS - BiznesRadar",
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOcmtmZ2o1TUcyNmFDeEs3Y3A2NkZwSlVQdzJjWUtfa0lzNlhQcjF4eUN5WHVSYXB3R2NsV0htZWRFbENIdk9uY3Bla1cxTjJsV3VXYk5WVW5pdFdjT3Z5MmthUGFVX2FKT2RObGtLVHdJUGVnZ29IWDkwMlZ6Um9SSzk0X2JremRMaWNENTVOZEJETUh1eU9fY251Y29qXzVJY3JWaA?oc=5",
       "date": "2026-11-30T17:22:00Z",
@@ -1852,12 +1844,20 @@
       "summary": "Decyzja prezydenta Karola Nawrockiego o zawetowaniu ustawy podatkowej rządu zaskoczyła przewodniczącego OPZZ. – To nie była całościowa reforma systemu, ale mogła być ona pierwszym krokiem w kierunku jego większej sprawiedliwości i progresji podatkowej – mówi w rozmowie z money.pl Piotr Ostrowski, lider Ogólnopolskiego Porozumienia Związków Zawodowych."
     },
     {
-      "title": "DRAGO ENTERTAINMENT SA Raport okresowy kwartalny 3/2026 Q - BiznesRadar",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPRmRMZlRKLXBRY0EwWDNnVkRzQk5uUWxKbWw0M3IwcjR2cldZNTBuOW4zZGZsdzh3YU1fX0J2Z1RNNHduUDV4XzZqVHFuWG1uWFhXZjVaYXVwZXlXUzVOUUlNQTEzdHppWW5FY0tYaGgwY19pZFVWY1RMYjF5eFRVb2dob2VCQzI2MVVoNXBqSHRwMlRfUzRKcg?oc=5",
-      "date": "2026-11-30T17:04:00Z",
+      "title": "BUMECH SA (77/2026) Informacja o transakcji na akcjach Spółki - BiznesRadar",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPb0YtTEZPWm51bFVGNlktQnUtX3BNS1doeUVod1VVV2oySUtqVmRmQXNiREJzZEMyeHBnc3NWdm1kajJSaEZKUnFxUmFNYlBPN2NBZ1RBTEJteUdTbFdqYTRrYi1pb0VXWFdjMERobWVFeEd2c0V5ZzVmaU9PbEo2SGExYnQ3R0VKXzR0ejdiazNYZERUcG5EakJuUQ?oc=5",
+      "date": "2026-11-30T17:08:00Z",
       "source": "Biznesradar",
       "confirmed_by": 1,
-      "summary": "DRAGO ENTERTAINMENT SA Raport okresowy kwartalny 3/2026 Q BiznesRadar."
+      "summary": "BUMECH SA (77/2026) Informacja o transakcji na akcjach Spółki BiznesRadar."
+    },
+    {
+      "title": "HARPER HYGIENICS SA Raport okresowy kwartalny 3/2026 Q - BiznesRadar",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPTzJlLVJtUDhsR0hCUTV1ZU9Pb0Y0QnZYY0llNmp3dFRidDM0NXpGME5LSTllVWpQaUsyQnp5RGx4cEg2a2d0VndCYkZabk1DLWFEOTlSUFp1V1kteFJzZWxKNGNMOTdEdEdoWGpaVWNveU1na192MGNtRUdHN0lER1dFRFlwVi1MNEs5ZFFOSm0xX3Fx?oc=5",
+      "date": "2026-11-30T16:59:00Z",
+      "source": "Biznesradar",
+      "confirmed_by": 1,
+      "summary": "HARPER HYGIENICS SA Raport okresowy kwartalny 3/2026 Q BiznesRadar."
     },
     {
       "title": "Komunikat ESPI UNIFIED FACTORY SPÓŁKA AKCYJNA (unified): Termin rozprawy sądowej dotyczącej zwrotu VAT dla Unified Factory S.A. za okres 07-08.2015. - StockWatch.pl",
@@ -1876,35 +1876,19 @@
       "summary": "Ile kosztują euro, dolar i frank? Kursy walut 30.11.2026 Forsal.pl."
     },
     {
-      "title": "MERCATOR MEDICAL SA Raport okresowy kwartalny skonsolidowany 3/2026 QSr - BiznesRadar",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbm1IRnpzU1BFWkxwbW0zVldDZm5BRW5TV3JYVUk1dFhNakhFTXo4Y3RRVUlkQnVZLWRBa1ptN0FHYnFNN3JMckxkYXV5eEI4OHlUTUQ4M3FmT29qNU4wcGlkbTRvaFFfcWtJM2MxaURQNWl3cDB3TGZtVHljR1djWk0xUDd6QkVXeXNlRWVwZHh6RHZ0N0NxRC1RME1FenV5eFJCbzVTb21jMzQ?oc=5",
-      "date": "2026-11-30T16:31:00Z",
-      "source": "Biznesradar",
-      "confirmed_by": 1,
-      "summary": "MERCATOR MEDICAL SA Raport okresowy kwartalny skonsolidowany 3/2026 QSr BiznesRadar."
-    },
-    {
       "title": "Komunikat ESPI DANKS EUROPEJSKIE CENTRUM DORADZTWA PODATKOWEGO SPÓŁKA AKCYJNA (danks): Spłata pożyczki udzielonej spółce zależnej Emitenta - StockWatch.pl",
       "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQVDR3bnh0NXpON3hBTEU0SGJ6U0k5eHJ0bGNqU19PeGZYRm5QeUMtS3dMLWloT0RoZU0ySWIzaVhpcXhleERjVnZKM2JSSFpuSXkwRk5pMDBaWVZRa0stTHRsd1lNd1FwazctMFFJRmMtQ0gzcDRsMVNyejNidmZDc1Z5akpmSVo4Rnd4RTBWMkFXYWEyWHhUUm9Jc29zWkN2NTRnajNyeThNSklHaGJURGpOVURqSmJkWUMyUXZBd21kYWxfenRPc1ZfOURZU1I5MFFEYw?oc=5",
       "date": "2026-11-30T16:27:27Z",
       "source": "StockWatch.pl",
-      "confirmed_by": 1,
+      "confirmed_by": 2,
       "summary": "Komunikat ESPI DANKS EUROPEJSKIE CENTRUM DORADZTWA PODATKOWEGO SPÓŁKA AKCYJNA (danks): Spłata pożyczki udzielonej spółce zależnej Emitenta StockWatch.pl."
-    },
-    {
-      "title": "NOVAVIS GROUP SA (16/2026) Rozpoczęcie przeglądu opcji strategicznych - BiznesRadar",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNNFVqRVQwajVtckNscEhTcGFxVmxBZE00ZlphV09QWDRLVm9nWTJYeVk0Z04zTlRKSThDM29yYWpoNjh2MnMtTi1jYXlxY0lTaklBSTFISGlJbVc1N0tNN1lMZ2ZNbFdLazBwaTlRMF9GZGtyMFZkbUdFOFBMcWRRWmFJWktWTnBBa2ZDdTBrZUJySm9DRlBRTXVEUzk3d1FPclVsV2RR?oc=5",
-      "date": "2026-11-30T16:24:00Z",
-      "source": "Biznesradar",
-      "confirmed_by": 1,
-      "summary": "NOVAVIS GROUP SA (16/2026) Rozpoczęcie przeglądu opcji strategicznych BiznesRadar."
     },
     {
       "title": "Komunikat ESPI READ-GENE SPÓŁKA AKCYJNA (readgene): Wykaz akcjonariuszy posiadających co najmniej 5% głosów na NWZ READ-GENE S.A. w dniu 30 listopada 2026 roku. - StockWatch.pl",
       "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOLVRYWkdxSWRETnROWnRYQjQzN2NnN2UtdG9nQkZNSzh2OVBOMW12bTZSeUNrekItalc1cndEODkwejZsejRialU3QUQ5T2djSTBhNHNpNmNHb3ZzNEF5S0NLMV9ldW82dnIxX2NWWXNnb1hMU2dTRW04ZW5xRm9OSWlHVTFCZEtCOXh5bnpiSTIya2JTaFpXWnQ2RmpNUlJlU3FydHNkeGdOOGUwSjFvLTZuYTlISUpSQWlrQjVVazk0WjZqaUxPVVFjX2JPSGtTRkY1WFN4eE4?oc=5",
       "date": "2026-11-30T16:16:16Z",
       "source": "StockWatch.pl",
-      "confirmed_by": 2,
+      "confirmed_by": 1,
       "summary": "Komunikat ESPI READ-GENE SPÓŁKA AKCYJNA (readgene): Wykaz akcjonariuszy posiadających co najmniej 5% głosów na NWZ READ-GENE S.A. w dniu 30 listopada 2026 roku. StockWatch.pl."
     },
     {
@@ -1912,16 +1896,16 @@
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPVXQyRlo3Wk9MNFl1bGt4VU9LOHhBU0h4T1lkOGxfSU5GZzhqWHpDY05zODZzU3ZvMnUtdWk0YmhpU0tjWUNWYjQ2bDJtQlo2aUJUUzdmTU80c29SQmx1V3ZxdUhISTBIY0N1Ri1uTndvWnlWQWJQOWJFeGo4ZEVfNGJXUk9sdzMtX0FuczBoTk1EQVFaRmhEUlV0VFFlbGVJMDVqMmZ0VklpcFNfR21V?oc=5",
       "date": "2026-11-30T16:11:11Z",
       "source": "StockWatch.pl",
-      "confirmed_by": 1,
+      "confirmed_by": 2,
       "summary": "Inne informacje - komunikat spółki Read-Gene SA (readgene) - komunikat EBI StockWatch.pl."
     },
     {
-      "title": "ML SYSTEM SA (30/2026) Zawarcie z wierzycielami finansowymi Aneksu nr 8 do Umowy dotyczącej finansowania Grupy Emitenta - BiznesRadar",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQa1VfMm4zX1hQWnp4MXBpdElieDNrRjFYb0JJZmhPZ2lTckI1TGFNejVKS1FYS3lreUJfRllhU1l5VkJjeEtERHFNNlZOenc5QUtCUlBEU2lEZmJEUmhBbDhkQkdBWW5hQUVPMlVKY2JWajZTV3BNeVV4N05BM1hfOGl4Y1VfQ3RBbHlnUzE0Z0dtWEZ3ZnY2Z3pscjNlZFp0U0ZHcjI1ekk5RmNEcHlaeFpMUzhBWTZjN2JNWDZmOHNuZ1RBSnVKRzhuLVRvMzBKYW9XYWxRbnJhY0QwcjZJUmxHOXhkUTBW?oc=5",
-      "date": "2026-11-30T16:11:00Z",
+      "title": "EMPLOCITY SA (21/2026) Zmiana stanu posiadania - BiznesRadar",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNTEFsOURhcEJIbFdNb0tIR1QtSmJnVmxEN3FUX3o4QXIyc2FWSjB4dTNLRjNNRVZMRWRFTXh6alZPaVdVcFEyNVZhWjlPV0xYOW84ZmszVU1SNTF1R2JjNFFnTllMQktpYUZLUlMxUmRTSFVMS3BDOFRMS05uVlZfRGR1Z25TQ1E?oc=5",
+      "date": "2026-11-30T16:10:00Z",
       "source": "Biznesradar",
       "confirmed_by": 1,
-      "summary": "ML SYSTEM SA (30/2026) Zawarcie z wierzycielami finansowymi Aneksu nr 8 do Umowy dotyczącej finansowania Grupy Emitenta BiznesRadar."
+      "summary": "EMPLOCITY SA (21/2026) Zmiana stanu posiadania BiznesRadar."
     },
     {
       "title": "Polacy wydają na mieszkanie więcej niż Niemcy i Francuzi. W całej Unii gorzej jest tylko w Danii - Forsal.pl",
@@ -1938,6 +1922,14 @@
       "source": "StockWatch.pl",
       "confirmed_by": 1,
       "summary": "Komunikat EBI Read-Gene SA (readgene): Informacje o walnym zgromadzeniu - treść uchwał podjętych przez WZ (w tym informacje o ogłoszeniu przerwy w obradach) StockWatch.pl."
+    },
+    {
+      "title": "Wiadomości PZU - strona: 63 - BiznesRadar",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9vOVJHaHh6b2xaeG1GQ3QtZXB2aVRxS0FQR1lmSEhlbzNXQVk5bW5yNTBCUGNRWmluYzBqNzJ3aEt4bFhXREhPN2E0REkyODZpNVN5bk5hUQ?oc=5",
+      "date": "2026-11-30T15:59:52Z",
+      "source": "Biznesradar",
+      "confirmed_by": 1,
+      "summary": "Wiadomości PZU - strona: 63 BiznesRadar."
     },
     {
       "title": "Czy zawetowana reforma podatkowa jest tą, której potrzebuje klasa średnia? - Forbes",
@@ -1986,6 +1978,14 @@
       "source": "Strefa Inwestorów",
       "confirmed_by": 1,
       "summary": "Nasdaq wprowadza nowe godziny handlu. Wall Street rezygnuje ze snu Szymon Machalica pon., 30.11.2026 Kanał Strefa Global Market Nasdaq Treść Wall Street szykuje dużą zmianę w harmonogramie notowań. Od niedzieli 6 grudnia 2026 r., od godz."
+    },
+    {
+      "title": "JRH ASI SA (35/2026) Powołanie Członka Zarządu - BiznesRadar",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOWjdkVFVFTkxMOE9pTW1OM3QycVotT3VzXzM3ejU5aFpvbHRlYlBRM1hreU5ROWNzcVNTelNCLVN4bVBvU205ZHVTQUV1S0d6RHdfQ2U2bGlKcHJBYkVSMU5kQTNmcnFHSmIyTXpveTFnSy1ZOHJoV3l1SEYzLS1pZjdXMWE5b0E?oc=5",
+      "date": "2026-11-30T13:53:00Z",
+      "source": "Biznesradar",
+      "confirmed_by": 1,
+      "summary": "JRH ASI SA (35/2026) Powołanie Członka Zarządu BiznesRadar."
     },
     {
       "title": "Wakacje składkowe. Przedsiębiorcy mogą zapłacić mniej do ZUS. Zostały ostatnie godziny",
@@ -2431,12 +2431,12 @@
       27727.15,
       27590.95,
       27653.99,
-      30268.17,
+      30272.52,
       27223.83,
       27139.29,
       26774.86,
       27120.15,
-      30463.78,
+      30468.17,
       27686.17,
       27404.78,
       27351.97,
@@ -2445,7 +2445,7 @@
       27661.43,
       27749.69,
       27709.26,
-      30146.33,
+      30150.67,
       27930.04,
       28234.04,
       28218.36,
@@ -2454,81 +2454,81 @@
       28294.39,
       28203.83,
       28555.17,
-      31053.8,
+      31058.27,
       28590.53,
       28538.61,
       28515.01,
       28464.47,
-      30571.31,
+      30575.71,
       28242.11,
       28493.29,
       28421.66,
       28189.4,
-      30383.93,
+      30388.3,
       28165.64,
       28207.97,
       27574.93,
       27784.38,
-      30702.61,
+      30707.03,
       28457.79,
       28810.03,
       28721.02,
       28756.22,
-      31800.89,
+      31805.47,
       28863.51,
       28775.88,
       28927.16,
       29131.49,
-      31916.16,
+      31920.76,
       28817.05,
       28699.19,
       28479.44,
       28209.41,
-      31459.54,
+      31464.08,
       28224.82,
       28283.18,
       28365.78,
       28731.45,
-      31612.82,
+      31617.37,
       28617.88,
       28533.69,
       28624.79,
       28783.13,
-      31640.86,
+      31645.41,
       28449.73,
       28313.03,
       28272.33,
-      31388.26,
+      31392.78,
       28610.74,
       28516.81,
       28689.18,
       28973.08,
-      31361.69,
+      31366.21,
       29405.7,
       29484.82,
       29623.98,
       29635.24,
-      31742.56,
+      31747.13,
       29519.82,
       29522.76,
       29455.9,
       29822.64,
-      31657.75,
+      31662.31,
       30354.09,
       30351.68,
       30482.76,
       30296.55,
-      32021.85,
+      32026.46,
       30665.59,
       30447.58,
       30132.97,
       30153.2,
-      31398.34,
+      31402.86,
       29945.78,
       29988.32,
       30052.05,
       29865.61,
-      31251.75,
+      31256.25,
       30100.92,
       30418.01,
       30609.55,
@@ -2553,7 +2553,7 @@
       29304.04,
       29218.04,
       29756.98,
-      30113.99
+      30120.5
     ],
     "currency": "PLN"
   }
