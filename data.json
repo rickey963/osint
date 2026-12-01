@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-01T19:55:33Z",
+  "last_updated": "2026-12-01T19:56:21Z",
   "poland": [
     {
       "title": "Zestrzeliwanie rosyjskich rakiet nad Ukrainą przez NATO. Departament Stanu: rozmawiamy z Polakami",
@@ -1008,6 +1008,14 @@
   ],
   "technology": [
     {
+      "title": "TerraFirma, which retrofits construction machines to make them semi-autonomous, raised a $290M Series B at a $2.9B valuation, months after a $100M Series A (Anna Tong/Forbes)",
+      "url": "https://www.techmeme.com/261201/p44#a261201p44",
+      "date": "2026-12-01T19:55:01Z",
+      "source": "Techmeme",
+      "confirmed_by": 1,
+      "summary": "Anna Tong / Forbes: TerraFirma, which retrofits construction machines to make them semi-autonomous, raised a $290M Series B at a $2.9B valuation, months after a $100M Series A &mdash; TerraFirma, founded by two former SpaceX engineers, hires champion gamers to run robotic earthmovers."
+    },
+    {
       "title": "AWS says it has the \"world's largest fleet of Nvidia GPUs\", plans to add 2M more by the end of 2028, and is installing an AI chip every 14 seconds (Georgia Butler/DatacenterDynamics)",
       "url": "https://www.techmeme.com/261201/p43#a261201p43",
       "date": "2026-12-01T19:35:03Z",
@@ -1144,12 +1152,12 @@
       "summary": "\"Five champions to guard against evil and fashion a titan to stand before the most dire of threats.\"."
     },
     {
-      "title": "Amazon unveils Trainium3SR, pairing Trainium3 with a new output chip, which lets a version of its Ergo model hit up to 2,200 tokens/second, in limited preview (Ina Fried/Axios)",
+      "title": "Amazon unveils Trainium3SR, pairing Trainium3 with an SRAM-based chip, which lets a version of its Ergo model hit up to 2,200 tokens/second, in limited preview (Ina Fried/Axios)",
       "url": "https://www.techmeme.com/261201/p38#a261201p38",
       "date": "2026-12-01T18:06:24Z",
       "source": "Techmeme",
       "confirmed_by": 1,
-      "summary": "Ina Fried / Axios: Amazon unveils Trainium3SR, pairing Trainium3 with a new output chip, which lets a version of its Ergo model hit up to 2,200 tokens/second, in limited preview &mdash; Amazon on Tuesday joined the race to offer far cheaper AI to businesses, introducing a new &ldquo;open weight&rdquo; model alongside a chip &hellip;."
+      "summary": "Ina Fried / Axios: Amazon unveils Trainium3SR, pairing Trainium3 with an SRAM-based chip, which lets a version of its Ergo model hit up to 2,200 tokens/second, in limited preview &mdash; Amazon on Tuesday joined the race to offer far cheaper AI to businesses, introducing a new &ldquo;open weight&rdquo; model alongside a chip &hellip;."
     },
     {
       "title": "GPT-6 Astra and GPT-6.2 Astra autonomously solved AISI's \"Zero Energy\" cyber range, a hardened network simulation with no deliberately planted attack paths (AI Security Institute)",
@@ -1166,14 +1174,6 @@
       "source": "Antyweb",
       "confirmed_by": 1,
       "summary": "Przywykliśmy, że smartwatche towarzyszą nam podczas różnych aktywności, ale rozbudowane tryby narciarskie to pewna nowinka. Szczególnie, gdy mówimy o narciarstwie alpejskim."
-    },
-    {
-      "title": "Meta's Muse Charm review: good with agentic tasks and social media, but can't make calls, needs a strong connection, and adds little over Muse's watch app (Mark Gurman/Bloomberg)",
-      "url": "https://www.techmeme.com/261201/p36#a261201p36",
-      "date": "2026-12-01T17:50:00Z",
-      "source": "Techmeme",
-      "confirmed_by": 1,
-      "summary": "Mark Gurman / Bloomberg: Meta's Muse Charm review: good with agentic tasks and social media, but can't make calls, needs a strong connection, and adds little over Muse's watch app &mdash; New $299 gadget goes on sale via the Muse app, launches in stores Thursday. &mdash; The biggest technology companies are racing to build &hellip;."
     },
     {
       "title": "Myślałem, że się nie doczekam. Nie zabiorą mi GeForce RTX 60",
@@ -1812,30 +1812,6 @@
   ],
   "finance": [
     {
-      "title": "Koniec restrykcji wobec Baku? Trump zaprosił prezydenta Azerbejdżanu na szczyt G20",
-      "url": "https://www.bankier.pl/wiadomosc/Koniec-restrykcji-wobec-Baku-Trump-zaprosil-prezydenta-Azerbejdzanu-na-szczyt-G20-9238441.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
-      "date": "2026-12-01T19:23:00Z",
-      "source": "Bankier.pl",
-      "confirmed_by": 1,
-      "summary": "Prezydent Azerbejdżanu Ilham Alijew poinformował we wtorek w Waszyngtonie, że przywódca USA Donald Trump zaprosił go do udziału w szczycie G20, który odbędzie się 14-15 grudnia w Miami."
-    },
-    {
-      "title": "\"Każdy kraj ma prawo zestrzelić te obiekty\". Jasne stanowisko sekretarza stanu USA",
-      "url": "https://www.bankier.pl/wiadomosc/Kazdy-kraj-ma-prawo-zestrzelic-te-obiekty-Jasne-stanowisko-sekretarza-stanu-USA-9238436.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
-      "date": "2026-12-01T19:13:00Z",
-      "source": "Bankier.pl",
-      "confirmed_by": 1,
-      "summary": "Każdy kraj ma prawo zestrzeliwać pociski w swojej przestrzeni powietrznej - powiedział we wtorek sekretarz stanu USA Marco Rubio."
-    },
-    {
-      "title": "Komunikat ESPI ENERGY SPÓŁKA AKCYJNA (energy): Otrzymanie zlecenia na wykonanie instalacji fotowoltaicznych - StockWatch.pl",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOdnFFa0hGaTlleXBtSXp2QzhoTUJwakczUWZITmFjcENmWWtJSmJmV1diQkljLS1KcEE0ZlA3Z3dNREtrN1NYM1dKN0tTckhJeWtPMy1tcUtKOEFLZWI3R0lFUjY3SGRuVmtIRXBzRVRUcHVUamhhVXJFWnlzMUlPc0tHSWtWWncxTVRKcmp2WmM1Zi1BUHlvemx6TjZVRHZjWDVxVHlvdVN2ZXhrYkhHcnlxUTB3NG1vZGdmWm43M0ZzSnhQcmNVeER5TFlENFpKcWVWSmJ3?oc=5",
-      "date": "2026-12-01T18:52:41Z",
-      "source": "StockWatch.pl",
-      "confirmed_by": 1,
-      "summary": "Komunikat ESPI ENERGY SPÓŁKA AKCYJNA (energy): Otrzymanie zlecenia na wykonanie instalacji fotowoltaicznych StockWatch.pl."
-    },
-    {
       "title": "Laptop w firmie: design, wytrzymałość, wydajność - Forbes",
       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQYzdBcUpBMXAybU5xVzlacndDZ1R6OFpoUjJPVFhjOG1IRkhIeXI1VTMxbmUwNG5MakFZUGpMZXBqVTNGeVhjbUg5MDJkRWM1dVFaWmYzS01QeHV2UDFyY2MyNmtYWjZSOWhzSVgyWHpfcDBSM0ZPWENXWWtfWDJFcGVvMUVRZG02ZlE?oc=5",
       "date": "2026-12-01T18:35:48Z",
@@ -1844,7 +1820,7 @@
       "summary": "Laptop w firmie: design, wytrzymałość, wydajność Forbes."
     },
     {
-      "title": "Pegasus w Sejmie. „Ponury, podsłuchowy kwartet” kontra zarzut o „histerię Tuska”",
+      "title": "11 zawiadomień do prokuratury i lista nazwisk. „Ponury, podsłuchowy kwartet” kontra zarzut o „histerię Tuska”",
       "url": "https://www.bankier.pl/wiadomosc/11-zawiadomien-do-prokuratury-i-lista-nazwisk-Szefowa-komisji-ds-Pegasusa-wskazuje-winnych-w-Sejmie-9238419.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
       "date": "2026-12-01T18:30:00Z",
       "source": "Bankier.pl",
@@ -1868,20 +1844,28 @@
       "summary": "Prezydent USA Donald Trump ocenił we wtorek, że swoją interwencją na rzecz przywrócenia szefa Nvidii Jensena Huanga powstrzymał krach na giełdzie. Powiedział też, że Huang powinien wrócić do pracy po przesłuchaniach w Kongresie w tym tygodniu."
     },
     {
-      "title": "Komunikat ESPI M FOOD SPÓŁKA AKCYJNA (mfood): Dwa zawiadomienia w trybie art. 19 ust. 1 MAR - StockWatch.pl",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPcHIxSERLMWdwakstcnhZbWVnWEVvS1J5c012dzE4XzBfVW1rQ3JNQlpNd0x2Tkx4QjhCWmpCMmxSNlJrOElpMkJVcHRaZnFLc0tuQXFCMkxHYnVPR2VVeVI3NG5PM0NrWGo4RDJYV0MwV1pVZWpkQ2lGWlpjR3RWMXRzcTAtSXJmcS0xM2U5c2lJUHNvMm1Md1lZNWJZczhFbmpsWk1HVTFJa3FYQjRFaXJuOTNVZGIxTFA0bWlqLWQ2Q2YyQmFjenFSbWVLeXJyc1E?oc=5",
-      "date": "2026-12-01T17:48:58Z",
-      "source": "StockWatch.pl",
-      "confirmed_by": 1,
-      "summary": "Komunikat ESPI M FOOD SPÓŁKA AKCYJNA (mfood): Dwa zawiadomienia w trybie art. 19 ust. 1 MAR StockWatch.pl."
-    },
-    {
       "title": "3500 złotych dla każdego bez względu na dochody. Wypłaty ruszą w drugiej połowie listopada. Trzeba jednak złożyć wniosek - Forsal.pl",
       "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQaThqdEJNYmg5MU9zejlkaWpXOFd6dWNRcTllV0dhWWVkNHRNMFRSVUdRTDlQQXQxbGZKNnBpRmk2cUhQemE1SjJ6XzBiX3NTQ2dJenBxb3RfZ1dQSXJtb0RkN1FSV3B2M1oyc3VuMEdVcmRVSVhaYklPUnNOWXQ3SVo0c3dwaDU0MThPYW1WcFhyazB0elFpVkI1bmdIWlJiLXVuUjYzLU0xY05BZFBYRW9jSUFVS3RYRzhIMkRZOExCYjJhb1RPaGFEdUNkaEF1VEYxTTVGS2dlUDFWVGQzRmdDbEVXbHdBNkdKTUZrUHlkeXpYU09rS0hrQzdfMVR2U21Kc0ctWTk0QWx1UmFN?oc=5",
       "date": "2026-12-01T17:42:14Z",
       "source": "Forsal.pl",
       "confirmed_by": 1,
       "summary": "3500 złotych dla każdego bez względu na dochody. Wypłaty ruszą w drugiej połowie listopada. Trzeba jednak złożyć wniosek Forsal.pl."
+    },
+    {
+      "title": "MPL VERBUM SA (4/2026) Nabycie nieruchomości biurowej w Poznaniu - BiznesRadar",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNQ1VtREpjdFB0dlVlYm92WWZkVGlZb1VDMlhNSTdYdVVBX2JzVFhvVVVBVUpIMERWbGVIWGVZWXd2ZVd3TWdLU2Z1eDNSdzV4b2U2b0xMaDhGai1JVUlZamJRdUctWWRZcWlaSjdvVmloQ3g5QXAzYkJ1M0d3cGtrbXM2S1BiWkpEMlduV0hYUVUwZGhWNzljOFBvT2hORG8?oc=5",
+      "date": "2026-12-01T16:46:00Z",
+      "source": "Biznesradar",
+      "confirmed_by": 1,
+      "summary": "MPL VERBUM SA (4/2026) Nabycie nieruchomości biurowej w Poznaniu BiznesRadar."
+    },
+    {
+      "title": "GPW i PKP Intercity ruszają z kampanią edukacyjną o funduszach ETF - BiznesRadar",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQTzhLOVlHNmlnMGhKN0RWNTFLbnMxWVFkbnhSenl1ZzdTbE1ETWNLcldrSUJST3pKb3BQc01kNVRKdHpVV3RQT3IzZ1g2WXJNbWdUTGNpaHF6MEd4UG9EQ0htNFA1Wkd1Wkl5MlJMOWpmaU40X3JuSkJ0VlJxT2JtQ25PRy1saVpxdVVyUXVlaEdCWl9pTzhLdVFBaGlyTUhhZjBqdg?oc=5",
+      "date": "2026-12-01T16:44:00Z",
+      "source": "Biznesradar",
+      "confirmed_by": 1,
+      "summary": "GPW i PKP Intercity ruszają z kampanią edukacyjną o funduszach ETF BiznesRadar."
     },
     {
       "title": "Pilna interwencja polskich myśliwców nad Bałtykiem. Rosyjski Ił-20 bez transpondera",
@@ -1892,20 +1876,36 @@
       "summary": "Wicepremier, szef MON Władysław Kosiniak-Kamysz przekazał we wtorek po południu, że tego dnia 50 km na północ od Ustki, na wodach międzynarodowych Bałtyku polska para myśliwców z Malborka przechwyciła rosyjski rozpoznawczy IŁ-20 z wyłączonym transponderem. Nie doszło do naruszenia polskiej przestrzeni - dodał."
     },
     {
-      "title": "INVESTORS TFI SA (37/2026) Informacja o wycenie wartości aktywów netto funduszu przypadającej na certyfikat inwestycyjny - BiznesRadar",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQRE9WbWlFVTVDZTE5NVBac3BlRkxIVlRLS19ZT19KTVdEMUxPSXlfZUxfNDBIcW53SEtkMm5LaERBc1lURzgxMmlxTnlYSnMyWjQ2VHNXMXgzYU5xUEIydlZVZU9rM3RkX2ttMnN5aEk3dkY2RC16eno5N1BlVlUwelJVdlo4Q3ZsLXZvVHpaWmdXQ2VTVUdGeGV2VUszZF9jNDNLb1dnblowRldxaDJZZHltLVVjMWNrRWZrVVhXUDFBSUJLQV9yczd6QTlKckpGNEVjLVItdXNXWGpoOUswVFFqOTRyTVMzMnc?oc=5",
-      "date": "2026-12-01T16:35:00Z",
-      "source": "Biznesradar",
-      "confirmed_by": 1,
-      "summary": "INVESTORS TFI SA (37/2026) Informacja o wycenie wartości aktywów netto funduszu przypadającej na certyfikat inwestycyjny BiznesRadar."
-    },
-    {
       "title": "Rosyjski sabotaż w końcu uruchomi artykuł 5 NATO? Eksperci wskazują konkretny scenariusz",
       "url": "https://www.bankier.pl/wiadomosc/Rosyjski-sabotaz-w-koncu-uruchomi-artykul-5-NATO-Eksperci-wskazuja-konkretny-scenariusz-9238355.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
       "date": "2026-12-01T16:25:00Z",
       "source": "Bankier.pl",
       "confirmed_by": 1,
       "summary": "Skumulowane operacje sabotażowe i cybernetyczne wymierzone w kraj NATO mogą ostatecznie doprowadzić do drugiego w historii uruchomienia artykułu 5. - uważa ekspert ds. obronności dr Aleksander Olech."
+    },
+    {
+      "title": "TELGAM SA (16/2026) Transakcje zrealizowane przez osobę pełniącą obowiązki zarządcze - BiznesRadar",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNQ0JrYU5SWFJjV2dXU0JBRVZUYUNIdGM4MkRXTXJJUmVxM3F1N005TjN5UkVPSFdkMEltNERJaDFIbHUwMTc4OGhONkp2RElyLW5jT2ZlOUQ3azlCbjB1ak1OdUlqWXVEeGpBU3JVUGVXRTNJOFdpUXh6aE1jYkpnUDI0TDN5cDdTSzY3TmozY2ExSkxubTBZS2JhelVpMzJzVlh4ejBZb1ZKSmJUVVJFTnB3U0RWYjZCcnc?oc=5",
+      "date": "2026-12-01T16:21:00Z",
+      "source": "Biznesradar",
+      "confirmed_by": 1,
+      "summary": "TELGAM SA (16/2026) Transakcje zrealizowane przez osobę pełniącą obowiązki zarządcze BiznesRadar."
+    },
+    {
+      "title": "Berlin przestrzega Kijów przed \"rozszerzeniem wojny\" na Bałtyk. Stanowcze słowa Pistoriusa na Litwie",
+      "url": "https://www.bankier.pl/wiadomosc/Berlin-przestrzega-Kijow-przed-rozszerzeniem-wojny-na-Baltyk-Stanowcze-slowa-Pistoriusa-na-Litwie-9238349.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+      "date": "2026-12-01T16:15:00Z",
+      "source": "Bankier.pl",
+      "confirmed_by": 1,
+      "summary": "Minister obrony Niemiec Boris Pistorius we wtorek na Litwie zaapelował do Ukrainy o powściągliwość w atakach na rosyjskie cele na Bałtyku. Ostrzegł zarazem, że Rosja zachowuje się coraz agresywniej, zwłaszcza gdy chodzi o ataki hybrydowe."
+    },
+    {
+      "title": "Moskwa mści się na Danii za wydalenie rosyjskiego attaché. W tle udaremniony zamach",
+      "url": "https://www.bankier.pl/wiadomosc/Moskwa-msci-sie-na-Danii-za-wydalenie-rosyjskiego-attache-W-tle-udaremniony-zamach-9238347.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+      "date": "2026-12-01T16:14:00Z",
+      "source": "Bankier.pl",
+      "confirmed_by": 1,
+      "summary": "Minister spraw zagranicznych Danii Lars Lokke Rasmussen nazwał wtorkową decyzję władz Rosji o wydaleniu z tego kraju duńskiego attache wojskowego „działaniem spodziewanym, ale bezpodstawnym”."
     },
     {
       "title": "Ile kosztują euro, dolar i frank? Kursy walut 1.12.2026 - Forsal.pl",
@@ -1932,28 +1932,20 @@
       "summary": "Tysiące nowych pracowników i presja czasu. Tak wygląda świąteczny szczyt od kulis Forsal.pl."
     },
     {
+      "title": "Osobiste Konta Inwestycyjne również w IPOPEMA Securities - BiznesRadar",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNaTN4QTA5Z0xsSk9XU042N3RyeEVwSzA2RDVJNEk0V05MTTF0S2FpWmlZTXphRFFuLXAzbkZrUnphdUU5UlFWSmVfMHdURnROXzRPUjA2Wml1SXRQUl9jVHBpcHdMdVlTUzNqSnZHdkQxQzRXa1hmYm0yY3F2ekt6UEg3OGpBVTZISVhHeXNtM0dYdy1kZ2ZF?oc=5",
+      "date": "2026-12-01T15:49:00Z",
+      "source": "Biznesradar",
+      "confirmed_by": 1,
+      "summary": "Osobiste Konta Inwestycyjne również w IPOPEMA Securities BiznesRadar."
+    },
+    {
       "title": "CEZ A.S. (43/2026) Notes Redemption Notice - BiznesRadar",
       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPckFWNVQyTzRNbWpsbi00Ym41cTJ4YS10Y2k2WlNLSzYyeTZoelFMWV9mU2k0X3VfbHB2OTQ1Y010eklSdjRjUnJtR1B5OVRrdVFwR05kX0IxQXotV0ZTdnVDaExvVTZlUi1YTktyRTlVdWRzemVKMWlKYlRHSXYwNA?oc=5",
       "date": "2026-12-01T15:45:00Z",
       "source": "Biznesradar",
       "confirmed_by": 1,
       "summary": "CEZ A.S. (43/2026) Notes Redemption Notice BiznesRadar."
-    },
-    {
-      "title": "PROACTA SA (17/2026) Zmiana porządku obrad Nadzwyczajnego Walnego Zgromadzenia zwołanego na dzień 21.12.2026 r. oraz projekty uchwał - BiznesRadar",
-      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNWGF6ZG5tTndDS09YbV8tYUVkQXFtb0ZGY2dKSFN0LTR1cFNncDhmZW5zeDdRMzVCVHctd1NhQmRSdnRjTGpLVmlvT01peVN0dnZ5WGJtZmQ2R2dxQ3E3YlBYM1A4Ni15QkhIRGRCRUFBOW1LTHlsLTl2OVJ5V09pUmR2TnJXTFVKTjh0NkRqR09mZlEzSFNhaVU1aGVSdTR2SkU4aUVwcUttQm9YclRnR2RLdTB6YnVJaGdaMXFoUEhUVkxMUHlnTGl1UndFMVhxbXVyOFdDNHZpVlo1YkJjTzE5Wlg2Tlg3NTdhZ3QtNHhSem1sT2F4YQ?oc=5",
-      "date": "2026-12-01T15:27:00Z",
-      "source": "Biznesradar",
-      "confirmed_by": 1,
-      "summary": "PROACTA SA (17/2026) Zmiana porządku obrad Nadzwyczajnego Walnego Zgromadzenia zwołanego na dzień 21.12.2026 r. oraz projekty uchwał BiznesRadar."
-    },
-    {
-      "title": "ROCKBRIDGE TFI SA (23/2026) Informacja o wycenie wartości aktywów netto funduszu przypadającej na certyfikat inwestycyjny - BiznesRadar",
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQZ3VMOWM5aHB3S3RwY1phbHVNMVZvWTR6eDlGRW1vc3hqai1YLVZaWWxSX1BaZ2ttc2NoRlFPZlhUOW0xa2x4WmdfdE1XdDhEemo0OVczY2pvckJaRzRfWWhuelhpY0tLR0JzelMwUHc0a1VOTkxRanRCRjNhT2ZKRnJPZ2ZmZnNjY1lER3Nfd3hXRk9fVUNQRk5KQkVaTnJhelppYkoycTRhbGlEdHlIdEtUSEJ0amVWa2s1bkpvQ1hySmd2VHJwTGROVnliWm85R2NzNzQ2eVlpd01UT09iRUo0amUyTl9JNXJj?oc=5",
-      "date": "2026-12-01T15:21:00Z",
-      "source": "Biznesradar",
-      "confirmed_by": 1,
-      "summary": "ROCKBRIDGE TFI SA (23/2026) Informacja o wycenie wartości aktywów netto funduszu przypadającej na certyfikat inwestycyjny BiznesRadar."
     },
     {
       "title": "3. edycja Warsaw Structured Products & Derivatives Conference. Struktury, dźwignia i futures",
@@ -2002,6 +1994,14 @@
       "source": "Forsal.pl",
       "confirmed_by": 1,
       "summary": "ZUS rezygnuje z dotacji. Prezes ZUS wyjaśnia skąd taka decyzja Forsal.pl."
+    },
+    {
+      "title": "ZUK STĄPORKÓW SA (39/2026) Rezygnacja osoby zarządzającej. - BiznesRadar",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOTHNndkd3c3pBdG93RXR2d2U4SVNOdFRUM2ppSWpPM2JCanBBQzNrdzZkdGZTM1FXWnAzcUg0NWxJeVJEZVJ4cFptVktQZlNNSHJMaVczcGpRZllGVXJfNDB4cmhqb2RzcXZKVThrTTZMSGxaZ1o5Z3BwdmkxelJ2NVVPaUpDcGJLRHhyU3g3QW91V0daTmc?oc=5",
+      "date": "2026-12-01T13:26:00Z",
+      "source": "Biznesradar",
+      "confirmed_by": 1,
+      "summary": "ZUK STĄPORKÓW SA (39/2026) Rezygnacja osoby zarządzającej. BiznesRadar."
     },
     {
       "title": "Rosyjska broń blokuje dostęp do F-35. Kraj NATO zapowiada przełom - Forsal.pl",
@@ -2076,6 +2076,14 @@
       "summary": "Analiza PZU: szkoda częściowa w zysku StockWatch.pl."
     },
     {
+      "title": "Komunikat EBI Yoshi Innovation SA (yoshi): Informacje o walnym zgromadzeniu - zwołanie WZ z projektami uchwał, zmiany w porządku obrad WZ - StockWatch.pl",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPeU80SEtHTVhmQmtTSWdEQVFJcThlR3NZQ0gwMzRmYTB3WFR0dDN2eGdxVlRNODF0RUJQeHhFYUN5V04tZDctaUxaaS0wNkdYQWNpU2dzLXl3dEh5YzZQUjBCdGlrVGc2bGFqS0hLVHRMQ3lMZ1kwVVJjSlllenN0T2drQW9ubzNJNHhoU2EyS0xjWjcyaldGZVpjb2xTQXlqVVhMaUlpX0pfWGRVUVBwUC0wWktpX3NwUGF3UEs4REFsaVpSbG1NVDhVRWFPU3Zh?oc=5",
+      "date": "2026-12-01T11:58:37Z",
+      "source": "StockWatch.pl",
+      "confirmed_by": 1,
+      "summary": "Komunikat EBI Yoshi Innovation SA (yoshi): Informacje o walnym zgromadzeniu - zwołanie WZ z projektami uchwał, zmiany w porządku obrad WZ StockWatch.pl."
+    },
+    {
       "title": "Rezygnacja Trumpa, Lamine Yamal na giełdzie i kosmiczna parasolka nad Europą. Szokujące Prognozy Saxo na 2027 rok",
       "url": "https://strefainwestorow.pl/strefa-global-market/gospodarka/szokujace-prognozy-2027",
       "date": "2026-12-01T11:36:23Z",
@@ -2090,14 +2098,6 @@
       "source": "Money.pl",
       "confirmed_by": 1,
       "summary": "Klub PiS wnioskuje, by Sejm na rozpoczynającym się we wtorek posiedzeniu zajął się projektem podwyższającym próg podatkowy ze 120 do 180 tys. zł. Według wiceprezesa PiS, posła Przemysława Czarnka, uchwalenie takiej zmiany na posiedzeniu w tym tygodniu jest możliwe."
-    },
-    {
-      "title": "MBANK HIPOTECZNY (51/2026) Powiadomienie o transakcjach na instrumentach finansowych mBanku Hipotecznego S.A. dokonanych przez mBank S.A. - BiznesRadar",
-      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxONUthZ0NoUjMwRFBVUVg1VC1oWkZJQzkxb3I5a0lxc0tYZ240dGlyUmZkUVZtLXJmV0NTOGxUSG1hbU1Oczk4QkliSVZYbk1nQ283d0NqTHVNVllRVTVlS1BUY3pUR1VrR3JpOGJCUHFEb3lHODVPeDV6X1FmZkhoYkEyVFE1bC1kSlozU1lodWFWNld0X2xRTkhkV2pRRGE3LVdOQUIyNUo3R1hsbXB6Z0dBOFpGaEM3eFRwWjJxbWdoblh3bEQwSDgwU29vQk9IX2xJeEd1T0llaU1nUmVmZlZlbUY1MVUxdDVTcWpyem5zMTJHY05LSDZpRUFpdw?oc=5",
-      "date": "2026-12-01T10:39:00Z",
-      "source": "Biznesradar",
-      "confirmed_by": 1,
-      "summary": "MBANK HIPOTECZNY (51/2026) Powiadomienie o transakcjach na instrumentach finansowych mBanku Hipotecznego S.A. dokonanych przez mBank S.A. BiznesRadar."
     },
     {
       "title": "OKI coraz bliżej. Ruszyła strona internetowa",
@@ -2603,12 +2603,12 @@
       27727.15,
       27590.95,
       27653.99,
-      30184.73,
+      30190.27,
       27223.83,
       27139.29,
       26774.86,
       27120.15,
-      30379.81,
+      30385.38,
       27686.17,
       27404.78,
       27351.97,
@@ -2617,7 +2617,7 @@
       27661.43,
       27749.69,
       27709.26,
-      30063.23,
+      30068.75,
       27930.04,
       28234.04,
       28218.36,
@@ -2626,81 +2626,81 @@
       28294.39,
       28203.83,
       28555.17,
-      30968.19,
+      30973.88,
       28590.53,
       28538.61,
       28515.01,
       28464.47,
-      30487.04,
+      30492.63,
       28242.11,
       28493.29,
       28421.66,
       28189.4,
-      30300.17,
+      30305.73,
       28165.64,
       28207.97,
       27574.93,
       27784.38,
-      30617.97,
+      30623.59,
       28457.79,
       28810.03,
       28721.02,
       28756.22,
-      31713.23,
+      31719.05,
       28863.51,
       28775.88,
       28927.16,
       29131.49,
-      31828.18,
+      31834.02,
       28817.05,
       28699.19,
       28479.44,
       28209.41,
-      31372.82,
+      31378.58,
       28224.82,
       28283.18,
       28365.78,
       28731.45,
-      31525.67,
+      31531.46,
       28617.88,
       28533.69,
       28624.79,
       28783.13,
-      31553.64,
+      31559.43,
       28449.73,
       28313.03,
       28272.33,
-      31301.73,
+      31307.48,
       28610.74,
       28516.81,
       28689.18,
       28973.08,
-      31275.24,
+      31280.98,
       29405.7,
       29484.82,
       29623.98,
       29635.24,
-      31655.06,
+      31660.87,
       29519.82,
       29522.76,
       29455.9,
       29822.64,
-      31570.48,
+      31576.27,
       30354.09,
       30351.68,
       30482.76,
       30296.55,
-      31933.57,
+      31939.43,
       30665.59,
       30447.58,
       30132.97,
       30153.2,
-      31311.79,
+      31317.53,
       29945.78,
       29988.32,
       30052.05,
       29865.61,
-      31165.6,
+      31171.32,
       30100.92,
       30418.01,
       30609.55,
@@ -2726,7 +2726,7 @@
       29218.04,
       29756.98,
       29963.34,
-      30287.17
+      30288.32
     ],
     "currency": "PLN"
   }
