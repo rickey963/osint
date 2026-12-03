@@ -1,6 +1,14 @@
 {
-  "last_updated": "2026-12-03T09:02:33Z",
+  "last_updated": "2026-12-03T09:03:16Z",
   "poland": [
+    {
+      "title": "\"Washington Post\": \"Trump szuka nowego szefa Pentagonu\". Biały Dom: Kompletna bzdura",
+      "url": "https://wiadomosci.gazeta.pl/polityka/7,198013,33162261,washington-post-trump-szuka-nowego-szefa-pentagonu-bialy.html?utm_source=RSS&utm_medium=RSS&utm_campaign=10199882",
+      "date": "2026-12-03T09:01:00Z",
+      "source": "Gazeta Wyborcza",
+      "confirmed_by": 1,
+      "summary": "Amerykański prezydent pytał swoich doradców, kto mógłby zastąpić Pete'a Hegsetha na stanowisku szefa Pentagonu - ustalił nieoficjalnie \"Washington Post\". Ewentualnych planów odwołania polityka nie potwierdza jednak Biały Dom."
+    },
     {
       "title": "Kosiniak-Kamysz rozmawiał z Mentzenem o resecie w TK. \"Wspieramy się nawzajem\"",
       "url": "https://wiadomosci.gazeta.pl/polityka/7,198012,33162212,kosiniak-kamysz-rozmawial-z-mentzenem-o-resecie-w-tk-wspieramy.html?utm_source=RSS&utm_medium=RSS&utm_campaign=10199882",
@@ -288,14 +296,6 @@
       "source": "Gazeta Wyborcza",
       "confirmed_by": 1,
       "summary": "Amerykański Senat jednogłośnie przyjął ustawę, która ma zmusić resort sprawiedliwości do pełniejszego ujawnienia akt sprawy Jeffreya Epsteina. Ustawa trafi teraz na biurko prezydenta."
-    },
-    {
-      "title": "Ostrzeżenie z USA przed rozlaniem się wojny. Jest problem z bazą w Polsce [NA POCZĄTEK DNIA]",
-      "url": "https://wiadomosci.gazeta.pl/polska/7,198072,33161985,ostrzezenie-z-usa-przed-rozlaniem-sie-wojny-spada-odsetek-pozytywnych.html?utm_source=RSS&utm_medium=RSS&utm_campaign=10199882",
-      "date": "2026-12-03T04:35:00Z",
-      "source": "Gazeta Wyborcza",
-      "confirmed_by": 1,
-      "summary": "Dla tych, którzy we wtorek 2 grudnia nie mieli czasu śledzić wiadomości, przygotowaliśmy skróconą wersję najważniejszych informacji."
     },
     {
       "title": "Wszystkie - PAP - Polska Agencja Prasowa SA",
@@ -1056,6 +1056,14 @@
       "summary": "Nie wiesz, co kupić dziecku na Święta? Mamy kilka pewniaków."
     },
     {
+      "title": "Anatomy of an AI Kill Chain",
+      "url": "https://ai-killchain.airwars.org",
+      "date": "2026-12-03T08:18:38Z",
+      "source": "Hacker News",
+      "confirmed_by": 1,
+      "summary": "Article URL: https://ai-killchain.airwars.org Comments URL: https://news.ycombinator.com/item?id=50742477 Points: 6 # Comments: 0."
+    },
+    {
       "title": "Co kupić jej pod choinkę? Zebrałam 11 pomysłów na każdy budżet",
       "url": "https://spidersweb.pl/pomysly-na-prezent-dla-niej/",
       "date": "2026-12-03T08:12:00Z",
@@ -1192,14 +1200,6 @@
       "summary": "Dla milionów ludzi na całym świecie filiżanka kawy jest nieodłącznym elementem poranka. Okazuje się jednak, że regularne spożywanie tego napoju pozostawia charakterystyczny ślad w naszym organizmie. Międzynarodowy zespół naukowców odkrył wyraźne różnice w składzie mikrobiomu jelitowego osób pijących kawę i tych, które od niej stronią."
     },
     {
-      "title": "Only 22% of new sites run WordPress",
-      "url": "https://joost.blog/share-of-new/",
-      "date": "2026-12-03T05:54:42Z",
-      "source": "Hacker News",
-      "confirmed_by": 1,
-      "summary": "Article URL: https://joost.blog/share-of-new/ Comments URL: https://news.ycombinator.com/item?id=50741302 Points: 34 # Comments: 31."
-    },
-    {
       "title": "Z tej aplikacji Google korzystasz na co dzień. Właśnie dostała świetną funkcję",
       "url": "https://antyweb.pl/z-tej-aplikacji-google-korzystasz-na-co-dzien-wlasnie-dostala-swietna-funkcje",
       "date": "2026-12-03T05:30:46Z",
@@ -1229,7 +1229,7 @@
       "date": "2026-12-03T04:29:02Z",
       "source": "Hacker News",
       "confirmed_by": 1,
-      "summary": "Article URL: https://www.discoveryloop.com/blog/our-seed-round/ Comments URL: https://news.ycombinator.com/item?id=50740755 Points: 79 # Comments: 41."
+      "summary": "Article URL: https://www.discoveryloop.com/blog/our-seed-round/ Comments URL: https://news.ycombinator.com/item?id=50740755 Points: 84 # Comments: 44."
     },
     {
       "title": "Joint statement on transition to post-quantum cryptography",
@@ -1237,7 +1237,7 @@
       "date": "2026-12-03T03:58:00Z",
       "source": "Hacker News",
       "confirmed_by": 1,
-      "summary": "Article URL: https://openai.com/index/joint-statement-post-quantum-cryptography/ Comments URL: https://news.ycombinator.com/item?id=50740554 Points: 296 # Comments: 225."
+      "summary": "Article URL: https://openai.com/index/joint-statement-post-quantum-cryptography/ Comments URL: https://news.ycombinator.com/item?id=50740554 Points: 306 # Comments: 236."
     },
     {
       "title": "Agent harnesses need their eBPF",
@@ -1245,7 +1245,7 @@
       "date": "2026-12-03T03:55:54Z",
       "source": "Hacker News",
       "confirmed_by": 1,
-      "summary": "Article URL: https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/ Comments URL: https://news.ycombinator.com/item?id=50740535 Points: 127 # Comments: 29."
+      "summary": "Article URL: https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/ Comments URL: https://news.ycombinator.com/item?id=50740535 Points: 137 # Comments: 29."
     },
     {
       "title": "Why the NSA Wants You to Hurry",
@@ -1253,7 +1253,7 @@
       "date": "2026-12-03T01:07:42Z",
       "source": "Hacker News",
       "confirmed_by": 1,
-      "summary": "Article URL: https://unmitigatedrisk.com/2026/12/why-the-nsa-wants-you-to-hurry/ Comments URL: https://news.ycombinator.com/item?id=50739205 Points: 47 # Comments: 17."
+      "summary": "Article URL: https://unmitigatedrisk.com/2026/12/why-the-nsa-wants-you-to-hurry/ Comments URL: https://news.ycombinator.com/item?id=50739205 Points: 53 # Comments: 19."
     },
     {
       "title": "Here's what we know about China's recent test of a space weapon",
@@ -1988,6 +1988,14 @@
       "summary": "Jak żyć długo i zdrowo na emeryturze. Jeden element bywa najczęściej pomijany Forbes."
     },
     {
+      "title": "Komunikat EBI Vidis SA (vidis): Informacje o walnym zgromadzeniu - zwołanie WZ z projektami uchwał, zmiany w porządku obrad WZ - StockWatch.pl",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNVE4wbmhKUG11T3hsdmpLN0hKWXFpUHpfRU9uMzY1RjIxdzFtY0RJOTZIeHVkYWx0V3FvRVUzNnU1SHNMZkgtc1BDeTRFLUxEOG9iZ2JpWGtobkZiZEZ1cDNsZU1wWk1FcURTdlVtUmlLMDdzWm1samhDXzlBeFhTS2lFNDF1dUFoNktmUVFyY3pic1RxdkZVaGFzLUF5XzlxYTVCVGlfcEdubGpENHNKY2pzQnd2b1hqWmpXV2N3bC1vY25oQmRsY2RlLUEyNDVY?oc=5",
+      "date": "2026-12-02T21:10:03Z",
+      "source": "StockWatch.pl",
+      "confirmed_by": 1,
+      "summary": "Komunikat EBI Vidis SA (vidis): Informacje o walnym zgromadzeniu - zwołanie WZ z projektami uchwał, zmiany w porządku obrad WZ StockWatch.pl."
+    },
+    {
       "title": "Polacy chcą wydać mniej, ale święta będą droższe o ponad 220 zł",
       "url": "https://300gospodarka.pl/news/polacy-chca-wydac-mniej-ale-swieta-beda-drozsze-o-ponad-220-zl",
       "date": "2026-12-02T20:40:12Z",
@@ -2021,7 +2029,7 @@
     },
     {
       "title": "Możliwy Pat wyborczy i jego wpływ na giełdę. - StockWatch.pl",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOVy1rSTIzNWlhWUJIYzhMN2hjWDNGSXBFTEM1OU1xUkZfSkF3VGtMblNTcEtVN1hyUm54YjRQUzQxa0o2RWMyNHExRlZEQjhpcTRlM0pyRmhyVVNXcEJWc29ROWw4NjBXTERHeFFtNFdLQ0Ztd2N0NXFVa1NxOWstakp4eWkwNW9RbWUxeGxiRHhCNXhwQ1l4Y2htMlg?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOSk0yWFZ5Ym02aTd3OUxFSC1QTG9HZUJ4LTNwMGwxdm9Ya2FoU3lwb0ozdjdtVkJpMV84N2tpTXdXTUxMcWZVeW5Bak9MYmloQ3dNdWk2YnhYaENEQ0ZBeXBjQXJCci1lS3I3M2VSWlgzTHFjRDI3MEdnNU1Eb1pvSkNmdnhlQ2E1R2RxZUx1N1Rvd0FPOHBKNDJpY0traC1Xa1pmSw?oc=5",
       "date": "2026-12-02T16:41:11Z",
       "source": "StockWatch.pl",
       "confirmed_by": 1,
@@ -2108,20 +2116,20 @@
       "summary": "Quercus wchodzi na rynek ETF. Pierwszy fundusz da ekspozycję na średnie spółki Piotr Kwestarz śr., 02.12.2026 Kanał Strefa Inwestorów Treść Quercus TFI wchodzi na rynek funduszy ETF. Towarzystwo wprowadzi na GPW fundusz OK ETF mWIG40TR+, który zapewni ekspozycję na indeks średnich spółek mWIG40TR na poziomie 125% wartości inwestycji."
     },
     {
-      "title": "RPP nie zmieniła stóp procentowych - StockWatch.pl",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQOFRVd0plZmgtOWhlMW1SUGpwMmtmOUN0X252TW45S0NxOFJ0STk0T0lHaTh4Ni1oTEI5VE12ZWlwaEhYQzd4SXhsR21FcVBKOEV0a2hrMHJCSDhEamFVNlJicmdKZWFjZU8tSklhSEYtOTgzSkxJcFM4czB0b1hONmZ0MGVJZWk3VlI2TmRibTRHSldZaWlFSTlzZEZ4OUM1?oc=5",
-      "date": "2026-12-02T14:42:52Z",
-      "source": "StockWatch.pl",
-      "confirmed_by": 1,
-      "summary": "RPP nie zmieniła stóp procentowych StockWatch.pl."
-    },
-    {
       "title": "RPP zdecydowała. Wiemy, co dalej ze stopami procentowymi w Polsce",
       "url": "https://strefainwestorow.pl/gospodarka/rpp-decyzja-grudzien-2026",
       "date": "2026-12-02T14:40:00Z",
       "source": "Strefa Inwestorów",
       "confirmed_by": 1,
       "summary": "RPP zdecydowała. Wiemy, co dalej ze stopami procentowymi w Polsce Wioletta Hass śr., 02.12.2026 Kanał Strefa Inwestorów stopy procentowe bank centralny polski nbp poziom stóp procentowych inflacja w Polsce decyzja RPP Rada Polityki Pieniężnej Treść Rada Polityki Pieniężnej zakończyła ostatnie w tym roku posiedzenie. Decyzja jest zgodna z oczekiwaniami rynkowymi.Rada Polityki Pieniężnej postanowiła utrzymać stopy procentowe NBP bez zmian."
+    },
+    {
+      "title": "Komunikat EBI Prime ASI SA (prime): Podjęcie przez zarząd emitenta decyzji o podwyższeniu kapitału zakładowego emitenta w granicach kapitału docelowego - StockWatch.pl",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNWjRtYkh5MldjNldOU3pfbndJM0ZxdllZZHRVUFBQV3BoZWNxM2ltUW9oR1MtZ3hOYm5xZ3RNd1hOWkNQamVWYWdIUnZxTUg0cFVFcENlWUhPeU1FS1ozZHVTOHZfWnVYY25IYkRDeXpwb3djOFM1bG1pcTZPTVdVRExCRXJiN3gyQV9ya1R6RHJkakFzRjgtS2VmRDI0aGZaeWVyMVZwc0d0VXdpa1J1RU1VU1dRcUJWWmVXek1lS3VVUkVYVWRnaDE2cVZmVzFMTlFN?oc=5",
+      "date": "2026-12-02T14:35:09Z",
+      "source": "StockWatch.pl",
+      "confirmed_by": 1,
+      "summary": "Komunikat EBI Prime ASI SA (prime): Podjęcie przez zarząd emitenta decyzji o podwyższeniu kapitału zakładowego emitenta w granicach kapitału docelowego StockWatch.pl."
     },
     {
       "title": "ZUK STĄPORKÓW SA (44/2026) Zmiany osobowe w organach nadzorującym i zarządzającym ZUK Stąporków S.A. - BiznesRadar",
@@ -2138,14 +2146,6 @@
       "source": "StockWatch.pl",
       "confirmed_by": 1,
       "summary": "AILLERON [ALL] StockWatch.pl."
-    },
-    {
-      "title": "Forum giełdowe StockWatch.pl: KGHM - StockWatch.pl",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9WdlBLX1N5eUpOcXJvR2ZFY1NZRy12NVFpZm5YNENreS16YUQ4aHNfUm9XZWM2T0I5VkdpcmpRZjhhNFVObDRObEUwU292M1dKNF9rTDBJNkZlMlNNc0U5MmJjN1J0eDRRTHlxYjZ0TG8?oc=5",
-      "date": "2026-12-02T14:19:00Z",
-      "source": "StockWatch.pl",
-      "confirmed_by": 1,
-      "summary": "Forum giełdowe StockWatch.pl: KGHM StockWatch.pl."
     },
     {
       "title": "Galerie sztuki w zwykły dzień świecą pustkami. Wszystko zmienia się w ten weekend - Forbes",
@@ -2516,12 +2516,12 @@
     "prices": [
       27590.95,
       27653.99,
-      30297.33,
+      30294.16,
       27223.83,
       27139.29,
       26774.86,
       27120.15,
-      30493.14,
+      30489.94,
       27686.17,
       27404.78,
       27351.97,
@@ -2530,7 +2530,7 @@
       27661.43,
       27749.69,
       27709.26,
-      30175.38,
+      30172.22,
       27930.04,
       28234.04,
       28218.36,
@@ -2539,81 +2539,81 @@
       28294.39,
       28203.83,
       28555.17,
-      31083.72,
+      31080.46,
       28590.53,
       28538.61,
       28515.01,
       28464.47,
-      30600.77,
+      30597.56,
       28242.11,
       28493.29,
       28421.66,
       28189.4,
-      30413.21,
+      30410.02,
       28165.64,
       28207.97,
       27574.93,
       27784.38,
-      30732.19,
+      30728.97,
       28457.79,
       28810.03,
       28721.02,
       28756.22,
-      31831.54,
+      31828.2,
       28863.51,
       28775.88,
       28927.16,
       29131.49,
-      31946.92,
+      31943.57,
       28817.05,
       28699.19,
       28479.44,
       28209.41,
-      31489.86,
+      31486.56,
       28224.82,
       28283.18,
       28365.78,
       28731.45,
-      31643.28,
+      31639.96,
       28617.88,
       28533.69,
       28624.79,
       28783.13,
-      31671.35,
+      31668.03,
       28449.73,
       28313.03,
       28272.33,
-      31418.5,
+      31415.21,
       28610.74,
       28516.81,
       28689.18,
       28973.08,
-      31391.91,
+      31388.62,
       29405.7,
       29484.82,
       29623.98,
       29635.24,
-      31773.15,
+      31769.82,
       29519.82,
       29522.76,
       29455.9,
       29822.64,
-      31688.25,
+      31684.93,
       30354.09,
       30351.68,
       30482.76,
       30296.55,
-      32052.7,
+      32049.34,
       30665.59,
       30447.58,
       30132.97,
       30153.2,
-      31428.6,
+      31425.3,
       29945.78,
       29988.32,
       30052.05,
       29865.61,
-      31281.87,
+      31278.59,
       30100.92,
       30418.01,
       30609.55,
