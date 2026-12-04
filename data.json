@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-04T06:09:40Z",
+  "last_updated": "2026-12-04T06:10:46Z",
   "poland": [
     {
       "title": "Kurs JPY/PLN 04 grudnia 2026 r.",
@@ -1040,6 +1040,14 @@
       "summary": "Google rozpoczęło wdrażanie grudniowej aktualizacji Androida 17. Oprócz nowych opcji związanych z personalizacją interfejsu oraz usprawnień związanych z dźwiękiem, Google przygotowało również szereg zmian związanych z bezpieczeństwem. Mają one utrudnić życie zarówno złodziejom smartfonów, jak i oszustom próbującym wyłudzić poufne informacje podczas rozmów telefonicznych."
     },
     {
+      "title": "Keeping HTTPS Connections Safe in Chrome",
+      "url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
+      "date": "2026-12-04T05:16:56Z",
+      "source": "Hacker News",
+      "confirmed_by": 1,
+      "summary": "Article URL: https://blog.google/security/keeping-https-connections-safe-in-chrome/ Comments URL: https://news.ycombinator.com/item?id=50756729 Points: 8 # Comments: 0."
+    },
+    {
       "title": "Darmowy system Google’a ożywił mojego starego laptopa. Opowiem, czy ChromeOS Flex ma sens",
       "url": "https://spidersweb.pl/2026/12/chromeos-flex-jak-zainstalowac.html",
       "date": "2026-12-04T05:11:00Z",
@@ -1101,7 +1109,7 @@
       "date": "2026-12-04T04:17:06Z",
       "source": "Hacker News",
       "confirmed_by": 1,
-      "summary": "Article URL: https://github.com/memtest86plus/memtest86plus/releases/tag/v9.10 Comments URL: https://news.ycombinator.com/item?id=50756380 Points: 49 # Comments: 0."
+      "summary": "Article URL: https://github.com/memtest86plus/memtest86plus/releases/tag/v9.10 Comments URL: https://news.ycombinator.com/item?id=50756380 Points: 52 # Comments: 0."
     },
     {
       "title": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
@@ -1109,7 +1117,7 @@
       "date": "2026-12-04T04:14:12Z",
       "source": "Hacker News",
       "confirmed_by": 1,
-      "summary": "Article URL: https://futurism.com/artificial-intelligence/openai-financial-trouble Comments URL: https://news.ycombinator.com/item?id=50756365 Points: 53 # Comments: 38."
+      "summary": "Article URL: https://futurism.com/artificial-intelligence/openai-financial-trouble Comments URL: https://news.ycombinator.com/item?id=50756365 Points: 62 # Comments: 51."
     },
     {
       "title": "Sources: Jensen Huang held the Energy Department's Q-level security clearance from 2019 until at least March 2026, granting him access to US nuclear secrets (CNN)",
@@ -1157,7 +1165,7 @@
       "date": "2026-12-04T02:12:12Z",
       "source": "Hacker News",
       "confirmed_by": 1,
-      "summary": "https://artificialanalysis.ai/models/qwen4-35b-a3b Comments URL: https://news.ycombinator.com/item?id=50755448 Points: 417 # Comments: 81."
+      "summary": "https://artificialanalysis.ai/models/qwen4-35b-a3b Comments URL: https://news.ycombinator.com/item?id=50755448 Points: 445 # Comments: 85."
     },
     {
       "title": "Am I a developer or just a good Googler? (2013)",
@@ -1165,7 +1173,7 @@
       "date": "2026-12-04T01:49:01Z",
       "source": "Hacker News",
       "confirmed_by": 1,
-      "summary": "Article URL: https://www.hanselman.com/blog/am-i-really-a-developer-or-just-a-good-googler Comments URL: https://news.ycombinator.com/item?id=50755297 Points: 27 # Comments: 10."
+      "summary": "Article URL: https://www.hanselman.com/blog/am-i-really-a-developer-or-just-a-good-googler Comments URL: https://news.ycombinator.com/item?id=50755297 Points: 28 # Comments: 10."
     },
     {
       "title": "Certificate Transparency Search: All CT Logs, Free JSON API",
@@ -1173,7 +1181,7 @@
       "date": "2026-12-04T01:05:36Z",
       "source": "Hacker News",
       "confirmed_by": 1,
-      "summary": "Article URL: https://ctlogs.dev/ Comments URL: https://news.ycombinator.com/item?id=50754944 Points: 24 # Comments: 0."
+      "summary": "Article URL: https://ctlogs.dev/ Comments URL: https://news.ycombinator.com/item?id=50754944 Points: 25 # Comments: 0."
     },
     {
       "title": "I quit big tech to build with AI",
@@ -1181,15 +1189,7 @@
       "date": "2026-12-04T00:55:48Z",
       "source": "Hacker News",
       "confirmed_by": 1,
-      "summary": "Author here. I’m a career mechanical/product-design engineer (23 years in hardware, first real software build) who left Big Tech in April to build a first-principles engineering physics engine solo with coding agents (LLMs formulate symbolic residual equations R(x) = 0), and an independent deterministic solver handles all the math and goal-seeking.Across 1,000+ sessions, ~300k LOC, and a test suite ~75% the size of the product, the most surprising part was Week 2: newer frontier models obsoleted most of my 5-month, 89-step stateless pipeline, letting me refactor down to 15 steps and delete ~100k LOC while making the engine stronger across new domains.Happy to answer technical questions on preventing architectural drift across 1,000+ agent sessions, solver/LLM boundaries, or the 89→15 step rebuild. Comments URL: https://news.ycombinator.com/item?id=50754860 Points: 334 # Comments: 194."
-    },
-    {
-      "title": "The post-quantum right answers for December 2026",
-      "url": "https://www.latacora.com/blog/post-quantum-right-answers-december-2026/",
-      "date": "2026-12-04T00:33:40Z",
-      "source": "Hacker News",
-      "confirmed_by": 1,
-      "summary": "Article URL: https://www.latacora.com/blog/post-quantum-right-answers-december-2026/ Comments URL: https://news.ycombinator.com/item?id=50754649 Points: 24 # Comments: 9."
+      "summary": "Author here. I’m a career mechanical/product-design engineer (23 years in hardware, first real software build) who left Big Tech in April to build a first-principles engineering physics engine solo with coding agents (LLMs formulate symbolic residual equations R(x) = 0), and an independent deterministic solver handles all the math and goal-seeking.Across 1,000+ sessions, ~300k LOC, and a test suite ~75% the size of the product, the most surprising part was Week 2: newer frontier models obsoleted most of my 5-month, 89-step stateless pipeline, letting me refactor down to 15 steps and delete ~100k LOC while making the engine stronger across new domains.Happy to answer technical questions on preventing architectural drift across 1,000+ agent sessions, solver/LLM boundaries, or the 89→15 step rebuild. Comments URL: https://news.ycombinator.com/item?id=50754860 Points: 353 # Comments: 201."
     },
     {
       "title": "The NSA's six steps to prepare for post-quantum cryptography",
@@ -1900,6 +1900,14 @@
       "summary": "Twój jeden klik uruchamia lawinę! Branża e-commerce od strony logistyki Forbes."
     },
     {
+      "title": "Komunikat EBI Prefa Group SA (prefagrp): Informacje o walnym zgromadzeniu - zwołanie WZ z projektami uchwał, zmiany w porządku obrad WZ - StockWatch.pl",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQMk9KT0NFZGlnbWFMRi1ZekhtaDhCM0c5c3FGY1V5NDdscVlwN0tOSHE1WUxyMHQ5UmxlRlF5Ynp1eGd1R3JkR0tRUFBSWmhhdklRWDhXNjJWNmdhWTlVeHhaOHBQZFVidF9oLU1FOUhEOFd2YUkxTXhuZ3VFWm5QQTNNQ0JxcGhwQ3dzNDFsNTFNNzlJdUpwMk9Gc2ltdjBxZnpvV3lMWnB3cWRFUHZIdXlvRkIzbVdHQm1vYVYzQU9EY25wNi1seVRFRkNiOF9PVTJTTA?oc=5",
+      "date": "2026-12-03T22:36:33Z",
+      "source": "StockWatch.pl",
+      "confirmed_by": 1,
+      "summary": "Komunikat EBI Prefa Group SA (prefagrp): Informacje o walnym zgromadzeniu - zwołanie WZ z projektami uchwał, zmiany w porządku obrad WZ StockWatch.pl."
+    },
+    {
       "title": "Subskrypcja drobnym drukiem, droższe raty domyślnie. UOKiK powiedział „dość”",
       "url": "https://300gospodarka.pl/news/subskrypcja-drobnym-drukiem-drozsze-raty-domyslnie-uokik-powiedzial-dosc",
       "date": "2026-12-03T22:09:21Z",
@@ -1948,12 +1956,12 @@
       "summary": "Wartość aktywów zgromadzonych w pracowniczych programach emerytalnych (PPE) wyniosła na koniec 2025 roku 37,5 mld zł – wynika z danych Komisji Nadzoru Finansowego (KNF). Oszczędzanie na starość z pomocą pracodawcy może nabierać znaczenia, zwłaszcza wśród młodszych pokoleń. Według prognoz OECD osoby rozpoczynające karierę zawodową w Polsce, które przez cały okres pracy będą zarabiać średnią krajową, mogą w przyszłości otrzymywać emeryturę odpowiadającą zaledwie około 30-40 proc."
     },
     {
-      "title": "SZAR SA (11/2026) OGŁOSZENIE O ZWOŁANIU NWZA SZAR SA NA DZIEŃ 29.12.2026R - BiznesRadar",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVkFDS1JzWTBySDV3UFZkMjl2V1VQY3l4NXJKc3R6NUF4MEIzT0hBTWRGV1d5Q1lRd0MxZGREY3B4TS1TWU0tTDM2TlVacnQ3bUkwcmRuSzV3cWx3dXM4ejlHbkk5RXI3dkpjOWJ1X2xBeFJhM284SktTQlVMR2JBNTVzVFZPS0dWTHNrUmhaVDVYS0lROFFJdWU5WlpkU2hhd0pSaE1tcGNGQ1U?oc=5",
-      "date": "2026-12-03T18:37:00Z",
-      "source": "Biznesradar",
-      "confirmed_by": 1,
-      "summary": "SZAR SA (11/2026) OGŁOSZENIE O ZWOŁANIU NWZA SZAR SA NA DZIEŃ 29.12.2026R BiznesRadar."
+      "title": "OGŁOSZENIE O ZWOŁANIU NWZA SZAR SA NA DZIEŃ 29.12.2026R - 2026-12-03 - SZAR SPÓŁKA AKCYJNA (szar) - StockWatch.pl",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQQ2NtaFptY3JJNFdIX0lKVHFydXd5VXhKOU94ZVdpaDJfUW5YNzIwZWNpdHlSQ0dWX3NzTnB5Ym5iVEF6Z2lId2dMdE5IcXMyN2ptWkYycVRUYmxCbU1WZGt3ckkzYUhkeVQ2WTIzMDY3em9ZRjdoakgxRmZDMldzMEVxci1MYWZNeEg3VEZQdDR4Vm9lNkY5R0NjakdSSTBZQ3dyeUNwUGc0X1VyZ1cyM2VQcTNpMWZtR0xIWHp6a1FsWDlFcHVtcTZ3ek9tS0dncFhZ?oc=5",
+      "date": "2026-12-03T18:37:33Z",
+      "source": "StockWatch.pl",
+      "confirmed_by": 2,
+      "summary": "OGŁOSZENIE O ZWOŁANIU NWZA SZAR SA NA DZIEŃ 29.12.2026R - 2026-12-03 - SZAR SPÓŁKA AKCYJNA (szar) StockWatch.pl."
     },
     {
       "title": "PKP wyprzedaje 414 mieszkań. Ceny wywoławcze zaczynają się od ok. 100 tys. zł - Forsal.pl",
@@ -1970,6 +1978,14 @@
       "source": "StockWatch.pl",
       "confirmed_by": 2,
       "summary": "Komunikat EBI Read-Gene SA (readgene): Informacje o walnym zgromadzeniu - treść uchwał podjętych przez WZ (w tym informacje o ogłoszeniu przerwy w obradach) StockWatch.pl."
+    },
+    {
+      "title": "Komunikat ESPI KUBOTA SPÓŁKA AKCYJNA (kubota): Otrzymanie zawiadomień o zmianie udziału w ogólnej liczbie głosów Emitenta - StockWatch.pl",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPdzJQQXNwQ1ctY1piU1N0MURrR2JRU2JmOFd5M1kwMm9zLWpZODE2MUxwVTBmVXdlWTNTNUJlUzE1Uy04NW55YTJXenNoaWszMWJtT0F5QzRMWGNmWXZ1aEFxTVpRRWZ2WEUxaFpPZHB0cjdKU19PVWdTcFptZWJKMnJma2VjejlCV3A2Y0Q1OG00ZE0yWmxRM1ljUlAyeXJ0RlVwUjVzUTlWZFQzVVo2LTJXZnNfRks2WVpSaUUyeHBkMlBqVXVhTGRPWmRwMnp3Mk84LU9B?oc=5",
+      "date": "2026-12-03T17:46:33Z",
+      "source": "StockWatch.pl",
+      "confirmed_by": 1,
+      "summary": "Komunikat ESPI KUBOTA SPÓŁKA AKCYJNA (kubota): Otrzymanie zawiadomień o zmianie udziału w ogólnej liczbie głosów Emitenta StockWatch.pl."
     },
     {
       "title": "Notowania INTLCCC05117 INGBANK - BiznesRadar",
@@ -2012,14 +2028,6 @@
       "summary": "Komunikat EBI Szar SA (szar): Informacje o walnym zgromadzeniu - zwołanie WZ z projektami uchwał, zmiany w porządku obrad WZ StockWatch.pl."
     },
     {
-      "title": "Komunikat EBI V-Max SA (vmaxsa): Rejestracja przez sąd zmiany statutu emitenta lub odmowie takiej rejestracji, z podaniem przyczyn odmowy - StockWatch.pl",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQcVBxLUlWX1VSb3lPZmh5emNNRGNlenZVZ3NMRUJLd2ZBWi1nUGxMcUFSVUlFSjI0aDdISmQ3X0dOTHNSTUVqajRWSVlyYmh5MnVjYjlUblRsYVh6MXdZYnV0VWpsdDJTYlNzT0lNQmdkNzQ0c2xySUpucmtXUTkxSDB2NU1vYTE3ckxNM2hyNVJHQ0RlRHNaa1NjOE5rY2tjNnBmSW53QlRXRkdPcmVwV0RfZ2hUd0laM1hBNURmZEZMX0FFX1E3MUM0SnhRRUtNaU5GVA?oc=5",
-      "date": "2026-12-03T16:39:48Z",
-      "source": "StockWatch.pl",
-      "confirmed_by": 1,
-      "summary": "Komunikat EBI V-Max SA (vmaxsa): Rejestracja przez sąd zmiany statutu emitenta lub odmowie takiej rejestracji, z podaniem przyczyn odmowy StockWatch.pl."
-    },
-    {
       "title": "Ile kosztują euro, dolar i frank? Kursy walut 3.12.2026 - Forsal.pl",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOLWNDTVdzNGdLR0xEemtfXzZuQ3ZuNkFESzZxb0JMN1I1N29kUHpOOWF0MVA2YlFfLWMyV29mQnRwamREaGotMlRpMHhqTUZmQklyYXl1RjhNa1pwSm8zV2U0aWRXYk1XWnNoWkoyR2J1b1lKNWNtVm5mTFNWMWVtc2d0aVBuRks3OW04RlpSeExuLVNNMTlOOFVUaER0ZGRCamxZeDBvaV9jaVk?oc=5",
       "date": "2026-12-03T16:18:21Z",
@@ -2036,22 +2044,6 @@
       "summary": "DGA SA (18/2026) Sprzedaż części akcji firmy PTWP S.A BiznesRadar."
     },
     {
-      "title": "Forum giełdowe StockWatch.pl: XTB - StockWatch.pl",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9wT2dSZDNHeWwzckRJMVRTZ3h0SnV2clFObTlDd2RQMUhrRDR0VWNqNjFuMEN4dlVPSFgxa1c3MFN0SFJXVE8yeTlOdlk4RzlValdUWnFobGJYZDRzRVRINU9jZDBwVzZ4YUZXdkUtaw?oc=5",
-      "date": "2026-12-03T16:03:00Z",
-      "source": "StockWatch.pl",
-      "confirmed_by": 1,
-      "summary": "Forum giełdowe StockWatch.pl: XTB StockWatch.pl."
-    },
-    {
-      "title": "Forum giełdowe StockWatch.pl: KGHM - StockWatch.pl",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9WdlBLX1N5eUpOcXJvR2ZFY1NZRy12NVFpZm5YNENreS16YUQ4aHNfUm9XZWM2T0I5VkdpcmpRZjhhNFVObDRObEUwU292M1dKNF9rTDBJNkZlMlNNc0U5MmJjN1J0eDRRTHlxYjZ0TG8?oc=5",
-      "date": "2026-12-03T15:59:00Z",
-      "source": "StockWatch.pl",
-      "confirmed_by": 1,
-      "summary": "Forum giełdowe StockWatch.pl: KGHM StockWatch.pl."
-    },
-    {
       "title": "NanOX 4 Kidney: kamień milowy w transplantologii - webinar inwestorski NanoGroup S.A.",
       "url": "https://strefainwestorow.pl/webinary/2026-12-07/nanogroup-nanox4-kidney",
       "date": "2026-12-03T15:45:57Z",
@@ -2066,6 +2058,14 @@
       "source": "Forsal.pl",
       "confirmed_by": 1,
       "summary": "Sowieci wywieźli 147 rodzin na kazachski step. Ich wieś istnieje do dziś Forsal.pl."
+    },
+    {
+      "title": "DELKO SA (23/2026) Informacja dotycząca decyzji Zwyczajnego Walnego Zgromadzenia Delko SA w sprawie wypłaty dywidendy - BiznesRadar",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOdWZrQkdsNWltRmdjTXRhX3ltTEpTd0Y3dXpLTWZIcU1MZ2dIeDV1N19xZzlHbUF2ZzE1RFlocU9TOFl4OC0wOGZxcG43LXQ3ckZSODBiMk5Pa05sR2tuOWlGcDQzSFRrWGw2MXVXTm1SOThDalExb0F6VE5zSDFadm93aTJ3Vm9HV1phUnpObXhaYXNSd0g1WDJBWnVaNmh0ak5nMXJjYndlUFU2ZVBrSmlMY0JmeS1SVkd4aEZ3cjBNMUU0NWhUa0pkeS1fNHpBc01oV0RpUDhabmJsSlhiYndicmxOUQ?oc=5",
+      "date": "2026-12-03T14:50:00Z",
+      "source": "Biznesradar",
+      "confirmed_by": 1,
+      "summary": "DELKO SA (23/2026) Informacja dotycząca decyzji Zwyczajnego Walnego Zgromadzenia Delko SA w sprawie wypłaty dywidendy BiznesRadar."
     },
     {
       "title": "Adam Glapiński po grudniowym posiedzeniu RPP. Stopy procentowe bez zmian, ale nastawienie RPP pozostaje jastrzębie",
@@ -2542,12 +2542,12 @@
     ],
     "prices": [
       27653.99,
-      30336.1,
+      30325.39,
       27223.83,
       27139.29,
       26774.86,
       27120.15,
-      30532.15,
+      30521.38,
       27686.17,
       27404.78,
       27351.97,
@@ -2556,7 +2556,7 @@
       27661.43,
       27749.69,
       27709.26,
-      30213.99,
+      30203.33,
       27930.04,
       28234.04,
       28218.36,
@@ -2565,81 +2565,81 @@
       28294.39,
       28203.83,
       28555.17,
-      31123.49,
+      31112.51,
       28590.53,
       28538.61,
       28515.01,
       28464.47,
-      30639.92,
+      30629.11,
       28242.11,
       28493.29,
       28421.66,
       28189.4,
-      30452.12,
+      30441.37,
       28165.64,
       28207.97,
       27574.93,
       27784.38,
-      30771.52,
+      30760.65,
       28457.79,
       28810.03,
       28721.02,
       28756.22,
-      31872.26,
+      31861.02,
       28863.51,
       28775.88,
       28927.16,
       29131.49,
-      31987.79,
+      31976.5,
       28817.05,
       28699.19,
       28479.44,
       28209.41,
-      31530.15,
+      31519.02,
       28224.82,
       28283.18,
       28365.78,
       28731.45,
-      31683.77,
+      31672.58,
       28617.88,
       28533.69,
       28624.79,
       28783.13,
-      31711.87,
+      31700.68,
       28449.73,
       28313.03,
       28272.33,
-      31458.7,
+      31447.6,
       28610.74,
       28516.81,
       28689.18,
       28973.08,
-      31432.08,
+      31420.99,
       29405.7,
       29484.82,
       29623.98,
       29635.24,
-      31813.8,
+      31802.57,
       29519.82,
       29522.76,
       29455.9,
       29822.64,
-      31728.8,
+      31717.6,
       30354.09,
       30351.68,
       30482.76,
       30296.55,
-      32093.71,
+      32082.39,
       30665.59,
       30447.58,
       30132.97,
       30153.2,
-      31468.81,
+      31457.7,
       29945.78,
       29988.32,
       30052.05,
       29865.61,
-      31321.89,
+      31310.84,
       30100.92,
       30418.01,
       30609.55,
