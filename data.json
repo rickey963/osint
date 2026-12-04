@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-04T21:37:49Z",
+  "last_updated": "2026-12-04T21:38:36Z",
   "poland": [
     {
       "title": "Zwrot ws. ekstradycji Kuczmierowskiego. Jest ruch adwokatki",
@@ -1008,6 +1008,14 @@
   ],
   "technology": [
     {
+      "title": "Bruce Schneier: I just heard from a reliable source that ECC P-256 was broken",
+      "url": "https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html",
+      "date": "2026-12-04T21:25:29Z",
+      "source": "Hacker News",
+      "confirmed_by": 1,
+      "summary": "Article URL: https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html Comments URL: https://news.ycombinator.com/item?id=50767100 Points: 8 # Comments: 1."
+    },
+    {
       "title": "India clarifies its rules for overseas investors' tax claims, after Tiger Global lost a Supreme Court case over the sale of its $1.6B Flipkart stake in January (Jagmeet Singh/TechCrunch)",
       "url": "https://www.techmeme.com/261204/p34#a261204p34",
       "date": "2026-12-04T21:15:01Z",
@@ -1022,6 +1030,14 @@
       "source": "Ars Technica",
       "confirmed_by": 1,
       "summary": "Jensen Huang wants to believe Nvidia did nothing wrong."
+    },
+    {
+      "title": "Show HN: AI tools that run in browser via WebGPU with no uploads",
+      "url": "https://offlaneai.com/",
+      "date": "2026-12-04T20:58:12Z",
+      "source": "Hacker News",
+      "confirmed_by": 1,
+      "summary": "Hi HN. I work at sea on merchant ships and I have been faced with the problem with slow internet on ships, and in that moment the idea came to me, to create a tool which will be possible to use on board and which will help me a lot to do my work much more quickly. For this tools I do not need expensive servers, everything works in my browser."
     },
     {
       "title": "Musk spieszy się z Cybercabem. Przez zakład z youtuberem",
@@ -1125,7 +1141,7 @@
       "date": "2026-12-04T19:33:25Z",
       "source": "Hacker News",
       "confirmed_by": 1,
-      "summary": "Article URL: https://github.com/needlestack/lest-c64 Comments URL: https://news.ycombinator.com/item?id=50765708 Points: 49 # Comments: 15."
+      "summary": "Article URL: https://github.com/needlestack/lest-c64 Comments URL: https://news.ycombinator.com/item?id=50765708 Points: 53 # Comments: 18."
     },
     {
       "title": "Measuring model capabilities for pacing the frontier",
@@ -1133,7 +1149,7 @@
       "date": "2026-12-04T19:32:35Z",
       "source": "Hacker News",
       "confirmed_by": 1,
-      "summary": "Article URL: https://www.anthropic.com/research/measuring-capabilities-pacing-frontier Comments URL: https://news.ycombinator.com/item?id=50765700 Points: 58 # Comments: 20."
+      "summary": "Article URL: https://www.anthropic.com/research/measuring-capabilities-pacing-frontier Comments URL: https://news.ycombinator.com/item?id=50765700 Points: 64 # Comments: 21."
     },
     {
       "title": "Hafenbaron – an economic simulation in the style of 'Ports of Call'",
@@ -1141,7 +1157,7 @@
       "date": "2026-12-04T19:23:31Z",
       "source": "Hacker News",
       "confirmed_by": 1,
-      "summary": "Article URL: https://amiga-news.de/en/news/AN-2026-12-00023-EN.html Comments URL: https://news.ycombinator.com/item?id=50765576 Points: 15 # Comments: 1."
+      "summary": "Article URL: https://amiga-news.de/en/news/AN-2026-12-00023-EN.html Comments URL: https://news.ycombinator.com/item?id=50765576 Points: 16 # Comments: 1."
     },
     {
       "title": "Rynek PC traci na znaczeniu. AMD otwarcie mówi o swoich priorytetach",
@@ -1157,7 +1173,7 @@
       "date": "2026-12-04T19:15:57Z",
       "source": "Hacker News",
       "confirmed_by": 1,
-      "summary": "I watched a video from Steve Mould about how stresses in plastic disk can be visualized with a polarizer filter and decided to work with codex and gemini to create a webapp that shows the process.You can add disks or increase pressure and see how the force redistibutes itself through the pile. Comments URL: https://news.ycombinator.com/item?id=50765469 Points: 9 # Comments: 3."
+      "summary": "I watched a video from Steve Mould about how stresses in plastic disk can be visualized with a polarizer filter and decided to work with codex and gemini to create a webapp that shows the process.You can add disks or increase pressure and see how the force redistibutes itself through the pile. Comments URL: https://news.ycombinator.com/item?id=50765469 Points: 12 # Comments: 3."
     },
     {
       "title": "Airbus A220 na części zamiast do latania. Nawet 10 sztuk do 2027 r.",
@@ -1176,14 +1192,6 @@
       "summary": "Sam McCandlish / @sam_mccandlish: An Anthropic co-founder says people overestimate Claude's training compute and most of its 2026 models used less than the 1e26 FLOPs regulatory threshold &mdash; People tend to overestimate how much compute goes into training Anthropic's models. Most of the Claude models we released this year, including ones that have pushed the frontier of capabilities, were trained with less compute than 1e26 FLOPs (the number of calculations in a t..."
     },
     {
-      "title": "Bitcoin drops below $50K, a two-year low, on fears AI will crack its encryption; Glassnode: Thursday was its \"largest capitulation day ever\", with $4B in losses (Arjun Kharpal/CNBC)",
-      "url": "https://www.techmeme.com/261204/p27#a261204p27",
-      "date": "2026-12-04T18:40:01Z",
-      "source": "Techmeme",
-      "confirmed_by": 1,
-      "summary": "Arjun Kharpal / CNBC: Bitcoin drops below $50K, a two-year low, on fears AI will crack its encryption; Glassnode: Thursday was its &ldquo;largest capitulation day ever&rdquo;, with $4B in losses &mdash; Bitcoin fell below the $50,000 mark for the first time in two years on Friday on fears artificial intelligence would one day crack its encryption."
-    },
-    {
       "title": "Kupuję mapę do GTA 6. Sprawdzam, czy się opłaca",
       "url": "https://spidersweb.pl/2026/12/kupuje-mape-do-gta-6-sprawdzam-czy-sie-oplaca.html",
       "date": "2026-12-04T18:34:00Z",
@@ -1197,7 +1205,7 @@
       "date": "2026-12-04T18:28:08Z",
       "source": "Hacker News",
       "confirmed_by": 1,
-      "summary": "Article URL: https://blog.darlinghq.org/2026/12/03/steam-webkit-and-the-road-to-mac-os-9/ Comments URL: https://news.ycombinator.com/item?id=50764816 Points: 85 # Comments: 14."
+      "summary": "Article URL: https://blog.darlinghq.org/2026/12/03/steam-webkit-and-the-road-to-mac-os-9/ Comments URL: https://news.ycombinator.com/item?id=50764816 Points: 88 # Comments: 14."
     },
     {
       "title": "The European Space Agency is seeking its own human spaceflight program",
@@ -1213,7 +1221,7 @@
       "date": "2026-12-04T18:12:51Z",
       "source": "Hacker News",
       "confirmed_by": 1,
-      "summary": "Article URL: https://blog.thunderbird.net/2026/12/our-next-chapter-thunderbird-technologies-corporation/ Comments URL: https://news.ycombinator.com/item?id=50764602 Points: 106 # Comments: 42."
+      "summary": "Article URL: https://blog.thunderbird.net/2026/12/our-next-chapter-thunderbird-technologies-corporation/ Comments URL: https://news.ycombinator.com/item?id=50764602 Points: 109 # Comments: 48."
     },
     {
       "title": "Misja Hera pokazuje krater po DART. Dimorphos w nowych detalach",
@@ -1230,14 +1238,6 @@
       "source": "Spider's Web",
       "confirmed_by": 1,
       "summary": "Technologiczne pomysły na prezent dla dziecka. Najmłodsi się z nich ucieszą."
-    },
-    {
-      "title": "Claude still falls for old jailbreak exploits",
-      "url": "https://spectrum.ieee.org/anthropic-ipo-security",
-      "date": "2026-12-04T18:03:19Z",
-      "source": "Hacker News",
-      "confirmed_by": 1,
-      "summary": "Article URL: https://spectrum.ieee.org/anthropic-ipo-security Comments URL: https://news.ycombinator.com/item?id=50764475 Points: 186 # Comments: 85."
     },
     {
       "title": "Nie żyje Kazimierz Kaczor. Aktor popularyzował gry w latach 90′",
@@ -2576,12 +2576,12 @@
       "2026-12-04"
     ],
     "prices": [
-      30338.39,
+      30338.68,
       27223.83,
       27139.29,
       26774.86,
       27120.15,
-      30534.46,
+      30534.75,
       27686.17,
       27404.78,
       27351.97,
@@ -2590,7 +2590,7 @@
       27661.43,
       27749.69,
       27709.26,
-      30216.27,
+      30216.57,
       27930.04,
       28234.04,
       28218.36,
@@ -2599,81 +2599,81 @@
       28294.39,
       28203.83,
       28555.17,
-      31125.84,
+      31126.14,
       28590.53,
       28538.61,
       28515.01,
       28464.47,
-      30642.23,
+      30642.53,
       28242.11,
       28493.29,
       28421.66,
       28189.4,
-      30454.42,
+      30454.71,
       28165.64,
       28207.97,
       27574.93,
       27784.38,
-      30773.84,
+      30774.14,
       28457.79,
       28810.03,
       28721.02,
       28756.22,
-      31874.67,
+      31874.98,
       28863.51,
       28775.88,
       28927.16,
       29131.49,
-      31990.21,
+      31990.52,
       28817.05,
       28699.19,
       28479.44,
       28209.41,
-      31532.53,
+      31532.84,
       28224.82,
       28283.18,
       28365.78,
       28731.45,
-      31686.16,
+      31686.46,
       28617.88,
       28533.69,
       28624.79,
       28783.13,
-      31714.26,
+      31714.57,
       28449.73,
       28313.03,
       28272.33,
-      31461.08,
+      31461.38,
       28610.74,
       28516.81,
       28689.18,
       28973.08,
-      31434.45,
+      31434.76,
       29405.7,
       29484.82,
       29623.98,
       29635.24,
-      31816.2,
+      31816.51,
       29519.82,
       29522.76,
       29455.9,
       29822.64,
-      31731.19,
+      31731.5,
       30354.09,
       30351.68,
       30482.76,
       30296.55,
-      32096.13,
+      32096.45,
       30665.59,
       30447.58,
       30132.97,
       30153.2,
-      31471.18,
+      31471.49,
       29945.78,
       29988.32,
       30052.05,
       29865.61,
-      31324.25,
+      31324.56,
       30100.92,
       30418.01,
       30609.55,
@@ -2702,7 +2702,7 @@
       30354.78,
       30240.66,
       30217.21,
-      29982.27
+      29982.57
     ],
     "currency": "PLN"
   }
