@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-04T04:24:01Z",
+  "last_updated": "2026-12-04T04:24:49Z",
   "poland": [
     {
       "title": "Wyniki Lotto na 3 grudnia. Sprawdź szczęśliwe liczby",
@@ -1008,6 +1008,14 @@
   ],
   "technology": [
     {
+      "title": "Memtest86 v9.10 adds NUMA support for multi-socket servers",
+      "url": "https://github.com/memtest86plus/memtest86plus/releases/tag/v9.10",
+      "date": "2026-12-04T04:17:06Z",
+      "source": "Hacker News",
+      "confirmed_by": 1,
+      "summary": "Article URL: https://github.com/memtest86plus/memtest86plus/releases/tag/v9.10 Comments URL: https://news.ycombinator.com/item?id=50756380 Points: 3 # Comments: 0."
+    },
+    {
       "title": "Sources: Jensen Huang held the Energy Department's Q-level security clearance from 2019 until at least March 2026, granting him access to US nuclear secrets (CNN)",
       "url": "https://www.techmeme.com/261203/p72#a261203p72",
       "date": "2026-12-04T04:10:01Z",
@@ -1045,7 +1053,7 @@
       "date": "2026-12-04T02:55:06Z",
       "source": "Hacker News",
       "confirmed_by": 1,
-      "summary": "Article URL: https://artificialanalysis.ai/models/qwen4-35b-a3b Comments URL: https://news.ycombinator.com/item?id=50755775 Points: 4 # Comments: 0."
+      "summary": "Article URL: https://artificialanalysis.ai/models/qwen4-35b-a3b Comments URL: https://news.ycombinator.com/item?id=50755775 Points: 6 # Comments: 0."
     },
     {
       "title": "Nvidia says Jensen Huang's Thursday testimony demonstrates the company's \"broad commitment\" to \"promote national security and American technology leadership\" (Shikhar Gupta/CNBC)",
@@ -1069,7 +1077,7 @@
       "date": "2026-12-04T02:12:12Z",
       "source": "Hacker News",
       "confirmed_by": 1,
-      "summary": "Article URL: https://huggingface.co/Qwen/Qwen4-35B-A3B Comments URL: https://news.ycombinator.com/item?id=50755448 Points: 259 # Comments: 50."
+      "summary": "Article URL: https://huggingface.co/Qwen/Qwen4-35B-A3B Comments URL: https://news.ycombinator.com/item?id=50755448 Points: 288 # Comments: 53."
     },
     {
       "title": "Am I a developer or just a good Googler? (2013)",
@@ -1077,7 +1085,7 @@
       "date": "2026-12-04T01:49:01Z",
       "source": "Hacker News",
       "confirmed_by": 1,
-      "summary": "Article URL: https://www.hanselman.com/blog/am-i-really-a-developer-or-just-a-good-googler Comments URL: https://news.ycombinator.com/item?id=50755297 Points: 6 # Comments: 3."
+      "summary": "Article URL: https://www.hanselman.com/blog/am-i-really-a-developer-or-just-a-good-googler Comments URL: https://news.ycombinator.com/item?id=50755297 Points: 8 # Comments: 4."
     },
     {
       "title": "Sources: at least one Nvidia director urged Jensen Huang to resign in November or face possible firing; Huang told Congress the board didn't ask him to leave (Rohan Goswami/Semafor)",
@@ -1086,14 +1094,6 @@
       "source": "Techmeme",
       "confirmed_by": 1,
       "summary": "Rohan Goswami / Semafor: Sources: at least one Nvidia director urged Jensen Huang to resign in November or face possible firing; Huang told Congress the board didn't ask him to leave &mdash; Nvidia CEO Jensen Huang told senators Tuesday that he submitted his resignation of his own volition."
-    },
-    {
-      "title": "Source: the White House's AI task force and AI companies agreed to a December 31 deadline for frontier labs to set up safety teams and engage external auditors (Ashley Gold/Semafor)",
-      "url": "https://www.techmeme.com/261203/p65#a261203p65",
-      "date": "2026-12-04T01:20:05Z",
-      "source": "Techmeme",
-      "confirmed_by": 1,
-      "summary": "Ashley Gold / Semafor: Source: the White House's AI task force and AI companies agreed to a December 31 deadline for frontier labs to set up safety teams and engage external auditors &mdash; THE SCOOP &mdash; The Trump administration's AI task force chairs agreed on Thursday to set official deadlines for two central goals &hellip;."
     },
     {
       "title": "Certificate Transparency Search: All CT Logs, Free JSON API",
@@ -1109,7 +1109,7 @@
       "date": "2026-12-04T00:55:48Z",
       "source": "Hacker News",
       "confirmed_by": 1,
-      "summary": "Author here. I’m a career mechanical/product-design engineer (23 years in hardware, first real software build) who left Big Tech in April to build a first-principles engineering physics engine solo with coding agents (LLMs formulate symbolic residual equations R(x) = 0), and an independent deterministic solver handles all the math and goal-seeking.Across 1,000+ sessions, ~300k LOC, and a test suite ~75% the size of the product, the most surprising part was Week 2: newer frontier models obsoleted most of my 5-month, 89-step stateless pipeline, letting me refactor down to 15 steps and delete ~100k LOC while making the engine stronger across new domains.Happy to answer technical questions on preventing architectural drift across 1,000+ agent sessions, solver/LLM boundaries, or the 89→15 step rebuild. Comments URL: https://news.ycombinator.com/item?id=50754860 Points: 227 # Comments: 143."
+      "summary": "Author here. I’m a career mechanical/product-design engineer (23 years in hardware, first real software build) who left Big Tech in April to build a first-principles engineering physics engine solo with coding agents (LLMs formulate symbolic residual equations R(x) = 0), and an independent deterministic solver handles all the math and goal-seeking.Across 1,000+ sessions, ~300k LOC, and a test suite ~75% the size of the product, the most surprising part was Week 2: newer frontier models obsoleted most of my 5-month, 89-step stateless pipeline, letting me refactor down to 15 steps and delete ~100k LOC while making the engine stronger across new domains.Happy to answer technical questions on preventing architectural drift across 1,000+ agent sessions, solver/LLM boundaries, or the 89→15 step rebuild. Comments URL: https://news.ycombinator.com/item?id=50754860 Points: 260 # Comments: 151."
     },
     {
       "title": "The post-quantum right answers for December 2026",
@@ -1117,7 +1117,7 @@
       "date": "2026-12-04T00:33:40Z",
       "source": "Hacker News",
       "confirmed_by": 1,
-      "summary": "Article URL: https://www.latacora.com/blog/post-quantum-right-answers-december-2026/ Comments URL: https://news.ycombinator.com/item?id=50754649 Points: 20 # Comments: 9."
+      "summary": "Article URL: https://www.latacora.com/blog/post-quantum-right-answers-december-2026/ Comments URL: https://news.ycombinator.com/item?id=50754649 Points: 21 # Comments: 9."
     },
     {
       "title": "Personal Finance in Claude",
@@ -1125,7 +1125,7 @@
       "date": "2026-12-04T00:23:05Z",
       "source": "Hacker News",
       "confirmed_by": 1,
-      "summary": "Article URL: https://claude.com/resources/articles/introducing-personal-finance-in-claude Comments URL: https://news.ycombinator.com/item?id=50754549 Points: 93 # Comments: 110."
+      "summary": "Article URL: https://claude.com/resources/articles/introducing-personal-finance-in-claude Comments URL: https://news.ycombinator.com/item?id=50754549 Points: 96 # Comments: 117."
     },
     {
       "title": "The NSA's six steps to prepare for post-quantum cryptography",
@@ -2540,12 +2540,12 @@
     ],
     "prices": [
       27653.99,
-      30313.58,
+      30312.84,
       27223.83,
       27139.29,
       26774.86,
       27120.15,
-      30509.49,
+      30508.74,
       27686.17,
       27404.78,
       27351.97,
@@ -2554,7 +2554,7 @@
       27661.43,
       27749.69,
       27709.26,
-      30191.56,
+      30190.83,
       27930.04,
       28234.04,
       28218.36,
@@ -2563,81 +2563,81 @@
       28294.39,
       28203.83,
       28555.17,
-      31100.39,
+      31099.63,
       28590.53,
       28538.61,
       28515.01,
       28464.47,
-      30617.17,
+      30616.43,
       28242.11,
       28493.29,
       28421.66,
       28189.4,
-      30429.51,
+      30428.77,
       28165.64,
       28207.97,
       27574.93,
       27784.38,
-      30748.67,
+      30747.92,
       28457.79,
       28810.03,
       28721.02,
       28756.22,
-      31848.6,
+      31847.83,
       28863.51,
       28775.88,
       28927.16,
       29131.49,
-      31964.05,
+      31963.27,
       28817.05,
       28699.19,
       28479.44,
       28209.41,
-      31506.74,
+      31505.98,
       28224.82,
       28283.18,
       28365.78,
       28731.45,
-      31660.25,
+      31659.47,
       28617.88,
       28533.69,
       28624.79,
       28783.13,
-      31688.33,
+      31687.56,
       28449.73,
       28313.03,
       28272.33,
-      31435.35,
+      31434.58,
       28610.74,
       28516.81,
       28689.18,
       28973.08,
-      31408.75,
+      31407.98,
       29405.7,
       29484.82,
       29623.98,
       29635.24,
-      31790.18,
+      31789.41,
       29519.82,
       29522.76,
       29455.9,
       29822.64,
-      31705.24,
+      31704.47,
       30354.09,
       30351.68,
       30482.76,
       30296.55,
-      32069.89,
+      32069.11,
       30665.59,
       30447.58,
       30132.97,
       30153.2,
-      31445.45,
+      31444.68,
       29945.78,
       29988.32,
       30052.05,
       29865.61,
-      31298.64,
+      31297.88,
       30100.92,
       30418.01,
       30609.55,
