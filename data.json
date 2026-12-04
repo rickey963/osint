@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-04T05:34:46Z",
+  "last_updated": "2026-12-04T05:35:54Z",
   "poland": [
     {
       "title": "Właściciel TVN ma szykować falę zwolnień. Media piszą o tysiącach pracowników",
@@ -322,14 +322,6 @@
       "summary": "Wojewoda o zakazie przewozów konnych do Morskiego Oka: niedopuszczalne Polska Agencja Prasowa SA."
     },
     {
-      "title": "Pełnomocnik rządu ds. cyberbezpieczeństwa podpisał rekomendację ws. migracji do kryptografii postkwantowej - PAP Biznes",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOVlFLbG9DMTdPNUFBbWo3Zjd3amQyS2JiWUc0RjVkV0QzalZOYzhNYXVTeFhSbXBGV0dIeUR2U1V4aEFDcG1PLUt0bFlLTXZDRkFrVDVwbFJxckNpXzQ0S3Z2c3NUMFZMZXYxeks4dTFJZVJka0RyVW1Wb1REQnVDOTFYaURQWVZucUp3VDlVbDhwSUM2Wk5rWEw5OGwzdzlyLVVWMU1FNmZlcURhQl9NajgxcFlTQUk?oc=5",
-      "date": "2026-12-03T12:49:00Z",
-      "source": "PAP",
-      "confirmed_by": 1,
-      "summary": "Pełnomocnik rządu ds. cyberbezpieczeństwa podpisał rekomendację ws. migracji do kryptografii postkwantowej PAP Biznes."
-    },
-    {
       "title": "Zestrzeliwanie rakiet sprowokuje atak? Gen. Polko: Rosja nie potrzebuje pretekstu - Polskie Radio 24",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNclZ3bGY5SEdGZlNxb2cwRVV3VkhFZXI3dDB3NFB4djEzN0Iwc2Y0MFh2RkVIbVlKNTZpbmw4Rlo1VHZERjdUX2ZLN1k3ZmNFcHhDQzU4M1ppYlBiT3RSRGx2SkRmWFJWMDhPMk5aOFdTMUpzT0t6eXVVcTlDV181VVgzYlBfRFZvcXo3bHZHcEhlcHVQeFlHRVZ3LVJKeXZfMGV4cHNhdG13X3lqSEpBeg?oc=5",
       "date": "2026-12-03T12:42:41Z",
@@ -400,6 +392,14 @@
       "source": "PAP",
       "confirmed_by": 1,
       "summary": "FedEx szykuje się na świąteczny szczyt. AI i meteorolodzy pomagają przewidywać zakłócenia Polska Agencja Prasowa SA."
+    },
+    {
+      "title": "Napad na jubilera w Ostrowie Wlkp. Zatrzymano sprawców włamania - Polska Agencja Prasowa SA",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQaGQ4OXd3TzN3VkpKVVA2djYxdlFPS0lnQWFDMU1xRXNIY05pQjdHUkV2LWtfRklVb1Y3bHBxZU16SW5XUFVuU0V3aE5oTlpMMFFXM3Y4dWphZXBzMmwxUy1sY3oxMmdReFdKSVpmN01mWUE5d05jcW4yN2gtWkZRakFVSUlQMDRQWFhvY1FMNjNXX3JKZXNkQzVubFVxQldsRUpJ?oc=5",
+      "date": "2026-12-03T07:21:00Z",
+      "source": "PAP",
+      "confirmed_by": 1,
+      "summary": "Napad na jubilera w Ostrowie Wlkp. Zatrzymano sprawców włamania Polska Agencja Prasowa SA."
     }
   ],
   "world_security": [
@@ -1423,7 +1423,7 @@
       "date": "2026-12-04T02:33:01Z",
       "source": "The Register",
       "confirmed_by": 1,
-      "summary": "Przewaga laboratoriów Frontier nad otwartymi alternatywami maleje."
+      "summary": "Frontier labs' lead over open alternatives is shrinking."
     },
     {
       "title": "Australian university and ad agency create a font AI can’t read",
@@ -1812,6 +1812,14 @@
   ],
   "finance": [
     {
+      "title": "Ci przedsiębiorcy stracą podatkowe uprawnienia. Eksperci alarmują",
+      "url": "https://www.money.pl/podatki/ci-przedsiebiorcy-straca-podatkowe-uprawnienia-eksperci-alarmuja-7357897932503264a.html",
+      "date": "2026-12-04T05:33:53Z",
+      "source": "Money.pl",
+      "confirmed_by": 1,
+      "summary": "Od 1 stycznia przedsiębiorcy korzystający z leasingu finansowego stracą możliwość amortyzacji wartości firmy. Zakaz obejmie również tych, którzy rozpoczęli ją przed zmianą przepisów. Eksperci cytowani przez \"Rzeczpospolitą\" wskazują na naruszenie konstytucyjnych zasad."
+    },
+    {
       "title": "Ważne głosowanie w Sejmie. Kancelaria Nawrockiego może stracić 100 mln zł",
       "url": "https://www.money.pl/gospodarka/wazne-glosowanie-w-sejmie-kancelaria-nawrockiego-moze-stracic-100-mln-zl-7357892748929248a.html",
       "date": "2026-12-04T05:14:16Z",
@@ -1916,11 +1924,19 @@
       "summary": "Wartość aktywów zgromadzonych w pracowniczych programach emerytalnych (PPE) wyniosła na koniec 2025 roku 37,5 mld zł – wynika z danych Komisji Nadzoru Finansowego (KNF). Oszczędzanie na starość z pomocą pracodawcy może nabierać znaczenia, zwłaszcza wśród młodszych pokoleń. Według prognoz OECD osoby rozpoczynające karierę zawodową w Polsce, które przez cały okres pracy będą zarabiać średnią krajową, mogą w przyszłości otrzymywać emeryturę odpowiadającą zaledwie około 30-40 proc."
     },
     {
+      "title": "Wittchen zaprasza do składania ofert sprzedaży akcji - BiznesRadar",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQZWloVWlVSXJ5U2tGZWFfTXFzY2Z4U0RiZ2RsWXBFR1RhNEdhSmlvVHZMQTIzTnFjeW9vaGJhSUh1SUdXS2cwMC1nTWRiUDRYeXJXZDVzbl81SjR5czVOang3SWdiOVgzRExMZ090d1hvdWVkSGNQLVl1QnIyeXNrczJ3ZGNMX0ZPRFhZeVlWWXVQQQ?oc=5",
+      "date": "2026-12-03T18:39:00Z",
+      "source": "Biznesradar",
+      "confirmed_by": 1,
+      "summary": "Wittchen zaprasza do składania ofert sprzedaży akcji BiznesRadar."
+    },
+    {
       "title": "OGŁOSZENIE O ZWOŁANIU NWZA SZAR SA NA DZIEŃ 29.12.2026R - 2026-12-03 - SZAR SPÓŁKA AKCYJNA (szar) - StockWatch.pl",
       "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQQ2NtaFptY3JJNFdIX0lKVHFydXd5VXhKOU94ZVdpaDJfUW5YNzIwZWNpdHlSQ0dWX3NzTnB5Ym5iVEF6Z2lId2dMdE5IcXMyN2ptWkYycVRUYmxCbU1WZGt3ckkzYUhkeVQ2WTIzMDY3em9ZRjdoakgxRmZDMldzMEVxci1MYWZNeEg3VEZQdDR4Vm9lNkY5R0NjakdSSTBZQ3dyeUNwUGc0X1VyZ1cyM2VQcTNpMWZtR0xIWHp6a1FsWDlFcHVtcTZ3ek9tS0dncFhZ?oc=5",
       "date": "2026-12-03T18:37:33Z",
       "source": "StockWatch.pl",
-      "confirmed_by": 2,
+      "confirmed_by": 1,
       "summary": "OGŁOSZENIE O ZWOŁANIU NWZA SZAR SA NA DZIEŃ 29.12.2026R - 2026-12-03 - SZAR SPÓŁKA AKCYJNA (szar) StockWatch.pl."
     },
     {
@@ -1944,8 +1960,16 @@
       "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOcHNFYy1EbmtqLUZ4QWlFMFYwMnB5STdTR0h6akliTHRTQjliRVVxWWZqSmhxXy1keHBOS1JCTmVjb3Ayd0JIY1lqelBqdmRYX1Y2ZE44NFBsZ1BIQWVJdkJHRmoxRVlnZXl3LVRQYmtWSnQ3RS12T0hGUkZKOThPXzJLY3dtMVJ0cVVvQjVDZkhQLUtLSDFUX0JJOUNwM3BXRjRackF0c0NFWWNmaU5sTEhVRGF1MXlPeS1GSi05dmRiSVVlNTRuM0ZGVjR6VGNxdGNuUA?oc=5",
       "date": "2026-12-03T17:55:08Z",
       "source": "StockWatch.pl",
-      "confirmed_by": 2,
+      "confirmed_by": 1,
       "summary": "Komunikat EBI Read-Gene SA (readgene): Informacje o walnym zgromadzeniu - treść uchwał podjętych przez WZ (w tym informacje o ogłoszeniu przerwy w obradach) StockWatch.pl."
+    },
+    {
+      "title": "BUMECH DEFENSE PARTNERS SA (33/2026) Informacja o transakcjach na prawach poboru akcji serii E - BiznesRadar",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPTlhZZE5pdVFQTDMwSjBFdGJ4X1VKZHFLY2V2YUk1VGJZdUtDVU10dUpSVUdWS2tqencta1JLUEdsdUJMWWhXaVhiYWdJblFaVFdlek9tOUZ0MW94c1ZjS2pVZW4xTklPVEVFdGFtN3REbXJjdlhvUXVqTmlkT2s5ZWY4a0RsQzFITDhPUTdIVlNlRktMaWlpUVdHekZxWWVPeGVUS0RMVGRHWHJ4UmNOdU1KaGU3RndKbkl6TTVlNXFPLWpUNjZB?oc=5",
+      "date": "2026-12-03T17:47:00Z",
+      "source": "Biznesradar",
+      "confirmed_by": 1,
+      "summary": "BUMECH DEFENSE PARTNERS SA (33/2026) Informacja o transakcjach na prawach poboru akcji serii E BiznesRadar."
     },
     {
       "title": "Komunikat ESPI KUBOTA SPÓŁKA AKCYJNA (kubota): Otrzymanie zawiadomień o zmianie udziału w ogólnej liczbie głosów Emitenta - StockWatch.pl",
@@ -1964,28 +1988,20 @@
       "summary": "Notowania INTLCCC05117 INGBANK BiznesRadar."
     },
     {
+      "title": "Notowania INTSCCC05133 INGBANK - BiznesRadar",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9iUUs3MmE3SGxuZXdIZXloQkk5N2d6RjBfclhJeklGTTA0U19GY2pvR1BiZFdjY2M5aEpCelFCNkdUWU1iaW1mUFRQZGpZbXYxV3hMSmhTR0x2Tkwxb1E?oc=5",
+      "date": "2026-12-03T17:32:56Z",
+      "source": "Biznesradar",
+      "confirmed_by": 1,
+      "summary": "Notowania INTSCCC05133 INGBANK BiznesRadar."
+    },
+    {
       "title": "Co naprawdę kształtuje ceny paliw? Orlen o wynikach, dywidendzie i programie CPN - StockWatch.pl",
       "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNa1l2bkl2QVNRdXNGcGZTeGtIRGFZMHJyU1ZJd2x6UUV2NjJZMkFqMDZPYVBLeWVkdlpXVlN0R2NSU1NaZzBIYlNKV2dCQmxlQ0IxTmhwUTZaY2kyQkhYUXhUakM1V0s2NDkwQk9RNEJZU2k4aTdyb003LWV5bFV5R3luNGxqeE95U1g1djJHVmZhaUVUUWVVc1FpTDRaYmtYTzdyNGJzYkdPMHZvUTd2Y2Zoa0Q3S2UyLWNmTXdUY2pITG9zX3JGWDVQaFBwSE9JbU9UMFhGTzR0Vk0?oc=5",
       "date": "2026-12-03T17:30:16Z",
       "source": "StockWatch.pl",
       "confirmed_by": 1,
       "summary": "Co naprawdę kształtuje ceny paliw? Orlen o wynikach, dywidendzie i programie CPN StockWatch.pl."
-    },
-    {
-      "title": "WISE FINANCE SA (10/2026) Zwołanie Zwyczajnego Walnego Zgromadzenia Spółki - BiznesRadar",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNSUFYOU9lcmZla1FUVF9wU082U2lvcjZubkFYbnc2NWF4YmNKaWEtUmFBTXVGY0FmdnBpa2ZlSjJ6QWpxeEVXdDJuNTVvR3AtaF9XeVdTYURLVUFXMkRSeHZFU1NwT01rRGw2a05PaDY4XzFUOWN4Z1FIcTRFUUZBcWI3UnVvaWhudDE2c3lkcGJEbHpSdzdpLUZLbHFMOGxNdW1vY2FwVFNCRE9Q?oc=5",
-      "date": "2026-12-03T17:29:00Z",
-      "source": "Biznesradar",
-      "confirmed_by": 1,
-      "summary": "WISE FINANCE SA (10/2026) Zwołanie Zwyczajnego Walnego Zgromadzenia Spółki BiznesRadar."
-    },
-    {
-      "title": "DGA SA (19/2026) Ogłoszenie o zwołaniu Nadzwyczajnego Walnego Zgromadzenia DGA S.A. - na dzień 30.12.2026 r. - BiznesRadar",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPMkhTN0QwX3Y0czdQdFp2TElRVE10YVVOS1dubXliWXpRZzJLUXBwcS16UzZzZWJqRGEwYy1oMzRfVnJQSHdhUHp2MDdDS25wUXRJbVFTbWpWUmxsdWhGTFFET25JNExraUMwemhWVXl6MVAtdEtQaW5HVzBYbVFWN3hab3NLcWhsYi1GY2lmLVF6bWQ4VHNDUkY1dGVwcVprR1JWMkZOWENmNmJ4d215NXZJUmVRVFNiaVFXUGFFaXVmZlUxdWs4ZjdpMEFMWEZzLWFvSQ?oc=5",
-      "date": "2026-12-03T17:23:49Z",
-      "source": "Biznesradar",
-      "confirmed_by": 1,
-      "summary": "DGA SA (19/2026) Ogłoszenie o zwołaniu Nadzwyczajnego Walnego Zgromadzenia DGA S.A. - na dzień 30.12.2026 r. BiznesRadar."
     },
     {
       "title": "Komunikat EBI Szar SA (szar): Informacje o walnym zgromadzeniu - zwołanie WZ z projektami uchwał, zmiany w porządku obrad WZ - StockWatch.pl",
@@ -2004,12 +2020,12 @@
       "summary": "Ile kosztują euro, dolar i frank? Kursy walut 3.12.2026 Forsal.pl."
     },
     {
-      "title": "DGA SA (18/2026) Sprzedaż części akcji firmy PTWP S.A - BiznesRadar",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPLTZDa3VxQ1NfUjBzV004ZHNwSTVGM3RxLUtjb256bmJwaXB4MzF3aDlabzZUdmdBemt3OWtDcjhwR2k1RjgzdjMxUTlUWFh3UjdYRk1kLUxJUkowRnQzRTBpYmtFQUh3b2hHNkNkYi1EcldKTUZKc2VLVXlUSFp6Sm8yeGpXQlg2RC1fRTNxVzk?oc=5",
-      "date": "2026-12-03T16:11:00Z",
+      "title": "Od wychwytu CO2 do komercyjnego łańcucha wartości. Branża CCUS spotka się w Warszawie 8-9 grudnia 2026 r. - BiznesRadar",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPRDZBVGNvZ01wMkRRU2s1UWtDVktERUZTYnluNnNOSG9HamdzcllaTWplMUlYb3ZjeS1ENTBXdHZJLU5KWG5OSGk0MkdXUjMyQS1lV3J0U3lHVVFhZkRaWEVfTl9RekNndHpZUU1zeV9pSGxyd09IQ3A2UEh0NXhmN085cDRqYkhBd3NEb0ZlYzZMZlR4T3V4U0U5cXhkYjNMT3UzdmJnRlNIdTl3YlRYeUk2SEhIcWwwWjJmZV9ISFh0QWt6WHRKd1Y2N1BWWWo2TUF3ODd3?oc=5",
+      "date": "2026-12-03T16:14:17Z",
       "source": "Biznesradar",
       "confirmed_by": 1,
-      "summary": "DGA SA (18/2026) Sprzedaż części akcji firmy PTWP S.A BiznesRadar."
+      "summary": "Od wychwytu CO2 do komercyjnego łańcucha wartości. Branża CCUS spotka się w Warszawie 8-9 grudnia 2026 r. BiznesRadar."
     },
     {
       "title": "NanOX 4 Kidney: kamień milowy w transplantologii - webinar inwestorski NanoGroup S.A.",
@@ -2034,14 +2050,6 @@
       "source": "Forsal.pl",
       "confirmed_by": 1,
       "summary": "Sowieci wywieźli 147 rodzin na kazachski step. Ich wieś istnieje do dziś Forsal.pl."
-    },
-    {
-      "title": "DELKO SA (23/2026) Informacja dotycząca decyzji Zwyczajnego Walnego Zgromadzenia Delko SA w sprawie wypłaty dywidendy - BiznesRadar",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOdWZrQkdsNWltRmdjTXRhX3ltTEpTd0Y3dXpLTWZIcU1MZ2dIeDV1N19xZzlHbUF2ZzE1RFlocU9TOFl4OC0wOGZxcG43LXQ3ckZSODBiMk5Pa05sR2tuOWlGcDQzSFRrWGw2MXVXTm1SOThDalExb0F6VE5zSDFadm93aTJ3Vm9HV1phUnpObXhaYXNSd0g1WDJBWnVaNmh0ak5nMXJjYndlUFU2ZVBrSmlMY0JmeS1SVkd4aEZ3cjBNMUU0NWhUa0pkeS1fNHpBc01oV0RpUDhabmJsSlhiYndicmxOUQ?oc=5",
-      "date": "2026-12-03T14:50:00Z",
-      "source": "Biznesradar",
-      "confirmed_by": 1,
-      "summary": "DELKO SA (23/2026) Informacja dotycząca decyzji Zwyczajnego Walnego Zgromadzenia Delko SA w sprawie wypłaty dywidendy BiznesRadar."
     },
     {
       "title": "Adam Glapiński po grudniowym posiedzeniu RPP. Stopy procentowe bez zmian, ale nastawienie RPP pozostaje jastrzębie",
@@ -2130,14 +2138,6 @@
       "source": "Bankier.pl",
       "confirmed_by": 1,
       "summary": "Generalna Dyrekcja Dróg Krajowych i Autostrad rozpatrzyła pozytywnie osiem z 21 wniosków o bezpośrednią zapłatę podwykonawcom odcinka S19 Domaradz – Krosno. Wypłacono w sumie 7,17 mln zł."
-    },
-    {
-      "title": "Tak rosną polskie biznesy za granicą. Spektakularny wzrost [RAPORT MONEY.PL]",
-      "url": "https://www.money.pl/gospodarka/tak-rosna-polskie-biznesy-za-granica-spektakularny-wzrost-raport-money-pl-7357394165209344a.html",
-      "date": "2026-12-03T12:19:07Z",
-      "source": "Money.pl",
-      "confirmed_by": 1,
-      "summary": "O 54 proc. wzrósł w latach 2019-2025 polski eksport towarów, a eksport usług aż o 83 proc. - wynika z raportu money.pl \"Siła polskich marek."
     },
     {
       "title": "Jak żyć długo i zdrowo na emeryturze. Jeden element bywa najczęściej pomijany - Forbes",
@@ -2361,7 +2361,7 @@
       "lng": 104.3,
       "type": "cyber",
       "region": "Chiny",
-      "description": "Przewaga laboratoriów Frontier nad otwartymi alternatywami maleje.",
+      "description": "Frontier labs' lead over open alternatives is shrinking.",
       "url": "https://www.theregister.com/ai-and-ml/2026/12/04/chinese-open-weight-models-now-about-six-months-behind-the-leaders/5314471"
     },
     {
@@ -2542,12 +2542,12 @@
     ],
     "prices": [
       27653.99,
-      30313.58,
+      30308.78,
       27223.83,
       27139.29,
       26774.86,
       27120.15,
-      30509.49,
+      30504.66,
       27686.17,
       27404.78,
       27351.97,
@@ -2556,7 +2556,7 @@
       27661.43,
       27749.69,
       27709.26,
-      30191.56,
+      30186.78,
       27930.04,
       28234.04,
       28218.36,
@@ -2565,81 +2565,81 @@
       28294.39,
       28203.83,
       28555.17,
-      31100.39,
+      31095.46,
       28590.53,
       28538.61,
       28515.01,
       28464.47,
-      30617.17,
+      30612.33,
       28242.11,
       28493.29,
       28421.66,
       28189.4,
-      30429.51,
+      30424.7,
       28165.64,
       28207.97,
       27574.93,
       27784.38,
-      30748.67,
+      30743.81,
       28457.79,
       28810.03,
       28721.02,
       28756.22,
-      31848.6,
+      31843.56,
       28863.51,
       28775.88,
       28927.16,
       29131.49,
-      31964.05,
+      31958.99,
       28817.05,
       28699.19,
       28479.44,
       28209.41,
-      31506.74,
+      31501.76,
       28224.82,
       28283.18,
       28365.78,
       28731.45,
-      31660.25,
+      31655.23,
       28617.88,
       28533.69,
       28624.79,
       28783.13,
-      31688.33,
+      31683.31,
       28449.73,
       28313.03,
       28272.33,
-      31435.35,
+      31430.37,
       28610.74,
       28516.81,
       28689.18,
       28973.08,
-      31408.75,
+      31403.77,
       29405.7,
       29484.82,
       29623.98,
       29635.24,
-      31790.18,
+      31785.15,
       29519.82,
       29522.76,
       29455.9,
       29822.64,
-      31705.24,
+      31700.22,
       30354.09,
       30351.68,
       30482.76,
       30296.55,
-      32069.89,
+      32064.81,
       30665.59,
       30447.58,
       30132.97,
       30153.2,
-      31445.45,
+      31440.47,
       29945.78,
       29988.32,
       30052.05,
       29865.61,
-      31298.64,
+      31293.68,
       30100.92,
       30418.01,
       30609.55,
