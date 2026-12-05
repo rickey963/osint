@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-05T05:03:30Z",
+  "last_updated": "2026-12-05T05:04:28Z",
   "poland": [
     {
       "title": "Atak Rosji na Ukrainę, polskie wojsko poderwało myśliwce. Wysłano alert RCB",
@@ -1730,6 +1730,14 @@
       "summary": "Oczyszczalnia ścieków w Wojkowicach w powiecie będzińskim padła ofiarą cyberataku ze strony grupy blisko powiązanej z Rosją. Sprawcy zmienili parametry pracy niektórych urządzeń. Wystąpienie incydentu potwierdziło nam Centralne Biuro Zwalczania Cyberprzestępczości."
     },
     {
+      "title": "Rynek kryptowalut pod szczególnym nadzorem? Posłowie PiS chcą powołania nowego organu",
+      "url": "https://cyberdefence24.pl/polityka-i-prawo/polska/rynek-kryptowalut-pod-szczegolnym-nadzorem-poslowie-pis-chca-powolania-nowego-organu",
+      "date": "2026-12-03T07:23:53Z",
+      "source": "CyberDefence24",
+      "confirmed_by": 1,
+      "summary": "W wykazie Druków sejmowych pojawił się poselski projekt ustawy zakładającego powołanie specjalnej komisji do zbadania funkcjonowania rynku kryptoaktywów oraz działań instytucji publicznych wobec podmiotów świadczących usługi w tym zakresie. Nowy organ miałby zajmować się m.in. bezpieczeństwem środków powierzanych giełdom kryptowalutowym oraz przestrzeganiem przez nie procedur cyberbezpieczeństwa."
+    },
+    {
       "title": "Podatność w Drupal aktywnie wykorzystywana – w pewnych warunkach można przejąć stronę",
       "url": "https://sekurak.pl/podatnosc-w-drupal-aktywnie-wykorzystywana-w-pewnych-warunkach-mozna-przejac-strone/",
       "date": "2026-12-03T01:27:59Z",
@@ -1800,25 +1808,9 @@
       "source": "Sekurak",
       "confirmed_by": 1,
       "summary": "Badacze bezpieczeństwa z GreyNoise opublikowali raport opisujący aktywność nieznanej dotychczas grupy cyberprzestępczej śledzonej pod nazwą GreyNoise Threat 13 (GT13). Na celowniku atakujących znalazły się serwery Check Point Security Management. TLDR: W efekcie udało im się skutecznie zaatakować co najmniej 22 organizacje zlokalizowane na całym świecie (m.in."
-    },
-    {
-      "title": "Krytyczna podatność w Microsoft 365 Copilot. Zdalna eskalacja uprawnień bez interakcji użytkownika",
-      "url": "https://sekurak.pl/krytyczna-podatnosc-w-microsoft-365-copilot-zdalna-eskalacja-uprawnien-bez-interakcji-uzytkownika/",
-      "date": "2026-12-02T05:03:40Z",
-      "source": "Sekurak",
-      "confirmed_by": 1,
-      "summary": "Microsoft poinformował o krytycznej luce bezpieczeństwa (oznaczonej identyfikatorem CVE-2026-50691, 9.9 w CVSS 3.1) w usłudze Microsoft 365 Copilot. Szczegółowe informacje na temat źródła błędu nie zostały przedstawione publicznie. W oficjalnych komunikatach można odszukać, że podatność należy do klasy CWE-285 (Improper Authorization), czyli rodziny błędów związanych z niepoprawną weryfikacją uprawnień."
     }
   ],
   "finance": [
-    {
-      "title": "Rembrandt - Forbes - wiadomości gospodarcze i finansowe - Forbes",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE92ZjlQMnlndzBUb1psNm5FYW1NX0tnS1BfQlJaMVZfb2VST3ZIZGlnaWM1aVBsdDNDa0pIYjJXLVhmT1NrWG8zb3dBcVJDMUpMWmJtXzVrckJJTmtRaThCYk1JWGY5SFJXWnhhUjl0WEVha1V2cVE?oc=5",
-      "date": "2026-12-05T01:08:39Z",
-      "source": "Forbes Polska",
-      "confirmed_by": 1,
-      "summary": "Rembrandt - Forbes - wiadomości gospodarcze i finansowe Forbes."
-    },
     {
       "title": "PAP / MK - Forbes",
       "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1fS3BVd3NQcXhQRFZtQi1LMVB3SXBMVzl2YThHMXhVX1ozU041djY4OEpaekhnQ2tPazFDTm54RlhFbnFQUm9CdUliWXU?oc=5",
@@ -1850,6 +1842,14 @@
       "source": "Forbes Polska",
       "confirmed_by": 1,
       "summary": "Dostał pracę w funduszu z \"ulicy\". Już po kilku latach był zarządzającym Forbes."
+    },
+    {
+      "title": "Mosad - Forbes - wiadomości gospodarcze i finansowe - Forbes",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5mQkdkTGNnSDhxQlE5UlI3Z0ZkWXNNYkRrSGhaQ0wxUkRIeVl6d2FiNktsQ0ZNcmJBOWxtOVdPRHFtVkV6YTBWS1BGaUZPbGxJekdOWkVXNkl3SGFBbW5uYQ?oc=5",
+      "date": "2026-12-04T23:07:34Z",
+      "source": "Forbes Polska",
+      "confirmed_by": 1,
+      "summary": "Mosad - Forbes - wiadomości gospodarcze i finansowe Forbes."
     },
     {
       "title": "15 proc. budynków w Polsce to \"wampiry energetyczne\". Problem narasta - Forbes",
@@ -2068,6 +2068,14 @@
       "summary": "Nawet 20 tys. zł, a średnio 8,2 tys. zł."
     },
     {
+      "title": "Komunikat ESPI ROCKGAME SPÓŁKA AKCYJNA (rockgame): Ustalenie daty premiery pełnej wersji gry pt. Train Station Project - StockWatch.pl",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOMkxqS1dHanpDdkw5Zml5RGVnd1JpNks4eUV5NTZ5Wm5aQ1RoSlRld1E2cDNoU2dXMDdlenhwb2pBQ0lHNHVDeEsyUk04YmRTRTlDNzVoeXJYb2c2WEdCeHJuWGFybmdWdGY2Uy1yaWM1cGZBazkzN0dwNmRYcTZZWVowd2Fta0ppZ2czN1BnQlM2OVlDY3RsMjNJUDhyX05ST0hkdjNHeUVNTmdpVTBxMkpvMkZVWkpSQ3dNQnR6T0MwU0VpVHhURTU2Y1p1aDVPYVNXTU5SMA?oc=5",
+      "date": "2026-12-04T11:43:18Z",
+      "source": "StockWatch.pl",
+      "confirmed_by": 1,
+      "summary": "Komunikat ESPI ROCKGAME SPÓŁKA AKCYJNA (rockgame): Ustalenie daty premiery pełnej wersji gry pt. Train Station Project StockWatch.pl."
+    },
+    {
       "title": "Zarabiasz 8 000 zł brutto? Możesz być rocznie nawet 1 750 zł na minusie! - Forsal.pl",
       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQbk9uWW8yTXRmS1FCOEhkV2dGWWFneEJFbHlJeEo3SWFadDVXZVhLZno2cUpIMHVGYkMtU3dKc2ZKU3pZTVRxR19MZmhoRWhGSC1yRktVei1qYXctTWhRb3o2RWhjQS0xcVJ3QTM4ZXdEZXhhR3U4Q3ZmV3FfVzRjaVAtU3FxQ0QxUzJBVnFyTDBnblc2M2hPaUd0RXlhM05CaUI0QV9Rb3pXVFozNy1QaVRPeFF3ZzNlenZocDRMVlBYUmg0X3NHd0lHRGk?oc=5",
       "date": "2026-12-04T11:27:00Z",
@@ -2082,14 +2090,6 @@
       "source": "300Gospodarka",
       "confirmed_by": 1,
       "summary": "Mieszkania w siedmiu największych miastach sprzedają się średnio o ok. 9% taniej, niż wynoszą ceny w ogłoszeniach – wynika z danych NBP za III kwartał. Jak ta różnica powstaje, widać w historii ogłoszeń."
-    },
-    {
-      "title": "Portfel EURO / USA - StockWatch.pl",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9RcXVFM3M1eDZnNXVsTHVOazA3SzJEc3RxeFp0RW1RM2JjQ2RCUXo3eHpCWFRESThDS1VMdXlQcTNqOFhIT0d0YUdkOWZNd18tRlo3V0o4S0lONXA5b21fLWlZS2VIM1RMbmJWXzFuMFRQaGNUVkE?oc=5",
-      "date": "2026-12-04T11:22:55Z",
-      "source": "StockWatch.pl",
-      "confirmed_by": 1,
-      "summary": "Portfel EURO / USA StockWatch.pl."
     },
     {
       "title": "Ceny maksymalne paliw 5-7.12.2026. Minister Energii podał nowe stawki na weekend - Forsal.pl",
@@ -2156,44 +2156,44 @@
       "summary": "Większość polskich firm nie rozumie przepisów dotyczących AI i w pewnym sensie nie jest to ich wina — powiedziała podczas HumanTech Summit 2026 Pamela Krzypkowska, przewodnicząca Komisji Rozwoju i Bezpieczeństwa Sztucznej Inteligencji. Jak dodała, jednym z zadań komisji jest wyjaśnianie tych regulacji."
     },
     {
+      "title": "Po sesji 18 XII WIG20 bez zmian; w mWIG40 Comp i Digital Network zastąpią AmRest i Asseco SEE - GPW Benchmark",
+      "url": "https://www.bankier.pl/wiadomosc/Po-sesji-18-XII-WIG20-bez-zmian-w-mWIG40-Comp-i-Digital-Network-zastapia-AmRest-i-Asseco-SEE-GPW-Benchmark-9239781.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+      "date": "2026-12-03T17:20:00Z",
+      "source": "Bankier.pl",
+      "confirmed_by": 1,
+      "summary": "Po sesji w dniu 18 grudnia 2026 r. zostanie przeprowadzona korekta indeksów giełdowych, w WIG20 i WIG20TR portfele pozostaną bez zmian; w indeksie mWIG40 i mWIG40TR Comp i Digital Network zastąpią opuszczające indeks AmRest i Asseco SEE - podał GPW Benchamrk w komunikacie."
+    },
+    {
+      "title": "Sejm uczcił minutą ciszy zmarłego Jacka Kurzępę, byłego posła VIII i IX kadencji",
+      "url": "https://www.bankier.pl/wiadomosc/Sejm-uczcil-minuta-ciszy-zmarlego-Jacka-Kurzepe-bylego-posla-VIII-i-IX-kadencji-9239783.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+      "date": "2026-12-03T17:20:00Z",
+      "source": "Bankier.pl",
+      "confirmed_by": 1,
+      "summary": "Przed czwartkowym blokiem głosowań Sejm uczcił minutą ciszy zmarłego w środę Jacka Kurzępę, posła PiS VIII i IX kadencji Sejmu, socjologa i radnego Sejmiku Województwa Lubuskiego."
+    },
+    {
+      "title": "Zakopiańscy hodowcy apelują o większe możliwości zabudowy zagrodowej w strategii rozwoju miasta",
+      "url": "https://www.bankier.pl/wiadomosc/Zakopianscy-hodowcy-apeluja-o-wieksze-mozliwosci-zabudowy-zagrodowej-w-strategii-rozwoju-miasta-9239779.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+      "date": "2026-12-03T17:19:00Z",
+      "source": "Bankier.pl",
+      "confirmed_by": 1,
+      "summary": "O rozszerzenie możliwości budowy owczarni, stajni i innych budynków gospodarskich zaapelował hodowca owiec podczas czwartkowych konsultacji projektu strategii rozwoju Zakopanego na lata 2027–2037. Władze miasta deklarują wsparcie rozwoju zabudowy zagrodowej."
+    },
+    {
+      "title": "EQUNICO SE (80/2026) Przyjęcie Strategii rozwoju Grupy Kapitałowej EQUNICO na lata 2027-2029",
+      "url": "https://www.bankier.pl/wiadomosc/EQUNICO-SE-80-2026-Przyjecie-Strategii-rozwoju-Grupy-Kapitalowej-EQUNICO-na-lata-2027-2029-9239772.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+      "date": "2026-12-03T17:06:00Z",
+      "source": "Bankier.pl",
+      "confirmed_by": 1,
+      "summary": "Raport bieżący z plikiem 80/2026."
+    },
+    {
       "title": "TFI Allianz Polska SA wartości jednostek uczestnictwa",
       "url": "https://www.bankier.pl/wiadomosc/TFI-Allianz-Polska-SA-wartosci-jednostek-uczestnictwa-9239770.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
       "date": "2026-12-03T17:03:00Z",
       "source": "Bankier.pl",
       "confirmed_by": 1,
       "summary": "TFI Allianz Polska SA wartości jednostek na dzień: 2026-12-02."
-    },
-    {
-      "title": "Dziś (piątek, 4 grudnia) na świecie",
-      "url": "https://www.bankier.pl/wiadomosc/Dzis-piatek-4-grudnia-na-swiecie-9239769.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
-      "date": "2026-12-03T17:03:00Z",
-      "source": "Bankier.pl",
-      "confirmed_by": 1,
-      "summary": "MOSKWA, KIJÓW - 1745. dzień wojny Rosji przeciwko Ukrainie.TEHERAN, WASZYNGTON - 280. dzień wojny USA i Izraela z Iranem."
-    },
-    {
-      "title": "Ton komunikacji prezesa NBP w grudniu wyraźnie mniej jastrzębi (opinia)",
-      "url": "https://www.bankier.pl/wiadomosc/Ton-komunikacji-prezesa-NBP-w-grudniu-wyraznie-mniej-jastrzebi-opinia-9239768.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
-      "date": "2026-12-03T17:02:00Z",
-      "source": "Bankier.pl",
-      "confirmed_by": 1,
-      "summary": "Ton wystąpienia prezesa NBP podczas grudniowej konferencji był wyraźnie mniej jastrzębi niż w listopadzie, co wspiera scenariusz, iż RPP w kolejnych miesiącach pozostanie ostrożna i cierpliwa co do ewentualnej podwyżki stóp procentowych - oceniają ekonomiści."
-    },
-    {
-      "title": "GPW Benchmark: komunikat",
-      "url": "https://www.bankier.pl/wiadomosc/GPW-Benchmark-komunikat-9239763.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
-      "date": "2026-12-03T16:58:00Z",
-      "source": "Bankier.pl",
-      "confirmed_by": 1,
-      "summary": "Komunikat GPW Benchmark S.A. z dnia 03 grudnia 2026 r."
-    },
-    {
-      "title": "Uwaga redakcje! (dot. wydarzenia z udziałem wiceminister obrony narodowej M. Sobkowiak-Czarneckiej)",
-      "url": "https://www.bankier.pl/wiadomosc/Uwaga-redakcje-dot-wydarzenia-z-udzialem-wiceminister-obrony-narodowej-M-Sobkowiak-Czarneckiej-9239759.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
-      "date": "2026-12-03T16:50:00Z",
-      "source": "Bankier.pl",
-      "confirmed_by": 1,
-      "summary": "W piątek, 4 grudnia o godz. 12.30 w Wojskowym Centrum Edukacji Obywatelskiej (ul. Stefana Banacha 2) wiceminister obrony narodowej Magdalena Sobkowiak-Czarnecka weźmie udział w uroczystości podpisania umów wykonawczych na zakup przenośnych..."
     },
     {
       "title": "NanOX 4 Kidney: kamień milowy w transplantologii - webinar inwestorski NanoGroup S.A.",
