@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-05T19:27:34Z",
+  "last_updated": "2026-12-05T19:28:17Z",
   "poland": [
     {
       "title": "PiS chce likwidacji rad nadzorczych w spółkach. Kaczyński: Handel stanowiskami",
@@ -468,14 +468,6 @@
       "summary": "Incumbent Barrow seeks third term as Gambia votes for president Reuters."
     },
     {
-      "title": "China says it used water cannon against Philippine vessel in South China Sea - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxORHZkZGJpRW1hRGlzVUJHVGtYb3JLMmFrbUpEMVphOVVGQ00zTXNMZ1lKU1R4aDBITElveGVVa1BkMVFUN2xQcW9JanFveXhuQlhSZ0ZnTFZMaFVPX3FTU0hoVEJxMTluSW9PeHdHRWx0dUJTLU14dHB5eElPdXZhcDJPNERiLUxaVVdhcTliZDh5aE0zRmxGc1FJOGdDanZVanZCaG9zeExGZFJYLVJYaGpZcXJhMTctWWtGMG53?oc=5",
-      "date": "2026-12-05T17:25:42Z",
-      "source": "Reuters",
-      "confirmed_by": 1,
-      "summary": "China says it used water cannon against Philippine vessel in South China Sea Reuters."
-    },
-    {
       "title": "Trump renames California forest after film star John Wayne",
       "url": "https://www.bbc.co.uk/news/articles/c67423j09vwzo?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-05T16:59:38Z",
@@ -626,6 +618,14 @@
       "source": "The Guardian",
       "confirmed_by": 1,
       "summary": "Victims trapped in tunnel in Fujian province after truck tyre catches fire and ignites cargo, state media reportsTwenty-six people have died after being trapped in a burning tunnel on an expressway in China after a truck caught fire, state media has reported.“A heavy duty semi-trailer truck caught fire, trapping vehicles and people” in the Jikeng tunnel on the Shenyang-Haikou expressway in the eastern province of Fujian at about 11.50pm on Friday, the state broadcaster CCTV reported on Saturday. Continue reading..."
+    },
+    {
+      "title": "US rejects petition seeking recall of 2.2 million Tesla vehicles over acceleration claims - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxONF9sZVVzTlktMDRmdWc2OTYteFh1Ui1ubG53bUpHRmFsbkJzTUt2bW1BdXNtaTF3OGg1VWhaQ1U0SmlfZ1dmbEtsdHVEVmNSaDFJT0dFZmtlUWZUOWhXVU93bkhUNVpZaHpsX1hUNFVISkZscXFmY0RicDdSSU1UcjNBdkladmEtOHlFUmRzRkJQVFVCbkMtd1FIWnlaazNjT3VYei1lbDU3UWkzcUstblRfV0FzX3p5Um52Q29fQjI5NDJSQjd4N0RPNXNLRWRvUTNJWDZ5Y0xGanJy?oc=5",
+      "date": "2026-12-05T12:34:09Z",
+      "source": "Reuters",
+      "confirmed_by": 1,
+      "summary": "US rejects petition seeking recall of 2.2 million Tesla vehicles over acceleration claims Reuters."
     },
     {
       "title": "China’s electric vehicle price war is coming to Britain, Geely boss says",
@@ -998,15 +998,31 @@
       "summary": "NFL and players' union launch independent investigation into handling of Jalen Hurts’ diagnosis AP News."
     },
     {
-      "title": "El Salvador’s economy takes off after Bukele’s war on gangs. But many are left behind - AP News",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQTXNIODctYlIwTDk2VTBfTnZPS3ZWcTI0dnluM2VOZ0J2ZkgzZXpGVzRYLVZYR2FxMDZ6ZjlMM2ZrcXVnVWZMRU11UHk3WUpvcGdqU1NVak1lN2YwZWNCOFQ1REx3X3ZVNmVGSVlNaVB0VHNkY1ZLM0Y1bWJVcEZrZ0dIS1RSeWZaaTdWdENEcnZCSWtZOVFV?oc=5",
-      "date": "2026-12-04T15:41:00Z",
+      "title": "European diplomats vow a tougher clampdown on Russia’s shadow fleet - AP News",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxORE40Z1FCSnhycXExRjN2dEotU0VoNUR4em4wdDQ0Y2pOVzFtM1BfajV3cnE4ckxpcFh3TU1qUnlIOHRpb3IxdDVDeHo4TmJibmRKRkhpNWtlc3ktbDFNaVJRbEhWRmZYcHpnSEV0VFdBeWF4OEVGeXFGSWYybjVDQ0VBMzI?oc=5",
+      "date": "2026-12-04T14:50:00Z",
       "source": "Associated Press",
       "confirmed_by": 1,
-      "summary": "El Salvador’s economy takes off after Bukele’s war on gangs. But many are left behind AP News."
+      "summary": "European diplomats vow a tougher clampdown on Russia’s shadow fleet AP News."
     }
   ],
   "technology": [
+    {
+      "title": "DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166",
+      "url": "https://dreamstation.systems/personal/dkimdebian.html",
+      "date": "2026-12-05T19:12:56Z",
+      "source": "Hacker News",
+      "confirmed_by": 1,
+      "summary": "Article URL: https://dreamstation.systems/personal/dkimdebian.html Comments URL: https://news.ycombinator.com/item?id=50776787 Points: 5 # Comments: 0."
+    },
+    {
+      "title": "Show HN: Ibex a C++ engine for Polars and standalone DSL",
+      "url": "https://ibexlang.org/polars.html",
+      "date": "2026-12-05T18:37:56Z",
+      "source": "Hacker News",
+      "confirmed_by": 1,
+      "summary": "IbexEngine is an alternative execution engine for Polars, using an approach similar to cuDF's. Write a lazy Polars pipeline, collect() them with the IbexEngine() and get a Polars DataFrame: from ibex_polars import IbexEngine df = query.collect(engine=IbexEngine()) # df: pl.DataFrame The results below are against Polars 2.2 streaming:- h2o groupby: 2.2x faster on 1 core, 1.6x on 8- PDS-H SF-10: 5–8% faster (total 6.53s vs 6.83s on 8 cores)- h2o joins: 27% faster on 1 core, 13% slower on 8Of 3,519 queries from Polars' test suite, 2,320 match Polars exactly. The remaining 1,199 are rejected."
+    },
     {
       "title": "Przedsprzedaż na odnowione PlayStation 5. Tak Sony łata braki po premierze GTA VI",
       "url": "https://www.instalki.pl/news/hardware/przedsprzedaz-na-odnowione-playstation-5-tak-sony-lata-braki-po-premierze-gta-vi/",
@@ -1037,7 +1053,7 @@
       "date": "2026-12-05T17:22:31Z",
       "source": "Hacker News",
       "confirmed_by": 1,
-      "summary": "https://openai.com/index/joint-statement-recent-advances-cry... Comments URL: https://news.ycombinator.com/item?id=50775641 Points: 316 # Comments: 268."
+      "summary": "https://openai.com/index/joint-statement-recent-advances-cry... Comments URL: https://news.ycombinator.com/item?id=50775641 Points: 351 # Comments: 324."
     },
     {
       "title": "Congress Could Put Encrypted Messaging at Risk in Next Week's Defense Vote",
@@ -1045,7 +1061,7 @@
       "date": "2026-12-05T17:09:04Z",
       "source": "Hacker News",
       "confirmed_by": 1,
-      "summary": "Article URL: https://www.eff.org/deeplinks/2026/12/congress-could-put-encrypted-messaging-risk-next-weeks-defense-vote Comments URL: https://news.ycombinator.com/item?id=50775540 Points: 63 # Comments: 7."
+      "summary": "Article URL: https://www.eff.org/deeplinks/2026/12/congress-could-put-encrypted-messaging-risk-next-weeks-defense-vote Comments URL: https://news.ycombinator.com/item?id=50775540 Points: 77 # Comments: 13."
     },
     {
       "title": "OpenAI CFO says its ad business \"annualized a $3B run rate\" off Cyber Monday, \"less than a month\" after hitting $2B, but \"it will take a bit\" to become steady (Julie Bort/TechCrunch)",
@@ -1109,7 +1125,7 @@
       "date": "2026-12-05T15:38:36Z",
       "source": "Hacker News",
       "confirmed_by": 1,
-      "summary": "Article URL: https://mistral.ai/products/vibe/ Comments URL: https://news.ycombinator.com/item?id=50774578 Points: 144 # Comments: 51."
+      "summary": "Article URL: https://mistral.ai/products/vibe/ Comments URL: https://news.ycombinator.com/item?id=50774578 Points: 158 # Comments: 57."
     },
     {
       "title": "AI Cyberattack on the Government of Canada has left defence vulnerable",
@@ -1117,7 +1133,7 @@
       "date": "2026-12-05T15:34:07Z",
       "source": "Hacker News",
       "confirmed_by": 1,
-      "summary": "Article URL: https://www.ctvnews.ca/sci-tech/article/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada/ Comments URL: https://news.ycombinator.com/item?id=50774533 Points: 63 # Comments: 10."
+      "summary": "Article URL: https://www.ctvnews.ca/sci-tech/article/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada/ Comments URL: https://news.ycombinator.com/item?id=50774533 Points: 65 # Comments: 11."
     },
     {
       "title": "Commodore wraca z telefonem. I ma dość naszych smartfonów",
@@ -1181,7 +1197,7 @@
       "date": "2026-12-05T14:34:08Z",
       "source": "Hacker News",
       "confirmed_by": 1,
-      "summary": "Article URL: https://www.cell.com/iscience/fulltext/S2589-0042(26)03807-1 Comments URL: https://news.ycombinator.com/item?id=50773964 Points: 112 # Comments: 31."
+      "summary": "Article URL: https://www.cell.com/iscience/fulltext/S2589-0042(26)03807-1 Comments URL: https://news.ycombinator.com/item?id=50773964 Points: 118 # Comments: 32."
     },
     {
       "title": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
@@ -1189,15 +1205,7 @@
       "date": "2026-12-05T14:23:49Z",
       "source": "Hacker News",
       "confirmed_by": 1,
-      "summary": "Article URL: https://journals.sagepub.com/doi/10.1177/10949968261487442 Comments URL: https://news.ycombinator.com/item?id=50773867 Points: 56 # Comments: 12."
-    },
-    {
-      "title": "Reinforcement Learning from Verifiable Rewards (eBook)",
-      "url": "https://rlvrbook.com/",
-      "date": "2026-12-05T14:18:04Z",
-      "source": "Hacker News",
-      "confirmed_by": 1,
-      "summary": "Article URL: https://rlvrbook.com/ Comments URL: https://news.ycombinator.com/item?id=50773827 Points: 60 # Comments: 3."
+      "summary": "Article URL: https://journals.sagepub.com/doi/10.1177/10949968261487442 Comments URL: https://news.ycombinator.com/item?id=50773867 Points: 62 # Comments: 15."
     },
     {
       "title": "Nie tylko Bioware. Te studia zamknięto w 2026 roku",
@@ -1278,14 +1286,6 @@
       "source": "Instalki.pl",
       "confirmed_by": 1,
       "summary": "BMW rozpoczyna potężną akcję serwisową obejmującą ponad 1,8 mln samochodów. Problem dotyczy elektrycznej pompy cieczy chłodzącej, a jego najpoważniejszym skutkiem może być pożar. Niewielka nieszczelność, poważne ryzyko Akcją przywoławczą objęto dokładnie 1 810 232 samochody BMW wyprodukowane od 1 grudnia 2009 roku do 16 maja 2019 roku."
-    },
-    {
-      "title": "Polski projekt Atol odmienia pulpit Windowsa. Tak wygląda Dynamic Island z Bielikiem",
-      "url": "https://www.instalki.pl/news/software/polska-wyspa-z-bielikiem-atol-odmienia-pulpit-windows/",
-      "date": "2026-12-05T10:00:00Z",
-      "source": "Instalki.pl",
-      "confirmed_by": 1,
-      "summary": "Atol umieszcza na górnej krawędzi ekranu pastylkę, podobną do wyspy znanej z iPhone'ów. To zasobnik z przydatnymi ustawieniami i polskim modelem AI - Bielikiem. Artykuł Polski projekt Atol odmienia pulpit Windowsa."
     },
     {
       "title": "Czy można wyprać buty w pralce? Wrzuciłem je do Gorenje G800 i sprawdziłem",
@@ -1836,14 +1836,6 @@
       "summary": "UE reaguje na działania Rosji w Ukrainie. \"Mogą stanowić zbrodnie wojenne\" Forsal.pl."
     },
     {
-      "title": "1,5% podatku na wspieranie organizacji olimpiad informatycznych oraz na towarzyszącą im działalność - StockWatch.pl",
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNbmVQQkV4R2JxaU1yVUFKSzV0Wk4zMjBrUVIyTkRfZDJGZ1BYZjdiMkYzQTczcmJBSkh6SzZCdzhsdkFycnMwSWtEamZqY0xnNk1XaWFzSW5kYzlDQnpoWm83czROdU1JOFlFdlEtRFJQeENJZ3o1U29OTk5Yek50WnVVWHFtRDE4b2UwaXEzbjVDWHR5cXNmOC1weGNKNHJpemZJWm1VZ0lWdUJodWVTUGVNcTlsWGRJUG84alp3Qm1sdlluZTBWclo2ZWtGSENsZ1ZqRngwVkFZSTBrV2FyMndRaU5LNkFfUXNjTQ?oc=5",
-      "date": "2026-12-05T15:30:01Z",
-      "source": "StockWatch.pl",
-      "confirmed_by": 1,
-      "summary": "1,5% podatku na wspieranie organizacji olimpiad informatycznych oraz na towarzyszącą im działalność StockWatch.pl."
-    },
-    {
       "title": "Inf. prasowa - Forbes",
       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE8wdEM5LW9iN0ltN3RsaG1idE5vOGZoUDZhRGpyQ19Rc2NRYkVEQkNNa2FPWk95eGJXUkpsVGxVZWdQTWlSendXWHFTSC1GaGJ3c2RN?oc=5",
       "date": "2026-12-05T15:14:15Z",
@@ -1858,14 +1850,6 @@
       "source": "Money.pl",
       "confirmed_by": 1,
       "summary": "Amerykański nadzór finansowy pozwał Timura Turłowa i jego Freedom Holding. Według regulatora grupa ukrywała zobowiązania wobec klientów, których wartość sięgnęła blisko 4 mld dolarów. W pozwie pojawia się marka Freedom24, znana także polskim inwestorom."
-    },
-    {
-      "title": "Gospodarka - Forsal.pl",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9tdmJvUXVKZVRnVzk5SFd4TnBMRlhORDgwTU1ad2JIaktVTjJGZ205Y1pFYkIxN1Q2S1hEaDZyVFhwM0hSaXpPbHhLcDdCdkxvVy04Wnh0ckN3X21s?oc=5",
-      "date": "2026-12-05T13:15:32Z",
-      "source": "Forsal.pl",
-      "confirmed_by": 1,
-      "summary": "Gospodarka Forsal.pl."
     },
     {
       "title": "Szefowa wywiadu Wielkiej Brytanii ostrzega sojuszników. Chodzi o działania Rosji - Forsal.pl",
@@ -1922,6 +1906,14 @@
       "source": "Forsal.pl",
       "confirmed_by": 1,
       "summary": "Około 20 mln osób. Polska poza Polską. Miliony ludzi i gmina, w której polski jest urzędowy Forsal.pl."
+    },
+    {
+      "title": "Sowieci wywieźli 147 rodzin na kazachski step. Ich wieś istnieje do dziś - Forsal.pl",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOeDdPNm5ZaktibW4zak1hb0UyQ1dSay1jNmgzd3U3MVdzTE1lUFJWLVRRRFNOMkhLVjc2M1pESGJZRVhqZFpmR3ExUUFWSmJnb1gwemRWYXFINjBvT29lUEhVcEhGb2l3MnNRSUdWWmhrQWhHakJBYUJ0UzJ6OHlaWGxmNl9FMnZGb3ZDNDAtUGR0MHNlMlU0RFI3V0xaWVd5WkNvLUNER3lqRnRNUjFTZlZVZTZXLXhOUVZidnB0Q0p4T3RJWEc2c1l3?oc=5",
+      "date": "2026-12-05T10:14:41Z",
+      "source": "Forsal.pl",
+      "confirmed_by": 1,
+      "summary": "Sowieci wywieźli 147 rodzin na kazachski step. Ich wieś istnieje do dziś Forsal.pl."
     },
     {
       "title": "Każdy ma swoją inflację. Znaczenie ma wysokość zarobków",
@@ -2106,6 +2098,14 @@
       "source": "StockWatch.pl",
       "confirmed_by": 1,
       "summary": "Komunikat EBI Jujubee SA (jujubee): Zakończenie subskrypcji lub sprzedaży, związanej z wprowadzeniem instrumentów finansowych emitenta do obrotu w alternatywnym systemie StockWatch.pl."
+    },
+    {
+      "title": "WASKO [WAS] - StockWatch.pl",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFA5ZGc4a1J2ZDFpd1h0a2tfUWctdm93NG5OcS0yU3p3UmVQdE9uakN4THBYeWpDTDB6VEVXdHR2LTdkVjhMMlMtRDF0QUVUSGhLSVRwd1NpV0VheUhnN0tVcmEwYXVhRi1DRXFyRnhjZlhfQQ?oc=5",
+      "date": "2026-12-04T15:59:00Z",
+      "source": "StockWatch.pl",
+      "confirmed_by": 1,
+      "summary": "WASKO [WAS] StockWatch.pl."
     },
     {
       "title": "Wyniki finansowe Grupy GPW za III kwartał 2026 r. i plany rozwoju – czat inwestorski z Tomaszem Bardziłowskim, Prezesem Zarządu GPW",
