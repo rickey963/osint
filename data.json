@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-05T21:00:49Z",
+  "last_updated": "2026-12-05T21:01:31Z",
   "poland": [
     {
       "title": "Radio Maryja obchodzi 35-lecie. Ziobro przysłał list. \"Prawo w Polsce nie znaczy nic\"",
@@ -681,7 +681,7 @@
       "date": "2026-12-05T08:54:40Z",
       "source": "BBC News",
       "confirmed_by": 1,
-      "summary": "The Fort Hood attacker's death by firing squad, scheduled for Saturday, will be the first military firing squad execution since 1945."
+      "summary": "The Fort Hood attacker's death by firing squad was the first military firing squad execution since 1945."
     },
     {
       "title": "Meet the face behind a viral AI chatbot",
@@ -1008,6 +1008,14 @@
   ],
   "technology": [
     {
+      "title": "Anthropic is not living up to its ideals",
+      "url": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
+      "date": "2026-12-05T20:43:01Z",
+      "source": "Hacker News",
+      "confirmed_by": 1,
+      "summary": "Article URL: https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals Comments URL: https://news.ycombinator.com/item?id=50777628 Points: 5 # Comments: 0."
+    },
+    {
       "title": "US official: China tested a new kind of space weapon nobody else has",
       "url": "https://arstechnica.com/space/2026/12/chinas-military-conducted-the-first-ever-test-of-a-new-kind-of-space-weapon/",
       "date": "2026-12-05T20:24:32Z",
@@ -1037,7 +1045,7 @@
       "date": "2026-12-05T19:12:56Z",
       "source": "Hacker News",
       "confirmed_by": 1,
-      "summary": "Article URL: https://dreamstation.systems/personal/dkimdebian.html Comments URL: https://news.ycombinator.com/item?id=50776787 Points: 76 # Comments: 9."
+      "summary": "Article URL: https://dreamstation.systems/personal/dkimdebian.html Comments URL: https://news.ycombinator.com/item?id=50776787 Points: 80 # Comments: 13."
     },
     {
       "title": "Show HN: Ibex a C++ engine for Polars and standalone DSL",
@@ -1069,7 +1077,7 @@
       "date": "2026-12-05T17:37:21Z",
       "source": "Hacker News",
       "confirmed_by": 1,
-      "summary": "Article URL: https://www.int08h.com/post/how-cooked-are-your-keys/ Comments URL: https://news.ycombinator.com/item?id=50775795 Points: 70 # Comments: 27."
+      "summary": "Article URL: https://www.int08h.com/post/how-cooked-are-your-keys/ Comments URL: https://news.ycombinator.com/item?id=50775795 Points: 85 # Comments: 32."
     },
     {
       "title": "Anthropic and OpenAI confirm their researchers found \"weaknesses in some of the cryptography that protects the internet\", but the findings don't affect NIST PQC (Anthropic)",
@@ -1085,7 +1093,7 @@
       "date": "2026-12-05T17:22:31Z",
       "source": "Hacker News",
       "confirmed_by": 1,
-      "summary": "https://openai.com/index/joint-statement-recent-advances-cry... Comments URL: https://news.ycombinator.com/item?id=50775641 Points: 531 # Comments: 436."
+      "summary": "https://openai.com/index/joint-statement-recent-advances-cry... Comments URL: https://news.ycombinator.com/item?id=50775641 Points: 558 # Comments: 462."
     },
     {
       "title": "Congress Could Put Encrypted Messaging at Risk in Next Week's Defense Vote",
@@ -1093,7 +1101,7 @@
       "date": "2026-12-05T17:09:04Z",
       "source": "Hacker News",
       "confirmed_by": 1,
-      "summary": "Article URL: https://www.eff.org/deeplinks/2026/12/congress-could-put-encrypted-messaging-risk-next-weeks-defense-vote Comments URL: https://news.ycombinator.com/item?id=50775540 Points: 127 # Comments: 25."
+      "summary": "Article URL: https://www.eff.org/deeplinks/2026/12/congress-could-put-encrypted-messaging-risk-next-weeks-defense-vote Comments URL: https://news.ycombinator.com/item?id=50775540 Points: 137 # Comments: 26."
     },
     {
       "title": "OpenAI CFO says its ad business \"annualized a $3B run rate\" off Cyber Monday, \"less than a month\" after hitting $2B, but \"it will take a bit\" to become steady (Julie Bort/TechCrunch)",
@@ -1157,7 +1165,7 @@
       "date": "2026-12-05T15:38:36Z",
       "source": "Hacker News",
       "confirmed_by": 1,
-      "summary": "Article URL: https://mistral.ai/products/vibe/ Comments URL: https://news.ycombinator.com/item?id=50774578 Points: 210 # Comments: 73."
+      "summary": "Article URL: https://mistral.ai/products/vibe/ Comments URL: https://news.ycombinator.com/item?id=50774578 Points: 219 # Comments: 75."
     },
     {
       "title": "Commodore wraca z telefonem. I ma dość naszych smartfonów",
@@ -1221,7 +1229,7 @@
       "date": "2026-12-05T14:34:08Z",
       "source": "Hacker News",
       "confirmed_by": 1,
-      "summary": "Article URL: https://www.cell.com/iscience/fulltext/S2589-0042(26)03807-1 Comments URL: https://news.ycombinator.com/item?id=50773964 Points: 137 # Comments: 40."
+      "summary": "Article URL: https://www.cell.com/iscience/fulltext/S2589-0042(26)03807-1 Comments URL: https://news.ycombinator.com/item?id=50773964 Points: 140 # Comments: 41."
     },
     {
       "title": "Nie tylko Bioware. Te studia zamknięto w 2026 roku",
@@ -1366,14 +1374,6 @@
       "source": "Ars Technica",
       "confirmed_by": 1,
       "summary": "Google is suddenly hitting the gas on post-quantum HTTPS."
-    },
-    {
-      "title": "Ars Live: How to make sure AI benefits society",
-      "url": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
-      "date": "2026-12-04T19:48:39Z",
-      "source": "Ars Technica",
-      "confirmed_by": 1,
-      "summary": "Join us for a talk with Alondra Nelson, who helped develop an AI Bill of Rights."
     },
     {
       "title": "Airbus A220 na części zamiast do latania. Nawet 10 sztuk do 2027 r.",
@@ -1844,14 +1844,6 @@
       "summary": "UE reaguje na działania Rosji w Ukrainie. \"Mogą stanowić zbrodnie wojenne\" Forsal.pl."
     },
     {
-      "title": "Gdy dołączała do Space X powiedziała: „jestem idiotką”. Dziś jest miliarderką - Forbes",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQMS1OWXhLR3BNWjRYZ2lVT0wwWnF3YUJwSC1CSmpsc3pWa05FSU9wdlMyZlI5ek9oMG1wZTE4SGZMTXlIcEpCMXdqQm9hTVBoQVFrSE1WSldrV3FtWWZaOGs3X21EX0VhTDhqSFd0X1Y4QUZsM2JBenJZN1R5U2xaNWdBVjFOTUhvY3dVaFJ6Ykh6czEyaGFNVzREYTd4U3RZVnN2QUxyOA?oc=5",
-      "date": "2026-12-05T16:29:57Z",
-      "source": "Forbes Polska",
-      "confirmed_by": 1,
-      "summary": "Gdy dołączała do Space X powiedziała: „jestem idiotką”. Dziś jest miliarderką Forbes."
-    },
-    {
       "title": "1,5% podatku na wspieranie organizacji olimpiad informatycznych oraz na towarzyszącą im działalność - StockWatch.pl",
       "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNbmVQQkV4R2JxaU1yVUFKSzV0Wk4zMjBrUVIyTkRfZDJGZ1BYZjdiMkYzQTczcmJBSkh6SzZCdzhsdkFycnMwSWtEamZqY0xnNk1XaWFzSW5kYzlDQnpoWm83czROdU1JOFlFdlEtRFJQeENJZ3o1U29OTk5Yek50WnVVWHFtRDE4b2UwaXEzbjVDWHR5cXNmOC1weGNKNHJpemZJWm1VZ0lWdUJodWVTUGVNcTlsWGRJUG84alp3Qm1sdlluZTBWclo2ZWtGSENsZ1ZqRngwVkFZSTBrV2FyMndRaU5LNkFfUXNjTQ?oc=5",
       "date": "2026-12-05T15:30:01Z",
@@ -1932,6 +1924,14 @@
       "summary": "Około 20 mln osób. Polska poza Polską. Miliony ludzi i gmina, w której polski jest urzędowy Forsal.pl."
     },
     {
+      "title": "Sowieci wywieźli 147 rodzin na kazachski step. Ich wieś istnieje do dziś - Forsal.pl",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOeDdPNm5ZaktibW4zak1hb0UyQ1dSay1jNmgzd3U3MVdzTE1lUFJWLVRRRFNOMkhLVjc2M1pESGJZRVhqZFpmR3ExUUFWSmJnb1gwemRWYXFINjBvT29lUEhVcEhGb2l3MnNRSUdWWmhrQWhHakJBYUJ0UzJ6OHlaWGxmNl9FMnZGb3ZDNDAtUGR0MHNlMlU0RFI3V0xaWVd5WkNvLUNER3lqRnRNUjFTZlZVZTZXLXhOUVZidnB0Q0p4T3RJWEc2c1l3?oc=5",
+      "date": "2026-12-05T10:14:41Z",
+      "source": "Forsal.pl",
+      "confirmed_by": 1,
+      "summary": "Sowieci wywieźli 147 rodzin na kazachski step. Ich wieś istnieje do dziś Forsal.pl."
+    },
+    {
       "title": "Każdy ma swoją inflację. Znaczenie ma wysokość zarobków",
       "url": "https://www.money.pl/gospodarka/kazdy-ma-swoja-inflacje-znaczenie-ma-wysokosc-zarobkow-7358035536284032v.html",
       "date": "2026-12-05T09:55:45Z",
@@ -1962,14 +1962,6 @@
       "source": "Money.pl",
       "confirmed_by": 1,
       "summary": "Gwałtowna wyprzedaż na rynku kryptowalut. Bitcoin spadł poniżej 42 tys. dolarów, osiągając najniższy poziom od niemal trzech lat."
-    },
-    {
-      "title": "BR LAB EUROINVESTMENT (VIV) - BiznesRadar",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNbGJraWhNbUFYbVZnM2pUb2VXUkZMSkpZaXpLcVpPV01aN0pjLXR0WDhiV242dk0yc1ZUUXdJWWZJc2lqdDBwR05QZnFZSnBFVlE0RHN2Nk16bFd1c0RTN3JlSVh4TThiTkdWNnlOM0FLVk80eHRWdnU5SVFRNEdVbmtuMnAyM0wxZm5RUFFHYnlNZE5xYVBxYkx0aw?oc=5",
-      "date": "2026-12-05T04:51:10Z",
-      "source": "Biznesradar",
-      "confirmed_by": 1,
-      "summary": "BR LAB EUROINVESTMENT (VIV) BiznesRadar."
     },
     {
       "title": "Edycja III - Forbes - wiadomości gospodarcze i finansowe - Forbes",
@@ -2004,12 +1996,28 @@
       "summary": "Małgorzata Rejmer Forbes."
     },
     {
-      "title": "SYNTHAVERSE SA (53/2026) Powiadomienie o transakcji na akcjach Emitenta - BiznesRadar",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSUM3dGVYd3U1RHRXdUFUQ2FXdTlBaVFwenZsa2Y1dmtEYmdyY0kzYlpBMWw4ZU5uS2NaTkE1RHZ4RTdGaHoyV2RDbk5VbkY5ZXhCRDJIMElzbVlyNk1Kd2MxZDlwa0R0T2FpR3kyYTZjamIyRGVfSUZScDkxMURORkU5Sno0bWx2bTEzUm0tOUtjUjRuMGVsY3JuUFltSzZ0LV9zT1k4c0Q?oc=5",
-      "date": "2026-12-04T22:55:00Z",
-      "source": "Biznesradar",
+      "title": "PAP, kw - Forbes",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1uSGYxUTBoS3JWcnBXNjdBdFU0SWlZZjhPeHUzS3dEb0hGc2tsLVFPNHVvTTlaLVhIN2o4YzlyR0cxNldEVlRhMFdoUTA?oc=5",
+      "date": "2026-12-04T23:39:11Z",
+      "source": "Forbes Polska",
       "confirmed_by": 1,
-      "summary": "SYNTHAVERSE SA (53/2026) Powiadomienie o transakcji na akcjach Emitenta BiznesRadar."
+      "summary": "PAP, kw Forbes."
+    },
+    {
+      "title": "15 proc. budynków w Polsce to \"wampiry energetyczne\". Problem narasta - Forbes",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQT0JRZ0V4RFBjZDZiQVR4bjJWVHZXRXZjVkJ4Q1dHRS05ZVh6b0xOYk9ROWk4eWtyUFdCZlR6S285eFRTSEVmVDlZNjZPNG5CemM2WFQ3enJxTVB5NlEyX0dvNWdmdXl5cUgyeHBROHlkYjBOdnlHbDZQUlZMcF9GVjJxbkpWTDlIdXJGOGxwQVZLaktoMDFZSmpGd0xxd3VlNG45TVZraWIzRXNnZm5kOG5pWQ?oc=5",
+      "date": "2026-12-04T23:00:00Z",
+      "source": "Forbes Polska",
+      "confirmed_by": 1,
+      "summary": "15 proc. budynków w Polsce to \"wampiry energetyczne\". Problem narasta Forbes."
+    },
+    {
+      "title": "Komunikat EBI ADVANCED MEDICAL EQUIPMENT SA (amesa): Rejestracja przez sąd zmiany statutu emitenta lub odmowie takiej rejestracji, z podaniem przyczyn odmowy - StockWatch.pl",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOcUFLNWhHeTFyRWVOdHN6VzFxZ1RNN2JMcmVFY2UwXzRObjdxeURlalBqM2FQTkJ1ck5WUjVRalY4SjdSVGg2SEZhSllVcHZUZm9oTV9vcEc5Qzd4cFQzanJrTHNkS2E2NDFISDlyOTV1NUJlSWREelN0UTZ5RDZ6YXZ1X29EdnVwSTBubFlla1VQMkduNnVaOEUyOVZ5MXR2ZlVUNHJQYVhnYkRvSWpfVUxId09VSkNFX25wejYtUEJMOVZURFRqUk01Uzl2UmVfeGFV?oc=5",
+      "date": "2026-12-04T21:22:04Z",
+      "source": "StockWatch.pl",
+      "confirmed_by": 1,
+      "summary": "Komunikat EBI ADVANCED MEDICAL EQUIPMENT SA (amesa): Rejestracja przez sąd zmiany statutu emitenta lub odmowie takiej rejestracji, z podaniem przyczyn odmowy StockWatch.pl."
     },
     {
       "title": "Kronika Sportowa - StockWatch.pl",
@@ -2028,20 +2036,12 @@
       "summary": "Komunikat ESPI MILITARY GROUP SPÓŁKA AKCYJNA (military): Aktualizacja informacji na temat planów spółki w zakresie rynków kapitałowych StockWatch.pl."
     },
     {
-      "title": "POLIMEX MOSTOSTAL SA (66/2026) Zawarcie istotnych umów podwykonawczych przez Emitenta - BiznesRadar",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPWDVQalNsczdkNWFaTkhFbjlnNFlXdlhnV01JM2dDakc4d3cwcno5ZHQwdDRBR1J5TDd4cXJ2RGJXcXNka2Y1d0UtZGRQZURvaVc5LUt4d3FFcEppUHFUOThWa0ZmVkdWMUdJazNGZEVzTjhfSzV4MVg3TlkyQlFJOXZUd3VjdERvSEFFb0hZczRkY3RuM19CejhWN3UxZGVEdkp6OG9XVldNblA3c1dBc0V4MVAxNE5MSTd3?oc=5",
-      "date": "2026-12-04T19:10:00Z",
-      "source": "Biznesradar",
+      "title": "Komunikat ESPI ENERGY SPÓŁKA AKCYJNA (energy): Zawarcie umowy na realizację zamówienia w zakresie kompensacji mocy biernej dla sektora publicznego - StockWatch.pl",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQQmlxdVh5T2ZCNWNWUXE4SDBHQmpoSVNxVm9DU3g1b1NIbGF0VmYwRmkwM2ZMVmtuVkVnMDcyOTBtRDc0TDI0cUtYZGc5WTA2SmVWZnBPVDlBRGswSVNwSm1LcFF1NVJrR2N5clZlOG4yNmw3ZTBteWdiT0lrOTE1OW1lRlJyWkRtX1lBRXNubTYxZUdxM1RsM1NTak1peUdjZnYzR29hQU1pRXlqU0lOaHp3bkV0WWI1aGJNd0ItSl9RQkZ0VExIWTBGb3lXdncySzZtT0dR?oc=5",
+      "date": "2026-12-04T18:55:59Z",
+      "source": "StockWatch.pl",
       "confirmed_by": 1,
-      "summary": "POLIMEX MOSTOSTAL SA (66/2026) Zawarcie istotnych umów podwykonawczych przez Emitenta BiznesRadar."
-    },
-    {
-      "title": "ENERGY SA (63/2026) Zawarcie umowy na realizację zamówienia w zakresie kompensacji mocy biernej dla sektora publicznego - BiznesRadar",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOVkVfcmUzREpOeW9rYUU0T1RiZVRYWVc1WnRxRnpvSDA4UnE1X1duU2FxcTlickl4UjhhOWViaDE2a2pKYTBBYkJhcWsyN3IxbEYwOHktd3NCTksyb3dQSThSdlo5Q213MTZ0M3RLZXJWbU0xaFZUSHlkbXRZc09vX2xjNDNMb0dqcWV4UzZPRG83a21NMFcwUTF0ZF9EXy1hVXh2ckxXY1A0Z2dMb2ZTUHpCNE1LRXhodWc2dkxHam5HS3FjM2J2WDk1dlg5Wk94Qk1SbmRCMzRQcFRiUk5DaFllT0xoYlhX?oc=5",
-      "date": "2026-12-04T18:56:00Z",
-      "source": "Biznesradar",
-      "confirmed_by": 2,
-      "summary": "ENERGY SA (63/2026) Zawarcie umowy na realizację zamówienia w zakresie kompensacji mocy biernej dla sektora publicznego BiznesRadar."
+      "summary": "Komunikat ESPI ENERGY SPÓŁKA AKCYJNA (energy): Zawarcie umowy na realizację zamówienia w zakresie kompensacji mocy biernej dla sektora publicznego StockWatch.pl."
     },
     {
       "title": "Boom na AI widać już w światowym handlu. Statystyka ma z nim problem",
@@ -2052,28 +2052,12 @@
       "summary": "AI napędza już nie tylko inwestycje technologiczne, ale też globalny handel. W ciągu roku obroty towarami związanymi ze sztuczną inteligencją wzrosły o 67 proc., a ich udział zbliżył się do połowy światowego handlu towarami. Problem w tym, że im dokładniej patrzymy na te dane, tym trudniej powiedzieć, ile w nich faktycznie jest samej AI."
     },
     {
-      "title": "PCC ROKITA SA (34/2026) Otrzymanie powiadomień z art. 69 ustawy o ofercie - BiznesRadar",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOaHJtaHBUNkMzMURpbFhQSHZleldia0FueE9vUmc0akhuRjBVT1YtRUVGcnFZQWRLYnVXSzRzNWQ1YndKXzNKU3lBeFI2NG5LbkRsN1V6VWhmdFY2LUF3RmtsN1d5a0RtOFpSM0xDU2Q5S2NkTlRmY2EwT2dzeUoyaHFTaUpITll6b3NHdnQzUDlYRzhFWFJmTkNzR3dJWTNTNVVPMzBvZG1IUQ?oc=5",
-      "date": "2026-12-04T18:17:00Z",
-      "source": "Biznesradar",
-      "confirmed_by": 1,
-      "summary": "PCC ROKITA SA (34/2026) Otrzymanie powiadomień z art. 69 ustawy o ofercie BiznesRadar."
-    },
-    {
       "title": "Ceny OC znowu poszły w górę. Odszkodowania rosną dużo szybciej",
       "url": "https://300gospodarka.pl/news/ceny-oc-znowu-poszly-w-gore-odszkodowania-rosna-duzo-szybciej",
       "date": "2026-12-04T17:51:09Z",
       "source": "300Gospodarka",
       "confirmed_by": 1,
       "summary": "Mediana najtańszych ofert OC wyniosła w listopadzie 664 zł, o 1,2 proc. więcej niż rok wcześniej – wynika z danych Rankomat.pl. To drugi z rzędu miesiąc wzrostu cen w ujęciu rocznym."
-    },
-    {
-      "title": "DI VOLIO SA (48/2026) Uruchomienie platformy sprzedaży internetowej przez spółkę celową ALSENO sp. z o.o. - BiznesRadar",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQbDJhb2hmLUNoU2cxbVFjSHItRlp0MElEZGxMUWFWSkVmTjRxVm14UFhlZmY4eGVoclkyUkpFb2lsVGYtSURHSFg0Z1U1ZllrUFpPV3h1aDVvYXZxZ1YwcVlZNGV1T3g3UVVUWjJVNnFvOTdvNm1YaDhqcmpRUEJKZGx5WXliNU5oXzRUQTljcDUzdDc1UG9YQWR1ZXhENWtFMHJTM1NDYThDR3l5WTNTS0NZMHVQN0lCRUhXUTlwZzJBVldybTVyenBrSGVZWGYyVVBR?oc=5",
-      "date": "2026-12-04T17:44:00Z",
-      "source": "Biznesradar",
-      "confirmed_by": 1,
-      "summary": "DI VOLIO SA (48/2026) Uruchomienie platformy sprzedaży internetowej przez spółkę celową ALSENO sp. z o.o. BiznesRadar."
     },
     {
       "title": "Możliwy Pat wyborczy i jego wpływ na giełdę. - StockWatch.pl",
@@ -2098,14 +2082,6 @@
       "source": "StockWatch.pl",
       "confirmed_by": 1,
       "summary": "Komunikat ESPI ZORTRAX SPÓŁKA AKCYJNA (zortrax): Zawarcie umowy dotyczącej pozyskania finansowania strategicznego StockWatch.pl."
-    },
-    {
-      "title": "Komunikat EBI Jujubee SA (jujubee): Zakończenie subskrypcji lub sprzedaży, związanej z wprowadzeniem instrumentów finansowych emitenta do obrotu w alternatywnym systemie - StockWatch.pl",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPZ3VhYW9MWk9QTUUtcFpMSDEyZzg0UDktTmRZS19tTmxXZ2dwbmMycW9MX1c5MjIzay1TVDY2Qld2TXc2MHgwY0ZHS29GY3ZpazZpaWxabkxGN2VJSWdueUdWeFAxNmJRdlNyUUs4YkNHWUdNMlJGQzJzdTMwelNDNkhsVlptZzlFazlwNl9wUnl6M3Z3UDlkSW9wSEdRVlBFdkZGNVJwSXVWajlKS0J6SFNGMmpfOHhjSTIyTzNCcTRXMmNNVVJlcFZ3N3E1dFdOTjlNdUJB?oc=5",
-      "date": "2026-12-04T15:59:04Z",
-      "source": "StockWatch.pl",
-      "confirmed_by": 1,
-      "summary": "Komunikat EBI Jujubee SA (jujubee): Zakończenie subskrypcji lub sprzedaży, związanej z wprowadzeniem instrumentów finansowych emitenta do obrotu w alternatywnym systemie StockWatch.pl."
     },
     {
       "title": "Wyniki finansowe Grupy GPW za III kwartał 2026 r. i plany rozwoju – czat inwestorski z Tomaszem Bardziłowskim, Prezesem Zarządu GPW",
@@ -2164,6 +2140,14 @@
       "summary": "Urząd Ochrony Konkurencji i Konsumentów (UOKiK) ukarał kolejnego sprzedawcę internetowego – tym razem The Juice Plus+ Company Europe. Wątpliwości wzbudził sposób sprzedaży suplementów w sklepie internetowym i informowania klientów o warunkach zakupu i prawach konsumenta. Kara za naruszenia wyniosła łącznie 1,8 mln zł."
     },
     {
+      "title": "Ładowarek przybywa, ale kierowcy nadal narzekają. Problemem nie jest tylko zasięg sieci",
+      "url": "https://300gospodarka.pl/news/ladowarek-przybywa-ale-kierowcy-nadal-narzekaja-problemem-nie-jest-tylko-zasieg-sieci",
+      "date": "2026-12-03T21:11:33Z",
+      "source": "300Gospodarka",
+      "confirmed_by": 1,
+      "summary": "Aż 83 proc. badanych kierowców samochodów elektrycznych w Polsce ma zastrzeżenia do funkcjonowania publicznych sieci ładowania – wynika z badania F5A i Minds & Roses. Najczęściej problemem są wysokie lub nieprzejrzyste ceny, niesprawne ładowarki oraz kłopoty z aplikacjami i płatnościami."
+    },
+    {
       "title": "Irak/ Media: władze pozorowały przejęcie kontroli nad bastionem proirańskiej milicji",
       "url": "https://www.bankier.pl/wiadomosc/Irak-Media-wladze-pozorowaly-przejecie-kontroli-nad-bastionem-proiranskiej-milicji-9239872.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
       "date": "2026-12-03T19:24:00Z",
@@ -2210,6 +2194,22 @@
       "source": "Bankier.pl",
       "confirmed_by": 1,
       "summary": "Sejm uchwalił w czwartek nowelizację m.in. Kodeksu postępowania karnego, przewidującą poszerzenie możliwości porozumień procesowych w sprawach karnych, w tym wprowadzenie instytucji tzw. umorzenia ugodowego."
+    },
+    {
+      "title": "Sejm uchylił immunitet posłowi Pawłowi Rychlikowi (Rozwój Plus)",
+      "url": "https://www.bankier.pl/wiadomosc/Sejm-uchylil-immunitet-poslowi-Pawlowi-Rychlikowi-Rozwoj-Plus-9239846.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+      "date": "2026-12-03T18:35:00Z",
+      "source": "Bankier.pl",
+      "confirmed_by": 1,
+      "summary": "Sejm w czwartek wyraził zgodę na pociągnięcie posła klubu Rozwój Plus Pawła Rychlika do odpowiedzialności karnej. Sprawa dotyczyła wypowiedzi posła, w której zarzucał on byłemu prezydentowi Sieradza Jackowi Walczakowi m.in. kradzież pieniędzy ze szpitala wojewódzkiego w Sieradzu."
+    },
+    {
+      "title": "NanOX 4 Kidney: kamień milowy w transplantologii - webinar inwestorski NanoGroup S.A.",
+      "url": "https://strefainwestorow.pl/webinary/2026-12-07/nanogroup-nanox4-kidney",
+      "date": "2026-12-03T15:45:57Z",
+      "source": "Strefa Inwestorów",
+      "confirmed_by": 1,
+      "summary": "NanOX 4 Kidney: kamień milowy w transplantologii - webinar inwestorski NanoGroup S.A. Webinary czw., 03.12.2026 Kanał Strefa Inwestorów NanOX 4 Kidney: kamień milowy w transplantologii - webinar inwestorski NanoGroup S.A. Webinary."
     }
   ],
   "critical_alerts": [
