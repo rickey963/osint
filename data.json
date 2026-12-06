@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-06T11:45:00Z",
+  "last_updated": "2026-12-06T11:45:41Z",
   "poland": [
     {
       "title": "Pełczyńska-Nałęcz ujawnia kulisy pracy w rządzie. \"Premier zagroził mi utratą stołka\"",
@@ -1410,6 +1410,14 @@
   ],
   "cybersecurity": [
     {
+      "title": "Lisp machines refuse to stay consigned to the parentheses of history",
+      "url": "https://www.theregister.com/os-platforms/2026/12/06/lisp-machines-refuse-to-stay-consigned-to-the-parentheses-of-history/5314377",
+      "date": "2026-12-06T11:45:00Z",
+      "source": "The Register",
+      "confirmed_by": 1,
+      "summary": "Genera development resumes while AI-assisted emulators give vintage Symbolics software another life."
+    },
+    {
       "title": "Sztuczna inteligencja weszła do energetyki. Jak nie stracić kontroli nad infrastrukturą krytyczną?",
       "url": "https://cyberdefence24.pl/technologie/sztuczna-inteligencja-weszla-do-energetyki-jak-nie-stracic-kontroli-nad-infrastruktura-krytyczna",
       "date": "2026-12-06T07:58:08Z",
@@ -1632,14 +1640,6 @@
       "source": "CyberDefence24",
       "confirmed_by": 1,
       "summary": "Obywatele Rosji, zatrzymani w ramach międzynarodowej operacji, mieli wyprać nawet setki milionów dolarów, wykorzystując zarządzaną przez siebie platformę kryptowalutową. Policyjna akcja miała miejsce w czterech państwach."
-    },
-    {
-      "title": "Eurocops crack cash-cleaning platform used by Conti, Trickbot, arrest 4",
-      "url": "https://www.theregister.com/security/2026/12/04/eurocops-crack-cash-cleaning-platform-used-by-conti-trickbot-arrest-4/5314622",
-      "date": "2026-12-04T12:29:00Z",
-      "source": "The Register",
-      "confirmed_by": 1,
-      "summary": "Russia-speaking SEVA service allegedly laundered billions of dollars worth of criminal transactions."
     },
     {
       "title": "GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers",
@@ -1932,20 +1932,20 @@
       "summary": "Poznań miał mieć pierwsze prywatne muzeum w Polsce już kilkanaście lat temu. Miasto się nie zgodziło, Warszawa też nie. Grażyna Kulczyk, jedna z najbogatszych Polek, zbudowała muzeum w Szwajcarii."
     },
     {
-      "title": "Gdy dołączała do Space X powiedziała: „jestem idiotką”. Dziś jest miliarderką - Forbes",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQMS1OWXhLR3BNWjRYZ2lVT0wwWnF3YUJwSC1CSmpsc3pWa05FSU9wdlMyZlI5ek9oMG1wZTE4SGZMTXlIcEpCMXdqQm9hTVBoQVFrSE1WSldrV3FtWWZaOGs3X21EX0VhTDhqSFd0X1Y4QUZsM2JBenJZN1R5U2xaNWdBVjFOTUhvY3dVaFJ6Ykh6czEyaGFNVzREYTd4U3RZVnN2QUxyOA?oc=5",
-      "date": "2026-12-05T16:29:57Z",
-      "source": "Forbes Polska",
-      "confirmed_by": 1,
-      "summary": "Gdy dołączała do Space X powiedziała: „jestem idiotką”. Dziś jest miliarderką Forbes."
-    },
-    {
       "title": "1,5% podatku na wspieranie organizacji olimpiad informatycznych oraz na towarzyszącą im działalność - StockWatch.pl",
       "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNbmVQQkV4R2JxaU1yVUFKSzV0Wk4zMjBrUVIyTkRfZDJGZ1BYZjdiMkYzQTczcmJBSkh6SzZCdzhsdkFycnMwSWtEamZqY0xnNk1XaWFzSW5kYzlDQnpoWm83czROdU1JOFlFdlEtRFJQeENJZ3o1U29OTk5Yek50WnVVWHFtRDE4b2UwaXEzbjVDWHR5cXNmOC1weGNKNHJpemZJWm1VZ0lWdUJodWVTUGVNcTlsWGRJUG84alp3Qm1sdlluZTBWclo2ZWtGSENsZ1ZqRngwVkFZSTBrV2FyMndRaU5LNkFfUXNjTQ?oc=5",
       "date": "2026-12-05T15:30:01Z",
       "source": "StockWatch.pl",
       "confirmed_by": 1,
       "summary": "1,5% podatku na wspieranie organizacji olimpiad informatycznych oraz na towarzyszącą im działalność StockWatch.pl."
+    },
+    {
+      "title": "Inf. prasowa - Forbes",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE8wdEM5LW9iN0ltN3RsaG1idE5vOGZoUDZhRGpyQ19Rc2NRYkVEQkNNa2FPWk95eGJXUkpsVGxVZWdQTWlSendXWHFTSC1GaGJ3c2RN?oc=5",
+      "date": "2026-12-05T15:14:15Z",
+      "source": "Forbes Polska",
+      "confirmed_by": 1,
+      "summary": "Inf. prasowa Forbes."
     },
     {
       "title": "Amerykanie zarzucają kazachskiemu miliarderowi gigantyczne oszustwo. Jego firma działa też w Polsce",
@@ -2005,7 +2005,7 @@
     },
     {
       "title": "Kronika Sportowa - StockWatch.pl",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxORjJ5VGJVcDlmMXAzOEVYUUlncmVScDRYOVhlWlJobmtfMFo2T2FCYzA5VS1Dbm9aeENGRlg5aE83XzExdWE1RkxNNzNkcWZHNkgwbURadUszNENhVWs5bjgxNkRQMWdBWGE1WGtXY0FIcGFZRDUwdDdtQUFxc1p2ag?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOeHFkZnEtSldjSzFlbUNtcHdKWG54b1VOV3ZzWnNVM0pGY000RUZlVURlNWpRZmcxTkpMQnlUMjFyTXV0UXNPTmZ6b3RWaVV5d0ZaRHdteV8xM0hJQmQ2R0U2Ynh4RGFNSDdFVEpvRHprMy14MXhjakYtdmFhcW1nSw?oc=5",
       "date": "2026-12-04T21:12:14Z",
       "source": "StockWatch.pl",
       "confirmed_by": 1,
