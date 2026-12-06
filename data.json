@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-06T00:23:14Z",
+  "last_updated": "2026-12-06T00:23:58Z",
   "poland": [
     {
       "title": "Wyniki lotto na 5 grudnia. Sprawdź szczęśliwe liczby",
@@ -1434,22 +1434,6 @@
       "summary": "Hackers are using autonomous artificial intelligence (AI) frameworks to attack government, law enforcement, and critical infrastructure organizations around the world, the U.S. Federal Bureau of Investigation (FBI) warned today. The campaigns have been running since at least October."
     },
     {
-      "title": "Excel world title changes hands with less than a minute on the clock",
-      "url": "https://www.theregister.com/offbeat/2026/12/05/excel-world-title-changes-hands-with-less-than-a-minute-on-the-clock/5314686",
-      "date": "2026-12-05T14:00:00Z",
-      "source": "The Register",
-      "confirmed_by": 1,
-      "summary": "China's Zhang Yunyi overtakes Andrew Ngai, claiming $20,000 plus spreadsheet esports' championship belt."
-    },
-    {
-      "title": "In-flight entertainment chickens out halfway to Doha",
-      "url": "https://www.theregister.com/offbeat/2026/12/05/in-flight-entertainment-chickens-out-halfway-to-doha/5314332",
-      "date": "2026-12-05T12:33:00Z",
-      "source": "The Register",
-      "confirmed_by": 1,
-      "summary": "Seatback game has merely 'stopped,' which sounds much better than crashing at 38,000 feet."
-    },
-    {
       "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
       "url": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
       "date": "2026-12-05T11:17:01Z",
@@ -1472,14 +1456,6 @@
       "source": "The Hacker News",
       "confirmed_by": 1,
       "summary": "The Canadian Centre for Cyber Security has warned that two now-patched security flaws impacting the Service Provider Console have come under active exploitation in the wild. The vulnerabilities, which were patched by Veeam in August 2026 in version 9.3.0.35057, are listed below - CVE-2026-58072 (CVSS score: 9.0) - A vulnerability allowing arbitrary file write on the management server, which."
-    },
-    {
-      "title": "MPs probe the price of Britain's AI infrastructure ambitions",
-      "url": "https://www.theregister.com/on-prem/2026/12/05/mps-probe-the-price-of-britains-ai-infrastructure-ambitions/5314647",
-      "date": "2026-12-05T09:24:00Z",
-      "source": "The Register",
-      "confirmed_by": 1,
-      "summary": "Parliamentary committee wants to know what supersized bit barns will mean for energy bills and communities."
     },
     {
       "title": "Decepcja jako instrument polskiego odstraszania Rosji",
@@ -1506,76 +1482,12 @@
       "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Friday added three flaws impacting Ping Identity PingIDM (formerly ForgeRock Identity Management) and Microsoft Azure API Management to its Known Exploited Vulnerabilities (KEV) catalog, giving federal agencies time till December 7, 2026, to patch them. The vulnerabilities are listed below - CVE-2026-80325 (CVSS score: 9.3)."
     },
     {
-      "title": "Attackers batter open source medical record system a day after bugs disclosed",
-      "url": "https://www.theregister.com/security/2026/12/04/attackers-batter-open-source-medical-record-system-a-day-after-bugs-disclosed/5314810",
-      "date": "2026-12-04T21:50:23Z",
-      "source": "The Register",
-      "confirmed_by": 1,
-      "summary": "If you use OpenEMR, update to the latest fixed version ASAP."
-    },
-    {
-      "title": "Researchers try and pin down exactly how fickle AI is with its changing answers",
-      "url": "https://www.theregister.com/ai-and-ml/2026/12/04/researchers-try-and-pin-down-exactly-how-fickle-ai-is-with-its-changing-answers/5314777",
-      "date": "2026-12-04T20:46:21Z",
-      "source": "The Register",
-      "confirmed_by": 1,
-      "summary": "Embedding benchmark suggests self-hosting alone is no guarantee of reproducibility."
-    },
-    {
-      "title": "FyshOS 0.1: A first glimpse of Tyde's all-new, all Go desktop",
-      "url": "https://www.theregister.com/os-platforms/2026/12/04/fyshos-01-a-first-glimpse-of-tydes-all-new-all-go-desktop/5314728",
-      "date": "2026-12-04T18:33:00Z",
-      "source": "The Register",
-      "confirmed_by": 1,
-      "summary": "Although the environment is new, some of the components have been in the works for years."
-    },
-    {
-      "title": "Latest brain-reading LLM can see into your mind's eye with startling accuracy",
-      "url": "https://www.theregister.com/ai-and-ml/2026/12/04/latest-brain-reading-llm-can-see-into-your-minds-eye-with-startling-accuracy/5314721",
-      "date": "2026-12-04T18:03:45Z",
-      "source": "The Register",
-      "confirmed_by": 1,
-      "summary": "Model gets it right 36% of the time from individual 10-second recordings."
-    },
-    {
-      "title": "Google, Mozilla kicking out P-256 in wake of mystery cryptographic algo weakness",
-      "url": "https://www.theregister.com/security/2026/12/04/google-mozilla-kicking-out-p-256-in-wake-of-mystery-cryptographic-algo-weakness/5314707",
-      "date": "2026-12-04T17:02:00Z",
-      "source": "The Register",
-      "confirmed_by": 1,
-      "summary": "Three-month deadline set to raise resilience of web infrastructure."
-    },
-    {
       "title": "Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin",
       "url": "https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html",
       "date": "2026-12-04T16:16:11Z",
       "source": "The Hacker News",
       "confirmed_by": 1,
       "summary": "Cybersecurity researchers have discovered a previously undocumented plugin associated with a backdoor called EAGERBEE that has been put to use in attacks targeting Russian and Belarusian entities since 2024. The plugin, called HiveMind, supports more than 50 commands, according to a detailed technical report published by Kaspersky. The exact initial infection vector remains unknown."
-    },
-    {
-      "title": "Microsoft updates Teams with unexpected meeting avoidance feature",
-      "url": "https://www.theregister.com/saas/2026/12/04/microsoft-updates-teams-with-unexpected-meeting-avoidance-feature/5314612",
-      "date": "2026-12-04T16:15:00Z",
-      "source": "The Register",
-      "confirmed_by": 1,
-      "summary": "Desktop clients and browsers hit intermittent join failures, fix expected by December 9."
-    },
-    {
-      "title": "Your coding agents are burying you in pull requests. Now what?",
-      "url": "https://www.theregister.com/ai-and-ml/2026/12/04/partner-content-your-coding-agents-are-burying-you-in-pull-requests-now-what/5312571",
-      "date": "2026-12-04T16:00:00Z",
-      "source": "The Register",
-      "confirmed_by": 1,
-      "summary": "PARTNER CONTENT: Code review and functional testing need to keep pace with AI coding agents if faster code generation is going to translate to faster releases."
-    },
-    {
-      "title": "Good news, everyone! Fortnite on Linux is in beta",
-      "url": "https://www.theregister.com/os-platforms/2026/12/04/good-news-everyone-fortnite-on-linux-is-in-beta/5314701",
-      "date": "2026-12-04T15:42:11Z",
-      "source": "The Register",
-      "confirmed_by": 1,
-      "summary": "Commercial reality pushes for signed, sealed kernels and more."
     },
     {
       "title": "Brytyjski sektor publiczny otrzyma zakaz płacenia okupów cyberprzestępcom",
@@ -1586,14 +1498,6 @@
       "summary": "Rząd Wielkiej Brytanii poinformował o planowanym wdrożeniu zakazu płacenia okupów podczas ataków ransomware (czyli polegających zazwyczaj na zaszyfrowaniu danych oraz kradzieży plików wraz z groźbą ich opublikowania). Brytyjska administracja podkreśla, że jest to „pierwsza w swoim rodzaju” legislacja, która ma objąć podmioty z sektora publicznego oraz infrastrukturę krytyczną. Zmiany mają dotyczyć również m.in."
     },
     {
-      "title": "AI-wielding crooks help themselves to DoorDash user data",
-      "url": "https://www.theregister.com/cyber-crime/2026/12/04/ai-wielding-crooks-help-themselves-to-doordash-user-data/5314694",
-      "date": "2026-12-04T14:46:00Z",
-      "source": "The Register",
-      "confirmed_by": 1,
-      "summary": "Delivery giant turns the same technology against intruders, but won't say how many people were affected."
-    },
-    {
       "title": "Nie tylko Pegasus. Izraelska technologia znowu budzi kontrowersje",
       "url": "https://cyberdefence24.pl/armia-i-sluzby/nie-tylko-pegasus-izraelska-technologia-znowu-budzi-kolejne-kontrowersje",
       "date": "2026-12-04T14:09:37Z",
@@ -1602,36 +1506,12 @@
       "summary": "Europejskie służby wydają dziesiątki milionów euro na izraelską technologię umożliwiającą obchodzenie zabezpieczeń smartfonów i pozyskiwanie ich zawartości. Z rozwiązań Cellebrite korzysta również polska policja. Raport Statewatch wskazuje, że za rosnącą popularnością narzędzi izraelskiego producenta nie zawsze idą odpowiednie gwarancje ochrony praw obywateli."
     },
     {
-      "title": "Microsoft 365 phishers make themselves at home in hundreds of corporate networks",
-      "url": "https://www.theregister.com/security/2026/12/04/microsoft-365-phishers-make-themselves-at-home-in-hundreds-of-corporate-networks/5314595",
-      "date": "2026-12-04T14:01:00Z",
-      "source": "The Register",
-      "confirmed_by": 1,
-      "summary": "Password resets alone won't evict crooks who've registered their own devices in victims' Entra ID environments."
-    },
-    {
-      "title": "NASA contractor's $2,000 lunar rover wheel deal could buy him ten years",
-      "url": "https://www.theregister.com/offbeat/2026/12/04/nasa-contractors-2000-lunar-rover-wheel-deal-could-buy-him-ten-years/5314576",
-      "date": "2026-12-04T13:15:00Z",
-      "source": "The Register",
-      "confirmed_by": 1,
-      "summary": "One small theft for man, one giant discount on Facebook."
-    },
-    {
       "title": "Wyprali setki milionów euro. Policja zatrzymała Rosjan",
       "url": "https://cyberdefence24.pl/biznes-i-finanse/wyprali-setki-milionow-euro-policja-zatrzymala-rosjan",
       "date": "2026-12-04T12:51:54Z",
       "source": "CyberDefence24",
       "confirmed_by": 1,
       "summary": "Obywatele Rosji, zatrzymani w ramach międzynarodowej operacji, mieli wyprać nawet setki milionów dolarów, wykorzystując zarządzaną przez siebie platformę kryptowalutową. Policyjna akcja miała miejsce w czterech państwach."
-    },
-    {
-      "title": "Eurocops crack cash-cleaning platform used by Conti, Trickbot, arrest 4",
-      "url": "https://www.theregister.com/security/2026/12/04/eurocops-crack-cash-cleaning-platform-used-by-conti-trickbot-arrest-4/5314622",
-      "date": "2026-12-04T12:29:00Z",
-      "source": "The Register",
-      "confirmed_by": 1,
-      "summary": "Russia-speaking SEVA service allegedly laundered billions of dollars worth of criminal transactions."
     },
     {
       "title": "GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers",
@@ -1786,6 +1666,14 @@
       "summary": "W wykazie Druków sejmowych pojawił się poselski projekt ustawy zakładającego powołanie specjalnej komisji do zbadania funkcjonowania rynku kryptoaktywów oraz działań instytucji publicznych wobec podmiotów świadczących usługi w tym zakresie. Nowy organ miałby zajmować się m.in. bezpieczeństwem środków powierzanych giełdom kryptowalutowym oraz przestrzeganiem przez nie procedur cyberbezpieczeństwa."
     },
     {
+      "title": "Bank Pekao ogłasza największą transformację w swojej historii",
+      "url": "https://cyberdefence24.pl/strefa-pekao-sa/bank-pekao-oglasza-najwieksza-transformacje-w-swojej-historii",
+      "date": "2026-12-03T06:32:15Z",
+      "source": "CyberDefence24",
+      "confirmed_by": 1,
+      "summary": "Bank Pekao uruchomi platformę bankowości nowoczesnej z ambicją wejścia do światowego TOP5 pod względem jakości cyfrowego doświadczenia klienta. Jej najbardziej widoczną odsłoną będzie aplikacja PeoPay27. Dzięki nowym rozwiązaniom, doświadczenie z korzystania z niej ma być proste, intuicyjne oraz bliskie klientom."
+    },
+    {
       "title": "Podatność w Drupal aktywnie wykorzystywana – w pewnych warunkach można przejąć stronę",
       "url": "https://sekurak.pl/podatnosc-w-drupal-aktywnie-wykorzystywana-w-pewnych-warunkach-mozna-przejac-strone/",
       "date": "2026-12-03T01:27:59Z",
@@ -1820,28 +1708,12 @@
       "summary": "Formacje analizy technicznej INTLMCR05190 INGBANK BiznesRadar."
     },
     {
-      "title": "Analiza techniczna INTLKGH05091 INGBANK - BiznesRadar",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBtVU5XZXAwZ25XZ3RYTU80VWM5YVZ3anU1dkhEdUZjbU5IX18wMWJ5Ulh4dFNHcENBREV0RE00UlVZVUwwMVo1dW9DWU5Icnd1NlJYNkVETnpJcjEtVmtDcXRKcW5uSEJQME9sSGktUFduSW5TSXVv?oc=5",
-      "date": "2026-12-05T23:45:08Z",
-      "source": "Biznesradar",
-      "confirmed_by": 1,
-      "summary": "Analiza techniczna INTLKGH05091 INGBANK BiznesRadar."
-    },
-    {
       "title": "Analiza techniczna INTLJSW05158 INGBANK - BiznesRadar",
       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBLZWh5WWtESzRXbWFtQkFOWkZwZXc5RkJTbGU2aVZsdkctb0hGVV9TODl4XzBBNjRpQ3FzTWEyaXllanRfcmFqZ0JRYUZmWDlzM256WWpFbTNCcDFhMEQwRnQ0cjY2d1FlcWRGNGZ1aXp1eFlvdkNF?oc=5",
       "date": "2026-12-05T23:43:12Z",
       "source": "Biznesradar",
       "confirmed_by": 1,
       "summary": "Analiza techniczna INTLJSW05158 INGBANK BiznesRadar."
-    },
-    {
-      "title": "Formacje analizy technicznej INTLTSL05174 INGBANK - BiznesRadar",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5GUXoxdVN4YUtRbmVXeUI4TkpmeGJzd2JJMFNBY0FTT1ZQemNsZHE1bjlRZmpPbDNHWGxmQmQ1WWlSWWQtRlEzUVdpN1h2cnZXZFgzLVBaUDV5VWtGa08zc0lKZVFRRXN6ZzREUnJhdlVTMTZMaHc?oc=5",
-      "date": "2026-12-05T23:43:12Z",
-      "source": "Biznesradar",
-      "confirmed_by": 1,
-      "summary": "Formacje analizy technicznej INTLTSL05174 INGBANK BiznesRadar."
     },
     {
       "title": "Formacje analizy technicznej INTLNDX05075 INGBANK - BiznesRadar",
@@ -1900,12 +1772,28 @@
       "summary": "UE reaguje na działania Rosji w Ukrainie. \"Mogą stanowić zbrodnie wojenne\" Forsal.pl."
     },
     {
+      "title": "Gdy dołączała do Space X powiedziała: „jestem idiotką”. Dziś jest miliarderką - Forbes",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQMS1OWXhLR3BNWjRYZ2lVT0wwWnF3YUJwSC1CSmpsc3pWa05FSU9wdlMyZlI5ek9oMG1wZTE4SGZMTXlIcEpCMXdqQm9hTVBoQVFrSE1WSldrV3FtWWZaOGs3X21EX0VhTDhqSFd0X1Y4QUZsM2JBenJZN1R5U2xaNWdBVjFOTUhvY3dVaFJ6Ykh6czEyaGFNVzREYTd4U3RZVnN2QUxyOA?oc=5",
+      "date": "2026-12-05T16:29:57Z",
+      "source": "Forbes Polska",
+      "confirmed_by": 1,
+      "summary": "Gdy dołączała do Space X powiedziała: „jestem idiotką”. Dziś jest miliarderką Forbes."
+    },
+    {
       "title": "1,5% podatku na wspieranie organizacji olimpiad informatycznych oraz na towarzyszącą im działalność - StockWatch.pl",
       "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNbmVQQkV4R2JxaU1yVUFKSzV0Wk4zMjBrUVIyTkRfZDJGZ1BYZjdiMkYzQTczcmJBSkh6SzZCdzhsdkFycnMwSWtEamZqY0xnNk1XaWFzSW5kYzlDQnpoWm83czROdU1JOFlFdlEtRFJQeENJZ3o1U29OTk5Yek50WnVVWHFtRDE4b2UwaXEzbjVDWHR5cXNmOC1weGNKNHJpemZJWm1VZ0lWdUJodWVTUGVNcTlsWGRJUG84alp3Qm1sdlluZTBWclo2ZWtGSENsZ1ZqRngwVkFZSTBrV2FyMndRaU5LNkFfUXNjTQ?oc=5",
       "date": "2026-12-05T15:30:01Z",
       "source": "StockWatch.pl",
       "confirmed_by": 1,
       "summary": "1,5% podatku na wspieranie organizacji olimpiad informatycznych oraz na towarzyszącą im działalność StockWatch.pl."
+    },
+    {
+      "title": "Gospodarka - Forsal.pl",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5jVVZ3UlQ3SzdxcEdjOWpTR3NMNUl2VmRiVy1rb3pFTUFYdFVmMHJVT3Y0QUx5NmJRNThsaURvQ1laQWRYQlhyYWRrWDdkOVdUQXI2VDE5S19Mblljc296Mm10cEE?oc=5",
+      "date": "2026-12-05T15:14:57Z",
+      "source": "Forsal.pl",
+      "confirmed_by": 1,
+      "summary": "Gospodarka Forsal.pl."
     },
     {
       "title": "Inf. prasowa - Forbes",
@@ -1916,20 +1804,20 @@
       "summary": "Inf. prasowa Forbes."
     },
     {
+      "title": "Gospodarka - Forsal.pl",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1RRV9SaUtWam5lV1dNVEd1ckxiVkJjZU9CbnEyM3oyMm5GVmU5OElST2ExY3ctdkQzbkIxV1lINXMtVWNTbV9hYkZudk5QbE5iYTU3OTJuc2pIR00?oc=5",
+      "date": "2026-12-05T14:36:14Z",
+      "source": "Forsal.pl",
+      "confirmed_by": 1,
+      "summary": "Gospodarka Forsal.pl."
+    },
+    {
       "title": "Amerykanie zarzucają kazachskiemu miliarderowi gigantyczne oszustwo. Jego firma działa też w Polsce",
       "url": "https://www.money.pl/gielda/amerykanie-zarzucaja-kazachskiemu-miliarderowi-gigantyczne-oszustwo-jego-firma-dziala-tez-w-polsce-7358359881832832a.html",
       "date": "2026-12-05T14:00:46Z",
       "source": "Money.pl",
       "confirmed_by": 1,
       "summary": "Amerykański nadzór finansowy pozwał Timura Turłowa i jego Freedom Holding. Według regulatora grupa ukrywała zobowiązania wobec klientów, których wartość sięgnęła blisko 4 mld dolarów. W pozwie pojawia się marka Freedom24, znana także polskim inwestorom."
-    },
-    {
-      "title": "Gospodarka - Forsal.pl",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9tdmJvUXVKZVRnVzk5SFd4TnBMRlhORDgwTU1ad2JIaktVTjJGZ205Y1pFYkIxN1Q2S1hEaDZyVFhwM0hSaXpPbHhLcDdCdkxvVy04Wnh0ckN3X21s?oc=5",
-      "date": "2026-12-05T13:15:32Z",
-      "source": "Forsal.pl",
-      "confirmed_by": 1,
-      "summary": "Gospodarka Forsal.pl."
     },
     {
       "title": "Szefowa wywiadu Wielkiej Brytanii ostrzega sojuszników. Chodzi o działania Rosji - Forsal.pl",
@@ -1946,14 +1834,6 @@
       "source": "Money.pl",
       "confirmed_by": 1,
       "summary": "Donald Tusk zareagował na artykuł niemieckiego tygodnika \"Der Spiegel\", który opisuje sukces gospodarczy Polski na tle problemów Niemiec. – Polska naprawdę jest 10 na 10 – przekonuje premier na krótkim nagraniu udostępnionym w sieci."
-    },
-    {
-      "title": "Facebook ogranicza zasięgi treści AI bez oznaczenia. Czy nowe zasady ograniczą zalew AI Slopu? - Forsal.pl",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxObkFQcE9XXzgyX0dHczZaaWdHM001eU5LblVBVG1FSFRBY0duTjQ1WUp5Y1RMcXRscnZWenZ5YkRqbzBZZnhHOExLWDhoNmkyU0Vsa0thRmdla0ZnSllrX09sam1PZTZvNUt6cEJoTE1HbXhSQXdqMDZnaWhHaThHbTBuaUMxRW9yMzVFTEplRGtYQ0VZTGFpeEZkZ2x0TjdpcnktUXpWZ2hBSjhiVWVHUXpfTEk3ZWpJZ21mV1o0dUFwTzlIQm9tM0c5aTI?oc=5",
-      "date": "2026-12-05T12:00:00Z",
-      "source": "Forsal.pl",
-      "confirmed_by": 1,
-      "summary": "Facebook ogranicza zasięgi treści AI bez oznaczenia. Czy nowe zasady ograniczą zalew AI Slopu? Forsal.pl."
     },
     {
       "title": "Wraca prywatyzacja? IPO i dywidendy spółek Skarbu Państwa uratują budżet państwa w 2027 roku",
@@ -1996,14 +1876,6 @@
       "summary": "Blisko 20 tys. osób straciło pracę w ramach zwolnień grupowych od początku roku do końca października. Z danych ministerstwa pracy wynika jednak, że firmy zgłosiły zamiar zwolnienia ponad 39 tys."
     },
     {
-      "title": "BR LAB EUROINVESTMENT (VIV) - BiznesRadar",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNbGJraWhNbUFYbVZnM2pUb2VXUkZMSkpZaXpLcVpPV01aN0pjLXR0WDhiV242dk0yc1ZUUXdJWWZJc2lqdDBwR05QZnFZSnBFVlE0RHN2Nk16bFd1c0RTN3JlSVh4TThiTkdWNnlOM0FLVk80eHRWdnU5SVFRNEdVbmtuMnAyM0wxZm5RUFFHYnlNZE5xYVBxYkx0aw?oc=5",
-      "date": "2026-12-05T04:51:10Z",
-      "source": "Biznesradar",
-      "confirmed_by": 1,
-      "summary": "BR LAB EUROINVESTMENT (VIV) BiznesRadar."
-    },
-    {
       "title": "Edycja III - Forbes - wiadomości gospodarcze i finansowe - Forbes",
       "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE15SDRqWS1hUDhwT3hjN3ZuTzRjdGh2NjZ4U1N1OFZhQzJQWXlRVXNYVFdUWDM1NUhQQ2Q0ZEtNUzgtZ294X1Qw?oc=5",
       "date": "2026-12-05T03:09:11Z",
@@ -2036,12 +1908,12 @@
       "summary": "Małgorzata Rejmer Forbes."
     },
     {
-      "title": "PAP, kw - Forbes",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1uSGYxUTBoS3JWcnBXNjdBdFU0SWlZZjhPeHUzS3dEb0hGc2tsLVFPNHVvTTlaLVhIN2o4YzlyR0cxNldEVlRhMFdoUTA?oc=5",
-      "date": "2026-12-04T23:39:11Z",
-      "source": "Forbes Polska",
+      "title": "SYNTHAVERSE SA (53/2026) Powiadomienie o transakcji na akcjach Emitenta - BiznesRadar",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSUM3dGVYd3U1RHRXdUFUQ2FXdTlBaVFwenZsa2Y1dmtEYmdyY0kzYlpBMWw4ZU5uS2NaTkE1RHZ4RTdGaHoyV2RDbk5VbkY5ZXhCRDJIMElzbVlyNk1Kd2MxZDlwa0R0T2FpR3kyYTZjamIyRGVfSUZScDkxMURORkU5Sno0bWx2bTEzUm0tOUtjUjRuMGVsY3JuUFltSzZ0LV9zT1k4c0Q?oc=5",
+      "date": "2026-12-04T22:55:00Z",
+      "source": "Biznesradar",
       "confirmed_by": 1,
-      "summary": "PAP, kw Forbes."
+      "summary": "SYNTHAVERSE SA (53/2026) Powiadomienie o transakcji na akcjach Emitenta BiznesRadar."
     },
     {
       "title": "Kronika Sportowa - StockWatch.pl",
@@ -2060,12 +1932,12 @@
       "summary": "Komunikat ESPI MILITARY GROUP SPÓŁKA AKCYJNA (military): Aktualizacja informacji na temat planów spółki w zakresie rynków kapitałowych StockWatch.pl."
     },
     {
-      "title": "Komunikat ESPI ENERGY SPÓŁKA AKCYJNA (energy): Zawarcie umowy na realizację zamówienia w zakresie kompensacji mocy biernej dla sektora publicznego - StockWatch.pl",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQQmlxdVh5T2ZCNWNWUXE4SDBHQmpoSVNxVm9DU3g1b1NIbGF0VmYwRmkwM2ZMVmtuVkVnMDcyOTBtRDc0TDI0cUtYZGc5WTA2SmVWZnBPVDlBRGswSVNwSm1LcFF1NVJrR2N5clZlOG4yNmw3ZTBteWdiT0lrOTE1OW1lRlJyWkRtX1lBRXNubTYxZUdxM1RsM1NTak1peUdjZnYzR29hQU1pRXlqU0lOaHp3bkV0WWI1aGJNd0ItSl9RQkZ0VExIWTBGb3lXdncySzZtT0dR?oc=5",
-      "date": "2026-12-04T18:55:59Z",
-      "source": "StockWatch.pl",
-      "confirmed_by": 1,
-      "summary": "Komunikat ESPI ENERGY SPÓŁKA AKCYJNA (energy): Zawarcie umowy na realizację zamówienia w zakresie kompensacji mocy biernej dla sektora publicznego StockWatch.pl."
+      "title": "ENERGY SA (63/2026) Zawarcie umowy na realizację zamówienia w zakresie kompensacji mocy biernej dla sektora publicznego - BiznesRadar",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOVkVfcmUzREpOeW9rYUU0T1RiZVRYWVc1WnRxRnpvSDA4UnE1X1duU2FxcTlickl4UjhhOWViaDE2a2pKYTBBYkJhcWsyN3IxbEYwOHktd3NCTksyb3dQSThSdlo5Q213MTZ0M3RLZXJWbU0xaFZUSHlkbXRZc09vX2xjNDNMb0dqcWV4UzZPRG83a21NMFcwUTF0ZF9EXy1hVXh2ckxXY1A0Z2dMb2ZTUHpCNE1LRXhodWc2dkxHam5HS3FjM2J2WDk1dlg5Wk94Qk1SbmRCMzRQcFRiUk5DaFllT0xoYlhX?oc=5",
+      "date": "2026-12-04T18:56:00Z",
+      "source": "Biznesradar",
+      "confirmed_by": 2,
+      "summary": "ENERGY SA (63/2026) Zawarcie umowy na realizację zamówienia w zakresie kompensacji mocy biernej dla sektora publicznego BiznesRadar."
     },
     {
       "title": "Boom na AI widać już w światowym handlu. Statystyka ma z nim problem",
@@ -2074,6 +1946,14 @@
       "source": "300Gospodarka",
       "confirmed_by": 1,
       "summary": "AI napędza już nie tylko inwestycje technologiczne, ale też globalny handel. W ciągu roku obroty towarami związanymi ze sztuczną inteligencją wzrosły o 67 proc., a ich udział zbliżył się do połowy światowego handlu towarami. Problem w tym, że im dokładniej patrzymy na te dane, tym trudniej powiedzieć, ile w nich faktycznie jest samej AI."
+    },
+    {
+      "title": "PCC ROKITA SA (34/2026) Otrzymanie powiadomień z art. 69 ustawy o ofercie - BiznesRadar",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOaHJtaHBUNkMzMURpbFhQSHZleldia0FueE9vUmc0akhuRjBVT1YtRUVGcnFZQWRLYnVXSzRzNWQ1YndKXzNKU3lBeFI2NG5LbkRsN1V6VWhmdFY2LUF3RmtsN1d5a0RtOFpSM0xDU2Q5S2NkTlRmY2EwT2dzeUoyaHFTaUpITll6b3NHdnQzUDlYRzhFWFJmTkNzR3dJWTNTNVVPMzBvZG1IUQ?oc=5",
+      "date": "2026-12-04T18:17:00Z",
+      "source": "Biznesradar",
+      "confirmed_by": 1,
+      "summary": "PCC ROKITA SA (34/2026) Otrzymanie powiadomień z art. 69 ustawy o ofercie BiznesRadar."
     },
     {
       "title": "Ceny OC znowu poszły w górę. Odszkodowania rosną dużo szybciej",
@@ -2106,6 +1986,14 @@
       "source": "StockWatch.pl",
       "confirmed_by": 1,
       "summary": "Komunikat ESPI ZORTRAX SPÓŁKA AKCYJNA (zortrax): Zawarcie umowy dotyczącej pozyskania finansowania strategicznego StockWatch.pl."
+    },
+    {
+      "title": "Komunikat EBI Jujubee SA (jujubee): Zakończenie subskrypcji lub sprzedaży, związanej z wprowadzeniem instrumentów finansowych emitenta do obrotu w alternatywnym systemie - StockWatch.pl",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPZ3VhYW9MWk9QTUUtcFpMSDEyZzg0UDktTmRZS19tTmxXZ2dwbmMycW9MX1c5MjIzay1TVDY2Qld2TXc2MHgwY0ZHS29GY3ZpazZpaWxabkxGN2VJSWdueUdWeFAxNmJRdlNyUUs4YkNHWUdNMlJGQzJzdTMwelNDNkhsVlptZzlFazlwNl9wUnl6M3Z3UDlkSW9wSEdRVlBFdkZGNVJwSXVWajlKS0J6SFNGMmpfOHhjSTIyTzNCcTRXMmNNVVJlcFZ3N3E1dFdOTjlNdUJB?oc=5",
+      "date": "2026-12-04T15:59:04Z",
+      "source": "StockWatch.pl",
+      "confirmed_by": 1,
+      "summary": "Komunikat EBI Jujubee SA (jujubee): Zakończenie subskrypcji lub sprzedaży, związanej z wprowadzeniem instrumentów finansowych emitenta do obrotu w alternatywnym systemie StockWatch.pl."
     },
     {
       "title": "Wyniki finansowe Grupy GPW za III kwartał 2026 r. i plany rozwoju – czat inwestorski z Tomaszem Bardziłowskim, Prezesem Zarządu GPW",
@@ -2340,8 +2228,8 @@
       "lng": 78.5,
       "type": "cyber",
       "region": "Indie",
-      "description": "Model gets it right 36% of the time from individual 10-second recordings.",
-      "url": "https://www.theregister.com/ai-and-ml/2026/12/04/latest-brain-reading-llm-can-see-into-your-minds-eye-with-startling-accuracy/5314721"
+      "description": "A previously unknown Italian spyware vendor named Robco SpA managed to sneak a spyware app into the Apple App Store, where it managed to stay undetected for six months, according to new findings from Italian digital rights group Osservatorio Nessuno.",
+      "url": "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html"
     },
     {
       "lat": 12.86,
