@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-07T13:34:59Z",
+  "last_updated": "2026-12-07T13:35:45Z",
   "poland": [
     {
       "title": "Oto auto, w którym zakochali się Polacy. Nissan Qashqai trafił na wyprzedaż rocznika",
@@ -766,14 +766,6 @@
   ],
   "world_politics": [
     {
-      "title": "Delcy Rodríguez, Venezuela’s Leader, Aims to Avoid Confrontation With U.S.",
-      "url": "https://www.nytimes.com/2026/12/06/world/americas/venezuela-delcy-rodriguez-interview.html",
-      "date": "2026-12-07T13:32:46Z",
-      "source": "The New York Times",
-      "confirmed_by": 1,
-      "summary": "Delcy Rodríguez, the interim president, said in an interview with The Times that the capture of President Nicolás Maduro was important in her country’s history."
-    },
-    {
       "title": "Vietnam, Seeking a Trade Deal, Unveils Plans for $919 Million Trump Tower",
       "url": "https://www.nytimes.com/2026/12/07/world/asia/vietnam-trump-tower-hanoi.html",
       "date": "2026-12-07T12:39:15Z",
@@ -812,6 +804,14 @@
       "source": "The New York Times",
       "confirmed_by": 1,
       "summary": "The vote on Gadi Eisenkot’s coalition must be held within the next week. A lot could happen in the interim."
+    },
+    {
+      "title": "Venezuela’s Delcy Rodríguez Aims to Avoid Confrontation With U.S.",
+      "url": "https://www.nytimes.com/2026/12/06/world/americas/venezuela-delcy-rodriguez-interview.html",
+      "date": "2026-12-07T11:47:50Z",
+      "source": "The New York Times",
+      "confirmed_by": 1,
+      "summary": "Delcy Rodríguez, the interim president, made clear in an interview with The Times that she wanted to avoid open confrontation with the Trump administration."
     },
     {
       "title": "History Shows Eisenkot Shouldn’t Celebrate Until His New Government Is Voted In",
@@ -950,6 +950,14 @@
       "summary": "Nepal returns remains of 10 flood victims to families after DNA matches AP News."
     },
     {
+      "title": "CIA chief says Russia won't end Ukraine war this winter, touts Trump’s ‘strategic patience’ on Iran - AP News",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOazNFdFh6ZUFYQzR2X2ZFbDE1V1FrTlpXRjBPQUFzcXo3WUtJVldRSmh0YnB4WTc3SlRBZEdETXRtQ0JraWlwZjFoS1l5NV9RVjFtRWx4dFM0M01oa2ZwOUlDUlZWaW16SzNZR2tTT2pIemd4WnNtQ3pVSGVaMVE2TElHUnJNazZ2WGdxVHF1Z3dUSUs3STBhUWJrZmY4NFRVWEtheThtdk8?oc=5",
+      "date": "2026-12-06T02:36:00Z",
+      "source": "Associated Press",
+      "confirmed_by": 1,
+      "summary": "CIA chief says Russia won't end Ukraine war this winter, touts Trump’s ‘strategic patience’ on Iran AP News."
+    },
+    {
       "title": "Firing squad executes former Army Maj. Nidal Hasan at Fort Hood, where he killed 13 people - AP News",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZXpLN2MybzllU3B0ejRramQ1VVBfRUJpWC0yZEtXc1phQWxTYUdqdVZ0eHg1WDd3NnJJMzN4MDlQaVludWVPb2t1ODdfRU9YV3haQk5IV2VaRDdINUd5Vms1TlVGN0RHNzQ0V0U4YnJOMHM4aDIwTE4zanBQc0tnbDV2SDJpMGNWd21XZDk5SHpSVk5sWmtiQjNYWEs3QW5USEZTRTV1WQ?oc=5",
       "date": "2026-12-06T00:23:00Z",
@@ -972,14 +980,6 @@
       "source": "Associated Press",
       "confirmed_by": 1,
       "summary": "Pakistan says all attackers are dead following a mining camp attack that killed 8 hostages AP News."
-    },
-    {
-      "title": "Gio Lopez and No. 7 Wake Forest battle back to beat No. 4 Miami 34-31 for ACC title, CFP berth - AP News",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPUS0tVkI0NFdpWGt0TV9SMzhvYmVjVGRvOG9ZNkt6R0draUE1cC1WRGlvWkE3WG5uekN4RU5ISXV6cHAxbVMxMDM3bUplLVF4UVJoNDV2S0xWdkJ5UXl1V0VaVVUxMmRnbFZ3d2dBejh5cXJMWkRWcld4YjhETjRvYTRWMGZfVkVVUkt6eF9BLUsteTBsdXZZalJn?oc=5",
-      "date": "2026-12-05T22:06:00Z",
-      "source": "Associated Press",
-      "confirmed_by": 1,
-      "summary": "Gio Lopez and No. 7 Wake Forest battle back to beat No. 4 Miami 34-31 for ACC title, CFP berth AP News."
     },
     {
       "title": "Luigi Mangione says he’s ‘not a hero,’ apologizes for killing UnitedHealthcare CEO - AP News",
@@ -1064,6 +1064,14 @@
       "summary": "Mówimy często, że ktoś \"obchodzi się z czymś lub kimś, jak z jajkiem\". Chodzi o kruchość tego tworu biologii. Łatwo je rozbić, upuścić i stłuc."
     },
     {
+      "title": "I Found an RCE on www.google.com",
+      "url": "https://simonkoeck.com/writeups/google-formbox-django-template-rce",
+      "date": "2026-12-07T12:47:01Z",
+      "source": "Hacker News",
+      "confirmed_by": 1,
+      "summary": "Article URL: https://simonkoeck.com/writeups/google-formbox-django-template-rce Comments URL: https://news.ycombinator.com/item?id=50794603 Points: 16 # Comments: 0."
+    },
+    {
       "title": "Play uruchomił 74 stacje bazowe. Działa też 5G Standalone",
       "url": "https://www.benchmark.pl/play-uruchomil-74-stacje-bazowe-dziala-tez-5g-standalone-7359064323885504a",
       "date": "2026-12-07T12:40:48Z",
@@ -1117,7 +1125,7 @@
       "date": "2026-12-07T12:18:03Z",
       "source": "Hacker News",
       "confirmed_by": 1,
-      "summary": "Article URL: https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-07-2026/card/tesla-spacex-call-off-merger-talks-ZLBQIjMhclrcAMynQJPV Comments URL: https://news.ycombinator.com/item?id=50794338 Points: 27 # Comments: 4."
+      "summary": "Article URL: https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-07-2026/card/tesla-spacex-call-off-merger-talks-ZLBQIjMhclrcAMynQJPV Comments URL: https://news.ycombinator.com/item?id=50794338 Points: 42 # Comments: 10."
     },
     {
       "title": "WPP raises its 2026 global ad revenue growth forecast to 11%, up from 8.9% in June, and expects AI search ads to expand from $9.8B in 2026 to $22.9B in 2027 (Megan Graham/Wall Street Journal)",
@@ -1133,7 +1141,7 @@
       "date": "2026-12-07T12:12:10Z",
       "source": "Hacker News",
       "confirmed_by": 1,
-      "summary": "Article URL: https://www.ft.com/content/28e30186-b30d-43b6-bb07-c03611ba39b2 Comments URL: https://news.ycombinator.com/item?id=50794287 Points: 21 # Comments: 10."
+      "summary": "Article URL: https://www.ft.com/content/28e30186-b30d-43b6-bb07-c03611ba39b2 Comments URL: https://news.ycombinator.com/item?id=50794287 Points: 30 # Comments: 11."
     },
     {
       "title": "CR450 po 600 tys. km testów. Chiński pociąg szykuje się do certyfikacji",
@@ -1181,7 +1189,7 @@
       "date": "2026-12-07T11:53:21Z",
       "source": "Hacker News",
       "confirmed_by": 1,
-      "summary": "Article URL: https://kim-em.github.io/blog/2026-12-5-the-smooth-4d-poincar-conjecture-is-apparently-false/ Comments URL: https://news.ycombinator.com/item?id=50794140 Points: 50 # Comments: 19."
+      "summary": "Article URL: https://kim-em.github.io/blog/2026-12-5-the-smooth-4d-poincar-conjecture-is-apparently-false/ Comments URL: https://news.ycombinator.com/item?id=50794140 Points: 53 # Comments: 21."
     },
     {
       "title": "Datology, which curates and generates AI training data inside customers' private clouds to cut compute needs, raised a $100M Series B at a $1B valuation (Reuters)",
@@ -1205,7 +1213,7 @@
       "date": "2026-12-07T11:35:17Z",
       "source": "Hacker News",
       "confirmed_by": 1,
-      "summary": "Article URL: https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/ Comments URL: https://news.ycombinator.com/item?id=50793983 Points: 161 # Comments: 36."
+      "summary": "Article URL: https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/ Comments URL: https://news.ycombinator.com/item?id=50793983 Points: 180 # Comments: 40."
     },
     {
       "title": "Elektryczna szczoteczka pod choinkę? Allegro zaszalało ze zniżką",
@@ -1245,7 +1253,7 @@
       "date": "2026-12-07T10:46:20Z",
       "source": "Hacker News",
       "confirmed_by": 1,
-      "summary": "Article URL: https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/ Comments URL: https://news.ycombinator.com/item?id=50793627 Points: 140 # Comments: 32."
+      "summary": "Article URL: https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/ Comments URL: https://news.ycombinator.com/item?id=50793627 Points: 154 # Comments: 37."
     },
     {
       "title": "Corsair wycofuje chłodzenia wodne. Wykryto problem z wyciekami",
@@ -1349,15 +1357,7 @@
       "date": "2026-12-07T09:06:27Z",
       "source": "Hacker News",
       "confirmed_by": 1,
-      "summary": "Article URL: https://wasmdroid.dev/ Comments URL: https://news.ycombinator.com/item?id=50792971 Points: 72 # Comments: 17."
-    },
-    {
-      "title": "Show HN: Low-Poly Version of Helsinki",
-      "url": "https://helsinki.catjam.fi/",
-      "date": "2026-12-07T09:06:16Z",
-      "source": "Hacker News",
-      "confirmed_by": 1,
-      "summary": "After getting inspired by the breadth of open data available by the city of Helsinki (like https://www.hel.fi/en/decision-making/information-on-helsink...), I decided to make a small project rendering that combined with the freely available data stream of real-time public transport vehicle locations Comments URL: https://news.ycombinator.com/item?id=50792969 Points: 22 # Comments: 11."
+      "summary": "Article URL: https://wasmdroid.dev/ Comments URL: https://news.ycombinator.com/item?id=50792971 Points: 84 # Comments: 20."
     },
     {
       "title": "Cyberatak zatrzymał fabrykę pod Wrocławiem. Stanęły wszystkie zakłady giganta od baterii do elektryków",
@@ -1780,20 +1780,20 @@
   ],
   "finance": [
     {
+      "title": "Sąsiad Polski zmienia prawo. Pomoże Ukrainie uderzać w głąb Rosji - Forsal.pl",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPcGlya3hHd0dsWTI5ejBZaW5ScXJWUTRDRWpFNWhJYVNON2xlRklPMHhTVVZ0b1BZdUtqVmlidEFtNHRpVWl5aDQ3Yk8tZlRRTUlmbGNFRGNJZTZkcU1oVC04R1ZlcUxidXpPbGxhdlNWbXpiV3g2UHBMdFhON2FaRVNDeEJ0ck1lOU1rNFpCeFJvdUpvVlU2SkhpbGpmTjBXcGJxTDNkcGNfdHpVUllFUllxckh6MDRUVENVQ2t1bzA4YW1i?oc=5",
+      "date": "2026-12-07T13:21:51Z",
+      "source": "Forsal.pl",
+      "confirmed_by": 1,
+      "summary": "Sąsiad Polski zmienia prawo. Pomoże Ukrainie uderzać w głąb Rosji Forsal.pl."
+    },
+    {
       "title": "Komunikat ESPI Sigma Defence Spółka Akcyjna (sigmadef): Transakcja zrealizowana przez osobę blisko związaną z osobą pełniącą obowiązki zarządcze - StockWatch.pl",
       "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOZFFMbVNRYXJILWVhdmthZ09RTVBuLXZnWGRFMmdoekJYeEF3VkJURkZ4dzZLNFYzRXFtSkxsZ2hHekNUU1FPaGpjSEZDZjI0UUdxRU1ZNUMzYXNWaWpYZnFKQkxvTkYzN3FfdERxMjBGUEp3OTVQTVpMODZsem9wRmtyY2NYZ0k0Q2hlM09EdGk3REVJREs1ckVsUTFoM1NyTURzNFRKVUN0MDM5UHZDOUY2ZGl1bFQ1R00tdGVoM2h4Um1BeGlhcUE1VlFZREFfQmNzZkxWSHo?oc=5",
       "date": "2026-12-07T13:14:22Z",
       "source": "StockWatch.pl",
       "confirmed_by": 1,
       "summary": "Komunikat ESPI Sigma Defence Spółka Akcyjna (sigmadef): Transakcja zrealizowana przez osobę blisko związaną z osobą pełniącą obowiązki zarządcze StockWatch.pl."
-    },
-    {
-      "title": "Komunikat ESPI COGNOR HOLDING S.A. (cognor): treść podjętych uchwał przez Nadzwyczajne Walne Zgromadzenie 07.12.2026 - StockWatch.pl",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQb242OGJwZlZlandnZ2FiY3dGV2NXdDZCMTlKVmNoZU5jZWVnRjdheTFTMVJYZTQyZ1QtLTFwczBnYmtnc1hCYTdQUzBWUmpuQWhWekMzMm41bXB5TjdjT0pPQXNTdXVQa0w4U3RENnJ2eS1rRU1mV3d5TnZQQkR0MEEwdFRzS3BMWEEwX1FBLTVETGJ0X0hVdnZPcWRrSTdlSXEydjNSMkxVWXg3bk9wQmxUVjJfY2ZxcG1ubS01UUVMWmpfSjhucDcteHBqR2VRN21FVkpn?oc=5",
-      "date": "2026-12-07T13:08:15Z",
-      "source": "StockWatch.pl",
-      "confirmed_by": 1,
-      "summary": "Komunikat ESPI COGNOR HOLDING S.A. (cognor): treść podjętych uchwał przez Nadzwyczajne Walne Zgromadzenie 07.12.2026 StockWatch.pl."
     },
     {
       "title": "Sprzedaż mieszkań w listopadzie mocno spadła, a Trigon widzi duży potencjał wzrostu w akcjach deweloperów",
@@ -1866,6 +1866,14 @@
       "source": "StockWatch.pl",
       "confirmed_by": 1,
       "summary": "Komunikat ESPI PRZEDSIĘBIORSTWO PRZEMYSŁU SPOŻYWCZEGO PEPEES SA (pepees): Otrzymanie powiadomienia z art. 19 Rozporządzenia MAR StockWatch.pl."
+    },
+    {
+      "title": "Komunikat ESPI ART GAMES STUDIO SPÓŁKA AKCYJNA (artgames): Objęcie warrantów subskrypcyjnych w ramach programu motywacyjnego - StockWatch.pl",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOS0JFVnFWZGxBOWM1LUg1YVM5NTRNT1J3MUhmdjV1UnhtdndVelN6R2hiQzdtNElSdWdVVUk3Q2YyRGt5VUtsellKdThMdnJ2M0xqME9pbl83NkRjLU9TR1dtNlcxSXFzaXdfM19MUTlORUwtYXZ0QlpneWZEbVdoczlNMDZYOTdpVHBCaFVSU1ZCZVcxZlhPQThrTHFRTEZmZmZlWkNoUGhCN3E2cmtaaVJnZnU0eXNSRjFlX1p2Mzc4aktRZmRidmh4SVFlM0J0enBOZkotNi0?oc=5",
+      "date": "2026-12-07T12:06:29Z",
+      "source": "StockWatch.pl",
+      "confirmed_by": 1,
+      "summary": "Komunikat ESPI ART GAMES STUDIO SPÓŁKA AKCYJNA (artgames): Objęcie warrantów subskrypcyjnych w ramach programu motywacyjnego StockWatch.pl."
     },
     {
       "title": "Trzy podwyżki w jeden dzień. Zmiana na stacjach od wtorku",
@@ -1988,12 +1996,12 @@
       "summary": "Polskie magazyny gazu są znacznie pełniejsze niż unijna średnia Forsal.pl."
     },
     {
-      "title": "Cena euro, dolara i franka. Kursy walut 7.12.2026 - Forsal.pl",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQcHdic2otVlktUzEtZDlmZlhQWmNCNlkyOG5MNWJ0emZDZXItem9TOXRjZ2Q2a2R2RmRXZmUwcUZ3TzJuVVdra0tNMEN6YWtZYnVfM2ZrbXRxTWhvdGlYdjJsZHRQZkt3UTltR0J2V3phaEtLdXhVRXRjN1VnTlU1dk0yZnk1Mk1IZ3ByNG14bkRVOUZxdTZ5ekQxcVBKQVBtTDFB?oc=5",
-      "date": "2026-12-07T08:14:52Z",
-      "source": "Forsal.pl",
+      "title": "Portfel zamówień Budimeksu miał wartość 11,04 mld zł na koniec września 2018 r. - BiznesRadar",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQQXNOTWQ2LTdKLXpRa0kwTjFxMFIyRWFFY2REZ0xnTHpqWVZGUGpnSDRyNkJOYUNKQ2FoM2J2YlU2UW1xLVFvZi0xTjF0b3RvZ0Z3MGhwZGF5VWxsZmI5WGdia3hKRzVUR0FMZklaZnFiR2hSRWNPcnc1QmVsejdFTjFFX2JqNmZhVzJNVGRfeUlUQ3J5WHhiWnlURmtjN3otM0I5Q2ZrMDhQaHQ5LUFnaUozYjNiQQ?oc=5",
+      "date": "2026-12-07T07:30:08Z",
+      "source": "Biznesradar",
       "confirmed_by": 1,
-      "summary": "Cena euro, dolara i franka. Kursy walut 7.12.2026 Forsal.pl."
+      "summary": "Portfel zamówień Budimeksu miał wartość 11,04 mld zł na koniec września 2018 r. BiznesRadar."
     },
     {
       "title": "Trzy emisje obligacji korporacyjnych. Marvipol, Cavatina i Vehis Finanse czekają na inwestorów",
@@ -2092,20 +2100,28 @@
       "summary": "Skoro każdy ma ChatGPT, to po co mu bank do inwestowania? „Statystyczny Kowalski może się rozczarować” Forbes."
     },
     {
-      "title": "Informacje o przedsiębiorstwie - Strona 6 - BiznesRadar",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOVGtrNnVXZGg5ZTh6eFlOdlFuanFRd0dDX1Vpekc4b19VMEE3RFRTRlRWUWt0T2lHWXpubmdlakl6elc3OEZxSHFaYzU0WlRIZ251Y2FDUnljNnp4akJOWFE3Vkx5aWhZbGZsNGcyRGdfbHhOUHdpVFhyTGNkWl82YklpT1N1dEpQbkl3Q3ozRUZxcW4xTTdqSngwRGVoYXZSSmZLWl9nM2o?oc=5",
-      "date": "2026-12-05T07:44:55Z",
-      "source": "Biznesradar",
-      "confirmed_by": 1,
-      "summary": "Informacje o przedsiębiorstwie - Strona 6 BiznesRadar."
-    },
-    {
       "title": "BR LAB EUROINVESTMENT (VIV) - BiznesRadar",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNbGJraWhNbUFYbVZnM2pUb2VXUkZMSkpZaXpLcVpPV01aN0pjLXR0WDhiV242dk0yc1ZUUXdJWWZJc2lqdDBwR05QZnFZSnBFVlE0RHN2Nk16bFd1c0RTN3JlSVh4TThiTkdWNnlOM0FLVk80eHRWdnU5SVFRNEdVbmtuMnAyM0wxZm5RUFFHYnlNZE5xYVBxYkx0aw?oc=5",
       "date": "2026-12-05T04:51:10Z",
       "source": "Biznesradar",
       "confirmed_by": 1,
       "summary": "BR LAB EUROINVESTMENT (VIV) BiznesRadar."
+    },
+    {
+      "title": "Analiza techniczna Tyler Technologies Inc. (TYL.US) - BiznesRadar",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOX29vamlpRDRlcF95UHNEYTdjY1hPQ1pxOTVtZkthTkNDNUhDdFRyZ2swanlnS01uNkJaeHlNUjRlbEotSVRMaXdBX0Jqc3V2c1dzSGtFdWlZbGg2Z2U2Qm1EVEJJYzVWZ25TYmxqR0JYQmhsV3l4ZmUwWnlXX3VCcWJkQURhbXg1NFpLMzZVT2RHcWdnQUFEaGNDOVRoZl8x?oc=5",
+      "date": "2026-12-04T21:00:00Z",
+      "source": "Biznesradar",
+      "confirmed_by": 1,
+      "summary": "Analiza techniczna Tyler Technologies Inc. (TYL.US) BiznesRadar."
+    },
+    {
+      "title": "Notowania historyczne CSX Corporation (CSX.US) - BiznesRadar",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPRkJ2eXZSQ3Juc3k5WURrR1BtdE5KRVhUOGRpcGVLMllpQXNsMUlsMjluSHhzbVZFejZJbGNFU0ltQnlYV19TSHpqcTRDa3Rya2Jnazd6WDhyU2FrWlVDX1lFVVQ4QzVOQ2lObHhoTzlicm5VS3pwblh4cXlHZkx5TnhxV2pqSFNfZHZ5bHNLd0E5YjlBRzRn?oc=5",
+      "date": "2026-12-04T21:00:00Z",
+      "source": "Biznesradar",
+      "confirmed_by": 1,
+      "summary": "Notowania historyczne CSX Corporation (CSX.US) BiznesRadar."
     },
     {
       "title": "Boom na AI widać już w światowym handlu. Statystyka ma z nim problem",
@@ -2148,28 +2164,12 @@
       "summary": "Wycena TEN SQUARE GAMES (TEN) BiznesRadar."
     },
     {
-      "title": "Notowania KGN (KOGENERA) - BiznesRadar",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBDdDF4ZzQwYU1MQzFNbGVNU1U0OUxwSmUxenNFU3RueTVYWjc2SDM2RzQwaG83YWJnbGVTQVNRN0JOblhOaTJQeFMyQ2NCY05qcVl6Nk5XQzVaOGpa?oc=5",
-      "date": "2026-12-04T16:01:54Z",
-      "source": "Biznesradar",
-      "confirmed_by": 1,
-      "summary": "Notowania KGN (KOGENERA) BiznesRadar."
-    },
-    {
       "title": "Operacje AMB (AMBRA) - BiznesRadar",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNSUhvYnRENGxOdTNHZGEtMnV0Uk1pVnRzcTlraEZuVmVzWGI2TFN4RG9BTmpRY2x5OFlCeGtMMmgxM0ItQkItUDJSM19uLVkwMlNqbXktUDk3dllhRWU5czE3U1NONUstLWxjNGgyR1VaNjVHdnlJR0FWNXhfZEcxQXJBTXU?oc=5",
       "date": "2026-12-04T16:01:54Z",
       "source": "Biznesradar",
       "confirmed_by": 1,
       "summary": "Operacje AMB (AMBRA) BiznesRadar."
-    },
-    {
-      "title": "Notowania ASB (ASBIS) - BiznesRadar",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5iV3ZKR0dQOHlta3AwcGYtNkF5TkppZ3pmMVd0RWtRZm9UdUxPMU5LMUZzV0pJZHY2WF93OGR1WDAwTXM2aDQ2TVVWQ1FpQUJQaDJrM0N3?oc=5",
-      "date": "2026-12-04T16:00:56Z",
-      "source": "Biznesradar",
-      "confirmed_by": 1,
-      "summary": "Notowania ASB (ASBIS) BiznesRadar."
     },
     {
       "title": "Nowy nie zawsze znaczy lepszy. Pokolenie Z zagląda po prezenty na rynek wtórny",
@@ -2478,12 +2478,12 @@
       "2026-12-04"
     ],
     "prices": [
-      30091.32,
+      30084.68,
       27223.83,
       27139.29,
       26774.86,
       27120.15,
-      30285.8,
+      30279.11,
       27686.17,
       27404.78,
       27351.97,
@@ -2492,7 +2492,7 @@
       27661.43,
       27749.69,
       27709.26,
-      29970.2,
+      29963.59,
       27930.04,
       28234.04,
       28218.36,
@@ -2501,81 +2501,81 @@
       28294.39,
       28203.83,
       28555.17,
-      30872.36,
+      30865.55,
       28590.53,
       28538.61,
       28515.01,
       28464.47,
-      30392.7,
+      30385.98,
       28242.11,
       28493.29,
       28421.66,
       28189.4,
-      30206.41,
+      30199.74,
       28165.64,
       28207.97,
       27574.93,
       27784.38,
-      30523.23,
+      30516.49,
       28457.79,
       28810.03,
       28721.02,
       28756.22,
-      31615.1,
+      31608.12,
       28863.51,
       28775.88,
       28927.16,
       29131.49,
-      31729.69,
+      31722.69,
       28817.05,
       28699.19,
       28479.44,
       28209.41,
-      31275.74,
+      31268.84,
       28224.82,
       28283.18,
       28365.78,
       28731.45,
-      31428.12,
+      31421.18,
       28617.88,
       28533.69,
       28624.79,
       28783.13,
-      31456.0,
+      31449.05,
       28449.73,
       28313.03,
       28272.33,
-      31204.87,
+      31197.98,
       28610.74,
       28516.81,
       28689.18,
       28973.08,
-      31178.46,
+      31171.58,
       29405.7,
       29484.82,
       29623.98,
       29635.24,
-      31557.11,
+      31550.14,
       29519.82,
       29522.76,
       29455.9,
       29822.64,
-      31472.79,
+      31465.84,
       30354.09,
       30351.68,
       30482.76,
       30296.55,
-      31834.76,
+      31827.73,
       30665.59,
       30447.58,
       30132.97,
       30153.2,
-      31214.9,
+      31208.01,
       29945.78,
       29988.32,
       30052.05,
       29865.61,
-      31069.16,
+      31062.3,
       30100.92,
       30418.01,
       30609.55,
