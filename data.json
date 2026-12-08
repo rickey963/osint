@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-08T12:37:16Z",
+  "last_updated": "2026-12-08T12:46:51Z",
   "poland": [
     {
       "title": "Znana sieć handlowa może zamknąć ponad 100 kolejnych sklepów. Ma problemy finansowe",
@@ -112,14 +112,6 @@
       "source": "Gazeta Wyborcza",
       "confirmed_by": 1,
       "summary": "Przewodniczący Chińskiej Republiki Ludowej Xi Jinping zaproponował premierowi Donaldowi Tuskowi rozmowę w cztery oczy po zakończeniu oficjalnego spotkania delegacji obu krajów w Pekinie - poinformował rzecznik rządu Adam Szłapka."
-    },
-    {
-      "title": "Wszystkie - PAP - Polska Agencja Prasowa SA",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE55UGsxdmNUaHV1VUNodHJSemM1QW5sanRoZC1jdk9FYlBiQ0VDcHhJeFJpZFo2eTcyc2RGNDRwN3VEd0VOMnp0SjBpTm9GcjN3aHNVaDhn?oc=5",
-      "date": "2026-12-08T10:36:51Z",
-      "source": "PAP",
-      "confirmed_by": 1,
-      "summary": "Wszystkie - PAP Polska Agencja Prasowa SA."
     },
     {
       "title": "Wyłudzili od NFZ miliony złotych. Wśród zatrzymanych lekarze i pielęgniarki",
@@ -290,6 +282,14 @@
       "summary": "Alerty RCB po nowemu. Duża zmiana w systemie ostrzegania Polskie Radio 24."
     },
     {
+      "title": "Wszystkie - PAP - Polska Agencja Prasowa SA",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE55UGsxdmNUaHV1VUNodHJSemM1QW5sanRoZC1jdk9FYlBiQ0VDcHhJeFJpZFo2eTcyc2RGNDRwN3VEd0VOMnp0SjBpTm9GcjN3aHNVaDhn?oc=5",
+      "date": "2026-12-07T22:14:02Z",
+      "source": "PAP",
+      "confirmed_by": 1,
+      "summary": "Wszystkie - PAP Polska Agencja Prasowa SA."
+    },
+    {
       "title": "Pożar w bloku na warszawskiej Woli. Możliwy wybuch - Polskie Radio 24",
       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOWVN2MFFpMUwtdjZOYnlLcDAyTTE3eWZvUUNqb2lEejBzR05NMXZqdl82ejlSZnBnZGhtU3UyLWs4Z2ljdkRuNDNVbEg0TGFQRDgxcy0zTV9ZazlCY3lfR2phc1BBVTlEcDdjUmJHemQxaEREVE1FU1c5OVhiTEtra3YwVTQtRFZxR1E?oc=5",
       "date": "2026-12-07T21:12:13Z",
@@ -404,20 +404,36 @@
   ],
   "world_security": [
     {
+      "title": "Charges against teen suspects in NYC killing of Liang Jie Cai upgraded to murder",
+      "url": "https://www.bbc.co.uk/news/articles/cm36grdj5wd5o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-08T12:34:08Z",
+      "source": "BBC News",
+      "confirmed_by": 1,
+      "summary": "Liang, a chef and Chinese immigrant, was on his way home from work when he was attacked on the subway."
+    },
+    {
+      "title": "Far right takes power in German state for first time since World War Two",
+      "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-08T12:29:47Z",
+      "source": "BBC News",
+      "confirmed_by": 3,
+      "summary": "Opponents had tried to stop the AfD from forming its first regional government in Saxony-Anhalt."
+    },
+    {
+      "title": "AfD to lead Germany’s first far-right state government since second world war – Europe live",
+      "url": "https://www.theguardian.com/world/live/2026/dec/08/saxony-anhalt-germany-afd-far-right-state-government-premier-sweden-zelenskyy-ukraine-finland-europe-latest-news-updates",
+      "date": "2026-12-08T12:20:15Z",
+      "source": "The Guardian",
+      "confirmed_by": 1,
+      "summary": "Ulrich Siegmund elected state premier in Saxony-Anhalt after winning support from members of other parties in secret ballotFar-right politician elected as German state premier for first time since 1945Berlin correspondentAs well as the protests taking place outside the parliament building in Magdeburg, there have been disturbances inside the chamber, with a member of the far-left Die Linke party producing a loudspeaker from a black briefcase, with which he started shouting into the room. The items were immediately confiscated from him. Continue reading..."
+    },
+    {
       "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
       "url": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-08T12:18:11Z",
       "source": "BBC News",
       "confirmed_by": 1,
       "summary": "The move is intended to pressure Democrats and Republicans to come to an agreement on a budget by the 11 December deadline."
-    },
-    {
-      "title": "AfD to lead Germany's first far-right state government since World War Two - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPWUFpbnozb2JZY1hHSDVrRHVzMTVDYWhMMDRVckp5Znp1bkZnRF9udklzQW1jZE9iM0YxVlpYZG8yMlRHcXpYQkpOY2x5SzRIZ0g4WVhxZHFVaFdoSDctVWt2RGV0TWVIX2JtbFkxd0NjQnpsd1plcTlyOXh4TERKTXFMUjd4YmtsUnVRRF9KamJkV1VMcjZwNzd4LTlnbk9w?oc=5",
-      "date": "2026-12-08T12:15:08Z",
-      "source": "Reuters",
-      "confirmed_by": 3,
-      "summary": "AfD to lead Germany's first far-right state government since World War Two Reuters."
     },
     {
       "title": "Sydney accountant suspected of spying for China allegedly compiled dossier on Australian leaders",
@@ -434,14 +450,6 @@
       "source": "The Guardian",
       "confirmed_by": 1,
       "summary": "Criminals reportedly tell world’s biggest food maker it must pay ransom or face release of confidential filesBusiness live – latest updatesNestlé is investigating a possible “cybersecurity incident”, after reports that hackers have demanded an $80m (£62m) ransom from the world’s biggest food maker.The Swiss company came under attack by the hacking group Emperador, according to Cyberattaque.org. Continue reading..."
-    },
-    {
-      "title": "Far-right politician elected as German state premier for first time since 1945",
-      "url": "https://www.theguardian.com/world/2026/dec/08/far-right-afd-ulrich-siegmund-elected-germany-saxony-anhalt",
-      "date": "2026-12-08T11:58:56Z",
-      "source": "The Guardian",
-      "confirmed_by": 1,
-      "summary": "AfD’s Ulrich Siegmund wins 44 votes in second round in Saxony Anhalt, meaning several MPs from other parties backed himEurope live – latest updatesA far-right politician has been elected premier of a German state for the first time since the second world war.In a tense vote on Tuesday in the parliament of Saxony Anhalt, a small, semi-rural state in the former communist east, MPs backed the Alternative für Deutschland’s candidate as the next state leader. Continue reading..."
     },
     {
       "title": "Far-right candidate becomes premier in Germany's Saxony-Anhalt - Reuters",
@@ -524,6 +532,14 @@
       "summary": "Pakistan says it killed dozens in Afghanistan after Barrick mine attack Reuters."
     },
     {
+      "title": "Australia Post says hack exposes data of 5 million customers - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPb3Z6VVdzZ1Z1NFlYNzVjOHBfVGYzdHJVY2lHRVFEdWtqYTh2WWgwcjRCenh4NXQ0bThZcWxZUlBWc2xmRmludXd6WlZVT2QzQ1RXc01MV2toOXR1ZlNjWjk5NWhqeUZ5a1FsNHBhRk12aGw5eUo1dk9TbGxkVVh5LVh2NVFaUmRxZnpGNlZPUjVfaXJMclJ2SFRXWmZlOTNzQ3dmOWRhWm5VdmtHMVlJ?oc=5",
+      "date": "2026-12-08T11:03:57Z",
+      "source": "Reuters",
+      "confirmed_by": 1,
+      "summary": "Australia Post says hack exposes data of 5 million customers Reuters."
+    },
+    {
       "title": "New York Times sues Musk's SpaceXSI for copyright infringement over AI training - Reuters",
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNOUNKTTJ5QjB4N1liSTBmcEt5Z3U4bkxSM0xTekNweTJnTW9hS1hlSlluQUF5U25pajkyZ002YU5uY1FMVVlHRll4bjZMSmEtRE9QaFItRWJFb2hLeTB5ZlA5X1hzSHdQWmlrTVhfUWxZajdjSVBaelR2NkxrOXNMZndWXzBPZGZBeFp6dnZneG51WDZVUkxtWm5fdWVBd3hBaklhWUtwUTAtc0hkampLc1gyd3U1Q1E?oc=5",
       "date": "2026-12-08T10:54:54Z",
@@ -546,14 +562,6 @@
       "source": "Reuters",
       "confirmed_by": 1,
       "summary": "China unveils new submarine hunting capabilities as it seeks to protect aircraft carriers Reuters."
-    },
-    {
-      "title": "Gold steady ahead of Fed rate call, US inflation data - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQOXoyVDMweDgyOVNVUzNvV3dlVDRFMFBIb2w1ZEZveWw3eTdidzBrSWJubHBtQWNZZVRaOFdhTEZ6M2k0al9DZWxQUkpRd09VMF9RZWZuVDk1M004Z3QyZnlaX1lhZ1ZMMk1DMGpMOFRmRXljLXNUTWx6WlpjcVQ5RjRzbjk3U0tFbHdvX0tnbWlmMW1DRGVJ?oc=5",
-      "date": "2026-12-08T10:29:21Z",
-      "source": "Reuters",
-      "confirmed_by": 1,
-      "summary": "Gold steady ahead of Fed rate call, US inflation data Reuters."
     },
     {
       "title": "Global airline profits tumble on record jet fuel costs, IATA says - Reuters",
@@ -610,6 +618,14 @@
       "source": "BBC News",
       "confirmed_by": 1,
       "summary": "The court found the Kenyan government in breach of public participation and data protection rules."
+    },
+    {
+      "title": "Bangladesh garment factories fire, suspend workers after wage protests - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPMXpPRXRIWkdWM1RoM1hBenJFckpCUGNIMDFRakhxOVZrbm9SbXY4Vm5nRk1xWENfa2NneFJnOUQxQjVBQTZVbTRMM3VaZUdlSVExSHZkSUgtWHM5UUhkczhjTG5sdGFEQlN6OUdIUHBCRmp3ZzN3akQ0dWh1WC1wTWV1VXAtRnNqQ3pRbHhEWFNTRnVuQk5WcTNnVV96ajhSTjZhc1JqSVhGcUdpcEhhZVk0Zk1NNzd3X2hkSU9CdGhFUQ?oc=5",
+      "date": "2026-12-08T08:59:33Z",
+      "source": "Reuters",
+      "confirmed_by": 1,
+      "summary": "Bangladesh garment factories fire, suspend workers after wage protests Reuters."
     },
     {
       "title": "We earn $290,000 - how our seesaw marriage has helped our careers",
@@ -724,14 +740,6 @@
       "summary": "At 360 metres, the 86-storey skyscraper was announced as the country attempts to secure a new trade deal with the US to avoid latest round of tariffsVietnam’s government has unveiled plans for the construction of an 86-storey Trump Tower in Hanoi which would dominate the capital’s skyline as its tallest skyscraper and cost more than $900m.The Hanoi finance department documents seen by the AFP news agency outline the project branded with the name of President Donald Trump standing “approximately 360 metres” in the city’s downtown Xuan Dinh ward, with investment capital of 23,866bn dong ($919m). Continue reading..."
     },
     {
-      "title": "Charges against teen suspects in NYC killing of Liang Jie Cai upgraded to murder",
-      "url": "https://www.bbc.co.uk/news/articles/cm36grdj5wd5o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-07T23:00:49Z",
-      "source": "BBC News",
-      "confirmed_by": 1,
-      "summary": "Liang, a chef and Chinese immigrant, was on his way home from work when he was attacked on the subway."
-    },
-    {
       "title": "Nasa publishes first images of the Universe from new space telescope",
       "url": "https://www.bbc.co.uk/news/articles/cq782zn2p104o?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-07T21:42:06Z",
@@ -748,14 +756,6 @@
       "summary": "Christopher Nolan's film epic The Odyssey leads with nine nominations, as Hollywood's awards season gets fully under way."
     },
     {
-      "title": "White House uses $300m in settlement funds for Trump's DC projects",
-      "url": "https://www.bbc.co.uk/news/articles/cwj05vd72g18o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-07T20:59:09Z",
-      "source": "BBC News",
-      "confirmed_by": 1,
-      "summary": "Vice-President JD Vance says the money is being used to \"benefit\" the American people but some experts are questioning the move."
-    },
-    {
       "title": "Deported academic Andreas Malm says French police’s claims against him are ‘slander and fabrication’",
       "url": "https://www.theguardian.com/world/2026/dec/07/academic-andreas-malm-french-police-slander-fabrication",
       "date": "2026-12-07T19:22:27Z",
@@ -768,7 +768,7 @@
     {
       "title": "Live Updates: Far-Right Party to Govern Part of Germany for 1st Time Since 1945",
       "url": "https://www.nytimes.com/live/2026/12/08/world/germany-afd-far-right",
-      "date": "2026-12-08T12:22:16Z",
+      "date": "2026-12-08T12:30:43Z",
       "source": "The New York Times",
       "confirmed_by": 1,
       "summary": "The Alternative for Germany party, or AfD, won a vote to formally take power in the state of Saxony-Anhalt, breaking a blockade against far-right parties since the end of the Nazi era."
@@ -990,23 +990,31 @@
       "summary": "Britain to give Ukraine more long-range missiles, Burnham says as Zelenskyy visits AP News."
     },
     {
-      "title": "MLB and players’ association suspend drug testing following lapse of agreement - AP News",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNYmNmTkdNckFPcUtNYlZvZDVucTV2VlJleEh2RTI0VVRDT3FoSk1YTko4WWNxM1pLVS1kWTZZZTdHR2wzVU5VX21ULVVacUpDbEdoeWZOaDZTbzhQMnJidm5VZ2ItX2pVVThSZ1I0Y0tXVGtxcWstM2lBT0VSbHkwbW90Mkc3TFRISUE?oc=5",
-      "date": "2026-12-07T19:00:19Z",
-      "source": "Associated Press",
-      "confirmed_by": 1,
-      "summary": "MLB and players’ association suspend drug testing following lapse of agreement AP News."
-    },
-    {
       "title": "The New York Times plans to buy film review site Letterboxd for $330 million - AP News",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZ25RWkRqQ2ZHSVJmRzhCU1hwY0t1azhWTzg1UE1nOEJiY29TcVZNZUpndHU2UG5mR3VqZ09VSGcxeDdDRVgwTmhqaUhvQ3gtYTB1LS0yZ2lzamVobXJGNU9nWXJFekh4Vnd0R3NSRVNmSnRYbnVSamkwbE0tcGgtWjZhdW03dWZtOUpHcE0zNXFjVWZ0TUw4R01rY2pYZw?oc=5",
       "date": "2026-12-07T16:48:01Z",
       "source": "Associated Press",
       "confirmed_by": 1,
       "summary": "The New York Times plans to buy film review site Letterboxd for $330 million AP News."
+    },
+    {
+      "title": "MLB and players’ association suspend drug testing following lapse of agreement - AP News",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNYmNmTkdNckFPcUtNYlZvZDVucTV2VlJleEh2RTI0VVRDT3FoSk1YTko4WWNxM1pLVS1kWTZZZTdHR2wzVU5VX21ULVVacUpDbEdoeWZOaDZTbzhQMnJidm5VZ2ItX2pVVThSZ1I0Y0tXVGtxcWstM2lBT0VSbHkwbW90Mkc3TFRISUE?oc=5",
+      "date": "2026-12-07T16:08:00Z",
+      "source": "Associated Press",
+      "confirmed_by": 1,
+      "summary": "MLB and players’ association suspend drug testing following lapse of agreement AP News."
     }
   ],
   "technology": [
+    {
+      "title": "Microsoft urges Congress to pass AI laws in H1 2027: government power to halt frontier AI releases, limits on \"dangerous\" capabilities like RSI, KYC, and more (Brad Smith/Microsoft)",
+      "url": "https://www.techmeme.com/261208/p16#a261208p16",
+      "date": "2026-12-08T12:35:55Z",
+      "source": "Techmeme",
+      "confirmed_by": 1,
+      "summary": "Brad Smith / Microsoft: Microsoft urges Congress to pass AI laws in H1 2027: government power to halt frontier AI releases, limits on &ldquo;dangerous&rdquo; capabilities like RSI, KYC, and more &mdash; We need bold action now to protect the public &mdash; AI must remain under human control."
+    },
     {
       "title": "QuestDB (YC S20) Is Hiring a Core Database Engineer",
       "url": "https://questdb.com/careers/core-database-engineer/",
@@ -1029,7 +1037,7 @@
       "date": "2026-12-08T11:43:29Z",
       "source": "Hacker News",
       "confirmed_by": 1,
-      "summary": "Article URL: https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/ Comments URL: https://news.ycombinator.com/item?id=50806994 Points: 18 # Comments: 8."
+      "summary": "Article URL: https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/ Comments URL: https://news.ycombinator.com/item?id=50806994 Points: 25 # Comments: 22."
     },
     {
       "title": "Mobility Global: booming AI data center demand will add an average of $300 to new car costs by 2027; sources: GM has used a $4.5B safety fund to secure chips (Wall Street Journal)",
@@ -1261,7 +1269,7 @@
       "date": "2026-12-08T07:54:20Z",
       "source": "Hacker News",
       "confirmed_by": 1,
-      "summary": "Article URL: https://carol-lyh.github.io/Jeveration/ Comments URL: https://news.ycombinator.com/item?id=50805459 Points: 73 # Comments: 10."
+      "summary": "Article URL: https://carol-lyh.github.io/Jeveration/ Comments URL: https://news.ycombinator.com/item?id=50805459 Points: 73 # Comments: 11."
     },
     {
       "title": "Asked coding agents to record the problems while working, they recorded nothing",
@@ -1269,7 +1277,7 @@
       "date": "2026-12-08T07:52:09Z",
       "source": "Hacker News",
       "confirmed_by": 1,
-      "summary": "Article URL: https://deepsense.ai/blog/harness-engineering-for-coding-agents-9-patterns-for-more-reliable-ai-assisted-development/ Comments URL: https://news.ycombinator.com/item?id=50805448 Points: 17 # Comments: 5."
+      "summary": "Article URL: https://deepsense.ai/blog/harness-engineering-for-coding-agents-9-patterns-for-more-reliable-ai-assisted-development/ Comments URL: https://news.ycombinator.com/item?id=50805448 Points: 19 # Comments: 5."
     },
     {
       "title": "A comparison of Jensen Huang's and Tim Teter's congressional testimonies, which had contradictory details about Megaspeed, export compliance roles, and more (Bloomberg)",
@@ -1309,7 +1317,7 @@
       "date": "2026-12-08T02:03:23Z",
       "source": "Hacker News",
       "confirmed_by": 1,
-      "summary": "Article URL: https://zhoujingyu.com/nedo/ Comments URL: https://news.ycombinator.com/item?id=50803387 Points: 133 # Comments: 17."
+      "summary": "Article URL: https://zhoujingyu.com/nedo/ Comments URL: https://news.ycombinator.com/item?id=50803387 Points: 134 # Comments: 17."
     },
     {
       "title": "Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally'",
@@ -1317,15 +1325,7 @@
       "date": "2026-12-08T01:43:08Z",
       "source": "Hacker News",
       "confirmed_by": 1,
-      "summary": "Article URL: https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/ Comments URL: https://news.ycombinator.com/item?id=50803268 Points: 274 # Comments: 142."
-    },
-    {
-      "title": "Finding a zero-day RCE in Zoom's custom video codec",
-      "url": "https://mrbruh.com/zoom/",
-      "date": "2026-12-08T01:32:55Z",
-      "source": "Hacker News",
-      "confirmed_by": 1,
-      "summary": "Article URL: https://mrbruh.com/zoom/ Comments URL: https://news.ycombinator.com/item?id=50803168 Points: 239 # Comments: 41."
+      "summary": "Article URL: https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/ Comments URL: https://news.ycombinator.com/item?id=50803268 Points: 279 # Comments: 145."
     },
     {
       "title": "Recovered files expose years of bar exam tampering in Arkansas",
@@ -1410,6 +1410,14 @@
   ],
   "cybersecurity": [
     {
+      "title": "Alpine Linux lets AI-assisted code climb aboard",
+      "url": "https://www.theregister.com/os-platforms/2026/12/08/alpine-linux-lets-ai-assisted-code-climb-aboard/5315100",
+      "date": "2026-12-08T12:29:00Z",
+      "source": "The Register",
+      "confirmed_by": 1,
+      "summary": "New contribution policy bars chatbot credits in commits, while downstream Nura maintains its ban."
+    },
+    {
       "title": "Wyciekły dane tysięcy maszynistów. Zhakowano Urząd Transportu Kolejowego",
       "url": "https://cyberdefence24.pl/cyberbezpieczenstwo/cyberataki/wyciekly-dane-maszynistow-zhakowano-utk",
       "date": "2026-12-08T12:02:21Z",
@@ -1426,6 +1434,22 @@
       "summary": "Paying a bit more for support beats botching a mammoth migration, says user group chief."
     },
     {
+      "title": "5 AI Attacks of 2026: What to Test on Your Website Now",
+      "url": "https://thehackernews.com/2026/12/5-ai-attacks-of-2026-what-to-test-on.html",
+      "date": "2026-12-08T11:39:46Z",
+      "source": "The Hacker News",
+      "confirmed_by": 1,
+      "summary": "TL;DR AI agents did real operational work in 2026. They scanned applications, exploited weaknesses, and helped steal data. Human involvement varied across campaigns."
+    },
+    {
+      "title": "Linux Issues 2,300+ CVE Notices in 2 Weeks, Including 9-Year-Old TCP Port Hijacking Flaw",
+      "url": "https://thehackernews.com/2026/12/linux-issues-2300-cve-notices-in-2.html",
+      "date": "2026-12-08T11:20:18Z",
+      "source": "The Hacker News",
+      "confirmed_by": 1,
+      "summary": "A nine-year-old flaw in the Linux kernel allows an unprivileged local user to take over a TCP port that another user's service is listening on, so new connections intended for that service reach the attacker instead. The bug, tracked as CVE-2026-143532, was announced on the kernel's CVE list at the close of a two-week stretch, November 24 to December 7, in which the project issued more than."
+    },
+    {
       "title": "UK gives social media giants until May 26 to boot out under-16s",
       "url": "https://www.theregister.com/public-sector/2026/12/08/uk-gives-social-media-giants-until-may-26-to-boot-out-under-16s/5315248",
       "date": "2026-12-08T11:03:00Z",
@@ -1440,6 +1464,14 @@
       "source": "CyberDefence24",
       "confirmed_by": 1,
       "summary": "True Crime Community coraz częściej napędza ataki w szkołach – twierdzi Institute for Strategic Dialogue. Dotychczas przemoc w placówkach oświatowych powiązana z TCC występowała głównie w USA, jednak jesienna fala ataków w innych krajach przełamała tę statystykę. Na TikToku można znaleść treści gloryfikujące sprawców i wzywające do przeprowadzania kolejnych ataków."
+    },
+    {
+      "title": "Google Releases Android 18 Beta 1 With NFC Relay Attack Protections and Rust PNG Codec",
+      "url": "https://thehackernews.com/2026/12/google-releases-android-18-beta-1-with.html",
+      "date": "2026-12-08T10:49:13Z",
+      "source": "The Hacker News",
+      "confirmed_by": 1,
+      "summary": "Google has previewed the next major iteration of Android, outlining changes for contactless payments and a Rust-based PNG codec in its Skia 2D graphics library. One of the most significant upgrades coming to Android 18 is the introduction of protections against near-field communication (NFC) relay attacks, which are used to collect live card data and transmit it to cybercriminals in real-time."
     },
     {
       "title": "Atak na największą ukraińską firmę kurierską. Działa w Polsce",
@@ -1634,14 +1666,6 @@
       "summary": "Better to cough up a hefty bounty than deal with the fallout from an exploited flaw."
     },
     {
-      "title": "OpenText offloads Webroot, Carbonite and Zix to private equity-backed Securonix",
-      "url": "https://www.theregister.com/security/2026/12/07/opentext-offloads-webroot-carbonite-and-zix-to-private-equity-backed-securonix/5315073",
-      "date": "2026-12-07T19:30:00Z",
-      "source": "The Register",
-      "confirmed_by": 1,
-      "summary": "Canadian software giant offloads cybersecurity biz for $400M in cash and an IOU."
-    },
-    {
       "title": "AI-Assisted Hacker Breaches Apereo CAS Servers, Steals About 9,000 MFA Secrets",
       "url": "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html",
       "date": "2026-12-07T17:50:04Z",
@@ -1754,14 +1778,6 @@
       "summary": "Attackers are exploiting a previously unknown vulnerability in Outlook Web Access, the webmail interface of on-premises Microsoft Exchange Server, Microsoft said on Sunday. A specially crafted email can run malicious JavaScript in the reader's webmail session when it is opened and certain other interaction conditions are met. The flaw, tracked as CVE-2026-145693 (CVSS score: 9.3), affects."
     },
     {
-      "title": "Apache Warns of Critical 9.8-Rated Submarine Vulnerability With No Patch Planned",
-      "url": "https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html",
-      "date": "2026-12-07T05:42:14Z",
-      "source": "The Hacker News",
-      "confirmed_by": 1,
-      "summary": "Apache has disclosed details of a critical unpatched flaw in Submarine, an end-to-end machine learning platform, that could be exploited to sidestep API access restrictions. The vulnerability, tracked as CVE-2026-129817, carries a CVSS score of 9.8. It has been described as a case of improper authentication."
-    },
-    {
       "title": "Krytyczna luka w kliencie TLS 1.2 w Erlang/OTP. Klient akceptuje połączenia bez weryfikacji tożsamości serwera",
       "url": "https://sekurak.pl/krytyczna-luka-w-kliencie-tls-1-2-w-erlang-otp-klient-akceptuje-polaczenia-bez-weryfikacji-tozsamosci-serwera/",
       "date": "2026-12-07T04:01:15Z",
@@ -1792,25 +1808,17 @@
       "source": "Zaufana Trzecia Strona",
       "confirmed_by": 1,
       "summary": "Zapraszamy do nowego wydania Weekendowej Lektury. Za nami kolejny tydzień, w którym nie dość, że odbyła się konferencja Oh My Hack 2026, to jeszcze nie brakowało doniesień o świeżo zaobserwowanych atakach, nowo odkrytych lukach i innych incydentach. Miłego klikania!"
-    },
-    {
-      "title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
-      "url": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
-      "date": "2026-12-05T18:12:30Z",
-      "source": "The Hacker News",
-      "confirmed_by": 1,
-      "summary": "Researchers at OpenAI and Anthropic separately found the cryptography weaknesses behind this week's U.S. government warning, the two companies said today. The flaws, uncovered in recent months during tests of unreleased AI models, sit in some of the cryptography the internet relies on."
-    },
-    {
-      "title": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
-      "url": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
-      "date": "2026-12-05T17:28:53Z",
-      "source": "The Hacker News",
-      "confirmed_by": 1,
-      "summary": "Hackers are using autonomous artificial intelligence (AI) frameworks to attack government, law enforcement, and critical infrastructure organizations around the world, the U.S. Federal Bureau of Investigation (FBI) warned today. The campaigns have been running since at least October."
     }
   ],
   "finance": [
+    {
+      "title": "\"Zaczynaliśmy w 2019 r. od dwóch biurek w coworkingu\". AMD kupuje Robotec.ai - Forbes",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZFlnQi1zNU1jR2pINVIxdjctd2UxVTA1bkFEa0ViQXJVamhpU3dMemc5akpjcjN6VTJpdUlkWk9IMWVPeXRzeDFjSFhLX0loVHhkSnFLMlgzN0dIVVVleG1IcG1nOF9qejBkRnZPM0NVVTR3Y0ZzbzVXbTlOQ0FKNzhLZ0tBLVM2TE1DenJjUjBDVXZCaGs0?oc=5",
+      "date": "2026-12-08T12:22:45Z",
+      "source": "Forbes Polska",
+      "confirmed_by": 1,
+      "summary": "\"Zaczynaliśmy w 2019 r. od dwóch biurek w coworkingu\". AMD kupuje Robotec.ai Forbes."
+    },
     {
       "title": "advanced - wiadomości o spółce i komentarze rynkowe w StockWatch.pl - StockWatch.pl",
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBYRDM0TXA3VkFkeC13RVhnempibEgxVTNYcFVLcFFUMVVKZzJaSTV1UlpIZ0NtWTM3ZXMzSVpnVGZqWkVKdkR3UTVEcU1ybUF1S3BYTkJOSGhGV2ZsTVFwTQ?oc=5",
@@ -1818,6 +1826,14 @@
       "source": "StockWatch.pl",
       "confirmed_by": 1,
       "summary": "advanced - wiadomości o spółce i komentarze rynkowe w StockWatch.pl StockWatch.pl."
+    },
+    {
+      "title": "Ceny maksymalne paliw 9.12.2026. Tyle zapłacimy na benzynę i olej napędowy w środę - Forsal.pl",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPWjkyV1AydE5Ra0ZHWTZqaEliT0hKUEp6WWdrZkhCNVoyZ3VYS0dMNnNRcEd3OXd6TWlHUGpmTy1HTXpLRkJBWTlPOXYxdmVzV2o5X3pvb0FITXI3djZYYWdVd3dyTXlLQnhzQnpNdnJ6NEtQWDVVVll1WUNGN24xeHlPOW1JNHRJRGlqb1MydGpyUlhJTTlFTVp4VmVEcmVaa252bF9td1hZU3FGMWFBRmNGMFJUZ0hFZUpUdk9lQlJmVDg?oc=5",
+      "date": "2026-12-08T11:30:42Z",
+      "source": "Forsal.pl",
+      "confirmed_by": 1,
+      "summary": "Ceny maksymalne paliw 9.12.2026. Tyle zapłacimy na benzynę i olej napędowy w środę Forsal.pl."
     },
     {
       "title": "Wydatki obronne rosną, a metali brakuje. Gdzie są zatory? - StockWatch.pl",
@@ -1874,14 +1890,6 @@
       "source": "Money.pl",
       "confirmed_by": 1,
       "summary": "Prof. Grzegorz Kołodko ocenił, że przyszłoroczny budżet będzie \"najgorszym we współczesnej historii\" Polski. Uchwalona przez parlament ustawa budżetowa spotkała się z ostrą krytyką ze strony byłego wicepremiera."
-    },
-    {
-      "title": "Dopłacają nawet 95 procent do remontu mieszkania. To może być nawet 140 tysięcy złotych. Jest tylko jeden warunek - Forsal.pl",
-      "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQb3dqQ1Jab2VUUFJVbHFOOG9yUEZPdzdtSVVBYnM0U3ZzTGxaYUhCWk5lbFZWM2dBUERUVDJoM3F5eC0tZnBKRkU5T2NiLWhLbXJJcGF3TFY4bGRrS1g1TWtWR2k0SjJqcjBkSjhVU3kySXJHbjdzTWxVTkxQOFNJS004am5lM3RndG55TFB4YVBnMHhjYUdLTXk3SFRiTVNuOWxkYmNxc0Q4N0NlcmtpdEFYaFBYdjBmblFPLXFMMGJNTWlTMmJQZnNpanVFMmpkdjlLeDQtOFZkVWZEX2FzdG94RmdpWnZ4UjhzZkhDeFVic0RtMXJINVZCamZQOHJPZC1UX1VuNXIzX2M?oc=5",
-      "date": "2026-12-08T10:12:42Z",
-      "source": "Forsal.pl",
-      "confirmed_by": 1,
-      "summary": "Dopłacają nawet 95 procent do remontu mieszkania. To może być nawet 140 tysięcy złotych. Jest tylko jeden warunek Forsal.pl."
     },
     {
       "title": "MODIVO [MDV] - StockWatch.pl",
@@ -2108,14 +2116,6 @@
       "summary": "Ministerstwo Rodziny, Pracy i Polityki Społecznej przychyla się do propozycji wprowadzenia w Polsce tzw. emerytur stażowych, które pozwoliłyby kobietom przejść na emeryturę już w wieku 53 lat, a mężczyznom w wieku 58 lat. Z tego rozwiązania, wbrew oczekiwaniom pomysłodawców, nie skorzystaliby wyczerpani pracownicy fizyczni."
     },
     {
-      "title": "Chiny patrzą na Polskę. Co tak naprawdę kupujemy na Temu i Shein? - Forbes",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNYVBzbW1BaUtWS0VNeTNlSXUtSXNoem5fZ3dqMVJUaFFldmhDMXFXTU1UQ3VEZEJISmpWUWRKNlJMWWNNWGljNDJycTJrWWo2cmpTMlNhVGVtaDA3RVM2QmJUMXoxSEMyWU9jYzBQcE5abTRfajlCSlMwSXl0d0V6UEJWWXl5TGVIa0pXNC1JN0wzMVpUQXNaU2NERjJVT2VzS1AzS0Y3cVZTSWpRaDNpRUotZ2RaMjR3?oc=5",
-      "date": "2026-12-08T01:33:51Z",
-      "source": "Forbes Polska",
-      "confirmed_by": 1,
-      "summary": "Chiny patrzą na Polskę. Co tak naprawdę kupujemy na Temu i Shein? Forbes."
-    },
-    {
       "title": "Zaległości czynszowe idą w setki milionów. Zarządcy nieruchomości zbyt długo zwlekają",
       "url": "https://300gospodarka.pl/news/zaleglosci-czynszowe-ida-w-setki-milionow-zarzadcy-nieruchomosci-zbyt-dlugo-zwlekaja",
       "date": "2026-12-07T22:43:09Z",
@@ -2172,6 +2172,14 @@
       "summary": "Amerykańska SEC zarzuca Freedom Holding i jego założycielowi Timurowi Turłowowi ukrycie zobowiązań o wartości niemal 4 mld dolarów. Akcje spółki spadły o ok. 30 proc."
     },
     {
+      "title": "CYBER_FOLKS SA (37/2026) Powiadomienie o transakcjach w trybie art. 19 MAR - BiznesRadar",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOQVBCR1ZlTnhtNFdRSldCeHl2SndHTU5NTXk1R0QxT0tENzZud3c3QkpJVmpNQnp4LUVVY0w3dG01M0h2V3ZZd25MNnJDS0E3NDNsSGhEYWwyVlBOdWo4dXJxRGdCUVdtX0lPbHczc1VGMnlVeDZjcGxOQXlONEdaRXFyeTRUalR5bXBINVZDZDE2ckxvLURndU14VW8zd1hPWHpoMU5PQ1NYYlE?oc=5",
+      "date": "2026-12-07T17:15:00Z",
+      "source": "Biznesradar",
+      "confirmed_by": 1,
+      "summary": "CYBER_FOLKS SA (37/2026) Powiadomienie o transakcjach w trybie art. 19 MAR BiznesRadar."
+    },
+    {
       "title": "Prezydent podpisał nowelizację ustawy o ewidencji ludności",
       "url": "https://www.money.pl/gospodarka/prezydent-podpisal-nowelizacje-ustawy-o-ewidencji-ludnosci-7359130279254400a.html",
       "date": "2026-12-07T17:13:55Z",
@@ -2186,14 +2194,6 @@
       "source": "Biznesradar",
       "confirmed_by": 1,
       "summary": "PHN SA (22/2026) Decyzja w sprawie emisji obligacji serii G BiznesRadar."
-    },
-    {
-      "title": "DI VOLIO SA (49/2026) Skup akcji własnych - BiznesRadar",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNb2xyN250dzhNZ1FYT09YUW1semxYYnNVODRNRjRZaEZPUnhvT0lsbFJ1UnRWQUFNV3RjOVhjaXB6aVp3TXZwVW9saldELUpYZzJqVDdidTFDcHdZUGFNaVZDWFh2RWt6aDZ4WkhoVHpWN05wUEFCX1I3REVSMmRtSw?oc=5",
-      "date": "2026-12-07T16:21:00Z",
-      "source": "Biznesradar",
-      "confirmed_by": 1,
-      "summary": "DI VOLIO SA (49/2026) Skup akcji własnych BiznesRadar."
     },
     {
       "title": "Najniższa cena nie wystarczy. Rzecznik MŚP chce zmian w zamówieniach publicznych",
@@ -2503,7 +2503,7 @@
       27139.29,
       26774.86,
       27120.15,
-      30484.96,
+      30488.68,
       27686.17,
       27404.78,
       27351.97,
@@ -2512,7 +2512,7 @@
       27661.43,
       27749.69,
       27709.26,
-      30167.29,
+      30170.97,
       27930.04,
       28234.04,
       28218.36,
@@ -2521,81 +2521,81 @@
       28294.39,
       28203.83,
       28555.17,
-      31075.39,
+      31079.18,
       28590.53,
       28538.61,
       28515.01,
       28464.47,
-      30592.56,
+      30596.29,
       28242.11,
       28493.29,
       28421.66,
       28189.4,
-      30405.05,
+      30408.76,
       28165.64,
       28207.97,
       27574.93,
       27784.38,
-      30723.96,
+      30727.7,
       28457.79,
       28810.03,
       28721.02,
       28756.22,
-      31823.0,
+      31826.88,
       28863.51,
       28775.88,
       28927.16,
       29131.49,
-      31938.35,
+      31942.25,
       28817.05,
       28699.19,
       28479.44,
       28209.41,
-      31481.42,
+      31485.26,
       28224.82,
       28283.18,
       28365.78,
       28731.45,
-      31634.8,
+      31638.65,
       28617.88,
       28533.69,
       28624.79,
       28783.13,
-      31662.86,
+      31666.72,
       28449.73,
       28313.03,
       28272.33,
-      31410.08,
+      31413.91,
       28610.74,
       28516.81,
       28689.18,
       28973.08,
-      31383.5,
+      31387.33,
       29405.7,
       29484.82,
       29623.98,
       29635.24,
-      31764.63,
+      31768.5,
       29519.82,
       29522.76,
       29455.9,
       29822.64,
-      31679.76,
+      31683.62,
       30354.09,
       30351.68,
       30482.76,
       30296.55,
-      32044.11,
+      32048.02,
       30665.59,
       30447.58,
       30132.97,
       30153.2,
-      31420.17,
+      31424.0,
       29945.78,
       29988.32,
       30052.05,
       29865.61,
-      31273.48,
+      31277.29,
       30100.92,
       30418.01,
       30609.55,
