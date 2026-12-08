@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-08T06:16:09Z",
+  "last_updated": "2026-12-08T06:16:45Z",
   "poland": [
     {
       "title": "Jedna trzecia porodówek w Polsce do zamknięcia. Geografia uratuje część z nich",
@@ -1008,6 +1008,14 @@
   ],
   "technology": [
     {
+      "title": "Sources: Chinese smugglers have turned to the UK, France, Germany, and Denmark to purchase Nvidia AI chips after a US crackdown on illegal trading via SE Asia (Financial Times)",
+      "url": "https://www.techmeme.com/261208/p5#a261208p5",
+      "date": "2026-12-08T06:15:02Z",
+      "source": "Techmeme",
+      "confirmed_by": 1,
+      "summary": "Financial Times: Sources: Chinese smugglers have turned to the UK, France, Germany, and Denmark to purchase Nvidia AI chips after a US crackdown on illegal trading via SE Asia &mdash; US crackdown on illegal trading through south-east Asia has left Beijing's technology sector racing to shore up AI computing power."
+    },
+    {
       "title": "Wenus a życie. Modele pesymistycznie o przeszłości bliźniaczki Ziemi",
       "url": "https://www.benchmark.pl/wenus-a-zycie-modele-pesymistycznie-o-przeszlosci-blizniaczki-ziemi-7359316000696704a",
       "date": "2026-12-08T06:04:00Z",
@@ -1398,17 +1406,17 @@
       "source": "Benchmark.pl",
       "confirmed_by": 1,
       "summary": "Chiński pociąg dużych prędkości CR450, projektowany do jazdy z prędkością 400 km/h, zakończył intensywny cykl prób obejmujący 600 tys. km. To otwiera drogę do certyfikacji, niezbędnej przed rozpoczęciem regularnych kursów pasażerskich, choć terminu debiutu w ruchu komercyjnym wciąż nie podano."
-    },
-    {
-      "title": "Lodołamacz Leningrad zwodowany. Rosja wzmacnia flotę atomową na Arktyce",
-      "url": "https://www.benchmark.pl/lodolamacz-leningrad-zwodowany-rosja-wzmacnia-flote-atomowa-na-arktyce-7358852003719552a",
-      "date": "2026-12-07T11:08:00Z",
-      "source": "Benchmark.pl",
-      "confirmed_by": 1,
-      "summary": "Rosja ma kolejny lodołamacz atomowy z serii Project 22220. Jednostka Leningrad, zwodowana w Petersburgu, ma utrzymywać żeglowność Północnej Drogi Morskiej i radzić sobie z lodem o grubości zbliżonej do 3 metrów."
     }
   ],
   "cybersecurity": [
+    {
+      "title": "NASA’s Nancy Grace Roman Space Telescope already works really, really, well",
+      "url": "https://www.theregister.com/science/2026/12/08/nasas-nancy-grace-roman-space-telescope-already-works-really-really-well/5315189",
+      "date": "2026-12-08T06:14:56Z",
+      "source": "The Register",
+      "confirmed_by": 1,
+      "summary": "First set of snaps come during calibration of L2 observatory."
+    },
     {
       "title": "Operacja Endgame uderzyła w dystrybucję trzech rodzajów Malware-as-a-Service",
       "url": "https://sekurak.pl/operacja-endgame-uderzyla-w-dystrybucje-trzech-rodzajow-malware-as-a-service/",
@@ -1424,6 +1432,14 @@
       "source": "Sekurak",
       "confirmed_by": 1,
       "summary": "Broadcom udostępnił poprawkę łatającą krytyczną podatność CVE-2026-123903 (ocena 9.8 w CVSS 3.0) pozwalającą na ominięcie uwierzytelnienia w usłudze katalogowej VMware Directory Service (vmdir) w VMware vCenter. Nie byłoby w tym nic nadzwyczajnego, gdyby nie to, że poprawka ukazała się zaledwie pięć dni po załataniu poprzedniej luki – CVE-2026-123890 (używanej jako... Artykuł VMware łata krytyczne błędy bezpieczeństwa w usłudze vmdir pochodzi z serwisu Sekurak."
+    },
+    {
+      "title": "Korea’s national AI datacenter cracked through an insecure Nvidia driver",
+      "url": "https://www.theregister.com/security/2026/12/08/koreas-national-ai-datacenter-cracked-through-an-insecure-nvidia-driver/5315179",
+      "date": "2026-12-08T01:44:54Z",
+      "source": "The Register",
+      "confirmed_by": 1,
+      "summary": "Hypervisor breached, and guest VMs started to do odd things at NHN Cloud."
     },
     {
       "title": "Claude likes to silently change your contracts",
@@ -1562,28 +1578,12 @@
       "summary": "Meta zobowiązała się wzmocnić zabezpieczenia dla nastolatków na swoich portalach – ogłosił w poniedziałek Ofcom. Konta osób poniżej 18 lat na terenie Wielkiej Brytanii nie będą pojawiały się wśród proponowanych znajomych oraz na listach znajomych innych użytkowników. Zmiany mają pomóc w walce z groomingiem w sieci."
     },
     {
-      "title": "Google doubles API prices for Gemini coding models",
-      "url": "https://www.theregister.com/ai-and-ml/2026/12/07/google-doubles-api-prices-for-gemini-coding-models/5315004",
-      "date": "2026-12-07T15:31:00Z",
-      "source": "The Register",
-      "confirmed_by": 1,
-      "summary": "Carbon and Argon launch discounts expire, with Flash users facing the same jump in January."
-    },
-    {
       "title": "Prorosyjscy haktywiści pod lupą polskiego wojska. Cele ataków DDoS",
       "url": "https://cyberdefence24.pl/armia-i-sluzby/wojsko-polskie/prorosyjscy-haktywisci-pod-lupa-polskiego-wojska-cele-atakow-ddos",
       "date": "2026-12-07T15:12:05Z",
       "source": "CyberDefence24",
       "confirmed_by": 1,
       "summary": "Grupa NoName057(16) od kilku lat przeprowadza ataki DDoS na liczne cele w Europie. Ich ofiarą padały również polskie organizacje. CSIRT MON przeanalizował ataki prorosyjskich haktywistów, wskazując konkretne cele."
-    },
-    {
-      "title": "HashiCorp's keys to the kingdom allegedly nicked in GitHub raid",
-      "url": "https://www.theregister.com/security/2026/12/07/hashicorps-keys-to-the-kingdom-allegedly-nicked-in-github-raid/5314969",
-      "date": "2026-12-07T14:45:00Z",
-      "source": "The Register",
-      "confirmed_by": 1,
-      "summary": "Researchers urge Terraform and Vault users to put upgrades on ice amid software supply chain fears."
     },
     {
       "title": "The Detection Gap AI-driven Attackers Are Exploiting—And How to Close It",
@@ -1844,14 +1844,6 @@
       "summary": "Chiny patrzą na Polskę. Co tak naprawdę kupujemy na Temu i Shein? Forbes."
     },
     {
-      "title": "W tych 8 obszarach działania firmy AI przynosi szybko duży zwrot [WYWIAD] - Forbes",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOd0ZraUEyVnFvMWZ4MVI2VktwS3NwVVRKOVhqbVdRd1lOeFdfNHU2SHdSSVEwQ1VySmFvMlAwUGliYkVyajVPU0w2RnFueUZYZHhib0NBdXRmVGNGclZ3WHgyakcySmVjSU1wVHRGM3YwaEtuZmw5WFFUdjBlQWE3UHE3a1hsSXF1c3g2TlhpczZ6TjFneU5SdDdaY3RnbXVkZ1VsS1hWNA?oc=5",
-      "date": "2026-12-07T22:48:02Z",
-      "source": "Forbes Polska",
-      "confirmed_by": 1,
-      "summary": "W tych 8 obszarach działania firmy AI przynosi szybko duży zwrot [WYWIAD] Forbes."
-    },
-    {
       "title": "Zaległości czynszowe idą w setki milionów. Zarządcy nieruchomości zbyt długo zwlekają",
       "url": "https://300gospodarka.pl/news/zaleglosci-czynszowe-ida-w-setki-milionow-zarzadcy-nieruchomosci-zbyt-dlugo-zwlekaja",
       "date": "2026-12-07T22:43:09Z",
@@ -1988,14 +1980,6 @@
       "summary": "Kancelaria Prezydenta RP poinformowała w poniedziałek, że Karol Nawrocki podpisał trzy ustawy. Jedna z nich dotyczy ewidencji ludności."
     },
     {
-      "title": "GRUPA AZOTY SA (90/2026) Uchwały będące przedmiotem obrad Nadzwyczajnego Walnego Zgromadzenia spółki Grupa Azoty S.A. w dniu 7 grudnia 2026 roku - BiznesRadar",
-      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQdVZWcUNyd0xUbks3TWdNcHRva1dWdDVLVzBYR2RJNWoxNHNJaWtjbG5vVjNEa2dwTm50Q25KOWstZjVPYm95bmlMcXFmVm9SaS1ZanlfLVBpamRpYVd0SFdRNlV4TTFrSWVTQ2plWTE2d2Z3RHp0c3NlcnRRc0ZLSC10c1NCd0RodXRpblItUmRzR21GeVVYOGZkaGdSUnFwb3A1TVRPYWxNdy1QNFM2VWRZUUdfS1R0VG40bUplLUptSHJWekNNVTlMaWNDTXBOYWVpTm9BbHhkRXF3eldlOUNOWDl3ZTUyTGVCeWR1ai1ENUs3U0ZVNXFWNGVrSnJJYWRYTTlPZnY?oc=5",
-      "date": "2026-12-07T17:07:00Z",
-      "source": "Biznesradar",
-      "confirmed_by": 1,
-      "summary": "GRUPA AZOTY SA (90/2026) Uchwały będące przedmiotem obrad Nadzwyczajnego Walnego Zgromadzenia spółki Grupa Azoty S.A. w dniu 7 grudnia 2026 roku BiznesRadar."
-    },
-    {
       "title": "Komunikat ESPI MOL Magvar Olaj - es Gazipari Nyilvanosan Mukodo Reszvenvtarsasag (mol): Credit rating update without change - StockWatch.pl",
       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNNnUzYVdxUU1DMWhpYlFNTFVjeVRzYmhrYjExSWpYRmZZUmtKMkJjbG1lRE5tTjZSUmk2Vm9tRlpPcEZBNUdBMFlBT0U2Mm00MWszQ2lkV2NFTEZNd1JaLU5DaG85SHRZd0RLWGtWSG5JdmZGdHF4QjNTeGxsRi15OENYbjBtR0owSzgyNHdBaFVPbHFuRUdSZ24yMmFVV1Y3OXpET1VjWmRtTjJNcU9sOVpYd2NtNkNSTF9mOUtIc2swVzdI?oc=5",
       "date": "2026-12-07T16:53:03Z",
@@ -2026,6 +2010,14 @@
       "source": "Biznesradar",
       "confirmed_by": 1,
       "summary": "SELVITA SA (26/2026) Otrzymanie istotnych zleceń przez spółkę zależną Selvita S.A. / Receipt of Significant Purchase Orders by a Company Affiliated with Selvita S.A. BiznesRadar."
+    },
+    {
+      "title": "DI VOLIO SA (49/2026) Skup akcji własnych - BiznesRadar",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNb2xyN250dzhNZ1FYT09YUW1semxYYnNVODRNRjRZaEZPUnhvT0lsbFJ1UnRWQUFNV3RjOVhjaXB6aVp3TXZwVW9saldELUpYZzJqVDdidTFDcHdZUGFNaVZDWFh2RWt6aDZ4WkhoVHpWN05wUEFCX1I3REVSMmRtSw?oc=5",
+      "date": "2026-12-07T16:21:00Z",
+      "source": "Biznesradar",
+      "confirmed_by": 1,
+      "summary": "DI VOLIO SA (49/2026) Skup akcji własnych BiznesRadar."
     },
     {
       "title": "MODIVO [MDV] - StockWatch.pl",
@@ -2146,6 +2138,14 @@
       "source": "Forsal.pl",
       "confirmed_by": 1,
       "summary": "Polska Moc Biznesu 2026. Polskie firmy coraz silniejsze na świecie, Europa szuka przewag Forsal.pl."
+    },
+    {
+      "title": "Tomasz Karwatka: Jeśli jestem filantropem to dlatego, że lubię robić projekty [WYWIAD] - Forbes",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPRGhKSllPY0Y3MUtzSXpMMTZOUnRHcW5zWVktejhjcUdYMGFHdGxRMk9IYXloUVVTb3MtQ0VRc3FIa3pOSlpyaUJpTHN2bG9EU00zMkV6bV9BR2hpb3RoTEd4aWN4ZWlKZzBna0o1ZDJ5TVA1V29uUV8wNTZ5UWhuSDlCcXNqWVJyeGtUVV9yV1QxVVNsNTVIU2RfQWJSUWIxWXIySEgzRDU2VHA3SXY5cktfZzlydnFE?oc=5",
+      "date": "2026-12-07T10:26:30Z",
+      "source": "Forbes Polska",
+      "confirmed_by": 1,
+      "summary": "Tomasz Karwatka: Jeśli jestem filantropem to dlatego, że lubię robić projekty [WYWIAD] Forbes."
     },
     {
       "title": "Najlepsze sanatorium w Ciechocinku na NFZ 2026. Kuracjusze ocenili - Forsal.pl",
@@ -2509,7 +2509,7 @@
       27139.29,
       26774.86,
       27120.15,
-      30236.01,
+      30238.61,
       27686.17,
       27404.78,
       27351.97,
@@ -2518,7 +2518,7 @@
       27661.43,
       27749.69,
       27709.26,
-      29920.93,
+      29923.51,
       27930.04,
       28234.04,
       28218.36,
@@ -2527,81 +2527,81 @@
       28294.39,
       28203.83,
       28555.17,
-      30821.61,
+      30824.26,
       28590.53,
       28538.61,
       28515.01,
       28464.47,
-      30342.73,
+      30345.34,
       28242.11,
       28493.29,
       28421.66,
       28189.4,
-      30156.75,
+      30159.34,
       28165.64,
       28207.97,
       27574.93,
       27784.38,
-      30473.05,
+      30475.67,
       28457.79,
       28810.03,
       28721.02,
       28756.22,
-      31563.12,
+      31565.84,
       28863.51,
       28775.88,
       28927.16,
       29131.49,
-      31677.53,
+      31680.25,
       28817.05,
       28699.19,
       28479.44,
       28209.41,
-      31224.32,
+      31227.01,
       28224.82,
       28283.18,
       28365.78,
       28731.45,
-      31376.45,
+      31379.15,
       28617.88,
       28533.69,
       28624.79,
       28783.13,
-      31404.28,
+      31406.98,
       28449.73,
       28313.03,
       28272.33,
-      31153.57,
+      31156.25,
       28610.74,
       28516.81,
       28689.18,
       28973.08,
-      31127.21,
+      31129.88,
       29405.7,
       29484.82,
       29623.98,
       29635.24,
-      31505.22,
+      31507.93,
       29519.82,
       29522.76,
       29455.9,
       29822.64,
-      31421.04,
+      31423.75,
       30354.09,
       30351.68,
       30482.76,
       30296.55,
-      31782.42,
+      31785.15,
       30665.59,
       30447.58,
       30132.97,
       30153.2,
-      31163.58,
+      31166.26,
       29945.78,
       29988.32,
       30052.05,
       29865.61,
-      31018.08,
+      31020.75,
       30100.92,
       30418.01,
       30609.55,
