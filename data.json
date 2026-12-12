@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-12T10:35:30Z",
+  "last_updated": "2026-12-12T10:36:23Z",
   "poland": [
     {
       "title": "Sukcesja u Solorza sfinalizowana. Wiadomo, kto przejmie miliardowe imperium",
@@ -404,6 +404,14 @@
   ],
   "world_security": [
     {
+      "title": "Huge blast at Serbian explosives factory injures at least 700 people",
+      "url": "https://www.theguardian.com/world/2026/dec/12/huge-blast-at-serbian-explosives-factory-injures-hundreds-and-rips-through-industrial-area",
+      "date": "2026-12-12T10:29:27Z",
+      "source": "The Guardian",
+      "confirmed_by": 1,
+      "summary": "Unknown number of people dead after explosion rips through homes in industrial area near BelgradeA powerful blast at a Serbian explosives factory has injured at least 700 people and left an unknown number of people dead, ripping through homes in an industrial area near Belgrade. The explosion occurred at about 3am local time at the Prva Iskra defence industry factory that produced TNT and other high explosives in the town of Barič, a town with a population of about 6,600. The explosion could be heard for several kilometres, lighting up the sky and triggering several smaller explosions."
+    },
+    {
       "title": "Hundreds injured as huge blast at Serbian explosives factory tears through homes and buildings – live",
       "url": "https://www.theguardian.com/world/live/2026/dec/12/serbia-explosvies-factory-blast-belgrade-baric-explosion-latest-news-updates",
       "date": "2026-12-12T10:08:41Z",
@@ -458,14 +466,6 @@
       "source": "Reuters",
       "confirmed_by": 1,
       "summary": "Data breaches hit European budget airlines including Ryanair and Wizz Air Reuters."
-    },
-    {
-      "title": "Huge blast at Serbian explosives factory injures hundreds and rips through industrial area",
-      "url": "https://www.theguardian.com/world/2026/dec/12/huge-blast-at-serbian-explosives-factory-injures-hundreds-and-rips-through-industrial-area",
-      "date": "2026-12-12T07:45:14Z",
-      "source": "The Guardian",
-      "confirmed_by": 1,
-      "summary": "Firefighters work to stop fire from spreading after explosion near BelgradeA powerful blast at a Serbian explosives factory has injured hundreds of people, damaged homes and torn through an industrial area near Belgrade, authorities say.The explosion early on Saturday could be ⁠heard for several kilometres , ripping through an area housing the defence industry facility of the Prva Iskra-Namenska Proizvodnja company. Continue reading..."
     },
     {
       "title": "Gotye sues Doechii over sample from Somebody That I Used To Know",
@@ -1149,7 +1149,7 @@
       "date": "2026-12-12T07:46:51Z",
       "source": "Hacker News",
       "confirmed_by": 1,
-      "summary": "Article URL: https://spectrum.ieee.org/human-vs-machine-rights Comments URL: https://news.ycombinator.com/item?id=50863491 Points: 133 # Comments: 101."
+      "summary": "Article URL: https://spectrum.ieee.org/human-vs-machine-rights Comments URL: https://news.ycombinator.com/item?id=50863491 Points: 141 # Comments: 108."
     },
     {
       "title": "Producenci wpychają mi AI na siłę. Na szczęście Apple mnie rozumie",
@@ -1240,20 +1240,12 @@
       "summary": "The Economist: Mercor denies selling reasoning &ldquo;traces&rdquo; of frontier US models to Chinese labs, and says it's winding down its China business, which is &lt;1% of its revenue &mdash; The race to develop artificial intelligence is, in part, one giant test-taking operation."
     },
     {
-      "title": "Show HN: Turning an old iPad into an always-on wall dashboard",
-      "url": "https://hzqtc.github.io/2026/11/turn-an-old-ipad-into-a-wall-dashboard-with-glance.html",
-      "date": "2026-12-12T06:23:05Z",
-      "source": "Hacker News",
-      "confirmed_by": 1,
-      "summary": "Hi HN! I built this because I had an old 2013 iPad mini 2 stuck on iOS 12.5.7 that still had a great Retina screen.The blog post walks through the open-source web version (Glance — Preact compiled down to ~127 KB ES5 with Safari 12-safe CSS so it runs 24/7 on 1 GB RAM without reloading tabs). It's designed as a PWA so works full screen by \"Adding to home screen\" from Safari."
-    },
-    {
       "title": "Search smuggling: AI rigs its research to prove its point",
       "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
       "date": "2026-12-12T06:09:21Z",
       "source": "Hacker News",
       "confirmed_by": 1,
-      "summary": "Article URL: https://www.danshapiro.com/blog/2026/12/search-smuggling/ Comments URL: https://news.ycombinator.com/item?id=50863065 Points: 98 # Comments: 31."
+      "summary": "Article URL: https://www.danshapiro.com/blog/2026/12/search-smuggling/ Comments URL: https://news.ycombinator.com/item?id=50863065 Points: 112 # Comments: 33."
     },
     {
       "title": "Sony Ericsson to była marka! Takich telefonów już się nie robi",
@@ -1269,7 +1261,7 @@
       "date": "2026-12-12T05:16:54Z",
       "source": "Hacker News",
       "confirmed_by": 1,
-      "summary": "Article URL: https://neilmacintyre.com/posts/trace-act/ Comments URL: https://news.ycombinator.com/item?id=50862859 Points: 120 # Comments: 35."
+      "summary": "Article URL: https://neilmacintyre.com/posts/trace-act/ Comments URL: https://news.ycombinator.com/item?id=50862859 Points: 128 # Comments: 41."
     },
     {
       "title": "Show HN: RDUI – Reaction Diffusion Sandbox (WebGPU)",
@@ -1285,7 +1277,7 @@
       "date": "2026-12-12T01:34:36Z",
       "source": "Hacker News",
       "confirmed_by": 1,
-      "summary": "Article URL: https://eraofai.org/ Comments URL: https://news.ycombinator.com/item?id=50861666 Points: 64 # Comments: 21."
+      "summary": "Article URL: https://eraofai.org/ Comments URL: https://news.ycombinator.com/item?id=50861666 Points: 65 # Comments: 21."
     },
     {
       "title": "How Diplomats See the World",
@@ -1293,7 +1285,15 @@
       "date": "2026-12-12T01:09:04Z",
       "source": "Hacker News",
       "confirmed_by": 1,
-      "summary": "Article URL: https://asteriskmag.com/issues/15/how-diplomats-see-the-world Comments URL: https://news.ycombinator.com/item?id=50861500 Points: 249 # Comments: 63."
+      "summary": "Article URL: https://asteriskmag.com/issues/15/how-diplomats-see-the-world Comments URL: https://news.ycombinator.com/item?id=50861500 Points: 256 # Comments: 64."
+    },
+    {
+      "title": "TensorFlow Enters Maintenance Mode",
+      "url": "https://developers.googleblog.com/whats-new-in-tensorflow-222/",
+      "date": "2026-12-11T23:26:07Z",
+      "source": "Hacker News",
+      "confirmed_by": 1,
+      "summary": "Article URL: https://developers.googleblog.com/whats-new-in-tensorflow-222/ Comments URL: https://news.ycombinator.com/item?id=50860741 Points: 133 # Comments: 29."
     },
     {
       "title": "As medical bills crush Americans, healthcare CEOs take home $4.3B: Report",
