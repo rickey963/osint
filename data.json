@@ -1,6 +1,14 @@
 {
-  "last_updated": "2026-12-12T07:57:18Z",
+  "last_updated": "2026-12-12T07:58:00Z",
   "poland": [
+    {
+      "title": "Dziesiątki nietypowych gości na balkonie. Akcja straży miejskiej w Krakowie",
+      "url": "https://www.polsatnews.pl/wiadomosc/2026-12-12/nietypowa-akcja-strazy-miejskiej-w-krakowie-uratowano-160-nietoperzy/",
+      "date": "2026-12-12T07:56:00Z",
+      "source": "Polsat News",
+      "confirmed_by": 1,
+      "summary": "Aż 160 wychłodzonych nietoperzy uratowali funkcjonariusze krakowskiej straży miejskiej. Zwierzęta znaleziono na balkonach niezamieszkanych jeszcze mieszkań przy ul. Konopnickiej."
+    },
     {
       "title": "Potężne eksplozje w serbskiej fabryce zbrojeniowej. Jest wielu rannych",
       "url": "https://wiadomosci.gazeta.pl/swiat/7,198075,33177146,potezne-eksplozje-w-serbskiej-fabryce-zbrojeniowej-jest-wielu.html?utm_source=RSS&utm_medium=RSS&utm_campaign=10199882",
@@ -168,14 +176,6 @@
       "source": "Gazeta Wyborcza",
       "confirmed_by": 1,
       "summary": "Prokuratura Rejonowa w Chorzowie zarzuciła rodzicom pani Mirelli narażenie jej na ciężki uszczerbek na zdrowiu, znęcanie się psychiczne, doprowadzenie do długotrwałej choroby i nieudzielenie pomocy. Śledczy sporządzili już akt oskarżenia, który niebawem prześlą do Sądu Okręgowego w Katowicach."
-    },
-    {
-      "title": "Nie żyje najstarsza osoba na świecie. Miała prosty sposób na długowieczność",
-      "url": "https://www.polsatnews.pl/wiadomosc/2026-12-11/nie-zyje-najstarsza-osoba-na-swiecie-miala-prosty-sposob-na-dlugowiecznosc/",
-      "date": "2026-12-11T20:32:00Z",
-      "source": "Polsat News",
-      "confirmed_by": 1,
-      "summary": "Nie żyje Ethel Caterham, najstarsza osoba na świecie. Brytyjka zmarła w czwartek, mając 117 lat i 111 dni. Za jej życia na brytyjskim tronie zasiadało sześciu monarchów, przeżyła też dwie wojny światowe."
     },
     {
       "title": "Sondaż OGB: Rekordowy wynik KO. Kryzys u Grzegorza Brauna",
@@ -1141,7 +1141,7 @@
       "date": "2026-12-12T06:09:21Z",
       "source": "Hacker News",
       "confirmed_by": 1,
-      "summary": "Article URL: https://www.danshapiro.com/blog/2026/12/search-smuggling/ Comments URL: https://news.ycombinator.com/item?id=50863065 Points: 23 # Comments: 1."
+      "summary": "Article URL: https://www.danshapiro.com/blog/2026/12/search-smuggling/ Comments URL: https://news.ycombinator.com/item?id=50863065 Points: 27 # Comments: 1."
     },
     {
       "title": "Symulacja zderzenia w kilka sekund zamiast 24h. Kibicuję nowej metodzie projektowania aut",
@@ -1165,7 +1165,7 @@
       "date": "2026-12-12T05:16:54Z",
       "source": "Hacker News",
       "confirmed_by": 1,
-      "summary": "Article URL: https://neilmacintyre.com/posts/trace-act/ Comments URL: https://news.ycombinator.com/item?id=50862859 Points: 57 # Comments: 19."
+      "summary": "Article URL: https://neilmacintyre.com/posts/trace-act/ Comments URL: https://news.ycombinator.com/item?id=50862859 Points: 63 # Comments: 19."
     },
     {
       "title": "Interoperable Context",
@@ -1192,20 +1192,12 @@
       "summary": "I had this playful dream of making a UI toolkit that uses reaction-diffusion as its building blocks. I imagined organic window-blobs that press into each other and stick together like soap bubbles, and solitons emitted when you click things, scurrying around and triggering things to happen. Fluid sims and all kinds of solitons, waves and ripples are normal fixtures in the reaction-diffusion world."
     },
     {
-      "title": "Raymond Roussel's 1914 novel anticipated the age of digital resurrection",
-      "url": "https://blue-continuum.com/the-invention-of-immortality",
-      "date": "2026-12-12T02:04:11Z",
-      "source": "Hacker News",
-      "confirmed_by": 1,
-      "summary": "Article URL: https://blue-continuum.com/the-invention-of-immortality Comments URL: https://news.ycombinator.com/item?id=50861843 Points: 21 # Comments: 3."
-    },
-    {
       "title": "Show HN: AI Era: an open timeline of artificial intelligence since 1700",
       "url": "https://eraofai.org/",
       "date": "2026-12-12T01:34:36Z",
       "source": "Hacker News",
       "confirmed_by": 1,
-      "summary": "Article URL: https://eraofai.org/ Comments URL: https://news.ycombinator.com/item?id=50861666 Points: 52 # Comments: 20."
+      "summary": "Article URL: https://eraofai.org/ Comments URL: https://news.ycombinator.com/item?id=50861666 Points: 54 # Comments: 20."
     },
     {
       "title": "How Diplomats See the World",
@@ -1213,7 +1205,15 @@
       "date": "2026-12-12T01:09:04Z",
       "source": "Hacker News",
       "confirmed_by": 1,
-      "summary": "Article URL: https://asteriskmag.com/issues/15/how-diplomats-see-the-world Comments URL: https://news.ycombinator.com/item?id=50861500 Points: 173 # Comments: 44."
+      "summary": "Article URL: https://asteriskmag.com/issues/15/how-diplomats-see-the-world Comments URL: https://news.ycombinator.com/item?id=50861500 Points: 182 # Comments: 47."
+    },
+    {
+      "title": "TensorFlow Enters Maintenance Mode",
+      "url": "https://developers.googleblog.com/whats-new-in-tensorflow-222/",
+      "date": "2026-12-11T23:26:07Z",
+      "source": "Hacker News",
+      "confirmed_by": 1,
+      "summary": "Article URL: https://developers.googleblog.com/whats-new-in-tensorflow-222/ Comments URL: https://news.ycombinator.com/item?id=50860741 Points: 94 # Comments: 21."
     },
     {
       "title": "As medical bills crush Americans, healthcare CEOs take home $4.3B: Report",
