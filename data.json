@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-13T02:33:51Z",
+  "last_updated": "2026-12-13T02:38:50Z",
   "poland": [
     {
       "title": "Wyniki Lotto na 12 grudnia. Sprawdź szczęśliwe liczby",
@@ -1466,14 +1466,6 @@
       "summary": "Attackers suspected of belonging to Russia's Turla espionage group are using a Windows backdoor called ShadowWraith that compiles and runs C# source code sent by its operators in memory on an infected machine, Microsoft said yesterday. Because the code arrives from the operators, the backdoor's behavior is set after infection rather than being fixed in the file. The company's threat."
     },
     {
-      "title": "Rustifarians or cRustacean? Rust grows ever more important in Linux",
-      "url": "https://www.theregister.com/columnists/2026/12/12/rustifarians-or-crustacean-rust-grows-ever-more-important-in-linux/5316030",
-      "date": "2026-12-12T08:33:00Z",
-      "source": "The Register",
-      "confirmed_by": 1,
-      "summary": "Rust in peace – Linux completely replaces its C Binder driver with a safer Rust version."
-    },
-    {
       "title": "Wyciek haseł oraz e-maili z Wizz Air. Co robić?",
       "url": "https://sekurak.pl/wyciek-hasel-oraz-e-maili-z-wizz-air-co-robic/",
       "date": "2026-12-12T08:22:55Z",
@@ -1514,76 +1506,12 @@
       "summary": "Zapraszamy do nowego wydania Weekendowej Lektury. Staraliśmy się, aby zebrane przez nas linki były ciekawe i różnorodne oraz dotyczyły spraw istotnych. Miłego klikania!"
     },
     {
-      "title": "Meta, Nvidia team up to juice PyTorch training performance for Muse",
-      "url": "https://www.theregister.com/systems/2026/12/11/meta-nvidia-team-up-to-juice-pytorch-training-performance-for-muse/5316245",
-      "date": "2026-12-11T21:56:04Z",
-      "source": "The Register",
-      "confirmed_by": 1,
-      "summary": "Tech titans claim up to 2x uplift in performance through software optimization alone. Up to 4x the perf on latest gen Vera Rubin GPUs."
-    },
-    {
-      "title": "Crypto-wizards beg OpenAI and Anthropic for access to latest super-models",
-      "url": "https://www.theregister.com/ai-and-ml/2026/12/11/crypto-wizards-beg-openai-and-anthropic-for-access-to-latest-super-models/5316228",
-      "date": "2026-12-11T21:14:28Z",
-      "source": "The Register",
-      "confirmed_by": 1,
-      "summary": "New limits on AI-assisted cryptanalysis hinder legitimate security research, signatories say in open letter."
-    },
-    {
-      "title": "Another critical Microsoft IIS zero-day under attack as crims keep hammering NemesIIS",
-      "url": "https://www.theregister.com/security/2026/12/11/another-critical-microsoft-iis-zero-day-under-attack-as-crims-keep-hammering-nemesiis/5316222",
-      "date": "2026-12-11T19:31:02Z",
-      "source": "The Register",
-      "confirmed_by": 1,
-      "summary": "'One of the most dangerous vulnerabilities I’ve seen in my career,' ThreatLocker CEO tells The Reg."
-    },
-    {
-      "title": "GitLab caught prompt-injecting its users with instructions to use its tools, follow rules",
-      "url": "https://www.theregister.com/security/2026/12/11/gitlab-caught-prompt-injecting-its-users-with-instructions-to-use-its-tools-follow-rules/5316189",
-      "date": "2026-12-11T17:56:49Z",
-      "source": "The Register",
-      "confirmed_by": 1,
-      "summary": "Repo slinger softens prompt language but leaves admins without an opt-out."
-    },
-    {
-      "title": "GitHub 'deeply sorry' after 'billing bug' slices large fees from one-time donations to open source maintainers",
-      "url": "https://www.theregister.com/saas/2026/12/11/github-deeply-sorry-after-billing-bug-slices-large-fees-from-one-time-donations-to-open-source-maintainers/5316149",
-      "date": "2026-12-11T17:15:00Z",
-      "source": "The Register",
-      "confirmed_by": 1,
-      "summary": "A rounding error for Microsoft. A big deal for open source developers."
-    },
-    {
       "title": "Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data",
       "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
       "date": "2026-12-11T16:41:37Z",
       "source": "The Hacker News",
       "confirmed_by": 1,
       "summary": "Threat actors have been observed exploiting a critical security flaw in Vite, a frontend build tool and development server, to deliver a Rust-based shellcode loader designed to deploy the Havoc command-and-control (C2) framework on compromised hosts. The vulnerability in question is CVE-2026-140097 (CVSS score: 9.1), an improper escaping vulnerability in Vite that could be exploited to achieve."
-    },
-    {
-      "title": "Ellison blames hospital differences as lawmakers grill Oracle over $17B VA deal hike",
-      "url": "https://www.theregister.com/public-sector/2026/12/11/ellison-blames-hospital-differences-as-lawmakers-grill-oracle-over-17b-va-deal-hike/5316155",
-      "date": "2026-12-11T16:25:00Z",
-      "source": "The Register",
-      "confirmed_by": 1,
-      "summary": "'Your system is failing, and yet you're getting more money'."
-    },
-    {
-      "title": "Twenty times faster in just six months: Inside an AI-native agentic software development lifecycle",
-      "url": "https://www.theregister.com/ai-and-ml/2026/12/11/sponsored-twenty-times-faster-in-just-six-months-inside-an-ai-native-agentic-software-development-lifecycle/5316033",
-      "date": "2026-12-11T16:00:00Z",
-      "source": "The Register",
-      "confirmed_by": 1,
-      "summary": "SPONSORED FEATURE: After speedy AI code generation rates led to downstream bottlenecks in CodeRabbit's SDLC, it undertook a revamp. It can now release code twenty times faster than just six months before."
-    },
-    {
-      "title": "ShinyHunters FBI data raid affected 100,000+ people, congressman reveals",
-      "url": "https://www.theregister.com/security/2026/12/11/shinyhunters-fbi-data-raid-affected-100000-people-congressman-reveals/5316143",
-      "date": "2026-12-11T15:48:14Z",
-      "source": "The Register",
-      "confirmed_by": 1,
-      "summary": "Jamie Raskin tears into director Kash Patel for litany of failures related to cybersecurity and broader conduct."
     },
     {
       "title": "Cyberatak na Certum z użyciem AI. Problemy z podpisem elektronicznym",
@@ -1600,14 +1528,6 @@
       "source": "CyberDefence24",
       "confirmed_by": 1,
       "summary": "Pajacyk został zhakowany, w wyniku czego doszło do wycieku danych. Sprawa dotyczy darczyńców, którzy dokonywali wpłat w okresie od lutego 2021 r. do 8 grudnia 2026 r."
-    },
-    {
-      "title": "VIP passports exposed by Swiss cheese border security",
-      "url": "https://www.theregister.com/security/2026/12/11/vip-passports-exposed-by-swiss-cheese-border-security/5316083",
-      "date": "2026-12-11T14:01:00Z",
-      "source": "The Register",
-      "confirmed_by": 1,
-      "summary": "Researcher accessed millions of records from 6 countries, including docs of world leaders, tech bosses, and royals."
     },
     {
       "title": "Pierwsza misja AI na Ukrainie. Inteligentne bezzałogowce z ważnym zadaniem na froncie",
@@ -1634,14 +1554,6 @@
       "summary": "TLDR: Certum będąca marką Asseco specjalizuje się &#8220;w usługach certyfikacyjnych potwierdzających tożsamość w internecie oraz dostarczamy rozwiązania zapewniające wiarygodność i bezpieczeństwo dokumentów, danych elektronicznych i urządzeń&#8221;. Spółka poinformowała o cyberataku który wykorzystywał AI. Dotkniętych jest mniej niż 0.1% użytkowników Certum, którzy zostali poinformowani o szczegółach oraz skutkach incydentu."
     },
     {
-      "title": "Server industry revenue nearly doubles as AI sucks the life out of everything else",
-      "url": "https://www.theregister.com/systems/2026/12/11/server-industry-revenue-nearly-doubles-as-ai-sucks-the-life-out-of-everything-else/5316095",
-      "date": "2026-12-11T13:26:00Z",
-      "source": "The Register",
-      "confirmed_by": 1,
-      "summary": "Buyers spent $227.6B in Q3, with GPU-accelerated systems accounting for 57%."
-    },
-    {
       "title": "Sanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model",
       "url": "https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/",
       "date": "2026-12-11T13:07:34Z",
@@ -1664,14 +1576,6 @@
       "source": "The Hacker News",
       "confirmed_by": 1,
       "summary": "Everything looked right. A television was listed at $599.99, the shopping cart showed the correct price, and checkout worked the way it should. But an AI agent testing the retail site challenged whether checkout would accept a different price supplied by the customer."
-    },
-    {
-      "title": "Microsoft admits Bluetooth hands-free calling problems after latest update",
-      "url": "https://www.theregister.com/os-platforms/2026/12/11/microsoft-admits-bluetooth-hands-free-calling-problems-after-latest-update/5316040",
-      "date": "2026-12-11T12:30:00Z",
-      "source": "The Register",
-      "confirmed_by": 1,
-      "summary": "Phone Link loses its voice as Redmond's 'days since last incident' counter stays at zero."
     },
     {
       "title": "Cyberatak na biznes.gov.pl. Gawkowski: prewencyjne wyłączenie",
@@ -1722,6 +1626,22 @@
       "summary": "Komisja Europejska przedstawiła pakiet DiversifyEU, mający wzmocnić bezpieczeństwo gospodarcze Wspólnoty. Bruksela chce ograniczyć zależność od zagranicznych dostawców, skuteczniej chronić europejskie przedsiębiorstwa i szybciej reagować na presję ekonomiczną ze strony innych państw. Szerokie propozycje obejmują też kwestie cyberbezpieczeństwa samochodów i ochrony tajemnic przedsiębiorstw."
     },
     {
+      "title": "Zakaz zdalnego dostępu do samochodów. UE reaguje na chińskie ryzyko",
+      "url": "https://cyberdefence24.pl/polityka-i-prawo/unia-europejska/zakaz-zdalnego-dostepu-do-samochodow-ue-reaguje-na-chinskie-ryzyko",
+      "date": "2026-12-11T10:38:02Z",
+      "source": "CyberDefence24",
+      "confirmed_by": 1,
+      "summary": "Komisja Europejska przedstawiła propozycję zmian w rozporządzeniu dotyczącym homologacji pojazdów. Nowe przepisy miałyby zmusić producentów spoza UE do wprowadzenia rozwiązań m.in. uniemożliwiających zdalny dostęp do ich pojazdów."
+    },
+    {
+      "title": "151 mln zł na AI w polskich urzędach. Jest porozumienie",
+      "url": "https://cyberdefence24.pl/biznes-i-finanse/151-mln-zl-na-ai-w-polskich-urzedach-jest-porozumienie",
+      "date": "2026-12-11T10:19:23Z",
+      "source": "CyberDefence24",
+      "confirmed_by": 1,
+      "summary": "Polska administracja ma otrzymać nowe narzędzia sztucznej inteligencji, które pomogą urzędnikom w codziennej pracy, a obywatelom w załatwianiu spraw przez internet. Centrum Projektów Polska Cyfrowa podpisało z Ministerstwem Cyfryzacji porozumienie dotyczące realizacji projektu AI HUB dla administracji publicznej. Na przedsięwzięcie przeznaczono 151 mln zł."
+    },
+    {
       "title": "30 mln zł kary dla ALAB za wyciek z 2023 r. Spółka się odwoła",
       "url": "https://niebezpiecznik.pl/post/niemal-30-mln-zl-kary-dla-alab-za-wyciek-sprzed-trzech-lat/",
       "date": "2026-12-11T10:10:56Z",
@@ -1762,12 +1682,36 @@
       "summary": "Citrix has published security updates to address multiple security flaws in customer-managed NetScaler ADC, NetScaler Gateway, and NetScaler Console products. \"As part of our commitment to continuously improving product security, Cloud Software Group has expanded its secure development lifecycle by integrating advanced, AI-assisted code analysis to proactively identify and remediate potential."
     },
     {
+      "title": "Hackers Use Malicious Chrome Extension to Hijack Bank Transfers and Hide Payment Fraud",
+      "url": "https://thehackernews.com/2026/12/hackers-use-malicious-chrome-extension.html",
+      "date": "2026-12-11T06:35:13Z",
+      "source": "The Hacker News",
+      "confirmed_by": 1,
+      "summary": "Attackers are using a malicious Chrome extension to take over online banking sessions and quietly reroute victims' money, the Milan-based fraud-prevention company Cleafy said this week. The kit, which the company calls WalletLink, runs inside the browser on a victim's Windows computer and changes the recipient, and sometimes the amount, of a transfer the victim makes themselves. It is also."
+    },
+    {
+      "title": "Microsoft Issues Emergency Patch for Another Actively Exploited IIS RCE Vulnerability",
+      "url": "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html",
+      "date": "2026-12-11T05:03:54Z",
+      "source": "The Hacker News",
+      "confirmed_by": 1,
+      "summary": "Microsoft has released an out-of-band security update for a critical vulnerability affecting Internet Information Services (IIS) that has been exploited in the wild. The vulnerability, CVE-2026-105519 (CVSS score: 8.1), is a case of remote code execution arising from improper resolution of path equivalence. \"Successful exploitation requires an affected application to use ASP.NET Forms."
+    },
+    {
       "title": "Uwaga, kolejna krytyczna podatność dotykająca IIS / Windows.",
       "url": "https://sekurak.pl/uwaga-kolejna-krytyczna-podatnosc-dotykajaca-iis-windows/",
       "date": "2026-12-10T22:27:20Z",
       "source": "Sekurak",
       "confirmed_by": 1,
       "summary": "Microsoft właśnie wypuścił awaryjną łatkę i zaznacza, że luka jest aktywnie wykorzystywana (zdalne wykonanie kodu w IIS, CVE-2026-105519). Podatność występuje co najmniej od Windows Server 2016. Uwaga, to nie jest podatność NemesIIS, o której pisaliśmy niedawno temu."
+    },
+    {
+      "title": "Critical Fortinet Flaw Allowing Unauthenticated Code Execution Under Active Exploitation",
+      "url": "https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html",
+      "date": "2026-12-10T18:44:25Z",
+      "source": "The Hacker News",
+      "confirmed_by": 1,
+      "summary": "A critical vulnerability impacting Fortinet FortiManager and FortiAnalyzer has come under active exploitation in the wild, the company has disclosed. Tracked as CVE-2026-147577 (CVSS score: 9.6), the flaw refers to a case of authentication bypass in the administrative interface. \"An improper authentication [CWE-287] vulnerability in FortiManager and FortiAnalyzer may allow an unauthenticated."
     },
     {
       "title": "Czy krzywe eliptyczne i RSA zostały złamane i czy przejście na PQC jest już niezbędne? Analiza najnowszych ostrzeżeń największych firm technologicznych.",
