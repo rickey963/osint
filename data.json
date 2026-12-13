@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-13T10:07:20Z",
+  "last_updated": "2026-12-13T10:08:00Z",
   "poland": [
     {
       "title": "Niemcy pobierają polskie emerytury. ZUS podał nowe dane",
@@ -406,10 +406,10 @@
     {
       "title": "Residents sift through rubble as Serbia seeks causes of deadly blast – latest updates",
       "url": "https://www.theguardian.com/world/live/2026/dec/13/serbia-aftermath-deadly-blast-explosive-factory-prva-iskra-baric-belgrade-latest-updates",
-      "date": "2026-12-13T09:33:13Z",
+      "date": "2026-12-13T09:54:22Z",
       "source": "The Guardian",
       "confirmed_by": 1,
-      "summary": "Blast at explosives factory near Belgrade killed at least 11 people and injured more than 1,700The epicentre of the blast, a facility run by state-owned defence and chemical manufacturing company Prva Iskra-Namenska Proizvodnja in the suburb of Baric, still smouldered on Sunday.Buildings and homes stood empty with windows blown out and roof tiles torn off. Lights flashed from emergency response vehicles.A powerful blast at the explosives factory Prva Iskr killed at least 11 people and injured more than 1,700, ripping through homes in Barič, an industrial area near Belgrade.Serbia’s acting defence minister, Bratislav Gašić, said he had not ruled out the possibility of “sabotage” and that “the responsibility of every individual must be established”.Acting President Aleksandar Cupic urged people to avoid speculation and has convened a meeting of the national security council for later today with senior government, army, security and intelligence figures.Pictures show residents trying to clear up the debris left behind after the blast damaged what could be thousands of homes.The explosion occurred at about 3am local time at the Prva Iskra defence industry factory that produced TNT and other high explosives in Barič, a town with a population of about 6,600.The explosion could be heard for several kilometres, lighting up the sky and triggering several smaller explosions. The factory complex appeared to have been levelled, leaving the burning wrecks of buildings.Serbia’s national seismological institute recorded a 2.8-magnitude tremor in the area after the explosion."
+      "summary": "Blast at explosives factory near Belgrade killed at least 11 people and injured more than 1,700The halls of Belgrade’s fairgrounds were being prepared for evacuees, according to the city’s secretary for defence, Darko Glavas.More than 300 were staying at elementary schools in the nearby town of Obrenovac, Red Cross representative Sanja Drezgic Ostojic said. Continue reading..."
     },
     {
       "title": "Britain's Burnham heads to G20 with ambitious AI aims - Reuters",
@@ -910,14 +910,6 @@
       "summary": "The Belgian king accepted Bart De Wever’s resignation on Saturday afternoon, plunging the country into political turmoil."
     },
     {
-      "title": "Hip-hop infuses every class at one of New York City’s newest public high schools - AP News",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQbmM4SVFNaEY1bnN4X0FpWFptM3FuQUlQdU1uZWtJMktkQWlIRzdONG5uZ3Rsd1I4aDFlS3p2ZnNEbEpwY0RsZHpKY0J5TGpLVUFwcml2MFl3em1KSEdQUElEM0NiQlVubThxbG5tZ1F2WkpOUkN3RUZzZlcxYzc0dHZEb1c1b1pwNElWVlM2OG41Q21YWGE0eVNn?oc=5",
-      "date": "2026-12-12T16:21:00Z",
-      "source": "Associated Press",
-      "confirmed_by": 1,
-      "summary": "Hip-hop infuses every class at one of New York City’s newest public high schools AP News."
-    },
-    {
       "title": "Residents described scenes ‘straight out of an American movie.’",
       "url": "https://www.nytimes.com/live/2026/12/12/world/serbia-factory-explosion/residents-described-scenes-straight-out-of-an-american-movie",
       "date": "2026-12-12T16:16:24Z",
@@ -1004,6 +996,14 @@
       "source": "Associated Press",
       "confirmed_by": 1,
       "summary": "Trump orders federal cybersecurity review as AI-fueled attacks hit states AP News."
+    },
+    {
+      "title": "Wall Street halts a global sell-off after oil prices drop and AI stocks stabilize, at least for now - AP News",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQeW5RS2pLR2NvaFBYWFNHTlZmQ0hkQkx2SlQ5VFRfY2dfd3FRM1JWUWcwTnpGaHZUQUdGT1Y1b3BxbmUyVHRnc1lhelc1WEhYLUZ0Ylk0YWF4TWdpTFhPZWw0NmVZVlNCVHU1Y0dJSEJCbmJsTUlyNUF1MUgtWjgwZmltTkllMk52OGxBWWtaT25rSGFNRUtza3IyWVZWOHZ1eXA0?oc=5",
+      "date": "2026-12-11T21:47:00Z",
+      "source": "Associated Press",
+      "confirmed_by": 1,
+      "summary": "Wall Street halts a global sell-off after oil prices drop and AI stocks stabilize, at least for now AP News."
     }
   ],
   "technology": [
@@ -1410,6 +1410,14 @@
   ],
   "cybersecurity": [
     {
+      "title": "Voyager 1 resumes talking to engineers after a computer reset",
+      "url": "https://www.theregister.com/offbeat/2026/12/13/voyager-1-resumes-talking-to-engineers-after-a-computer-reset/5316115",
+      "date": "2026-12-13T08:33:00Z",
+      "source": "The Register",
+      "confirmed_by": 1,
+      "summary": "Have you tried turning it off and on again? Allow two days for a reply."
+    },
+    {
       "title": "Wojna bez wystrzału. Jak NATO szykuje się do cyberwojny?",
       "url": "https://cyberdefence24.pl/armia-i-sluzby/wojna-bez-wystrzalu-jak-nato-szykuje-sie-do-cyberwojny",
       "date": "2026-12-13T07:42:40Z",
@@ -1482,6 +1490,14 @@
       "summary": "Attackers suspected of belonging to Russia's Turla espionage group are using a Windows backdoor called ShadowWraith that compiles and runs C# source code sent by its operators in memory on an infected machine, Microsoft said yesterday. Because the code arrives from the operators, the backdoor's behavior is set after infection rather than being fixed in the file. The company's threat."
     },
     {
+      "title": "Rustifarians or cRustacean? Rust grows ever more important in Linux",
+      "url": "https://www.theregister.com/columnists/2026/12/12/rustifarians-or-crustacean-rust-grows-ever-more-important-in-linux/5316030",
+      "date": "2026-12-12T08:33:00Z",
+      "source": "The Register",
+      "confirmed_by": 1,
+      "summary": "Rust in peace – Linux completely replaces its C Binder driver with a safer Rust version."
+    },
+    {
       "title": "Wyciek haseł oraz e-maili z Wizz Air. Co robić?",
       "url": "https://sekurak.pl/wyciek-hasel-oraz-e-maili-z-wizz-air-co-robic/",
       "date": "2026-12-12T08:22:55Z",
@@ -1522,12 +1538,76 @@
       "summary": "Zapraszamy do nowego wydania Weekendowej Lektury. Staraliśmy się, aby zebrane przez nas linki były ciekawe i różnorodne oraz dotyczyły spraw istotnych. Miłego klikania!"
     },
     {
+      "title": "Meta, Nvidia team up to juice PyTorch training performance for Muse",
+      "url": "https://www.theregister.com/systems/2026/12/11/meta-nvidia-team-up-to-juice-pytorch-training-performance-for-muse/5316245",
+      "date": "2026-12-11T21:56:04Z",
+      "source": "The Register",
+      "confirmed_by": 1,
+      "summary": "Tech titans claim up to 2x uplift in performance through software optimization alone. Up to 4x the perf on latest gen Vera Rubin GPUs."
+    },
+    {
+      "title": "Crypto-wizards beg OpenAI and Anthropic for access to latest super-models",
+      "url": "https://www.theregister.com/ai-and-ml/2026/12/11/crypto-wizards-beg-openai-and-anthropic-for-access-to-latest-super-models/5316228",
+      "date": "2026-12-11T21:14:28Z",
+      "source": "The Register",
+      "confirmed_by": 1,
+      "summary": "New limits on AI-assisted cryptanalysis hinder legitimate security research, signatories say in open letter."
+    },
+    {
+      "title": "Another critical Microsoft IIS zero-day under attack as crims keep hammering NemesIIS",
+      "url": "https://www.theregister.com/security/2026/12/11/another-critical-microsoft-iis-zero-day-under-attack-as-crims-keep-hammering-nemesiis/5316222",
+      "date": "2026-12-11T19:31:02Z",
+      "source": "The Register",
+      "confirmed_by": 1,
+      "summary": "'One of the most dangerous vulnerabilities I’ve seen in my career,' ThreatLocker CEO tells The Reg."
+    },
+    {
+      "title": "GitLab caught prompt-injecting its users with instructions to use its tools, follow rules",
+      "url": "https://www.theregister.com/security/2026/12/11/gitlab-caught-prompt-injecting-its-users-with-instructions-to-use-its-tools-follow-rules/5316189",
+      "date": "2026-12-11T17:56:49Z",
+      "source": "The Register",
+      "confirmed_by": 1,
+      "summary": "Repo slinger softens prompt language but leaves admins without an opt-out."
+    },
+    {
+      "title": "GitHub 'deeply sorry' after 'billing bug' slices large fees from one-time donations to open source maintainers",
+      "url": "https://www.theregister.com/saas/2026/12/11/github-deeply-sorry-after-billing-bug-slices-large-fees-from-one-time-donations-to-open-source-maintainers/5316149",
+      "date": "2026-12-11T17:15:00Z",
+      "source": "The Register",
+      "confirmed_by": 1,
+      "summary": "A rounding error for Microsoft. A big deal for open source developers."
+    },
+    {
       "title": "Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data",
       "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
       "date": "2026-12-11T16:41:37Z",
       "source": "The Hacker News",
       "confirmed_by": 1,
       "summary": "Threat actors have been observed exploiting a critical security flaw in Vite, a frontend build tool and development server, to deliver a Rust-based shellcode loader designed to deploy the Havoc command-and-control (C2) framework on compromised hosts. The vulnerability in question is CVE-2026-140097 (CVSS score: 9.1), an improper escaping vulnerability in Vite that could be exploited to achieve."
+    },
+    {
+      "title": "Ellison blames hospital differences as lawmakers grill Oracle over $17B VA deal hike",
+      "url": "https://www.theregister.com/public-sector/2026/12/11/ellison-blames-hospital-differences-as-lawmakers-grill-oracle-over-17b-va-deal-hike/5316155",
+      "date": "2026-12-11T16:25:00Z",
+      "source": "The Register",
+      "confirmed_by": 1,
+      "summary": "'Your system is failing, and yet you're getting more money'."
+    },
+    {
+      "title": "Twenty times faster in just six months: Inside an AI-native agentic software development lifecycle",
+      "url": "https://www.theregister.com/ai-and-ml/2026/12/11/sponsored-twenty-times-faster-in-just-six-months-inside-an-ai-native-agentic-software-development-lifecycle/5316033",
+      "date": "2026-12-11T16:00:00Z",
+      "source": "The Register",
+      "confirmed_by": 1,
+      "summary": "SPONSORED FEATURE: After speedy AI code generation rates led to downstream bottlenecks in CodeRabbit's SDLC, it undertook a revamp. It can now release code twenty times faster than just six months before."
+    },
+    {
+      "title": "ShinyHunters FBI data raid affected 100,000+ people, congressman reveals",
+      "url": "https://www.theregister.com/security/2026/12/11/shinyhunters-fbi-data-raid-affected-100000-people-congressman-reveals/5316143",
+      "date": "2026-12-11T15:48:14Z",
+      "source": "The Register",
+      "confirmed_by": 1,
+      "summary": "Jamie Raskin tears into director Kash Patel for litany of failures related to cybersecurity and broader conduct."
     },
     {
       "title": "Cyberatak na Certum z użyciem AI. Problemy z podpisem elektronicznym",
@@ -1544,6 +1624,14 @@
       "source": "CyberDefence24",
       "confirmed_by": 1,
       "summary": "Pajacyk został zhakowany, w wyniku czego doszło do wycieku danych. Sprawa dotyczy darczyńców, którzy dokonywali wpłat w okresie od lutego 2021 r. do 8 grudnia 2026 r."
+    },
+    {
+      "title": "VIP passports exposed by Swiss cheese border security",
+      "url": "https://www.theregister.com/security/2026/12/11/vip-passports-exposed-by-swiss-cheese-border-security/5316083",
+      "date": "2026-12-11T14:01:00Z",
+      "source": "The Register",
+      "confirmed_by": 1,
+      "summary": "Researcher accessed millions of records from 6 countries, including docs of world leaders, tech bosses, and royals."
     },
     {
       "title": "Pierwsza misja AI na Ukrainie. Inteligentne bezzałogowce z ważnym zadaniem na froncie",
@@ -1570,6 +1658,14 @@
       "summary": "TLDR: Certum będąca marką Asseco specjalizuje się &#8220;w usługach certyfikacyjnych potwierdzających tożsamość w internecie oraz dostarczamy rozwiązania zapewniające wiarygodność i bezpieczeństwo dokumentów, danych elektronicznych i urządzeń&#8221;. Spółka poinformowała o cyberataku który wykorzystywał AI. Dotkniętych jest mniej niż 0.1% użytkowników Certum, którzy zostali poinformowani o szczegółach oraz skutkach incydentu."
     },
     {
+      "title": "Server industry revenue nearly doubles as AI sucks the life out of everything else",
+      "url": "https://www.theregister.com/systems/2026/12/11/server-industry-revenue-nearly-doubles-as-ai-sucks-the-life-out-of-everything-else/5316095",
+      "date": "2026-12-11T13:26:00Z",
+      "source": "The Register",
+      "confirmed_by": 1,
+      "summary": "Buyers spent $227.6B in Q3, with GPU-accelerated systems accounting for 57%."
+    },
+    {
       "title": "Sanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model",
       "url": "https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/",
       "date": "2026-12-11T13:07:34Z",
@@ -1592,6 +1688,14 @@
       "source": "The Hacker News",
       "confirmed_by": 1,
       "summary": "Everything looked right. A television was listed at $599.99, the shopping cart showed the correct price, and checkout worked the way it should. But an AI agent testing the retail site challenged whether checkout would accept a different price supplied by the customer."
+    },
+    {
+      "title": "Microsoft admits Bluetooth hands-free calling problems after latest update",
+      "url": "https://www.theregister.com/os-platforms/2026/12/11/microsoft-admits-bluetooth-hands-free-calling-problems-after-latest-update/5316040",
+      "date": "2026-12-11T12:30:00Z",
+      "source": "The Register",
+      "confirmed_by": 1,
+      "summary": "Phone Link loses its voice as Redmond's 'days since last incident' counter stays at zero."
     },
     {
       "title": "Cyberatak na biznes.gov.pl. Gawkowski: prewencyjne wyłączenie",
@@ -1618,6 +1722,14 @@
       "summary": "The May supply chain attack on GitHub exposed information that some of its enterprise customers had supplied to the company. The theft is now put at about 4,300 internal repositories, around 500 more than first reported. Affected customers were notified yesterday, when the Microsoft-owned developer platform published the findings of its completed review."
     },
     {
+      "title": "NHS spending on Palantir project will be three times more than planned",
+      "url": "https://www.theregister.com/public-sector/2026/12/11/nhs-spending-on-palantir-project-will-be-three-times-more-than-planned/5316071",
+      "date": "2026-12-11T11:45:00Z",
+      "source": "The Register",
+      "confirmed_by": 1,
+      "summary": "Relationship with US spy-tech firm started with a £1 deal, but UK.gov now projects spending on health platform will hit £570M."
+    },
+    {
       "title": "Jak społeczność Sekurak.Academy rządziła na dwudniowym MSHP 2026",
       "url": "https://sekurak.pl/jak-spolecznosc-sekurak-academy-rzadzila-na-dwudniowym-mshp-2026/",
       "date": "2026-12-11T11:43:08Z",
@@ -1632,22 +1744,6 @@
       "source": "Sekurak",
       "confirmed_by": 1,
       "summary": "W Polsce marki KFC / Pizza Hut obsługuje jedna firma (AmRest), stąd wyciekiem objęci są klienci obu marek (którzy zamawiali dostawę w przedziale od 5.12.2025 do 6.12.2026). AmRest przesłał właśnie do klientów taką informację: Kontaktujemy się z Tobą w związku z naruszeniem ochrony danych osobowych, o którym poinformowała nas firma... Artykuł Wyciek danych z KFC / Pizza Hut pochodzi z serwisu Sekurak."
-    },
-    {
-      "title": "Koniec ryzykownych zależności? KE przedstawia nowe propozycje",
-      "url": "https://cyberdefence24.pl/polityka-i-prawo/unia-europejska/koniec-ryzykownych-zaleznosci-ke-przedstawia-nowe-propozycje",
-      "date": "2026-12-11T11:33:14Z",
-      "source": "CyberDefence24",
-      "confirmed_by": 1,
-      "summary": "Komisja Europejska przedstawiła pakiet DiversifyEU, mający wzmocnić bezpieczeństwo gospodarcze Wspólnoty. Bruksela chce ograniczyć zależność od zagranicznych dostawców, skuteczniej chronić europejskie przedsiębiorstwa i szybciej reagować na presję ekonomiczną ze strony innych państw. Szerokie propozycje obejmują też kwestie cyberbezpieczeństwa samochodów i ochrony tajemnic przedsiębiorstw."
-    },
-    {
-      "title": "Zakaz zdalnego dostępu do samochodów. UE reaguje na chińskie ryzyko",
-      "url": "https://cyberdefence24.pl/polityka-i-prawo/unia-europejska/zakaz-zdalnego-dostepu-do-samochodow-ue-reaguje-na-chinskie-ryzyko",
-      "date": "2026-12-11T10:38:02Z",
-      "source": "CyberDefence24",
-      "confirmed_by": 1,
-      "summary": "Komisja Europejska przedstawiła propozycję zmian w rozporządzeniu dotyczącym homologacji pojazdów. Nowe przepisy miałyby zmusić producentów spoza UE do wprowadzenia rozwiązań m.in. uniemożliwiających zdalny dostęp do ich pojazdów."
     },
     {
       "title": "30 mln zł kary dla ALAB za wyciek z 2023 r. Spółka się odwoła",
@@ -1688,22 +1784,6 @@
       "source": "The Hacker News",
       "confirmed_by": 1,
       "summary": "Citrix has published security updates to address multiple security flaws in customer-managed NetScaler ADC, NetScaler Gateway, and NetScaler Console products. \"As part of our commitment to continuously improving product security, Cloud Software Group has expanded its secure development lifecycle by integrating advanced, AI-assisted code analysis to proactively identify and remediate potential."
-    },
-    {
-      "title": "Hackers Use Malicious Chrome Extension to Hijack Bank Transfers and Hide Payment Fraud",
-      "url": "https://thehackernews.com/2026/12/hackers-use-malicious-chrome-extension.html",
-      "date": "2026-12-11T06:35:13Z",
-      "source": "The Hacker News",
-      "confirmed_by": 1,
-      "summary": "Attackers are using a malicious Chrome extension to take over online banking sessions and quietly reroute victims' money, the Milan-based fraud-prevention company Cleafy said this week. The kit, which the company calls WalletLink, runs inside the browser on a victim's Windows computer and changes the recipient, and sometimes the amount, of a transfer the victim makes themselves. It is also."
-    },
-    {
-      "title": "Microsoft Issues Emergency Patch for Another Actively Exploited IIS RCE Vulnerability",
-      "url": "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html",
-      "date": "2026-12-11T05:03:54Z",
-      "source": "The Hacker News",
-      "confirmed_by": 1,
-      "summary": "Microsoft has released an out-of-band security update for a critical vulnerability affecting Internet Information Services (IIS) that has been exploited in the wild. The vulnerability, CVE-2026-105519 (CVSS score: 8.1), is a case of remote code execution arising from improper resolution of path equivalence. \"Successful exploitation requires an affected application to use ASP.NET Forms."
     },
     {
       "title": "Uwaga, kolejna krytyczna podatność dotykająca IIS / Windows.",
@@ -1980,20 +2060,20 @@
       "summary": "REMAK-ENERGOMONTAŻ SA (42/2026) Zawarcie Porozumienia BiznesRadar."
     },
     {
-      "title": "REMAK-ENERGOMONTAŻ SA (41/2026) Zawarcie Umowy - BiznesRadar",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNcUVFVWE3RWc2WGxNVV8yU0JFM3lYMVdvZTlUeWJvUl9lLUs2VUdTQlBCdjZYZE1qNDJvamFXY0ZZRmRKQVQ1cmxKd2pISVVPQVdUQXkyZVQzdW9BdWR1TTA2M2hfd3djQld6U2xsbkh6QTFXZVdrTlJ5RnBZVlU2MWMyM1MtUmc?oc=5",
-      "date": "2026-12-11T16:23:00Z",
-      "source": "Biznesradar",
-      "confirmed_by": 1,
-      "summary": "REMAK-ENERGOMONTAŻ SA (41/2026) Zawarcie Umowy BiznesRadar."
-    },
-    {
       "title": "LOKATY BUDOWLANE SA (17/2026) Zmiana harmonogramu publikacji raportów okresowych - BiznesRadar",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZVhpX1FEYlV0UVQ4aG8tZFczaVhtSkEtZ1FYVnZ5S3J3TlhwODZnVS1QOWlRMU5fUzdwekJESmRzMFJodXFFYUktNlV5TjZ4UDdQUFREaDd4N1VFS2tQUDQxVWgxTkt1UWZPcjFsbFVCaUFpZjA4bGJTTXZOSFIwV0Q3OEh4NjZtODVvM1B3RjVuUEhrejZld0lLSlhPS0dqX2ZYNHVKZEZKMzRjZ0dzWklBWVk?oc=5",
       "date": "2026-12-11T16:18:00Z",
       "source": "Biznesradar",
       "confirmed_by": 1,
       "summary": "LOKATY BUDOWLANE SA (17/2026) Zmiana harmonogramu publikacji raportów okresowych BiznesRadar."
+    },
+    {
+      "title": "Notowania KGH (KGHM) - BiznesRadar",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE93X2pxOFBoSkVlMElfMjdhVGJqM0VlQlNaTDVoSFBrN3U1SXJHeURLRVRmV2RPbnZrdU9hcVFscUhzdUYyaUN3SHpzTDAxTURJbWtr?oc=5",
+      "date": "2026-12-11T16:04:39Z",
+      "source": "Biznesradar",
+      "confirmed_by": 1,
+      "summary": "Notowania KGH (KGHM) BiznesRadar."
     },
     {
       "title": "Gorzko u Rozkosznego. Czy afera ciastowa to koniec kulinarnego influencera? - Forbes",
