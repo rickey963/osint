@@ -1,6 +1,14 @@
 {
-  "last_updated": "2026-12-13T19:21:38Z",
+  "last_updated": "2026-12-13T19:26:38Z",
   "poland": [
+    {
+      "title": "Nawrocki dla \"Sunday Times\": Niechęć wobec Trumpa szkodzi bezpieczeństwu Europy",
+      "url": "https://wiadomosci.gazeta.pl/polityka/7,198012,33178494,nawrocki-dla-sunday-times-niechec-wobec-trumpa-szkodzi-bezpieczenstwu.html?utm_source=RSS&utm_medium=RSS&utm_campaign=10199882",
+      "date": "2026-12-13T19:24:00Z",
+      "source": "Gazeta Wyborcza",
+      "confirmed_by": 1,
+      "summary": "Budowanie niechęci i pesymizmu wobec prezydenta USA Donalda Trumpa grozi zniszczeniem fundamentów NATO i jest niezgodne z budową silnego europejskiego bezpieczeństwa - ocenił prezydent Karol Nawrocki w wywiadzie dla \"Sunday Times\". W rozmowie odniósł się także do pomysłu zestrzeliwania rosyjskich pocisków nad Ukrainą i wyjściu Polski z UE."
+    },
     {
       "title": "\"Współczuję kolejnemu rządowi\". Ekspert o prognozach ekonomistów",
       "url": "https://www.polsatnews.pl/gosc-wydarzen/2026-12-13/wspolczuje-kolejnemu-rzadowi-ekspert-o-prognozach-ekonomistow/",
@@ -274,14 +282,6 @@
       "summary": "Od niedzieli pasażerów kolei obowiązuje zmieniony rozkład jazdy, a PKP Intercity przewidziało w nim 600 połączeń każdego dnia, czyli o 69 więcej niż wcześniej. Prezes PKP PLK Piotr Wyborski ocenił, że przygotowany plan jest rekordowy w dziejach spółki."
     },
     {
-      "title": "\"WSJ\": Europa stoi na krawędzi wojny. \"Rosja nas wyprzedziła\"",
-      "url": "https://wiadomosci.gazeta.pl/swiat/7,198075,33178038,wsj-europa-stoi-na-krawedzi-wojny-rosja-nas-wyprzedzila.html?utm_source=RSS&utm_medium=RSS&utm_campaign=10199882",
-      "date": "2026-12-13T11:19:00Z",
-      "source": "Gazeta Wyborcza",
-      "confirmed_by": 1,
-      "summary": "\"Europa znalazła się w obliczu nowego rodzaju konfliktu z Rosją\" - pisze \"The Wall Street Journal\". Zdaniem ekspertów państwa NATO powinny przygotować się na dalszą eskalację wojny hybrydowej prowadzonej przez Kreml."
-    },
-    {
       "title": "\"Koniec globalizmu\". Mocne słowa wiceprezydenta USA",
       "url": "https://businessinsider.com.pl/polityka/jd-vance-oglasza-koniec-ery-globalizmu-nowe-reguly-dla-biznesu-w-usa/j616rqg",
       "date": "2026-12-13T10:45:25Z",
@@ -403,6 +403,14 @@
     }
   ],
   "world_security": [
+    {
+      "title": "Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US",
+      "url": "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-13T19:22:18Z",
+      "source": "BBC News",
+      "confirmed_by": 1,
+      "summary": "More than 100 rallies were held on Saturday in at least 84 cities as protesters demanded accountability for the killing of \"Jacky\" and better public safety."
+    },
     {
       "title": "Bondi anniversary latest updates: Surf lifesaving club president says ‘no one died alone that night’ as flags lowered around Bondi",
       "url": "https://www.theguardian.com/australia-news/live/2026/dec/14/bondi-beach-terror-attack-one-year-anniversary-ntwnfb",
@@ -682,14 +690,6 @@
       "source": "BBC News",
       "confirmed_by": 1,
       "summary": "The Malaysia Airlines plane disappeared in 2014. Even if the wreckage were found today, would it tell us anything about what happened?"
-    },
-    {
-      "title": "Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US",
-      "url": "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-13T00:13:23Z",
-      "source": "BBC News",
-      "confirmed_by": 1,
-      "summary": "More than 100 rallies were held on Saturday in at least 84 cities as protesters demanded accountability for the killing of \"Jacky\" and better public safety."
     },
     {
       "title": "Volunteers give mattresses and food to those displaced by Serbian blast",
@@ -1008,6 +1008,22 @@
   ],
   "technology": [
     {
+      "title": "AI is writing the equivalent of the public internet every 15 days",
+      "url": "https://www.sid.ai/research/llm-output-vs-human-text",
+      "date": "2026-12-13T19:06:06Z",
+      "source": "Hacker News",
+      "confirmed_by": 1,
+      "summary": "Article URL: https://www.sid.ai/research/llm-output-vs-human-text Comments URL: https://news.ycombinator.com/item?id=50879862 Points: 13 # Comments: 5."
+    },
+    {
+      "title": "Google Fi adds Verizon as a second 5G network",
+      "url": "https://blog.google/products-and-platforms/products/google-fi-wireless/super-network/",
+      "date": "2026-12-13T18:56:23Z",
+      "source": "Hacker News",
+      "confirmed_by": 1,
+      "summary": "Article URL: https://blog.google/products-and-platforms/products/google-fi-wireless/super-network/ Comments URL: https://news.ycombinator.com/item?id=50879762 Points: 12 # Comments: 2."
+    },
+    {
       "title": "Xi Jinping and other Chinese leaders warn of AI bubble risks, from a US bust hitting China's exports to local government-backed data centers sitting idle (Bloomberg)",
       "url": "https://www.techmeme.com/261213/p17#a261213p17",
       "date": "2026-12-13T18:56:00Z",
@@ -1021,7 +1037,7 @@
       "date": "2026-12-13T18:47:49Z",
       "source": "Hacker News",
       "confirmed_by": 1,
-      "summary": "Article URL: https://www.air.security/blog-posts/ai-hulud Comments URL: https://news.ycombinator.com/item?id=50879674 Points: 11 # Comments: 1."
+      "summary": "Article URL: https://www.air.security/blog-posts/ai-hulud Comments URL: https://news.ycombinator.com/item?id=50879674 Points: 38 # Comments: 11."
     },
     {
       "title": "Im mocniej śpisz, tym lepiej się wysypiasz. Nauka mówi, dlaczego tak jest",
@@ -1030,14 +1046,6 @@
       "source": "Antyweb",
       "confirmed_by": 1,
       "summary": "Im większy był udział wolnych fal delta w zapisie EEG, tym szybciej i lepiej woda pokonywała barierę krew-mózg. Badacze z Uniwersytetu Południowej Kalifornii. Ta sama zależność nie tyczy się jednak krwi."
-    },
-    {
-      "title": "Ask HN: AI Engineers, how do you deal with overwhelm?",
-      "url": "https://news.ycombinator.com/item?id=50879332",
-      "date": "2026-12-13T18:11:13Z",
-      "source": "Hacker News",
-      "confirmed_by": 1,
-      "summary": "this has been happening to me for a long time now, but I'm curious if others are dealing with the sense of being out ran by your own work, and never being able to stay afloat. I've felt like I can do too much and then every two or so weeks I like... cognitively molt and need to reset by taking a beat and cataloging everything I've done, seeing if I left anything behind by accident, figuring out what I need to refocus on, etc."
     },
     {
       "title": "Trzeci raz w tym tygodniu zmieniam hasło i Tobie też radzę. Zobacz, dlaczego",
@@ -1069,7 +1077,7 @@
       "date": "2026-12-13T17:06:04Z",
       "source": "Hacker News",
       "confirmed_by": 1,
-      "summary": "Article URL: https://www.politico.com/news/2026/12/12/ndas-tech-companies-no-more-01204006 Comments URL: https://news.ycombinator.com/item?id=50878719 Points: 48 # Comments: 20."
+      "summary": "Article URL: https://www.politico.com/news/2026/12/12/ndas-tech-companies-no-more-01204006 Comments URL: https://news.ycombinator.com/item?id=50878719 Points: 55 # Comments: 22."
     },
     {
       "title": "Masz telefon Samsunga? Ustaw tę funkcję, zanim zgubisz smartfon",
@@ -1133,7 +1141,7 @@
       "date": "2026-12-13T15:46:35Z",
       "source": "Hacker News",
       "confirmed_by": 1,
-      "summary": "Article URL: https://jyn.dev/rust-needs-to-decentralize/ Comments URL: https://news.ycombinator.com/item?id=50877748 Points: 35 # Comments: 6."
+      "summary": "Article URL: https://jyn.dev/rust-needs-to-decentralize/ Comments URL: https://news.ycombinator.com/item?id=50877748 Points: 44 # Comments: 10."
     },
     {
       "title": "Researchers: planting \"game lures\" like Tetris in an AWS environment slowed malicious AI agents, reducing achieved attack objectives by 21% across seven models (Bill Toulas/BleepingComputer)",
@@ -1181,7 +1189,7 @@
       "date": "2026-12-13T14:28:14Z",
       "source": "Hacker News",
       "confirmed_by": 1,
-      "summary": "Article URL: https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/ Comments URL: https://news.ycombinator.com/item?id=50876802 Points: 222 # Comments: 119."
+      "summary": "Article URL: https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/ Comments URL: https://news.ycombinator.com/item?id=50876802 Points: 230 # Comments: 122."
     },
     {
       "title": "Deterministic BitTorrent Infohashes for Open-Weight Models",
@@ -1189,7 +1197,7 @@
       "date": "2026-12-13T14:26:20Z",
       "source": "Hacker News",
       "confirmed_by": 1,
-      "summary": "Article URL: https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md Comments URL: https://news.ycombinator.com/item?id=50876782 Points: 132 # Comments: 25."
+      "summary": "Article URL: https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md Comments URL: https://news.ycombinator.com/item?id=50876782 Points: 140 # Comments: 28."
     },
     {
       "title": "I turned my hometown into a 144 km² open world by talking to an old Echo Dot",
@@ -1197,7 +1205,7 @@
       "date": "2026-12-13T14:14:38Z",
       "source": "Hacker News",
       "confirmed_by": 1,
-      "summary": "Article URL: https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/ Comments URL: https://news.ycombinator.com/item?id=50876644 Points: 208 # Comments: 100."
+      "summary": "Article URL: https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/ Comments URL: https://news.ycombinator.com/item?id=50876644 Points: 214 # Comments: 103."
     },
     {
       "title": "Analysis: US PC prices rose 10.5% in the year to November, while Eurozone prices rose 13%+ in the year to October, more than twice the overall inflation rate (Financial Times)",
@@ -1318,14 +1326,6 @@
       "source": "Benchmark.pl",
       "confirmed_by": 1,
       "summary": "MSI odświeżyło jedną z ciekawszych płyt głównych pod procesory AMD Ryzen. Sprawdziłem, co potrafi model MAG X870E Tomahawk MAX WIFI. I od razu powiem, że nowa wersja nie przynosi rewolucji, ale wprowadza kilka zmian, które mogą zainteresować entuzjastów."
-    },
-    {
-      "title": "A look at the increasingly prevalent companies and academic facilities that combine robotics and AI to keep a constant cycle of experiments running (Rachel Brazil/Knowable Magazine)",
-      "url": "https://www.techmeme.com/261213/p10#a261213p10",
-      "date": "2026-12-13T07:00:00Z",
-      "source": "Techmeme",
-      "confirmed_by": 1,
-      "summary": "Rachel Brazil / Knowable Magazine: A look at the increasingly prevalent companies and academic facilities that combine robotics and AI to keep a constant cycle of experiments running &mdash; Fully automated setups would conduct experiments from A to Z &mdash; designing, executing, analyzing, then planning the next round &hellip;."
     },
     {
       "title": "For sale: Custom space program, ready to launch",
@@ -1940,6 +1940,14 @@
       "summary": "Od 13 grudnia zmiana rozkładu jazy na kolei. Więcej pociągów, krótszy czas przejazdu, nowe połączenia i przywrócone trasy Forsal.pl."
     },
     {
+      "title": "Rynek nieruchomości komercyjnych w 2027 roku. Gdzie inwestorzy będą szukać okazji? - Forsal.pl",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPaXBKNHd0ckdHQkVOWE1HSzEyMlNvNEZtRjRfRGdtRmp2TFRpMkNSNjQtbmxNRmlwMkNNQmdYUlVaLW9jaDZ3bE1CeENWck9LTEFfUG5qcE9nNkhpMW40QWRRNnRCTWdJazg0UUxZQ0RSZ0wyT1o0am4taC1BUWd1b1R1M0djVnNvOGkxWlprcl9XdEJMXzRqMi03SXhsbXhZZmFOOGx2ZDkwekV5U3RBSjZNVldvbTFNcHJqbXJGQjFvTl9zcjRRTjdtZE93cjRsbGFkaFdEWDN0N3dlSGdR?oc=5",
+      "date": "2026-12-13T05:53:00Z",
+      "source": "Forsal.pl",
+      "confirmed_by": 1,
+      "summary": "Rynek nieruchomości komercyjnych w 2027 roku. Gdzie inwestorzy będą szukać okazji? Forsal.pl."
+    },
+    {
       "title": "Branża, której się nie widzi. Boją się Chin. \"Bez naszych produktów nie będzie przemysłu\"",
       "url": "https://www.money.pl/gospodarka/branza-ktorej-sie-nie-widzi-boja-sie-chin-bez-naszych-produktow-nie-bedzie-przemyslu-7359117013502336a.html",
       "date": "2026-12-13T04:37:04Z",
@@ -2068,6 +2076,14 @@
       "summary": "MONNARI TRADE SA (164/2026) Skup akcji własnych BiznesRadar."
     },
     {
+      "title": "DITIX SA (4/2026) Nabycie akcji własnych. - BiznesRadar",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE42TERmOFZJb3RMeUtuczRQalM0Q0k2ekFvcmhoZU1IUzhXQUhrekVEdnAtOWx3RWRZcFlFVHlwV01XVnVkZWc0Z3ZyZ011TWk5VUdJZldmeTdBQ2toS2FXb1F5TUVjUlFNN2xZT0w1VU5BRmQ4bmIxbXFHZXotR28?oc=5",
+      "date": "2026-12-11T16:35:00Z",
+      "source": "Biznesradar",
+      "confirmed_by": 1,
+      "summary": "DITIX SA (4/2026) Nabycie akcji własnych. BiznesRadar."
+    },
+    {
       "title": "LOKATY BUDOWLANE SA (17/2026) Zmiana harmonogramu publikacji raportów okresowych - BiznesRadar",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZVhpX1FEYlV0UVQ4aG8tZFczaVhtSkEtZ1FYVnZ5S3J3TlhwODZnVS1QOWlRMU5fUzdwekJESmRzMFJodXFFYUktNlV5TjZ4UDdQUFREaDd4N1VFS2tQUDQxVWgxTkt1UWZPcjFsbFVCaUFpZjA4bGJTTXZOSFIwV0Q3OEh4NjZtODVvM1B3RjVuUEhrejZld0lLSlhPS0dqX2ZYNHVKZEZKMzRjZ0dzWklBWVk?oc=5",
       "date": "2026-12-11T16:18:00Z",
@@ -2106,14 +2122,6 @@
       "source": "Biznesradar",
       "confirmed_by": 1,
       "summary": "Notowania NTT (NTTSYSTEM) BiznesRadar."
-    },
-    {
-      "title": "Notowania LPP - BiznesRadar",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5rYkY1eVB6dU95UUtZTmd1bmpTcG42M21EMlQ1M0hNZjdNdERqQXVoSTFKaFFFYWVwOUF5YWRJUkZUcGFqbmtwVW14V3lFUzRnaFE?oc=5",
-      "date": "2026-12-11T16:00:18Z",
-      "source": "Biznesradar",
-      "confirmed_by": 1,
-      "summary": "Notowania LPP BiznesRadar."
     },
     {
       "title": "Gorzko u Rozkosznego. Czy afera ciastowa to koniec kulinarnego influencera? - Forbes",
@@ -2202,14 +2210,6 @@
       "source": "300Gospodarka",
       "confirmed_by": 1,
       "summary": "Mniej Polaków chce zadłużać się na święta, ale ci, którzy biorą to pod uwagę, są bardziej zdecydowani niż rok temu. Łącznie 13,5 proc. badanych planuje skorzystać z pożyczonych pieniędzy, a 80 proc."
-    },
-    {
-      "title": "Ceny żywności znów ruszą w górę. Powód pojawił się wiele miesięcy wcześniej",
-      "url": "https://300gospodarka.pl/news/ceny-zywnosci-znow-rusza-w-gore-powod-pojawil-sie-wiele-miesiecy-wczesniej",
-      "date": "2026-12-10T19:23:36Z",
-      "source": "300Gospodarka",
-      "confirmed_by": 1,
-      "summary": "Ceny żywności w Polsce mają w 2027 roku rosnąć szybciej niż obecnie. NBP prognozuje, że dynamika wzrostu osiągnie lokalny szczyt w III kwartale na poziomie 4,6 proc. rok do roku."
     }
   ],
   "critical_alerts": [
@@ -2228,8 +2228,8 @@
       "lng": 31.18,
       "type": "conflict",
       "region": "Ukraina",
-      "description": "Przystąpienie Ukrainy do NATO byłoby najbardziej opłacalnym sposobem zapewnienia jej długoterminowego bezpieczeństwa po zakończeniu wojny z Rosją.",
-      "url": "https://businessinsider.com.pl/polityka/czlonkostwo-ukrainy-w-nato-najtanszym-sposobem-na-bezpieczenstwo-po-wojnie/sdbenwq"
+      "description": "Budowanie niechęci i pesymizmu wobec prezydenta USA Donalda Trumpa grozi zniszczeniem fundamentów NATO i jest niezgodne z budową silnego europejskiego bezpieczeństwa - ocenił prezydent Karol Nawrocki w wywiadzie dla \"Sunday Times\".",
+      "url": "https://wiadomosci.gazeta.pl/polityka/7,198012,33178494,nawrocki-dla-sunday-times-niechec-wobec-trumpa-szkodzi-bezpieczenstwu.html?utm_source=RSS&utm_medium=RSS&utm_campaign=10199882"
     },
     {
       "lat": 32.43,
