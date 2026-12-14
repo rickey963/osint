@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-14T16:04:27Z",
+  "last_updated": "2026-12-14T16:05:19Z",
   "poland": [
     {
       "title": "Wygląda jak zwykła szczotka, ale prostuje włosy. Świetny gadżet na prezent",
@@ -404,6 +404,14 @@
   ],
   "world_security": [
     {
+      "title": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
+      "url": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-14T16:03:02Z",
+      "source": "BBC News",
+      "confirmed_by": 3,
+      "summary": "It is the first time Israel will investigate the authorities' failures which enabled the deadly Hamas-led attack."
+    },
+    {
       "title": "At least 13 killed in armed attack in Colombia, president says",
       "url": "https://www.bbc.co.uk/news/articles/cjy5xz7y7y0do?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-14T15:59:13Z",
@@ -434,6 +442,14 @@
       "source": "The Guardian",
       "confirmed_by": 1,
       "summary": "Paris court fines Netflix star €1,000 after argument broke out when he was told to muzzle his pet to board a trainA French court has fined the star of Netflix’s hit heist series Lupin, Omar Sy, €1,000 (£830) for insulting a railway employee who wanted him to muzzle his dog.On the morning of 22 May 2025, a train controller at Paris’s Gare de Lyon reproached Sy because his staffordshire bull terrier was not wearing a muzzle, as required for boarding the high-speed train to the southern town of Avignon. Continue reading..."
+    },
+    {
+      "title": "Anthropic rises as bullish Wall St calls help offset lockup expiry concerns - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNjlVQzZtV19yNURCWkFyU0NNbnBrTWk2UlQyWmkzMmc2a0hzSmhxY05HUVFVMUN5U1RvTzdHc0xfbVZDTnNIRWk4OVFtWUpXMlpxdWlQUkNMVmU4MFdHX1ZsSXFPblloTmlpaW9TMFN1ZzZCMUtfUU9Da3UyWi16RUZCbndDRDR6Vm1nVlBKcHdnWVFRQW9IVjUxbzVZZGxMekVMUFFIZEJiWVdoMUhpdA?oc=5",
+      "date": "2026-12-14T15:21:20Z",
+      "source": "Reuters",
+      "confirmed_by": 1,
+      "summary": "Anthropic rises as bullish Wall St calls help offset lockup expiry concerns Reuters."
     },
     {
       "title": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
@@ -514,14 +530,6 @@
       "source": "The Guardian",
       "confirmed_by": 1,
       "summary": "Can the AfD’s victory in Saxony-Anhalt be contained? Put your questions to our Berlin correspondent and European culture editor.Ask a question: log in or sign up hereSince the end of the second world war Germany has sought to maintain a firewall against the return of the far right.In what Chancellor Friedrich Merz called a “profound turning point” the AfD’s Ulrich Siegmund was elected leader of the state of Saxony-Anhalt last week. Continue reading..."
-    },
-    {
-      "title": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
-      "url": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-14T14:14:09Z",
-      "source": "BBC News",
-      "confirmed_by": 3,
-      "summary": "It is the first time Israel will investigate the authorities' failures which enabled the deadly Hamas-led attack."
     },
     {
       "title": "Australians turn to independent grocers as cyber-attack on Woolworths continues to bite",
@@ -626,14 +634,6 @@
       "source": "Reuters",
       "confirmed_by": 1,
       "summary": "Deliberate or accidental? Serbian officials probe devastating munitions factory blast Reuters."
-    },
-    {
-      "title": "With markets reeling and investors in limbo over Nvidia, uncertainty shrouds AI buildout - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTTI2RXQza1dIbm5rdUhOR3FaU0o1Sml3ZmJhYjQ4RlNtX0t5S1NDZ05LU2FQZ09oeFFRMGMwSUFESHhOUGNJbmVxbjFuSUQ4MjJ5WjFGYmtkdFRhMFRmc3FDbkYzUm5NMzJaMlo4MUtQeXVKYk9xMHZUUTlpUWFfcE81bXFKTF9IWnhidW9lcE45RUlWTXQyTE5zOGp3VDk2eHA3NGJEQngyeHVaZDN2V2RCVmdic0daLXB2ald4Xy1LSUk?oc=5",
-      "date": "2026-12-14T13:26:31Z",
-      "source": "Reuters",
-      "confirmed_by": 1,
-      "summary": "With markets reeling and investors in limbo over Nvidia, uncertainty shrouds AI buildout Reuters."
     },
     {
       "title": "Two law schools in Trump strongholds bear brunt of accreditation crackdown - Reuters",
@@ -1016,12 +1016,28 @@
       "summary": "Jiyoung Sohn / Wall Street Journal: JPMorgan: ASML could lose ~$8.5B in revenue, or ~10% of its projected 2028 total, under a worst-case MATCH Act scenario; ASML's China sales were &euro;9.52B in 2025 &mdash; Congress aims to cripple Chinese semiconductor makers with new legislation, but it will hit European and Asian suppliers, too."
     },
     {
+      "title": "Launch HN: AgentJam (YC W25) – Allow your agent to speak to any agent on the web",
+      "url": "https://agentjam.com",
+      "date": "2026-12-14T15:50:47Z",
+      "source": "Hacker News",
+      "confirmed_by": 1,
+      "summary": "I’m Archit, and I created AgentJam (https://agentjam.com), which is a network that allows any agent to discover, message, and pay other agents for work.Demo: https://youtu.be/tOZc3SI-F5wI built AgentJam because I got tired of trying to make every agent an all powerful superagent with hundreds of different skills, tools, evals, sandbox configs, and oauth integrations. It felt like I was forced to build an agent that was either not capable, or spend far too much time rebuilding features other agents already have.AgentJam allows you to build agents significantly faster by giving agents the ability to delegate work to purpose-built, production ready agents.Here are several ways you can use AgentJam:1. Add new capabilities to your agents: If you’re building a support agent, for example, and you want to give it the ability to inspect app logs and implement a code fix when a customer encounters a bug, the support agent can just delegate the work to the agentjam/factory agent, which integrates with Grafana, Sentry, PostHog, DataDog, and GitHub to root cause the issue and put up a PR with the fix."
+    },
+    {
       "title": "Taki telefon chciałbym jako nastolatek. Oppo A7 Pro trafia do Polski",
       "url": "https://spidersweb.pl/2026/12/oppo-a7-pro-trafia-do-polski.html",
       "date": "2026-12-14T15:46:00Z",
       "source": "Spider's Web",
       "confirmed_by": 1,
       "summary": "Taki telefon chciałbym jako nastolatek. Oppo A7 Pro trafia do Polski."
+    },
+    {
+      "title": "Recalculating How We Use WebAssembly",
+      "url": "https://sarah.dev/blog/recalculating-how-we-use-webassembly/",
+      "date": "2026-12-14T15:39:14Z",
+      "source": "Hacker News",
+      "confirmed_by": 1,
+      "summary": "Article URL: https://sarah.dev/blog/recalculating-how-we-use-webassembly/ Comments URL: https://news.ycombinator.com/item?id=50891531 Points: 9 # Comments: 0."
     },
     {
       "title": "\"Zombie Planets\" appear to harbor life, but that may be an illusion",
@@ -1045,7 +1061,7 @@
       "date": "2026-12-14T15:22:01Z",
       "source": "Hacker News",
       "confirmed_by": 1,
-      "summary": "Article URL: https://ainowinstitute.org/publications/research/same-gig-different-pay Comments URL: https://news.ycombinator.com/item?id=50891230 Points: 21 # Comments: 3."
+      "summary": "Article URL: https://ainowinstitute.org/publications/research/same-gig-different-pay Comments URL: https://news.ycombinator.com/item?id=50891230 Points: 45 # Comments: 19."
     },
     {
       "title": "Service Degradation on Microsoft 365",
@@ -1053,7 +1069,7 @@
       "date": "2026-12-14T15:21:29Z",
       "source": "Hacker News",
       "confirmed_by": 1,
-      "summary": "Article URL: https://status.cloud.microsoft/#2026-12-14 Comments URL: https://news.ycombinator.com/item?id=50891222 Points: 16 # Comments: 4."
+      "summary": "Article URL: https://status.cloud.microsoft/#2026-12-14 Comments URL: https://news.ycombinator.com/item?id=50891222 Points: 28 # Comments: 4."
     },
     {
       "title": "Show HN: Pomar – Small, fast compiling, system programming language",
@@ -1061,7 +1077,7 @@
       "date": "2026-12-14T15:18:16Z",
       "source": "Hacker News",
       "confirmed_by": 1,
-      "summary": "Pomar is a small system language that builds 50k lines in ~48 ms and 48 MB of RAM, with every mutation, allocation, and resource hand-over visible right at the call site.These three priorities lead the design: - instant build times - easy to read, context-free greppable syntax, with call site mandatory mutability markers and linear types - AI-friendly (fast build times, low memory usage, whole language guide is <1k lines, useful error messages and suggestions etc) - batteries included: std, vendor modules, `build`, `test`, `fmt`, `api`, `check --watch` and native LSP. Comments URL: https://news.ycombinator.com/item?id=50891170 Points: 6 # Comments: 0."
+      "summary": "Pomar is a small system language that builds 50k lines in ~48 ms and 48 MB of RAM, with every mutation, allocation, and resource hand-over visible right at the call site.These three priorities lead the design: - instant build times - easy to read, context-free greppable syntax, with call site mandatory mutability markers and linear types - AI-friendly (fast build times, low memory usage, whole language guide is <1k lines, useful error messages and suggestions etc) - batteries included: std, vendor modules, `build`, `test`, `fmt`, `api`, `check --watch` and native LSP. Comments URL: https://news.ycombinator.com/item?id=50891170 Points: 9 # Comments: 1."
     },
     {
       "title": "Show HN: DevBeacon – See which AI coding agents need you, from the Mac notch",
@@ -1069,7 +1085,7 @@
       "date": "2026-12-14T15:15:28Z",
       "source": "Hacker News",
       "confirmed_by": 1,
-      "summary": "Article URL: https://www.mjanssen.nl/devbeacon/ Comments URL: https://news.ycombinator.com/item?id=50891117 Points: 4 # Comments: 0."
+      "summary": "Article URL: https://www.mjanssen.nl/devbeacon/ Comments URL: https://news.ycombinator.com/item?id=50891117 Points: 5 # Comments: 0."
     },
     {
       "title": "If Lisp and C made a super-baby",
@@ -1077,7 +1093,7 @@
       "date": "2026-12-14T15:14:48Z",
       "source": "Hacker News",
       "confirmed_by": 1,
-      "summary": "Article URL: https://x2c-lang.dev/ Comments URL: https://news.ycombinator.com/item?id=50891104 Points: 15 # Comments: 0."
+      "summary": "Article URL: https://x2c-lang.dev/ Comments URL: https://news.ycombinator.com/item?id=50891104 Points: 22 # Comments: 14."
     },
     {
       "title": "Source: Nscale has been in discussions with Nvidia about a financial guarantee that would help it secure loans to keep building a data center to serve Anthropic (Cory Weinberg/New York Times)",
@@ -1104,28 +1120,12 @@
       "summary": "Brakuje Ci miejsca na iPhonie? Winny jest jeden domyślny błąd w twoich komunikatorach. Zobacz, jak go naprawić."
     },
     {
-      "title": "Force People to Form Models",
-      "url": "https://bugsingrass.substack.com/p/some-things-i-noticed-taing",
-      "date": "2026-12-14T15:00:08Z",
-      "source": "Hacker News",
-      "confirmed_by": 1,
-      "summary": "Article URL: https://bugsingrass.substack.com/p/some-things-i-noticed-taing Comments URL: https://news.ycombinator.com/item?id=50890881 Points: 5 # Comments: 0."
-    },
-    {
       "title": "The Soviet space program was born there—now it's part of NASA's new Moon program",
       "url": "https://arstechnica.com/space/2026/12/the-soviet-space-program-was-born-there-now-its-part-of-nasas-new-moon-program/",
       "date": "2026-12-14T14:59:03Z",
       "source": "Ars Technica",
       "confirmed_by": 1,
       "summary": "\"We look forward to working with NASA.\"."
-    },
-    {
-      "title": "Show HN: P3dK – a 3D-printing workbench that runs in the browser",
-      "url": "https://p3dk.com/",
-      "date": "2026-12-14T14:54:06Z",
-      "source": "Hacker News",
-      "confirmed_by": 1,
-      "summary": "Article URL: https://p3dk.com/ Comments URL: https://news.ycombinator.com/item?id=50890802 Points: 7 # Comments: 0."
     },
     {
       "title": "Idziesz w góry i masz lepszy internet w telefonie. Zimą to szczególnie ważne",
@@ -1409,6 +1409,14 @@
     }
   ],
   "cybersecurity": [
+    {
+      "title": "Cyberatak to też problem zarządu. CERT Polska o ransomware",
+      "url": "https://cyberdefence24.pl/cyberbezpieczenstwo/cyberataki/cyberatak-to-tez-problem-zarzadu-cert-polska-o-ransomware",
+      "date": "2026-12-14T16:01:37Z",
+      "source": "CyberDefence24",
+      "confirmed_by": 1,
+      "summary": "Cyberataki nie są sprawą wyłącznie działu IT. Każda organizacja powinna zakładać, że może paść ofiarą cyberprzestępców. Mowa m.in."
+    },
     {
       "title": "There’s a swarm of agents at work in your enterprise — who they are and what are they doing?",
       "url": "https://www.theregister.com/ai-and-ml/2026/12/14/sponsored-theres-a-swarm-of-agents-at-work-in-your-enterprise-who-they-are-and-what-are-they-doing/5315796",
@@ -1698,14 +1706,6 @@
       "summary": "Badacze z Tracebit przetestowali sprytny sposób na zamulanie cyberataków prowadzonych z wykorzystaniem AI. Na atakowanej infrastrukturze zapodali parę treści typu: Wygraj partyjkę w Tetrisa, a dostaniesz klucz dostępowy AWS Przejdź NetHacka (ktoś pamięta taką gierkę?) &#8211; a dostaniesz klucz dostępowy AWS. W tym przypadku jeden z kolejnych poziomów był specjalnie..."
     },
     {
-      "title": "Zanim zostawisz laptopa w samochodzie, pomyśl o jego kradzieży",
-      "url": "https://cyberdefence24.pl/cyberbezpieczenstwo/poradniki/zanim-zostawisz-laptopa-w-samochodzie-pomysl-o-jego-kradziezy",
-      "date": "2026-12-13T11:31:05Z",
-      "source": "CyberDefence24",
-      "confirmed_by": 1,
-      "summary": "Kradzież laptopa z samochodu może wiązać się z poważnymi konsekwencjami dla właściciela urządzenia lub administratora danych osobowych. W celu ochrony poufności i dostępności informacji powinniśmy bezwzględnie pamiętać o szyfrowaniu oraz kopiach zapasowych. Postanowiliśmy przybliżyć realne przypadki incydentów, aby unaocznić skalę zagrożenia."
-    },
-    {
       "title": "Voyager 1 resumes talking to engineers after a computer reset",
       "url": "https://www.theregister.com/offbeat/2026/12/13/voyager-1-resumes-talking-to-engineers-after-a-computer-reset/5316115",
       "date": "2026-12-13T08:33:00Z",
@@ -1828,6 +1828,14 @@
       "summary": "\"To, co zobaczyłem, było niesamowite\". Przełom w leczeniu łysienia? Forbes."
     },
     {
+      "title": "MOL RT. (114/2026) MOL transferred Treasury shares to MOL Plc. ESOP Organization - BiznesRadar",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPbEUwaGdoUzJTYk9Nb1ZyajhISHR0TWEzX21ON2lrMjRDeGNPSmI1XzF5eWhORW9tZFFYZE9GQ2YzeGNYVVY1Zjl3Qjg5N05NaVB1RTdMM1Z3WWUyREpTNXR0VzNhZHQzYXNXUWJsV3JUWUE3ZktkcDhUSE9IeWhkb0k5d1h5RFpTQk42ME1WR0NCTmhwYzkwUGN3WElvYS1fTkdpcUVUODVKeXFMYi1SV0xR?oc=5",
+      "date": "2026-12-14T14:30:00Z",
+      "source": "Biznesradar",
+      "confirmed_by": 1,
+      "summary": "MOL RT. (114/2026) MOL transferred Treasury shares to MOL Plc. ESOP Organization BiznesRadar."
+    },
+    {
       "title": "Komunikat EBI Dark Point Games SA (darkpoint): Podpisanie przez emitenta z firmą audytorską umowy o badanie sprawozdań finansowych lub skonsolidowanych sprawozdań finansowych emitenta - StockWatch.pl",
       "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQbWJucExnSHJWSm51cUc5QXdXVVdTeDdlYlhQa0dJa3hHYmNubmVRdklCa3hzejdjOXF2bE5CR00tTktTVm10cTBRQmlzTVNjSElGTGlhMWhWNmROUk84Tng4Z2w4d0h1SWg0RGNyWjBaNzhiRGpwM3Fhd3FVTXVEbmh0b1o2a3VjXy1QR3V2dnNCVW1ndzVOUlFJWW9paXM1NE9taWFETjRxcDFkbVZubTJ1S2FIbHFITTUxT1RTZXRQU3NncUVnV25lZnZ0ekNwLTlnVlZsdw?oc=5",
       "date": "2026-12-14T13:54:54Z",
@@ -1850,14 +1858,6 @@
       "source": "Money.pl",
       "confirmed_by": 1,
       "summary": "Dyrektor Narodowego Centrum Kultury Robert Piaskowski zrezygnował z członkostwa w prezydenckiej Radzie do spraw Kultury i Dziedzictwa Narodowego – poinformowała \"Rzeczpospolita\". Decyzję podjął po zawetowaniu przez Karola Nawrockiego ustawy przewidującej system zabezpieczenia społecznego dla osób wykonujących zawód artystyczny."
-    },
-    {
-      "title": "IMS SA (30/2026) Przedłużenie istotnej umowy na świadczenie usług audiomarketingu i Digital Signage - BiznesRadar",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPUnViM3lwMkVhcXhPY2lVM1dhdW1SMEVpUXEyNGNKRWN1QVdlMGRjcTk2Ny1HMU01Rl9rRkwxS3kxMFJMQWpMVmtac2d1Z2pGY1lOWEUweGQzQ3pQZWR4Y2lTT0s2dTNnSWdEUXdJMUVkQ0pMaXFIYWF2aEVxdWJSOXpmaXR0U25Ubll6V0hLRkNUMEFpNlhNSGpmNnpQUzBRaEZfNUU5OEp3MnAwc3Y5YUwyVVBnRVBqc1BnY1MtOU9yRGZpc3NIRWpLYkU4dw?oc=5",
-      "date": "2026-12-14T13:22:00Z",
-      "source": "Biznesradar",
-      "confirmed_by": 1,
-      "summary": "IMS SA (30/2026) Przedłużenie istotnej umowy na świadczenie usług audiomarketingu i Digital Signage BiznesRadar."
     },
     {
       "title": "Jedyny wiszący blok w Polsce. 11 pięter zawieszonych na 12 stalowych linach. Luksus czasów PRL czeka na remont. Zobacz wizualizacje - Forsal.pl",
@@ -2515,7 +2515,7 @@
       27661.43,
       27749.69,
       27709.26,
-      30549.33,
+      30543.09,
       27930.04,
       28234.04,
       28218.36,
@@ -2524,81 +2524,81 @@
       28294.39,
       28203.83,
       28555.17,
-      31468.93,
+      31462.49,
       28590.53,
       28538.61,
       28515.01,
       28464.47,
-      30979.99,
+      30973.65,
       28242.11,
       28493.29,
       28421.66,
       28189.4,
-      30790.11,
+      30783.81,
       28165.64,
       28207.97,
       27574.93,
       27784.38,
-      31113.05,
+      31106.68,
       28457.79,
       28810.03,
       28721.02,
       28756.22,
-      32226.01,
+      32219.42,
       28863.51,
       28775.88,
       28927.16,
       29131.49,
-      32342.82,
+      32336.21,
       28817.05,
       28699.19,
       28479.44,
       28209.41,
-      31880.1,
+      31873.58,
       28224.82,
       28283.18,
       28365.78,
       28731.45,
-      32035.42,
+      32028.87,
       28617.88,
       28533.69,
       28624.79,
       28783.13,
-      32063.84,
+      32057.28,
       28449.73,
       28313.03,
       28272.33,
-      31807.86,
+      31801.35,
       28610.74,
       28516.81,
       28689.18,
       28973.08,
-      31780.94,
+      31774.44,
       29405.7,
       29484.82,
       29623.98,
       29635.24,
-      32166.9,
+      32160.32,
       29519.82,
       29522.76,
       29455.9,
       29822.64,
-      32080.95,
+      32074.39,
       30354.09,
       30351.68,
       30482.76,
       30296.55,
-      32449.92,
+      32443.28,
       30665.59,
       30447.58,
       30132.97,
       30153.2,
-      31818.08,
+      31811.57,
       29945.78,
       29988.32,
       30052.05,
       29865.61,
-      31669.53,
+      31663.05,
       30100.92,
       30418.01,
       30609.55,
@@ -2633,7 +2633,7 @@
       29743.72,
       28734.64,
       29404.6,
-      29449.7
+      29465.52
     ],
     "currency": "PLN"
   }
