@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-14T14:03:17Z",
+  "last_updated": "2026-12-14T14:04:06Z",
   "poland": [
     {
       "title": "W indyjskich \"Milionerach\" padło pytanie o Polskę. Uczestnik wygrał fortunę",
@@ -32,6 +32,14 @@
       "source": "PAP",
       "confirmed_by": 1,
       "summary": "Nowa ustawa o bezpieczeństwie w szkołach bez skutków finansowych? Powiaty nie wierzą w zapewnienia MEN | Serwis Samorządowy PAP."
+    },
+    {
+      "title": "Trzy rodzaje zagrożeń na raz, zacznie się w nocy. Alerty IMGW dla połowy Polski - Polskie Radio 24",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZk9iYkZadVRvUkJfSWpST1dIeDdmMGYzMmlJSWtfYWNsNWNXcC1BSGg1NHZPTTFWNnF5YlZKM2NFcnVPOVdCSFlkTFRXU19hQ2pZMkxsMlo1TVBiYkljeU9xZ0xjTXhqcUswZWRGRk5YMUtHVjBwbkY5SDBwRktZT28yZWtfeG1IdjQ2NkNaWHY1R0VCdkZXMDFfcENIVVlLOGYteVZUay1UNTBBUDhV?oc=5",
+      "date": "2026-12-14T13:34:53Z",
+      "source": "Polskie Radio 24",
+      "confirmed_by": 1,
+      "summary": "Trzy rodzaje zagrożeń na raz, zacznie się w nocy. Alerty IMGW dla połowy Polski Polskie Radio 24."
     },
     {
       "title": "Zawieszenie broni w Ukrainie. Rosja podała termin",
@@ -392,14 +400,6 @@
       "source": "Polskie Radio 24",
       "confirmed_by": 1,
       "summary": "Wypadek autokaru w Niemczech. MSZ zabrało głos ws. ofiar Polskie Radio 24."
-    },
-    {
-      "title": "100 konkretów KO. Ile obietnic zrealizowano po trzech latach? - Polskie Radio 24",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZXYxdGpNYTJvbEkzOWRJWVM3UHVCNWFwN1dxZHp4eUZIUDY4dUlWY0k3dnVibml6MDNGN0VYVnhEbC1MZXI4eHdoaHpWQjM1SEZNZnA4bUtQbkxxX0NvRzU3LUZGbFZzNE9FcUpKQmpZbUNfX2h5V1pfYXg3cE00YVFzN0ZSeG5WYTJQbDFEWllPcnd5TXhJ?oc=5",
-      "date": "2026-12-13T14:57:52Z",
-      "source": "Polskie Radio 24",
-      "confirmed_by": 1,
-      "summary": "100 konkretów KO. Ile obietnic zrealizowano po trzech latach? Polskie Radio 24."
     }
   ],
   "world_security": [
@@ -1008,12 +1008,20 @@
   ],
   "technology": [
     {
+      "title": "Zestawy Parkside taniej? Lidl obniża ceny",
+      "url": "https://antyweb.pl/zestawy-parkside-taniej-lidl-obniza-ceny",
+      "date": "2026-12-14T14:00:45Z",
+      "source": "Antyweb",
+      "confirmed_by": 1,
+      "summary": "Lidl opublikował nową gazetkę, z której dowiadujemy się o nadchodzących przecenach na sprzęt Parkside. Start już w czwartek 17 grudnia."
+    },
+    {
       "title": "DeepSeek releases DeepSeek-V4.1-Flash-1214, an MIT-licensed 550B MoE model that shows rapid benchmark gains in coding and RSI tasks compared to frontier models (Interconnects AI)",
       "url": "https://www.techmeme.com/261214/p22#a261214p22",
       "date": "2026-12-14T13:56:47Z",
       "source": "Techmeme",
       "confirmed_by": 2,
-      "summary": "Interconnects AI: DeepSeek releases DeepSeek-V4.1-Flash-1214, an MIT-licensed 550B MoE model that shows rapid benchmark gains in coding and RSI tasks compared to frontier models &mdash; 155 days after I (Nathan) wrote my warning for coming regulatory attacks on the prospects of an open model economy &hellip;."
+      "summary": "Interconnects AI: DeepSeek releases DeepSeek-V4.1-Flash-1214, an MIT-licensed 550B MoE model that shows rapid benchmark gains in coding and RSI tasks compared to frontier models &mdash; DeepSeek-V4.1-Flash-1214 dropped today (X thread), with the usual open licensed (MIT) 550B parameter MoE architecture &hellip;."
     },
     {
       "title": "Idealny zestaw dla gracza. HyperX Cloud Alpha Air i SoloCast 2 Pro",
@@ -1198,14 +1206,6 @@
       "source": "Hacker News",
       "confirmed_by": 1,
       "summary": "Article URL: https://movq.de/blog/postings/2026-12-12/0/POSTING-en.html Comments URL: https://news.ycombinator.com/item?id=50888384 Points: 55 # Comments: 13."
-    },
-    {
-      "title": "A record super El Niño is bringing heat and drought stress to Southeast Asia's data center boom, as Asia counts 1,500+ projects now operating or in development (Owen Walker/Financial Times)",
-      "url": "https://www.techmeme.com/261214/p15#a261214p15",
-      "date": "2026-12-14T11:20:00Z",
-      "source": "Techmeme",
-      "confirmed_by": 1,
-      "summary": "Owen Walker / Financial Times: A record super El Ni&ntilde;o is bringing heat and drought stress to Southeast Asia's data center boom, as Asia counts 1,500+ projects now operating or in development &mdash; Higher temperatures, erratic rainfall and haze could affect operation and construction projects in the region."
     },
     {
       "title": "Edytor AI od Google'a po cichu zjada dyski SSD. Programiści mierzą 30 GB zapisu dziennie",
@@ -1409,6 +1409,14 @@
     }
   ],
   "cybersecurity": [
+    {
+      "title": "Fałszywe zwroty podatku. CSIRT KNF ostrzega przed kradzieżą danych kart",
+      "url": "https://cyberdefence24.pl/cyberbezpieczenstwo/falszywe-zwroty-podatku-csirt-knf-ostrzega-przed-kradzieza-danych-kart",
+      "date": "2026-12-14T14:00:43Z",
+      "source": "CyberDefence24",
+      "confirmed_by": 1,
+      "summary": "Cyberprzestępcy podszywają się pod rządowy portal podatki.gov.pl i informują o rzekomej nadpłacie podatku dochodowego. Aby otrzymać pieniądze, użytkownik ma przejść weryfikację tożsamości. W rzeczywistości oszuści próbują wyłudzić dane kart płatniczych."
+    },
     {
       "title": "Nowe sankcje UE. Na liście urzędnicy Putina, media i producent gier",
       "url": "https://cyberdefence24.pl/cyberbezpieczenstwo/dezinformacja/nowe-sankcje-ue-na-liscie-urzednicy-putina-media-i-producent-gier",
@@ -1730,14 +1738,6 @@
       "summary": "Wizz Air poinformował o wycieku danych. Hasła wprawdzie wyciekły w formie tzw. hashy."
     },
     {
-      "title": "Rosyjskie służby kuszą pieniędzmi na Telegramie. Płacą za dane o skutkach ataków",
-      "url": "https://cyberdefence24.pl/cyberbezpieczenstwo/rosyjskie-sluzby-kusza-pieniedzmi-na-telegramie-placa-za-dane-o-skutkach-atakow",
-      "date": "2026-12-12T07:50:07Z",
-      "source": "CyberDefence24",
-      "confirmed_by": 1,
-      "summary": "Rosyjskie służby specjalne wykorzystują Telegrama do pozyskiwania informacji o skutkach ostrzałów ukraińskiej infrastruktury. Za zdjęcia i nagrania trafionych obiektów oferują pieniądze, obiecując anonimowość. Ukraińskie Centrum Przeciwdziałania Dezinformacji ostrzega, że materiały przekazywane w ten sposób mogą pomagać rosyjskiemu wojsku w przygotowywaniu kolejnych uderzeń."
-    },
-    {
       "title": "Weekendowa Lektura: odcinek 706 [2026-12-11]. Bierzcie i czytajcie",
       "url": "https://zaufanatrzeciastrona.pl/post/weekendowa-lektura-odcinek-706-2026-12-11-bierzcie-i-czytajcie/",
       "date": "2026-12-11T22:40:12Z",
@@ -1844,6 +1844,14 @@
       "summary": "Komunikat ESPI Frozen Way Spółka Akcyjna (frozenway): Ogłoszenie o zwołaniu Nadzwyczajnego Walnego Zgromadzenia Frozen Way S.A. StockWatch.pl."
     },
     {
+      "title": "PKPCARGO [PKP] - StockWatch.pl",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1ueEM4Uy1oajl2RkFneURyWDlWNUFhWGw5SVpLUEJNNkF1NlltMXRkYVdDalZmNnBua291cC0ydDZtWXZuUTl5N1ZqSm5wM2w3bXcwRmRLZWpId253b19vVTMxRlNCdmlKS1UweGhsdWpfUVdySHc?oc=5",
+      "date": "2026-12-14T12:39:00Z",
+      "source": "StockWatch.pl",
+      "confirmed_by": 1,
+      "summary": "PKPCARGO [PKP] StockWatch.pl."
+    },
+    {
       "title": "Wirtualna Polska sprzedaje WP Telewizja - StockWatch.pl",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUG5VS0wzUU5WbEttX1V3NDVqbkNxUkFFb3c4TmFqLUZ0clY4bGlac1ZJVXFONENMdG5QaWtuZ2lZLTJHWnBGd0lsZmpjU2F1MDhaY3Y0clpLMnhfOU95WGdGMy1XXzlWUWNZeDI0SWRfZjdZbHptQlRDdWNFaUZxTXlCbG1yc1RCSGQ5c1ZLb0dpOXczWkE3M0s3VkozU3FJVVE?oc=5",
       "date": "2026-12-14T12:35:05Z",
@@ -1930,14 +1938,6 @@
       "source": "StockWatch.pl",
       "confirmed_by": 1,
       "summary": "Komunikat EBI Hortico SA (hortico): Informacje o walnym zgromadzeniu - informacje po odbyciu WZ (w tym ogłoszenie przerwy) - uchwały StockWatch.pl."
-    },
-    {
-      "title": "Komunikat ESPI VARSAV GAME STUDIOS SPÓŁKA AKCYJNA (varsav): Otrzymanie zawiadomienia o zmianie udziału w ogólnej liczbie głosów w Spółce - StockWatch.pl",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQWWZnWGdlZ3JFWWNMdHo5c0dRUUZBU0paRHVCYmNLSkFYMDVnRTN6bXVhQTRmbFFPTzVQQy16TXBMbWFqVjRYTFZuS0ZZTVFsYk02T2NLNEs4S2hKS083eEt5cUVpUzhHVEp1UVNHRnQyaThmdTV5OTB6UU9VOGFQTHQxNmkyTk1JaEVyNFhQTko5Y01SSndEZE1BTjUxZFJHV281U2FiSENHTjR1Sl9Wc3h6TTRWd1RWWDdOMU5jMTQ1dk54by1EUGtxR2lNT3ZTakJlYg?oc=5",
-      "date": "2026-12-14T11:15:56Z",
-      "source": "StockWatch.pl",
-      "confirmed_by": 1,
-      "summary": "Komunikat ESPI VARSAV GAME STUDIOS SPÓŁKA AKCYJNA (varsav): Otrzymanie zawiadomienia o zmianie udziału w ogólnej liczbie głosów w Spółce StockWatch.pl."
     },
     {
       "title": "Nowy ETF na GPW już w czwartek. Quercus wprowadza OK ETF mWIG40TR+ z lewarem 125%",
@@ -2180,12 +2180,12 @@
       "summary": "Już 28,7 proc. Polaków planujących zakup nowego samochodu bierze pod uwagę auto w pełni elektryczne – wynika z najnowszego Barometru Nowej Mobilności. W ciągu dekady ten odsetek wzrósł niemal dziesięciokrotnie."
     },
     {
-      "title": "Analiza techniczna WIG.GAMES5 (WIGGAMES5) - BiznesRadar",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBYUW1ZOGY1a3psRWtKTzhxeHRaN3ZEd0hZcEFSb0dGaHpyQW5fcmh6QWwxLUphVlhvalhpR2NybHNFQkotZW5wOGVPekY4enBfeFYwZjl3RWt5b21fbVlNV3BCblZaUDdaXzdLcFZiS2ptTGh4dFE?oc=5",
-      "date": "2026-12-11T16:15:00Z",
+      "title": "Notowania Vanguard FTSE All-World UCITS ETF (USD) Accumulating (VWCE.XETR) - BiznesRadar",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBnTVBucXlIelU0dkpfaXF2aWZEeTFUMW1FNmItdVpnOW5BUzFKdUF6VHBYSFpGZThWdDVjQzRqSHFGNWdDbGw4cC1YekxTNEZXcHkzWGZZVXFqQWNsMWY2LTBidGNzTmFYZmpJTQ?oc=5",
+      "date": "2026-12-11T16:31:00Z",
       "source": "Biznesradar",
       "confirmed_by": 1,
-      "summary": "Analiza techniczna WIG.GAMES5 (WIGGAMES5) BiznesRadar."
+      "summary": "Notowania Vanguard FTSE All-World UCITS ETF (USD) Accumulating (VWCE.XETR) BiznesRadar."
     }
   ],
   "critical_alerts": [
@@ -2265,8 +2265,8 @@
       "lng": 105.8,
       "type": "cyber",
       "region": "Rosja",
-      "description": "Rosyjskie służby specjalne wykorzystują Telegrama do pozyskiwania informacji o skutkach ostrzałów ukraińskiej infrastruktury.",
-      "url": "https://cyberdefence24.pl/cyberbezpieczenstwo/rosyjskie-sluzby-kusza-pieniedzmi-na-telegramie-placa-za-dane-o-skutkach-atakow"
+      "description": "Serial Władimira Bortki „Stalin” w stacji REN TV zajął pierwsze miejsce na liście najpopularniejszych seriali wśród dorosłych mieszkańców Moskwy, wyprzedzając projekty Kanału Pierwszego, Rossija 1, NTV i Centrum TV.",
+      "url": "https://cyberdefence24.pl/cyberbezpieczenstwo/dezinformacja/stalin-podbija-rosyjska-telewizje"
     },
     {
       "lat": 39.9,
@@ -2499,7 +2499,7 @@
       "2026-12-11"
     ],
     "prices": [
-      30863.97,
+      30866.2,
       27686.17,
       27404.78,
       27351.97,
@@ -2508,7 +2508,7 @@
       27661.43,
       27749.69,
       27709.26,
-      30542.35,
+      30544.55,
       27930.04,
       28234.04,
       28218.36,
@@ -2517,81 +2517,81 @@
       28294.39,
       28203.83,
       28555.17,
-      31461.73,
+      31464.0,
       28590.53,
       28538.61,
       28515.01,
       28464.47,
-      30972.91,
+      30975.14,
       28242.11,
       28493.29,
       28421.66,
       28189.4,
-      30783.07,
+      30785.29,
       28165.64,
       28207.97,
       27574.93,
       27784.38,
-      31105.93,
+      31108.18,
       28457.79,
       28810.03,
       28721.02,
       28756.22,
-      32218.64,
+      32220.97,
       28863.51,
       28775.88,
       28927.16,
       29131.49,
-      32335.43,
+      32337.76,
       28817.05,
       28699.19,
       28479.44,
       28209.41,
-      31872.81,
+      31875.11,
       28224.82,
       28283.18,
       28365.78,
       28731.45,
-      32028.1,
+      32030.41,
       28617.88,
       28533.69,
       28624.79,
       28783.13,
-      32056.5,
+      32058.82,
       28449.73,
       28313.03,
       28272.33,
-      31800.59,
+      31802.88,
       28610.74,
       28516.81,
       28689.18,
       28973.08,
-      31773.67,
+      31775.97,
       29405.7,
       29484.82,
       29623.98,
       29635.24,
-      32159.54,
+      32161.87,
       29519.82,
       29522.76,
       29455.9,
       29822.64,
-      32073.62,
+      32075.93,
       30354.09,
       30351.68,
       30482.76,
       30296.55,
-      32442.5,
+      32444.84,
       30665.59,
       30447.58,
       30132.97,
       30153.2,
-      31810.8,
+      31813.1,
       29945.78,
       29988.32,
       30052.05,
       29865.61,
-      31662.29,
+      31664.57,
       30100.92,
       30418.01,
       30609.55,
