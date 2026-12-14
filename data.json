@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-14T22:00:35Z",
+  "last_updated": "2026-12-14T22:03:19Z",
   "poland": [
     {
       "title": "Raport ONZ o zabitych cywilach w Ukrainie. Skokowy wzrost liczby ofiar",
@@ -1040,12 +1040,36 @@
       "summary": "David Zimmermann / Washington Examiner: Source: Jensen Huang was invited to a dinner with President Trump on Monday at the G20 summit, but could not attend due to business &mdash; Nvidia CEO and President Jensen Huang is noticeably absent from the guest list for President Donald Trump's Monday dinner at his Mar-a-Lago resort &hellip;."
     },
     {
+      "title": "Unauthorized access to the information system of France's Ministry of Finance",
+      "url": "https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor/",
+      "date": "2026-12-14T21:12:33Z",
+      "source": "Hacker News",
+      "confirmed_by": 1,
+      "summary": "Article URL: https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor/ Comments URL: https://news.ycombinator.com/item?id=50897197 Points: 9 # Comments: 0."
+    },
+    {
       "title": "R.I.P. Lee Majors: Remembering our Six Million Dollar Man",
       "url": "https://arstechnica.com/culture/2026/12/r-i-p-lee-majors-remembering-our-six-million-dollar-man/",
       "date": "2026-12-14T21:00:25Z",
       "source": "Ars Technica",
       "confirmed_by": 1,
       "summary": "The 1970s action series was a global sensation, rocketing the actor to mega-stardom."
+    },
+    {
+      "title": "MacBook can feel what you type: read keystrokes from the built-in motion sensor",
+      "url": "https://github.com/ds-kimi/keytremor",
+      "date": "2026-12-14T20:43:21Z",
+      "source": "Hacker News",
+      "confirmed_by": 1,
+      "summary": "Article URL: https://github.com/ds-kimi/keytremor Comments URL: https://news.ycombinator.com/item?id=50896804 Points: 56 # Comments: 15."
+    },
+    {
+      "title": "Show HN: SVG that boots Linux",
+      "url": "https://svglinux.pages.dev",
+      "date": "2026-12-14T20:42:31Z",
+      "source": "Hacker News",
+      "confirmed_by": 1,
+      "summary": "Article URL: https://svglinux.pages.dev Comments URL: https://news.ycombinator.com/item?id=50896787 Points: 15 # Comments: 7."
     },
     {
       "title": "Source: Jensen Huang is expected to attend a dinner with President Trump and other leaders, including President Xi Jinping, on Monday at the G20 summit (Jennifer A Dlouhy/Bloomberg)",
@@ -1070,6 +1094,14 @@
       "source": "Ars Technica",
       "confirmed_by": 1,
       "summary": "Only Vast Space has secured transportation for its mission to the ISS."
+    },
+    {
+      "title": "Ant Colony Simulation",
+      "url": "https://antcolonysimulation.com/",
+      "date": "2026-12-14T20:04:48Z",
+      "source": "Hacker News",
+      "confirmed_by": 1,
+      "summary": "Article URL: https://antcolonysimulation.com/ Comments URL: https://news.ycombinator.com/item?id=50896194 Points: 48 # Comments: 11."
     },
     {
       "title": "A month after declaring \"Code Red,\" Microsoft suffers another outage",
@@ -1100,8 +1132,16 @@
       "url": "https://www.techmeme.com/261214/p46#a261214p46",
       "date": "2026-12-14T19:30:01Z",
       "source": "Techmeme",
-      "confirmed_by": 1,
+      "confirmed_by": 2,
       "summary": "Bloomberg: An interview with Sam Altman, who likens controlling a Mac by voice at human speed through Skydive to the shift from mouse and keyboard to multitouch &mdash; OpenAI is rolling out a new ChatGPT feature that lets users control their computers by voice at speeds meant to match or exceed those of a person &hellip;."
+    },
+    {
+      "title": "Technical Review at Oxide",
+      "url": "https://rfd.shared.oxide.computer/rfd/0801",
+      "date": "2026-12-14T19:25:33Z",
+      "source": "Hacker News",
+      "confirmed_by": 1,
+      "summary": "Article URL: https://rfd.shared.oxide.computer/rfd/0801 Comments URL: https://news.ycombinator.com/item?id=50895419 Points: 11 # Comments: 1."
     },
     {
       "title": "Państwo rozdaje AI za darmo. \"90 proc. możliwości płatnych rozwiązań\"",
@@ -1118,6 +1158,14 @@
       "source": "Techmeme",
       "confirmed_by": 1,
       "summary": "Nat Rubio-Licht / The Deep View: OpenAI says Skydive uses a live video feed to inform its actions and is built on top of GPT-6.1 Terra &mdash; OpenAI just gave computer use some rocket fuel. &mdash; On Monday, the AI lab unveiled Skydive, an interface that can control a computer and perform commands that a user speaks or types."
+    },
+    {
+      "title": "I got hacked and now treat local security with more care",
+      "url": "https://mrlokans.work/posts/towards-a-more-secure-local-environment/",
+      "date": "2026-12-14T19:14:50Z",
+      "source": "Hacker News",
+      "confirmed_by": 1,
+      "summary": "Article URL: https://mrlokans.work/posts/towards-a-more-secure-local-environment/ Comments URL: https://news.ycombinator.com/item?id=50895210 Points: 61 # Comments: 22."
     },
     {
       "title": "OpenAI launches Skydive, a ChatGPT computer use tool driven by voice or text that it says responds 17x faster than before, for Pro and Business Premium on macOS (Ina Fried/Axios)",
@@ -1144,20 +1192,12 @@
       "summary": "Juli Clover / MacRumors: Apple releases macOS Golden Gate 27.3, adding Live Activities, AI privacy controls, including stronger Full Disk Access warnings, Safari vertical tabs, and more &mdash; Apple today released macOS Golden Gate 27.3, an update for the macOS 27.3 operating system that came out in September. macOS 27.3 comes &hellip;."
     },
     {
-      "title": "The UK CMA imposes an interim order requiring Meta to keep rival AI agents on WhatsApp as it probes whether the company is favoring its own AI tools on the app (Unnamalai L/Reuters)",
-      "url": "https://www.techmeme.com/261214/p41#a261214p41",
-      "date": "2026-12-14T18:50:01Z",
-      "source": "Techmeme",
-      "confirmed_by": 1,
-      "summary": "Unnamalai L / Reuters: The UK CMA imposes an interim order requiring Meta to keep rival AI agents on WhatsApp as it probes whether the company is favoring its own AI tools on the app &mdash; Britain's competition regulator said on Monday it has imposed an interim order requiring Meta (META.O) to allow rival AI agents &hellip;."
-    },
-    {
-      "title": "Apple delays the public release of Siri Recap and Live Rewind to \"refine them and address feedback\" following privacy concerns about the features (Victoria Song/The Verge)",
-      "url": "https://www.techmeme.com/261214/p40#a261214p40",
-      "date": "2026-12-14T18:35:01Z",
-      "source": "Techmeme",
-      "confirmed_by": 1,
-      "summary": "Victoria Song / The Verge: Apple delays the public release of Siri Recap and Live Rewind to &ldquo;refine them and address feedback&rdquo; following privacy concerns about the features &mdash; The features were originally supposed to arrive this year. &hellip; Apple is delaying Siri Recap and Live Rewind &hellip;."
+      "title": "Simulating iOS and Android",
+      "url": "https://peachsim.com/why",
+      "date": "2026-12-14T18:45:56Z",
+      "source": "Hacker News",
+      "confirmed_by": 2,
+      "summary": "Article URL: https://peachsim.com/why Comments URL: https://news.ycombinator.com/item?id=50894740 Points: 88 # Comments: 10."
     },
     {
       "title": "Samsung szykuje coś nietypowego. Nadciąga sprzęt jak z filmów sci-fi",
@@ -1214,14 +1254,6 @@
       "source": "Antyweb",
       "confirmed_by": 1,
       "summary": "Firmę MSI kojarzymy przede wszystkim z akcesoriów i podzespołów komputerowych. Niedawno firma postanowiła rozszerzyć działalność i wkroczyć na zupełnie nowy dla siebie rynek. Od teraz ma zamiar produkować również akcesoria do samochodów elektrycznych, a oto pierwszy produkt z tej serii."
-    },
-    {
-      "title": "The Nissan Sentra review: Someone remembered how to make a good car",
-      "url": "https://arstechnica.com/cars/2026/12/thought-regular-cars-were-extinct-the-nissan-sentra-says-otherwise/",
-      "date": "2026-12-14T17:20:58Z",
-      "source": "Ars Technica",
-      "confirmed_by": 1,
-      "summary": "The sub-$30,000 sedan still exists, and this one is actually rather decent."
     },
     {
       "title": "Najpierw SSD, teraz HDD. Z dostępnością dysków robi się coraz gorzej",
@@ -1304,14 +1336,6 @@
       "summary": "LG Display spowoduje, że roboty będą nieco bardziej \"naturalne\". Co to oznacza? Połączą ekrany 3D z technologią śledzenia wzroku, żeby humanoidalny robot mógł patrzeć Wam prosto w oczy."
     },
     {
-      "title": "Twój iPhone cierpi z powodu jednej rzeczy. Winny jest ten błąd",
-      "url": "https://antyweb.pl/twoj-iphone-cierpi-z-powodu-jednej-rzeczy-winny-jest-ten-blad",
-      "date": "2026-12-14T15:00:11Z",
-      "source": "Antyweb",
-      "confirmed_by": 1,
-      "summary": "Brakuje Ci miejsca na iPhonie? Winny jest jeden domyślny błąd w twoich komunikatorach. Zobacz, jak go naprawić."
-    },
-    {
       "title": "Idziesz w góry i masz lepszy internet w telefonie. Zimą to szczególnie ważne",
       "url": "https://spidersweb.pl/2026/12/gory-ulepszony-zasieg-sieci-komorkowej-podhale-sudety-bieszczady.html",
       "date": "2026-12-14T14:46:00Z",
@@ -1328,14 +1352,6 @@
       "summary": "Najwydajniejsze smartfony potrafią dziś uruchamiać gry z płynnością, która jeszcze niedawno kojarzyła się z komputerami. Po kilkunastu minutach często przegrywają jednak z temperaturą. realme chce przerwać ten schemat."
     },
     {
-      "title": "Microsoft najpierw za to banował. Teraz zmienia zdanie",
-      "url": "https://www.instalki.pl/news/gry/microsoft-najpierw-za-to-banowal-teraz-zmienia-zdanie/",
-      "date": "2026-12-14T14:29:29Z",
-      "source": "Instalki.pl",
-      "confirmed_by": 1,
-      "summary": "Za oszukiwanie w grach czy obrażanie innych graczy można dostać bana. Jak się jednak okazuje, czasami wystarczy do tego po prostu przechodzenie kampanii. W ostatnich dniach w internecie zaczęło przybywać skarg ze strony posiadaczy konsol Xbox, których konta zostały objęte blokadą za używanie wulgaryzmów."
-    },
-    {
       "title": "Idealny zestaw dla gracza. HyperX Cloud Alpha Air i SoloCast 2 Pro",
       "url": "https://www.benchmark.pl/idealny-zestaw-dla-gracza-hyperx-cloud-alpha-air-i-solocast-2-pro-7361463576623584a",
       "date": "2026-12-14T13:55:01Z",
@@ -1350,14 +1366,6 @@
       "source": "Spider's Web",
       "confirmed_by": 1,
       "summary": "Żabka i Uber łączą siły. Nie musisz już iść do sklepu."
-    },
-    {
-      "title": "Płacisz powyżej 46 zł za abonament komórkowy? Przepłacasz",
-      "url": "https://spidersweb.pl/2026/12/ile-powinien-kosztowac-abonament-komorkowy-srednia-cena-grudzien.html",
-      "date": "2026-12-14T12:58:00Z",
-      "source": "Spider's Web",
-      "confirmed_by": 1,
-      "summary": "Płacisz powyżej 46 zł za abonament komórkowy? Przepłacasz."
     },
     {
       "title": "Lady Gaga w Wiedźminie 4. Ktoś tu spędził ostatnie lata pod kamieniem [OPINIA]",
@@ -1398,14 +1406,6 @@
       "source": "Benchmark.pl",
       "confirmed_by": 1,
       "summary": "Wygląda na to, że rok 2027 będzie należał do inteligentnych słuchawek TWS. Do zabawy dołącza Motorola, której pierwsze akcesorium tego typu wyciekło na grafikach promocyjnych."
-    },
-    {
-      "title": "Producent zasilaczy oszukał klientów. Teraz musi zapłacić karę",
-      "url": "https://www.benchmark.pl/producent-zasilaczy-oszukal-klientow-teraz-musi-zaplacic-kare-7360132169812448a",
-      "date": "2026-12-13T13:23:00Z",
-      "source": "Benchmark.pl",
-      "confirmed_by": 1,
-      "summary": "Chiński producent reklamował swoje zasilacze certyfikatem 80 PLUS, którego nigdy nie zdobył. Sprawa wyszła na jaw, a firma została ukarana grzywną."
     }
   ],
   "cybersecurity": [
@@ -1844,12 +1844,12 @@
       "summary": "Biznes, Gospodarka, Świat Forsal.pl."
     },
     {
-      "title": "RESI CAPITAL Spółka Akcyjna (10/2026) Zwołanie zgromadzenia obligatariuszy instrumentów finansowych wprowadzonych do obrotu w alternatywnym systemie obrotu - BiznesRadar",
-      "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPRlJrQ1hIeTdtdnA4RnUtemF3Wnh6YnQ0NmZpQ09SS0NxWTl0STBsaEIwTkplQVFvREswWmN5RGkxR3J3cVFzRDh4ekhlaXEzc1hHakV0d0hHNW5Wc1dYOENBbFQtMHJ4WW1laDNhbi1xWi1TUG5DU2NONGZheDZ4dmhKQVpJSDMyd0UyTFlmXzFvQ1VjVHRJS1loRC1nd2kyLUhDbEt2cmpwLWZhVW90S3hlQ0xJbXV6WktkeFZ6NFI3VHkycmRaM0hlcEEtdVRnMmowNlpfQ04zcFNJa3RnMnpuQlRNdU8tOFdjY0VqTmNBV1ZtbFhySjl6SkMxdHF1bmU2ZGItazktNkJ5TnY2aW9hdHNaSTlR?oc=5",
-      "date": "2026-12-14T18:43:00Z",
-      "source": "Biznesradar",
-      "confirmed_by": 2,
-      "summary": "RESI CAPITAL Spółka Akcyjna (10/2026) Zwołanie zgromadzenia obligatariuszy instrumentów finansowych wprowadzonych do obrotu w alternatywnym systemie obrotu BiznesRadar."
+      "title": "Komunikat EBI RESI CAPITAL/RESI CAPITAL Spółka Akcyjna (resi-capitalresi-capital-spolka-akcyjna): Zwołanie zgromadzenia obligatariuszy instrumentów finansowych wprowadzonych do obrotu w alternatywnym systemie obrotu - StockWatch.pl",
+      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQTXNrMXg3UExGZjUyaGNxb2ZxLTYxVHdOSmtsSmU4ekZDSklMN0IzcGhNRmVnRWFFbFRkN3c5NlphLUxoaGE1Rnd1Wm1MUVVZMk1XcnJMMWZyY3A3RE9rN0RFU3ozT2huTnlHS1VQNEJLbU5sZlpzZW5LR0ctZ1lHVXQydUlQcEthb2Z5LXRrOVhiQmpwYjh4V00tdmFTQmNZMEtZcjZjUlpsNXV6dFk3NEJHWDJtRnlyUHQ3SDRWOWxNYnRmMjRVNDdOSDZ4Q3h0OUprUFpCNU1pT2YxUlpYUjkyMEhsVEc1dDVtWS1kaWxUakZaVHdUMUYwbXV6NklU?oc=5",
+      "date": "2026-12-14T18:40:48Z",
+      "source": "StockWatch.pl",
+      "confirmed_by": 1,
+      "summary": "Komunikat EBI RESI CAPITAL/RESI CAPITAL Spółka Akcyjna (resi-capitalresi-capital-spolka-akcyjna): Zwołanie zgromadzenia obligatariuszy instrumentów finansowych wprowadzonych do obrotu w alternatywnym systemie obrotu StockWatch.pl."
     },
     {
       "title": "Komunikat EBI Legimi SA (legimi): Informacje o walnym zgromadzeniu - treść uchwał podjętych przez WZ (w tym informacje o ogłoszeniu przerwy w obradach) - StockWatch.pl",
@@ -1980,14 +1980,6 @@
       "summary": "MONNARI TRADE SA (165/2026) Skup akcji własnych BiznesRadar."
     },
     {
-      "title": "Komunikat ESPI DANKS EUROPEJSKIE CENTRUM DORADZTWA PODATKOWEGO SPÓŁKA AKCYJNA (danks): Złożenie kolejnego (szóstego) zlecenia nabycia akcji w ramach skupu akcji własnych Emitenta - StockWatch.pl",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOZlhrVjVraVd0dGZYcDViaUxUeHVnYWE2b3Jxa1JkNHdDTkRpa1VQR3hmaUk0dm15MEpSVFZEbjRyNDlMRDVVNHZVVUo0Q2tNTlZZTDdGd2hrQWNoYlRmNTRiZmRUdV9zSkxCRVlteHhybkh3SF9qdVVlZVgtdk1FeVhibk1QbDJFTVQ2NUlXVkNwT2FDWkxuUnBtT0FrQTk3VnpVRTdzdWdzSmFhNEowTEVLY1JlX2ExZ0owMVo0eVpLcGJwazc0VVpDajRxNkZJcWZn?oc=5",
-      "date": "2026-12-14T16:16:49Z",
-      "source": "StockWatch.pl",
-      "confirmed_by": 2,
-      "summary": "Komunikat ESPI DANKS EUROPEJSKIE CENTRUM DORADZTWA PODATKOWEGO SPÓŁKA AKCYJNA (danks): Złożenie kolejnego (szóstego) zlecenia nabycia akcji w ramach skupu akcji własnych Emitenta StockWatch.pl."
-    },
-    {
       "title": "TARCZYŃSKI SA (19/2026) Realizacja nowej inwestycji przez spółkę zależną WD Foods sp. z o.o. oraz otrzymanie decyzji o wsparciu - BiznesRadar",
       "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxORlhGbWxBZkNMUUU3N3lpVWpvZm9PbVBFZGdYUzVYaUlIZm8wbXZTZFppQTRyWV96cTB4cFhvN0pLU3A0NUF4UUNPaHZyQjdhUm41X29KX1F2WDNKOWNwNmk4X1pGUVZ1VG96eE8zaHo3MUlKRmZvejJySEZockJYOGRicE1SRFBjVUYyYnowZ3BpN0VOc2d6OFRjWVBNaVBUdmcwb055SWxlb0lreDlmUGt2Wi1oR090XzVtdmpLRUgxNlV3RGFkSV8zb2RhS19YaUZHNTJpNVEwR2c4bi1tZ1NBNWtYQmZHaWZXeDZUQ3k?oc=5",
       "date": "2026-12-14T16:07:00Z",
@@ -2018,6 +2010,14 @@
       "source": "Forbes Polska",
       "confirmed_by": 1,
       "summary": "Tytuł najwyższego budynku użytkowego w Nevadzie zdobyty. Zgarnął go luksusowy hotel Fontainebleau Las Vegas Forbes."
+    },
+    {
+      "title": "PGE SA (103/2026) Treść uchwał podjętych przez Nadzwyczajne Walne Zgromadzenie PGE Polska Grupa Energetyczna S.A. - BiznesRadar",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOZmd5dWZKaXZ1cVRRdEJsbWROMk9DYWVJYy1KYlZxN1BoVEtPNWNvSzJRaFFJUjJRYkxGcnJ2THpnVjRocGhPdUl0NHg0OUR3b1BiTzFqUVVULTItRkg0YXJzaGxVYTVxQlBMV2lTZTg1b01XbUlaaXhPMVJlQkYzQkZ5SlR5SnpoaEFZc05XWjhuamFYNUM3eDJ0bDdMbm1hbDRPZzgtR1dpVWFCazN6cFJyYmVpSXo0dUZyOUN1LVIzMldETmF0UnJfdVJ6bXBMLWZSMXRMZG1yRTdvY1ow?oc=5",
+      "date": "2026-12-14T15:38:00Z",
+      "source": "Biznesradar",
+      "confirmed_by": 1,
+      "summary": "PGE SA (103/2026) Treść uchwał podjętych przez Nadzwyczajne Walne Zgromadzenie PGE Polska Grupa Energetyczna S.A. BiznesRadar."
     },
     {
       "title": "\"To, co zobaczyłem, było niesamowite\". Przełom w leczeniu łysienia? - Forbes",
@@ -2539,7 +2539,7 @@
       27661.43,
       27749.69,
       27709.26,
-      30551.54,
+      30540.51,
       27930.04,
       28234.04,
       28218.36,
@@ -2548,81 +2548,81 @@
       28294.39,
       28203.83,
       28555.17,
-      31471.2,
+      31459.84,
       28590.53,
       28538.61,
       28515.01,
       28464.47,
-      30982.23,
+      30971.04,
       28242.11,
       28493.29,
       28421.66,
       28189.4,
-      30792.33,
+      30781.21,
       28165.64,
       28207.97,
       27574.93,
       27784.38,
-      31115.29,
+      31104.06,
       28457.79,
       28810.03,
       28721.02,
       28756.22,
-      32228.34,
+      32216.71,
       28863.51,
       28775.88,
       28927.16,
       29131.49,
-      32345.16,
+      32333.48,
       28817.05,
       28699.19,
       28479.44,
       28209.41,
-      31882.4,
+      31870.89,
       28224.82,
       28283.18,
       28365.78,
       28731.45,
-      32037.73,
+      32026.17,
       28617.88,
       28533.69,
       28624.79,
       28783.13,
-      32066.15,
+      32054.58,
       28449.73,
       28313.03,
       28272.33,
-      31810.16,
+      31798.67,
       28610.74,
       28516.81,
       28689.18,
       28973.08,
-      31783.24,
+      31771.76,
       29405.7,
       29484.82,
       29623.98,
       29635.24,
-      32169.22,
+      32157.61,
       29519.82,
       29522.76,
       29455.9,
       29822.64,
-      32083.27,
+      32071.69,
       30354.09,
       30351.68,
       30482.76,
       30296.55,
-      32452.26,
+      32440.55,
       30665.59,
       30447.58,
       30132.97,
       30153.2,
-      31820.38,
+      31808.89,
       29945.78,
       29988.32,
       30052.05,
       29865.61,
-      31671.82,
+      31660.38,
       30100.92,
       30418.01,
       30609.55,
@@ -2657,7 +2657,7 @@
       29743.72,
       28734.64,
       29404.6,
-      29016.74
+      29006.26
     ],
     "currency": "PLN"
   }
