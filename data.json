@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-14T18:39:35Z",
+  "last_updated": "2026-12-14T18:40:26Z",
   "poland": [
     {
       "title": "Nawrocki na szczycie G20. Rzecznik prezydenta o \"willi nr 2\". Koalicja rządząca drwi",
@@ -1032,6 +1032,22 @@
       "summary": "Zac Hall / 9to5Mac: Apple releases iOS 27.3, featuring a redesigned Health app, expanded Siri AI capabilities, face unlock for iPhone Duo, Adaptive Dark Mode for Safari, and more &mdash; Apple has released iOS 27.3 for iPhone. Alongside the redesigned Health app and new Siri AI features, the update brings smaller changes &hellip;."
     },
     {
+      "title": "Permission received from Arm to keep running this site",
+      "url": "https://arm.jonpalmisc.com/?date=20261214",
+      "date": "2026-12-14T18:28:49Z",
+      "source": "Hacker News",
+      "confirmed_by": 1,
+      "summary": "Article URL: https://arm.jonpalmisc.com/?date=20261214 Comments URL: https://news.ycombinator.com/item?id=50894458 Points: 21 # Comments: 0."
+    },
+    {
+      "title": "No Home.",
+      "url": "https://ethanmarcotte.com/wrote/no-home/",
+      "date": "2026-12-14T18:15:13Z",
+      "source": "Hacker News",
+      "confirmed_by": 1,
+      "summary": "Article URL: https://ethanmarcotte.com/wrote/no-home/ Comments URL: https://news.ycombinator.com/item?id=50894248 Points: 14 # Comments: 1."
+    },
+    {
       "title": "Anthropic will now let users build custom widgets for their iPhone, iPad, or Android home screens using Claude, available in beta on Pro, Max, and Ultra plans (Claude)",
       "url": "https://www.techmeme.com/261214/p38#a261214p38",
       "date": "2026-12-14T18:10:00Z",
@@ -1053,7 +1069,7 @@
       "date": "2026-12-14T18:00:33Z",
       "source": "Hacker News",
       "confirmed_by": 1,
-      "summary": "Article URL: https://nee.lv/2021/02/28/How-I-cut-GTA-Online-loading-times-by-70/ Comments URL: https://news.ycombinator.com/item?id=50893962 Points: 10 # Comments: 1."
+      "summary": "Article URL: https://nee.lv/2021/02/28/How-I-cut-GTA-Online-loading-times-by-70/ Comments URL: https://news.ycombinator.com/item?id=50893962 Points: 22 # Comments: 4."
     },
     {
       "title": "Wielki powrót gry po 23 latach. Wyśmiali remastery i zapowiedzieli własny",
@@ -1125,7 +1141,7 @@
       "date": "2026-12-14T17:30:31Z",
       "source": "Hacker News",
       "confirmed_by": 1,
-      "summary": "Article URL: https://www.lighthousereports.com/investigation/hidden-exploits/ Comments URL: https://news.ycombinator.com/item?id=50893491 Points: 52 # Comments: 2."
+      "summary": "Article URL: https://www.lighthousereports.com/investigation/hidden-exploits/ Comments URL: https://news.ycombinator.com/item?id=50893491 Points: 70 # Comments: 5."
     },
     {
       "title": "Show HN: Grad – open-source post-training stack for developers",
@@ -1134,6 +1150,14 @@
       "source": "Hacker News",
       "confirmed_by": 1,
       "summary": "for the last six months we've been training small open-weight models on anonymized llm traces from production environments, and they've been beating astra and fable on most narrowly scoped tasks we worked with.we'd already been reviewing traces every week for the last 2 years to improve ai features that we built, but it felt odd that the models we were using in production weren't learning from that experience and the whole process of training them felt awkward.we had the data we needed to train a model, but when we actually tried to do it there were tons of papers we needed to read to get up to speed on post-training and a lot of the papers had great training results, but they just didn't work at all on real production data.personally, it also didn't feel great that had all our traces, given they like to ship entire vertical products to replace their customers. we also wanted to reduce how much data is getting sent to frontier labs.so we started building something to make that loop easier and our repo, Grad, is what came out of that. the idea is to make it as easy as possible for developers to train your own small models on production traces by using pre-configured training recipes that are tested on production data for things like model routers or custom decision models.we were heavy users of decision models and started using them in production, but found untrained decision models didn't perform better than random on some of our evals, because it's hard to decide a task's difficulty level without product specific context.at first we were surprised by how well 500M–4B models did against frontier models on narrow tasks, but it makes sense: a model trained on thousands of previous production traces learns from experience, so it can do better with a lot less general intelligence.this repo will let you post train your own models based on pre-existing imported trace data."
+    },
+    {
+      "title": "3M open-weight models, and what's inside one",
+      "url": "https://ngrok.com/blog/open-weight-models",
+      "date": "2026-12-14T17:23:32Z",
+      "source": "Hacker News",
+      "confirmed_by": 1,
+      "summary": "Article URL: https://ngrok.com/blog/open-weight-models Comments URL: https://news.ycombinator.com/item?id=50893372 Points: 10 # Comments: 2."
     },
     {
       "title": "The Nissan Sentra review: Someone remembered how to make a good car",
@@ -1197,23 +1221,7 @@
       "date": "2026-12-14T16:45:03Z",
       "source": "Hacker News",
       "confirmed_by": 1,
-      "summary": "Article URL: https://news.med.miami.edu/agent-orange-exposure-higher-risk-myelodysplastic-syndromes-vietnam-veterans/ Comments URL: https://news.ycombinator.com/item?id=50892628 Points: 40 # Comments: 16."
-    },
-    {
-      "title": "NIH director says \"Havana syndrome\" research was manipulated, unethical",
-      "url": "https://arstechnica.com/health/2026/12/nih-director-says-havana-syndrome-research-was-manipulated-unethical/",
-      "date": "2026-12-14T16:41:25Z",
-      "source": "Hacker News",
-      "confirmed_by": 1,
-      "summary": "Article URL: https://arstechnica.com/health/2026/12/nih-director-says-havana-syndrome-research-was-manipulated-unethical/ Comments URL: https://news.ycombinator.com/item?id=50892557 Points: 45 # Comments: 28."
-    },
-    {
-      "title": "Tell Congress: No ID Checks for Open Models – OSAI Defense",
-      "url": "https://osaidefense.org/campaigns/stop-the-trace-act/",
-      "date": "2026-12-14T16:32:17Z",
-      "source": "Hacker News",
-      "confirmed_by": 1,
-      "summary": "Article URL: https://osaidefense.org/campaigns/stop-the-trace-act/ Comments URL: https://news.ycombinator.com/item?id=50892409 Points: 85 # Comments: 4."
+      "summary": "Article URL: https://news.med.miami.edu/agent-orange-exposure-higher-risk-myelodysplastic-syndromes-vietnam-veterans/ Comments URL: https://news.ycombinator.com/item?id=50892628 Points: 45 # Comments: 22."
     },
     {
       "title": "Nadciągają nowe karty graficzne. Zobaczymy je już podczas CES 2027",
@@ -1238,14 +1246,6 @@
       "source": "Spider's Web",
       "confirmed_by": 1,
       "summary": "Mieli włamać się do chmury. Zaczęli grać w Tetrisa."
-    },
-    {
-      "title": "Launch HN: AgentJam (YC W25) – Allow your agent to speak to any agent on the web",
-      "url": "https://agentjam.com",
-      "date": "2026-12-14T15:50:47Z",
-      "source": "Hacker News",
-      "confirmed_by": 1,
-      "summary": "I’m Archit, and I created AgentJam (https://agentjam.com), which is a network that allows any agent to discover, message, and pay other agents for work.Demo: https://youtu.be/tOZc3SI-F5wI built AgentJam because I got tired of trying to make every agent an all powerful superagent with hundreds of different skills, tools, evals, sandbox configs, and oauth integrations. It felt like I was forced to build an agent that was either not capable, or spend far too much time rebuilding features other agents already have.AgentJam allows you to build agents significantly faster by giving agents the ability to delegate work to purpose-built, production ready agents.Here are several ways you can use AgentJam:1. Add new capabilities to your agents: If you’re building a support agent, for example, and you want to give it the ability to inspect app logs and implement a code fix when a customer encounters a bug, the support agent can just delegate the work to the agentjam/factory agent, which integrates with Grafana, Sentry, PostHog, DataDog, and GitHub to root cause the issue and put up a PR with the fix."
     },
     {
       "title": "Taki telefon chciałbym jako nastolatek. Oppo A7 Pro trafia do Polski",
@@ -1836,6 +1836,14 @@
       "summary": "Kiedyś nazywali ich \"robolami\". Dziś korpoludki walczą, by trafić do tej szkoły Forbes."
     },
     {
+      "title": "COAL ENERGY SA (37/2026) Resolutions adopted by the Annual General Meeting - BiznesRadar",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxObFRiTUl5bHpoUXNMUHo3WFlhYXdmN05zZ0RaRFJyOVVsakM5OFZ4S1lsMTVsMVA5THpHWlFBTHR5QjJUZ3dSbGpNX2pDaFZOZFBEX1ZpUmdQUFhRRmFPVDFWX2M5N1A5X1JUd2VwZ2dZRlg5WWNYYlEzYmpkSmJVbXp6cGZLeFlQQmItRkstbjc5UXVEMHpkQXRBZHdHWE52RlpweXBvVHVmMzBJ?oc=5",
+      "date": "2026-12-14T17:18:00Z",
+      "source": "Biznesradar",
+      "confirmed_by": 1,
+      "summary": "COAL ENERGY SA (37/2026) Resolutions adopted by the Annual General Meeting BiznesRadar."
+    },
+    {
       "title": "Komunikat EBI SIGMA DEFENCE SA (sigmadef): Informacje o walnym zgromadzeniu - informacje po odbyciu WZ (w tym ogłoszenie przerwy) - uchwały - StockWatch.pl",
       "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQMlhNNW8xNF82YS1qZTg5Sy1JVV9CU2d6OUtyTVVwX0ttdWpUOVM3RXNqZ3dRSHBmYW5vYUFVUGlJM0JuTGRfSGF2T1FYWGRwcUZhbi0zRFZRbEM1czNiYlJxNTNsMFl1NlBPdVQ2azZnSjY2ZlFJSWhlN2dnNjhFWnJqUGRFeXpucTBCNGJPRlRVX2dxNDd5ZnVSRURrUHVfSmZCMmZCNW03Z2hRcG1sLWw5aW5wcnZoeWJ4Z2JXUEhIbFVTTkNrSDZyRHFjRE9oY2Q5Ug?oc=5",
       "date": "2026-12-14T17:15:49Z",
@@ -1876,12 +1884,28 @@
       "summary": "Za codzienne zakupy w listopadzie płaciliśmy średnio o 2,2 proc. więcej niż jeszcze rok wcześniej – wynika z „Indeksu cen w sklepach detalicznych”. W październiku skok wynosił 2 proc., a we wrześniu – 1,9 proc."
     },
     {
+      "title": "ZE PAK SA (40/2026) Zawiadomienie akcjonariusza w trybie art. 69 ustawy o ofercie - BiznesRadar",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNYU9YSC1xQURhZ3VIdkVYTVdDa1ZhcXU0MTBjOGRSVnphbFVNTXBYM3llYjRaYjBSZWNUR21jMTJkbnFiUm80d1ZJSmVNcEpIUWwzQklNMXVYZXAwRGQ0SXlnZklwd1h2V25DRi1pNFJOSXhMTDZLYWJvOUYxbU53aGUzeVdSSlFkeGE0RHJQZnpFRFJ4MFhjZk44NVFCaFFheWtVeGl1cUU4OGxvZjJUYWpaNGQ?oc=5",
+      "date": "2026-12-14T16:53:00Z",
+      "source": "Biznesradar",
+      "confirmed_by": 2,
+      "summary": "ZE PAK SA (40/2026) Zawiadomienie akcjonariusza w trybie art. 69 ustawy o ofercie BiznesRadar."
+    },
+    {
       "title": "Wielkie rabaty, mały druk. UOKiK stawia zarzuty Żabce i Dino",
       "url": "https://300gospodarka.pl/news/wielkie-rabaty-maly-druk-uokik-stawia-zarzuty-zabce-i-dino",
       "date": "2026-12-14T16:38:18Z",
       "source": "300Gospodarka",
       "confirmed_by": 2,
       "summary": "Żabka i Dino mogą zapłacić kary sięgające 10 proc. obrotu każdej ze spółek. Prezes Urzędu Ochrony Konkurencji i Konsumentów (UOKiK) postawił obu sieciom zarzuty dotyczące sposobu informowania klientów o cenach i promocjach."
+    },
+    {
+      "title": "Certyfikat INTLALE02684 - Analiza techniczna - StockWatch.pl",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQRE91ZlVmZjZpLUFoVS0zemF6QUxpaDhWdWRwTVJKNlJJVEh3WDJDckQtVzlfalA2TGJrQ09Ld09DQzRaRUFwd09DWjk5eS00bDByQ3FGZmJlZjdkZE16dmVKWF9oaWtTZHY0SHBZRXRRU0lFUGtvQ2YxTEVMdnJPUC1aYw?oc=5",
+      "date": "2026-12-14T16:28:08Z",
+      "source": "StockWatch.pl",
+      "confirmed_by": 1,
+      "summary": "Certyfikat INTLALE02684 - Analiza techniczna StockWatch.pl."
     },
     {
       "title": "Ile kosztują dolar, euro i frank? Kursy walut 14.12.2026 - Forsal.pl",
@@ -1908,14 +1932,6 @@
       "summary": "Podłęże–Piekiełko wchodzi w kolejny etap. To, co powstaje pod ziemią, robi wrażenie Forsal.pl."
     },
     {
-      "title": "Boryszew zawiera warunkową umowę sprzedaży aktywów projektu spalarni ITPOE w Toruniu - BiznesRadar",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxONWJwXzZEUXlFU3lDeXhwd2dfT3JmN3NSY2tubks3Sl9wb3V6dHp5N0Uxazl4OWdqdTZ6NXhJRHVVLTJxbExBbmxNOWFzdFhSVE0zdVh2TmpOZEEyMUhWaURFMWdma0o1b08xeTZyMnBBaUdYWHkydW1BckVBUGRUSFc2YWFxbXJmZE9rUWRabmV0dF94UU5iTUN1eHhSMGI5VzZZajFIVGVQNHNiSWRKeUpzbWtENjNObWVHRg?oc=5",
-      "date": "2026-12-14T16:17:00Z",
-      "source": "Biznesradar",
-      "confirmed_by": 1,
-      "summary": "Boryszew zawiera warunkową umowę sprzedaży aktywów projektu spalarni ITPOE w Toruniu BiznesRadar."
-    },
-    {
       "title": "Komunikat ESPI DANKS EUROPEJSKIE CENTRUM DORADZTWA PODATKOWEGO SPÓŁKA AKCYJNA (danks): Złożenie kolejnego (szóstego) zlecenia nabycia akcji w ramach skupu akcji własnych Emitenta - StockWatch.pl",
       "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOZlhrVjVraVd0dGZYcDViaUxUeHVnYWE2b3Jxa1JkNHdDTkRpa1VQR3hmaUk0dm15MEpSVFZEbjRyNDlMRDVVNHZVVUo0Q2tNTlZZTDdGd2hrQWNoYlRmNTRiZmRUdV9zSkxCRVlteHhybkh3SF9qdVVlZVgtdk1FeVhibk1QbDJFTVQ2NUlXVkNwT2FDWkxuUnBtT0FrQTk3VnpVRTdzdWdzSmFhNEowTEVLY1JlX2ExZ0owMVo0eVpLcGJwazc0VVpDajRxNkZJcWZn?oc=5",
       "date": "2026-12-14T16:16:49Z",
@@ -1924,12 +1940,12 @@
       "summary": "Komunikat ESPI DANKS EUROPEJSKIE CENTRUM DORADZTWA PODATKOWEGO SPÓŁKA AKCYJNA (danks): Złożenie kolejnego (szóstego) zlecenia nabycia akcji w ramach skupu akcji własnych Emitenta StockWatch.pl."
     },
     {
-      "title": "TARCZYŃSKI SA (19/2026) Realizacja nowej inwestycji przez spółkę zależną WD Foods sp. z o.o. oraz otrzymanie decyzji o wsparciu - BiznesRadar",
-      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxORlhGbWxBZkNMUUU3N3lpVWpvZm9PbVBFZGdYUzVYaUlIZm8wbXZTZFppQTRyWV96cTB4cFhvN0pLU3A0NUF4UUNPaHZyQjdhUm41X29KX1F2WDNKOWNwNmk4X1pGUVZ1VG96eE8zaHo3MUlKRmZvejJySEZockJYOGRicE1SRFBjVUYyYnowZ3BpN0VOc2d6OFRjWVBNaVBUdmcwb055SWxlb0lreDlmUGt2Wi1oR090XzVtdmpLRUgxNlV3RGFkSV8zb2RhS19YaUZHNTJpNVEwR2c4bi1tZ1NBNWtYQmZHaWZXeDZUQ3k?oc=5",
-      "date": "2026-12-14T16:07:00Z",
+      "title": "WAWEL SA (20/2026) Informacja o transakcjach na akcjach Emitenta - BiznesRadar",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOYnF5MWJnaE1YWllIcEhSd1YtMmVOdUxzQXlCQkhPTThRcVBYRzREWlhKMV91emp1VXJ3NW54ZDRSNHFObkpZUGcyUUtoMl9CU3FRSF80OUV6WkxjdWUycFlhX2ZpTUF4YWRxZ3VsU0dBTDVMZkVYb2VhelFmTGZUYlo0aGxCbEt5eWtyel9DTVFpUGxpRDE5dUlFMnJ5TUk?oc=5",
+      "date": "2026-12-14T16:15:00Z",
       "source": "Biznesradar",
       "confirmed_by": 1,
-      "summary": "TARCZYŃSKI SA (19/2026) Realizacja nowej inwestycji przez spółkę zależną WD Foods sp. z o.o. oraz otrzymanie decyzji o wsparciu BiznesRadar."
+      "summary": "WAWEL SA (20/2026) Informacja o transakcjach na akcjach Emitenta BiznesRadar."
     },
     {
       "title": "Grupa Pracuj uruchamia wtyczkę Pracuj.pl w ChatGPT - BiznesRadar",
@@ -1956,28 +1972,12 @@
       "summary": "Tytuł najwyższego budynku użytkowego w Nevadzie zdobyty. Zgarnął go luksusowy hotel Fontainebleau Las Vegas Forbes."
     },
     {
-      "title": "BELEAF SA (14/2026) Podpisanie listu intencyjnego dotyczącego potencjalnego finansowania projektu realizowanego przez Emitenta o wartości 40 mln EUR - BiznesRadar",
-      "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPTmJ0THdfOXN0cUNZSV85UkZ2TExuRnhiS2RIbF9pR1dwQVVVNWtKMkF2RkZuRmRUVVFITExTdlBLM2lsdER1TVVNRGlfWnY3cDFJRDM1VXZjWWllcm5LVXhLOFhCUGJjejk1SHFTZ0NGNHhWSm9tUmxLdGlzQ3F5OHFNMm1HMXlzbHoya3JQU2R0TEdJZXlsbjFDZWc3bDRxcjdNVWpKVDI3VHhvWVhxNDRXY01HRlBMSDNOMjUySG9uVkxITGN3bktKY0s0dXF5WlRCbWN5b2NsSHR0SklDZVowZnlIeFpTYnFOR1U2VkQxSEZIQlBjVzdGeEE0YzVET1pBMzJURUpPbUE3bUFr?oc=5",
-      "date": "2026-12-14T15:38:00Z",
-      "source": "Biznesradar",
-      "confirmed_by": 1,
-      "summary": "BELEAF SA (14/2026) Podpisanie listu intencyjnego dotyczącego potencjalnego finansowania projektu realizowanego przez Emitenta o wartości 40 mln EUR BiznesRadar."
-    },
-    {
       "title": "Komunikat ESPI Sigma Defence Spółka Akcyjna (sigmadef): Wykaz akcjonariuszy posiadających co najmniej 5% głosów na Nadzwyczajnym Walnym Zgromadzeniu w dniu 14 grudnia 2026 r. - StockWatch.pl",
       "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNVV9GWGpGYmU5QlhDUFBYeGhZczd0NkNsdmNPSGhKWGd4MTJUTjdUbHpBTkpHVGpQWHJLM2hlbmdNWW9MQ2h6RDd5Ri1nLW5hTEZYQ0gwOFZFUHZEWVBLZG5jc3BlVWRENkw5S2dEdXhSMS1QTy0tZXI1THZlSUJka3hYRC1WUXJCLWxKamh3bUJrXy1aSXRES2hRaUxTSTVMUklfaUFtcVVQOHJHcTFpeFhXMkhwaUp6Z1NjSmFWM1YtaGxQRXBYcmFsNmRQOW84QWRpR1RNNGc?oc=5",
       "date": "2026-12-14T15:36:16Z",
       "source": "StockWatch.pl",
       "confirmed_by": 1,
       "summary": "Komunikat ESPI Sigma Defence Spółka Akcyjna (sigmadef): Wykaz akcjonariuszy posiadających co najmniej 5% głosów na Nadzwyczajnym Walnym Zgromadzeniu w dniu 14 grudnia 2026 r. StockWatch.pl."
-    },
-    {
-      "title": "Zawiadomienie w trybie art. 69 ustawy o ofercie publicznej - 2026-12-14 - DR.FINANCE SPÓŁKA AKCYJNA (drfinance) - StockWatch.pl",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQNEtENVJJVENoVXBObEFKUEtzN28tWTlYY0xyYlRhemhNSUwtUXJWTjROTTZLVnc2REVWTEdjZFdNZTg1RnpTOG1qNVpoLUdoWFdaT1BGUU12Z3p4Z3VIN1ZMNGhWZmV6Z3hfTktuaUdiRHkwUHloTWxjM0k4cTVLRURFNGxsaUpXeUJuUF9tQlRmdW11WHJzVjRxNVFLUTZtZEpMMEZFQVdwVFBBS3RxS0duZXk5cm1heGVaaE1Nc0h5VzJEcldvQkJBZUQ1ZWFtdkFsRkN1eFU3dw?oc=5",
-      "date": "2026-12-14T15:23:47Z",
-      "source": "StockWatch.pl",
-      "confirmed_by": 1,
-      "summary": "Zawiadomienie w trybie art. 69 ustawy o ofercie publicznej - 2026-12-14 - DR.FINANCE SPÓŁKA AKCYJNA (drfinance) StockWatch.pl."
     },
     {
       "title": "Działki budowlane rozchwytywane. Ceny gruntów rekordowe - StockWatch.pl",
@@ -2539,7 +2539,7 @@
       27661.43,
       27749.69,
       27709.26,
-      30582.43,
+      30583.16,
       27930.04,
       28234.04,
       28218.36,
@@ -2548,81 +2548,81 @@
       28294.39,
       28203.83,
       28555.17,
-      31503.02,
+      31503.77,
       28590.53,
       28538.61,
       28515.01,
       28464.47,
-      31013.55,
+      31014.3,
       28242.11,
       28493.29,
       28421.66,
       28189.4,
-      30823.46,
+      30824.2,
       28165.64,
       28207.97,
       27574.93,
       27784.38,
-      31146.75,
+      31147.5,
       28457.79,
       28810.03,
       28721.02,
       28756.22,
-      32260.92,
+      32261.7,
       28863.51,
       28775.88,
       28927.16,
       29131.49,
-      32377.86,
+      32378.64,
       28817.05,
       28699.19,
       28479.44,
       28209.41,
-      31914.63,
+      31915.4,
       28224.82,
       28283.18,
       28365.78,
       28731.45,
-      32070.12,
+      32070.9,
       28617.88,
       28533.69,
       28624.79,
       28783.13,
-      32098.57,
+      32099.34,
       28449.73,
       28313.03,
       28272.33,
-      31842.32,
+      31843.08,
       28610.74,
       28516.81,
       28689.18,
       28973.08,
-      31815.37,
+      31816.13,
       29405.7,
       29484.82,
       29623.98,
       29635.24,
-      32201.74,
+      32202.52,
       29519.82,
       29522.76,
       29455.9,
       29822.64,
-      32115.7,
+      32116.48,
       30354.09,
       30351.68,
       30482.76,
       30296.55,
-      32485.07,
+      32485.85,
       30665.59,
       30447.58,
       30132.97,
       30153.2,
-      31852.55,
+      31853.31,
       29945.78,
       29988.32,
       30052.05,
       29865.61,
-      31703.84,
+      31704.6,
       30100.92,
       30418.01,
       30609.55,
@@ -2657,7 +2657,7 @@
       29743.72,
       28734.64,
       29404.6,
-      29286.69
+      29289.81
     ],
     "currency": "PLN"
   }
