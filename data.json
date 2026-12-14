@@ -1,6 +1,14 @@
 {
-  "last_updated": "2026-12-14T16:27:49Z",
+  "last_updated": "2026-12-14T16:28:34Z",
   "poland": [
+    {
+      "title": "Szczyt G20 w Miami. Trump: Będziemy rozmawiać o handlu, wojnie i pokoju",
+      "url": "https://wiadomosci.gazeta.pl/swiat/7,198075,33179555,szczyt-g20-w-miami-trump-bedziemy-rozmawiac-o-handlu-wojnie.html?utm_source=RSS&utm_medium=RSS&utm_campaign=10199882",
+      "date": "2026-12-14T16:26:00Z",
+      "source": "Gazeta Wyborcza",
+      "confirmed_by": 1,
+      "summary": "W klubie golfowym Donalda Trumpa w Miami na Florydzie w poniedziałek rozpoczął się szczyt przywódców G20."
+    },
     {
       "title": "\"Patchworkowa\" delegacja. Wyjaśniamy, jakie firmy pojechały z prezydentem do Miami",
       "url": "https://businessinsider.com.pl/gospodarka/nie-tylko-inpost-oni-leca-z-prezydentem-do-miami/16e9qyl",
@@ -264,14 +272,6 @@
       "source": "PAP",
       "confirmed_by": 1,
       "summary": "NIST: Włodarze i skarbnicy mają największy wpływ na decyzje w samorządach | Serwis Samorządowy PAP."
-    },
-    {
-      "title": "Po eksplozji w serbskiej fabryce został tylko Nitro-Chem w Bydgoszczy. Oby był dobrze pilnowany",
-      "url": "https://wiadomosci.gazeta.pl/polska/7,198072,33179317,po-eksplozji-w-serbskiej-fabryce-zostal-tylko-nitro-chem-w-bydgoszczy.html?utm_source=RSS&utm_medium=RSS&utm_campaign=10199882",
-      "date": "2026-12-14T12:52:00Z",
-      "source": "Gazeta Wyborcza",
-      "confirmed_by": 1,
-      "summary": "Po tragicznej w skutkach eksplozji fabryki materiałów wybuchowych Prva Iskra w Serbii, w Unii Europejskiej działa juz tylko Nitro-Chem w Bydgoszczy. Można by się spodziewać, że sprawne państwo od lat dba o jego bezpieczeństwo. Tymczasem w poniedziałek minister wspomniał, że jego resort \"przygotowuje wytyczne\", dotyczące \"jeszcze większej uwagi i skupienia\" na zabezpieczeniu Nitro-Chem."
     },
     {
       "title": "Wszystkie - PAP - Polska Agencja Prasowa SA",
@@ -2368,6 +2368,10 @@
   "instability": [],
   "investment_picks": [
     {
+      "sector": "Sektor obronny",
+      "instrument": "np. ETF iShares Global Aerospace & Defense (ITA)"
+    },
+    {
       "sector": "Sektor energetyczny/surowcowy",
       "instrument": "np. ETF Energy Select Sector (XLE)"
     },
@@ -2633,7 +2637,7 @@
       29743.72,
       28734.64,
       29404.6,
-      29416.31
+      29413.41
     ],
     "currency": "PLN"
   }
