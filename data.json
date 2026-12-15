@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-15T00:10:55Z",
+  "last_updated": "2026-12-15T00:11:40Z",
   "poland": [
     {
       "title": "Tusk pochwalił Nawrockiego. Premier wspomniał o wystąpieniu prezydenta na szczycie G20",
@@ -782,6 +782,14 @@
       "summary": "Born before his Kayapó people had regular contact with Western society, he helped lead the global fight for the protection of Indigenous lands and cultures. He was 94."
     },
     {
+      "title": "Judge dismisses classified leak case against ex-FBI Director James Comey - AP News",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPa1pVY2tiNm9uLWgyb013RDRMcG5SeFd5aHBYdlRoenEzZkZ0VTVXcjVieGhUSUxrMFM5eFhQeTlLbGliZWNFZ0JQV3ozNUJ2UnFsSDMyRmpwQTI3MUdfVlNqMUpNSTNQYWtrWG9FOHRBVjZKZ0lxM1g3a1NXaGhfMi12U2xsSzdBTG9wTzcwWlpsM2FPNzBiY3cwdw?oc=5",
+      "date": "2026-12-14T23:05:00Z",
+      "source": "Associated Press",
+      "confirmed_by": 1,
+      "summary": "Judge dismisses classified leak case against ex-FBI Director James Comey AP News."
+    },
+    {
       "title": "G20 summit opens with leaders split on AI governance, trade and Ukraine - AP News",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUkV6QVI0N1hVaVhGeGE3dlFtTjF1TVZUZjNobDNSWGsxVm5DeUNyWC0wMGJhOXhHZ3ZzcFI0TEZYTXVFY0k1QmFrYUoxWTd0dFRiczM1ekVjQld4eUFfNUs3YTZZUE5Db0pFUmdQRzh2SHBmMjdHZ2Vaa3FrSEg1S2paZExkbnBoR3FOZnBfbm1nMGFGbFBBbFNrQjdFNkw0bUE?oc=5",
       "date": "2026-12-14T22:39:00Z",
@@ -812,14 +820,6 @@
       "source": "Associated Press",
       "confirmed_by": 1,
       "summary": "S&P 500 drops 1.2% after an early gain for US stocks quickly evaporates AP News."
-    },
-    {
-      "title": "Judge dismisses classified leak case against ex-FBI Director James Comey - AP News",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPa1pVY2tiNm9uLWgyb013RDRMcG5SeFd5aHBYdlRoenEzZkZ0VTVXcjVieGhUSUxrMFM5eFhQeTlLbGliZWNFZ0JQV3ozNUJ2UnFsSDMyRmpwQTI3MUdfVlNqMUpNSTNQYWtrWG9FOHRBVjZKZ0lxM1g3a1NXaGhfMi12U2xsSzdBTG9wTzcwWlpsM2FPNzBiY3cwdw?oc=5",
-      "date": "2026-12-14T21:01:29Z",
-      "source": "Associated Press",
-      "confirmed_by": 1,
-      "summary": "Judge dismisses classified leak case against ex-FBI Director James Comey AP News."
     },
     {
       "title": "Egypt’s Journalists on Trial",
@@ -1410,12 +1410,84 @@
   ],
   "cybersecurity": [
     {
+      "title": "Meta is ripping books apart to scan them in a desperate bid to catch up with AI competitors",
+      "url": "https://www.theregister.com/ai-and-ml/2026/12/14/meta-is-ripping-books-apart-to-scan-them-in-a-desperate-bid-to-catch-up-with-ai-competitors/5316523",
+      "date": "2026-12-14T22:02:00Z",
+      "source": "The Register",
+      "confirmed_by": 1,
+      "summary": "Zuckercorp takes a page from Anthropic as it struggles to catch up."
+    },
+    {
+      "title": "Chinese-speaking cyberattackers targeted NASA, DOE, other agencies using ARTEX kit and NemesIIS flaw",
+      "url": "https://www.theregister.com/cyber-crime/2026/12/14/chinese-speaking-cyberattackers-targeted-nasa-doe-other-agencies-using-artex-kit-and-nemesiis-flaw/5316528",
+      "date": "2026-12-14T21:15:00Z",
+      "source": "The Register",
+      "confirmed_by": 1,
+      "summary": "From break-in to webshell and SYSTEM-level execution in under 13 hours."
+    },
+    {
+      "title": "Hostile AI agents are like teenage boys – easily distracted by a video game",
+      "url": "https://www.theregister.com/research/2026/12/14/hostile-ai-agents-are-like-teenage-boys-easily-distracted-by-a-video-game/5316535",
+      "date": "2026-12-14T20:36:27Z",
+      "source": "The Register",
+      "confirmed_by": 1,
+      "summary": "The play's the thing, wherein we'll catch the model thinking."
+    },
+    {
+      "title": "DeepSeek hasn't kicked its Nvidia habit yet, but it's spreading the wealth to Huawei NPUs",
+      "url": "https://www.theregister.com/ai-and-ml/2026/12/14/deepseek-hasnt-kicked-its-nvidia-habit-yet-but-its-spreading-the-wealth-to-huawei-npus/5316510",
+      "date": "2026-12-14T19:15:00Z",
+      "source": "The Register",
+      "confirmed_by": 1,
+      "summary": "Chinese model house reveals DeepSeek V4.1-Flash trained on combination of Nvidia GPUs, Huawei NPUs."
+    },
+    {
+      "title": "Windows Task Manager loses track of CPU speed after update",
+      "url": "https://www.theregister.com/systems/2026/12/14/windows-task-manager-loses-track-of-cpu-speed-after-update/5316436",
+      "date": "2026-12-14T18:41:58Z",
+      "source": "The Register",
+      "confirmed_by": 1,
+      "summary": "Actual performance is unaffected, but the tool's original developer says the bug makes him wince."
+    },
+    {
+      "title": "Windows Server 2016, Win 10 LTSC 2021 reach end of support next month, says Microsoft",
+      "url": "https://www.theregister.com/software/2026/12/14/windows-server-2016-win-10-ltsc-2021-reach-end-of-support-next-month-says-microsoft/5316490",
+      "date": "2026-12-14T18:10:00Z",
+      "source": "The Register",
+      "confirmed_by": 1,
+      "summary": "Redmond would like you to upgrade, but paid security updates are available for up to three years for eligible systems."
+    },
+    {
       "title": "Polska z partnerami uderza w gang ransomware Akira. Międzynarodowa operacja Dystopia",
       "url": "https://cyberdefence24.pl/armia-i-sluzby/policja/polska-z-partnerami-uderza-w-gang-ransomware-akira-miedzynarodowa-operacja-dystopia",
       "date": "2026-12-14T18:07:45Z",
       "source": "CyberDefence24",
       "confirmed_by": 1,
       "summary": "Służby i organy ścigania z 13 państw, w tym Polski, przeprowadziły operację wymierzoną w dobrze znany gang cyberprzestępczy Akira. Grupa słynie z ataków ransomware m.in. na szpitale i infrastrukturę krytyczną, pozyskując setki milionów dolarów."
+    },
+    {
+      "title": "Memory price relief could arrive in early 2027 as device demand slumps",
+      "url": "https://www.theregister.com/personal-tech/2026/12/14/memory-price-relief-could-arrive-in-early-2027-as-device-demand-slumps/5316466",
+      "date": "2026-12-14T17:40:00Z",
+      "source": "The Register",
+      "confirmed_by": 1,
+      "summary": "Korean outfit forecasts NAND declines in Q1 and DRAM in Q2, but cheaper PCs and phones may take longer."
+    },
+    {
+      "title": "NASA explains how to stop Mars Odyssey coming back from the dead",
+      "url": "https://www.theregister.com/science/2026/12/14/nasa-explains-how-to-stop-mars-odyssey-coming-back-from-the-dead/5316342",
+      "date": "2026-12-14T17:29:00Z",
+      "source": "The Register",
+      "confirmed_by": 1,
+      "summary": "Mission scientist walks us through a shutdown with no second chances."
+    },
+    {
+      "title": "Cops seize $3M in ransoms, disrupt 300+ servers and domains in Akira crackdown dubbed 'Operation Dystopia'",
+      "url": "https://www.theregister.com/cyber-crime/2026/12/14/cops-seize-3m-in-ransoms-disrupt-300-servers-and-domains-in-akira-crackdown-dubbed-operation-dystopia/5316494",
+      "date": "2026-12-14T17:10:38Z",
+      "source": "The Register",
+      "confirmed_by": 2,
+      "summary": "Law enforcement across the globe involved in years-long effort - with Russia notably absent, of course."
     },
     {
       "title": "Microsoft 365 Flaw Let Attackers Spoof Over 100 Brands and Bypass Email Authentication",
@@ -1426,12 +1498,12 @@
       "summary": "Attackers impersonated over 100 trusted brands, including GitHub, Cisco, Accenture, Hilton, American Airlines, and UBS, in an active malicious campaign that abused Microsoft 365 to bypass email authentication checks and land on users' inboxes. The campaign, which started in October 2026, has been codenamed SoftSeal by Guardio. The activity is estimated to have sent tens of millions of fully."
     },
     {
-      "title": "Police Seize Over 300 Servers and Domains, €3 Million in Akira Ransomware Takedown",
-      "url": "https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html",
-      "date": "2026-12-14T16:52:05Z",
-      "source": "The Hacker News",
+      "title": "'Without them, Predator was useless': Researchers finger US vendor as spyware strain's 0-day source",
+      "url": "https://www.theregister.com/security/2026/12/14/without-them-predator-was-useless-researchers-finger-us-vendor-as-spyware-strains-0-day-source/5316424",
+      "date": "2026-12-14T16:34:00Z",
+      "source": "The Register",
       "confirmed_by": 1,
-      "summary": "An international law enforcement operation dubbed Dystopia has announced the takedown of infrastructure operated by Akira, a notorious ransomware group responsible for hundreds of victims globally and hundreds of millions of dollars in extorted funds. The effort, carried out on December 9, 2026, also led to the arrest of a 25-year-old Ukrainian citizen in Romania in connection with operating a."
+      "summary": "Predator spyware has been central to egregious digital privacy violations worldwide."
     },
     {
       "title": "Cyberatak to też problem zarządu. CERT Polska o ransomware",
@@ -1440,6 +1512,14 @@
       "source": "CyberDefence24",
       "confirmed_by": 1,
       "summary": "Cyberataki nie są sprawą wyłącznie działu IT. Każda organizacja powinna zakładać, że może paść ofiarą cyberprzestępców. Mowa m.in."
+    },
+    {
+      "title": "There’s a swarm of agents at work in your enterprise — who they are and what are they doing?",
+      "url": "https://www.theregister.com/ai-and-ml/2026/12/14/sponsored-theres-a-swarm-of-agents-at-work-in-your-enterprise-who-they-are-and-what-are-they-doing/5315796",
+      "date": "2026-12-14T16:00:00Z",
+      "source": "The Register",
+      "confirmed_by": 1,
+      "summary": "SPONSORED FEATURE: Agentic AI sprawl is the new threa."
     },
     {
       "title": "NASA i Departament Energii USA ofiarami cyberataków z użyciem AI",
@@ -1474,6 +1554,22 @@
       "summary": "Rozbito dwa ukraińskie call center, które wyłudzały pieniądze stosując dobrze znane metody oszustwa, w tym podszywanie się pod pracowników banków. Zatrzymano 34 osoby, w tym liderów organizacji i nieletnich."
     },
     {
+      "title": "Users report December Windows 11 update falling at the final hurdle",
+      "url": "https://www.theregister.com/os-platforms/2026/12/14/users-report-december-windows-11-update-falling-at-the-final-hurdle/5316324",
+      "date": "2026-12-14T15:15:00Z",
+      "source": "The Register",
+      "confirmed_by": 1,
+      "summary": "Some PCs reach 99% before failing, with October's preview release under suspicion."
+    },
+    {
+      "title": "Microsoft's NemesIIS nightmare deepens as ransomware crews pile in",
+      "url": "https://www.theregister.com/cyber-crime/2026/12/14/microsofts-nemesiis-nightmare-deepens-as-ransomware-crews-pile-in/5316408",
+      "date": "2026-12-14T14:31:00Z",
+      "source": "The Register",
+      "confirmed_by": 1,
+      "summary": "Researchers uncover evidence of US government compromises as crims exploit critical .NET flaw."
+    },
+    {
       "title": "ABW bada atak na rządowy system. Wreszcie ruszą nabory na dotacje",
       "url": "https://cyberdefence24.pl/cyberbezpieczenstwo/cyberataki/abw-bada-atak-na-rzadowy-system-wreszcie-rusza-nabory-na-dotacje",
       "date": "2026-12-14T14:18:39Z",
@@ -1488,6 +1584,14 @@
       "source": "CyberDefence24",
       "confirmed_by": 1,
       "summary": "Cyberprzestępcy podszywają się pod rządowy portal podatki.gov.pl i informują o rzekomej nadpłacie podatku dochodowego. Aby otrzymać pieniądze, użytkownik ma przejść weryfikację tożsamości. W rzeczywistości oszuści próbują wyłudzić dane kart płatniczych."
+    },
+    {
+      "title": "UK watchdog pulls the plug on £2B Netomnia takeover",
+      "url": "https://www.theregister.com/networks/2026/12/14/uk-watchdog-pulls-the-plug-on-2b-netomnia-takeover/5316362",
+      "date": "2026-12-14T13:34:00Z",
+      "source": "The Register",
+      "confirmed_by": 1,
+      "summary": "CMA rejects nexfibre's stronger Openreach challenger pitch, warning of higher prices and weaker competition."
     },
     {
       "title": "Nowe sankcje UE. Na liście urzędnicy Putina, media i producent gier",
@@ -1512,6 +1616,14 @@
       "source": "The Hacker News",
       "confirmed_by": 1,
       "summary": "Threat actors compromised \"zotero-mcp-server,\" a Python package used for connecting artificial intelligence (AI) assistants to Zotero, to deliver a malware loader targeting Windows and macOS systems. \"Zotero-mcp-server\" is a Python package that allows AI assistants to directly interact with Zotero, a reference management application designed for collecting, organizing, and citing research."
+    },
+    {
+      "title": "UK nuclear fusion agency pulls plug on Microsoft services after cyberattack",
+      "url": "https://www.theregister.com/cyber-crime/2026/12/14/uk-nuclear-fusion-agency-pulls-plug-on-microsoft-services-after-cyberattack/5316366",
+      "date": "2026-12-14T12:34:00Z",
+      "source": "The Register",
+      "confirmed_by": 1,
+      "summary": "Britain's national fusion lab says incident is contained, but full extent of breach remains unclear."
     },
     {
       "title": "Ładujesz elektryka na GreenWay? Cyberprzestępcy nabijają rachunek",
@@ -1658,6 +1770,14 @@
       "summary": "Attackers using the ARTEX AI framework searched for machine keys, database credentials, and other secrets on servers they had broken into via the NemesIIS flaw in classic ASP.NET, Microsoft said on Friday. On one server, the first command came about a second after the server compiled the attackers' code, and the searching ran for the next 21 minutes. The company does not say whether any of the."
     },
     {
+      "title": "Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory",
+      "url": "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html",
+      "date": "2026-12-12T09:44:28Z",
+      "source": "The Hacker News",
+      "confirmed_by": 1,
+      "summary": "Attackers suspected of belonging to Russia's Turla espionage group are using a Windows backdoor called ShadowWraith that compiles and runs C# source code sent by its operators in memory on an infected machine, Microsoft said yesterday. Because the code arrives from the operators, the backdoor's behavior is set after infection rather than being fixed in the file. The company's threat."
+    },
+    {
       "title": "Wyciek haseł oraz e-maili z Wizz Air. Co robić?",
       "url": "https://sekurak.pl/wyciek-hasel-oraz-e-maili-z-wizz-air-co-robic/",
       "date": "2026-12-12T08:22:55Z",
@@ -1732,12 +1852,12 @@
       "summary": "RESI CAPITAL Spółka Akcyjna (10/2026) Zwołanie zgromadzenia obligatariuszy instrumentów finansowych wprowadzonych do obrotu w alternatywnym systemie obrotu BiznesRadar."
     },
     {
-      "title": "Rata czy czynsz? Najem wygrywa już w połowie dużych miast - Forsal.pl",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPa1FPOHVMNTd1RjRTR1ZXZjFydWE4eno1V20zWk90cV9haHVVaWhzbUZSVm9Vc0traEF2TU1QOVk1bkpGSnZ5VEowVkZ4S0Y1Nk1sZlgzU2ltUERXMUpUR1g1Y0Q3Q2tEcjN0c1dqaTVyOS1hME80MGNyYTZfa3ZTQXhicUlkaXpWWDZNNDc2WWtWd1hvVXhFVHFsN3dGcFBKOFh4S2hPby1Bc2ZTM2ZpVVl5Y2hScEZRbUZxeEtjY0M?oc=5",
-      "date": "2026-12-14T18:00:00Z",
-      "source": "Forsal.pl",
+      "title": "LEGIMI SA (8/2026) Wykaz akcjonariuszy posiadających co najmniej 5% głosów na Nadzwyczajnym Walnym Zgromadzeniu Spółki w dniu 14 grudnia 2026 roku - BiznesRadar",
+      "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNV1cwbHE0M0pKRHdGdWMzemFaUG5iMjBnOUpMeGJYWUN5MVdtN1NTSi1CN2ZnZXprbHRyNmpuOUpEeTVlSG5fMG5SQU1QUU9ETjZIUEo3dUI1MG5zTFkyUlowMVJ1YW1pMEJraDhBdTM5Q25vTWQ2RXdLb09DZVpESURVLUR4T2RrRDJvUTRaV0RqejY2aGNkLWYwdGFNRmhRak16eTJJTmFrTkRMWEdDbS1hOHpGZ2NfUllEUkdJWFJJdENtekJsN1pid2t1Q1BsTThMeGh6MFF0eGxPdGRVVmhKbmdfWlZnTnJLNWNQTTEwX0RybkFLb0xGR2ZxVmFmU214b1NBVVR3ckk?oc=5",
+      "date": "2026-12-14T18:13:00Z",
+      "source": "Biznesradar",
       "confirmed_by": 1,
-      "summary": "Rata czy czynsz? Najem wygrywa już w połowie dużych miast Forsal.pl."
+      "summary": "LEGIMI SA (8/2026) Wykaz akcjonariuszy posiadających co najmniej 5% głosów na Nadzwyczajnym Walnym Zgromadzeniu Spółki w dniu 14 grudnia 2026 roku BiznesRadar."
     },
     {
       "title": "Budimex z umową PPP na autostradę D35. Projekt w Czechach wart ponad 12,7 mld zł - StockWatch.pl",
@@ -1860,6 +1980,14 @@
       "summary": "portfel długoterminowy IKE StockWatch.pl."
     },
     {
+      "title": "CYFROWY POLSAT SA (23/2026) Lista akcjonariuszy posiadających co najmniej 5% liczby głosów na Nadzwyczajnym Walnym Zgromadzeniu Cyfrowego Polsatu S.A. zwołanym na dzień 14 grudnia 2026 roku - BiznesRadar",
+      "url": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxOeXhXajhQU1VtSTVNc2tUdVk0N1VYUkhHYlA3Z3JURXI2bWJOMDFvemZzTUYyd1NEOS1MZUZUY05WVm9aazZMb2YzYVp6ZllpNUxtYjZiODJRa09xYTU4LW4yS1UyUnF6Ulg0Z1RhRmZ6a3hCWlZ2cDdCRVRDcTAtcWRiTEc5SUNIay1ocFh6TnZaVXc0UkR3VDBlT1gweVVwTHJtU2hEY19McTM4YnZfMmlEQ0lJbWQwdkZZbmUwRTVCdzlIejZLYkZHS3BQV0dxNVI2LS1uYjZQZWhka2Z2WFpLdktmU0N3eVd0YTVkQU04a0FGNGRoWktQTHdSajh0ZktIcWxIYlRqR2VzQU9jdUkxVG9ycURIUGlQMER2bTNHQjZ0aWNJU3FYdEx3Y2pEMGd6ZDZjTjRnX1ZHNHZDOXRzcw?oc=5",
+      "date": "2026-12-14T16:18:57Z",
+      "source": "Biznesradar",
+      "confirmed_by": 1,
+      "summary": "CYFROWY POLSAT SA (23/2026) Lista akcjonariuszy posiadających co najmniej 5% liczby głosów na Nadzwyczajnym Walnym Zgromadzeniu Cyfrowego Polsatu S.A. zwołanym na dzień 14 grudnia 2026 roku BiznesRadar."
+    },
+    {
       "title": "MONNARI TRADE SA (165/2026) Skup akcji własnych - BiznesRadar",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxONDRhTUNQTDBkdmhCWXZwQ29rV0xMcjdBeXVWX3l0RkFwakY1cENjMmNBMXB0b3lkQzZfcS1Rc1BjZzRldXk4LW5WNmYxODVyQV9RaHJkMFl2anhJWFVFWWZkMnBKa2tuaGRhcGotZ3VPMjJHNTBCOXNaNjNjNzkyZUVXMFZINWRR?oc=5",
       "date": "2026-12-14T16:18:00Z",
@@ -1876,36 +2004,20 @@
       "summary": "DANKS SA (43/2026) Złożenie kolejnego (szóstego) zlecenia nabycia akcji w ramach skupu akcji własnych Emitenta BiznesRadar."
     },
     {
+      "title": "TARCZYŃSKI SA (19/2026) Realizacja nowej inwestycji przez spółkę zależną WD Foods sp. z o.o. oraz otrzymanie decyzji o wsparciu - BiznesRadar",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxORlhGbWxBZkNMUUU3N3lpVWpvZm9PbVBFZGdYUzVYaUlIZm8wbXZTZFppQTRyWV96cTB4cFhvN0pLU3A0NUF4UUNPaHZyQjdhUm41X29KX1F2WDNKOWNwNmk4X1pGUVZ1VG96eE8zaHo3MUlKRmZvejJySEZockJYOGRicE1SRFBjVUYyYnowZ3BpN0VOc2d6OFRjWVBNaVBUdmcwb055SWxlb0lreDlmUGt2Wi1oR090XzVtdmpLRUgxNlV3RGFkSV8zb2RhS19YaUZHNTJpNVEwR2c4bi1tZ1NBNWtYQmZHaWZXeDZUQ3k?oc=5",
+      "date": "2026-12-14T16:07:00Z",
+      "source": "Biznesradar",
+      "confirmed_by": 1,
+      "summary": "TARCZYŃSKI SA (19/2026) Realizacja nowej inwestycji przez spółkę zależną WD Foods sp. z o.o. oraz otrzymanie decyzji o wsparciu BiznesRadar."
+    },
+    {
       "title": "CDPROJEKT [CDR] - StockWatch.pl",
       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE55ck1RRkF0RmRXOVN5dEZ3S29QdEhNYmVlanR3ck9OTm15M3BYTV9MVG5Nem00QzNENS0zZ3hsbHlhcUpUendZZlR5LUNkMWdLbktyUmJTUnQxYlMzcFlmQl9qb0xpaDV5YVlJYjNuM0tyQjBOUmk0?oc=5",
       "date": "2026-12-14T16:04:00Z",
       "source": "StockWatch.pl",
       "confirmed_by": 1,
       "summary": "CDPROJEKT [CDR] StockWatch.pl."
-    },
-    {
-      "title": "Notowania DBC (DEBICA) - BiznesRadar",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQc3dyeDdMdFZWMHdqaEJfV0g0dzZaX2gwd3NJdklUUEI5OTNrVHNMeThmaG52UlotXzYycFBEdUtMZ3ZwekdTaVJJUWVWR1hYdXMzVjg5U1NCdGNKcloxTmFtUUxwSHBBaDFOZVdNMnl3MDIzRUFsUWtnOE9KWWhfTnd6bWtSWkk?oc=5",
-      "date": "2026-12-14T15:59:52Z",
-      "source": "Biznesradar",
-      "confirmed_by": 1,
-      "summary": "Notowania DBC (DEBICA) BiznesRadar."
-    },
-    {
-      "title": "Notowania ASE (ASSECOSEE) - BiznesRadar",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNaGx2UWltMjVDSUZobFNraDBia2k3YldFeTBYYVBhc3lGSC11MTE5WnpvU3lJWU4zT1Rob1QwbGlkYVB2b2ZaeE1jUldoU2lxZW53NTJRcG5ZS1Rhc01GUDlpY3RZUHV0WlRZY2k4bUdZUk4wMUxnTHJldFctMFdwSjdoSF9IdTZrMGtoYnZXRDJTSDBBek5mRE1vT253ZkJaM0lr?oc=5",
-      "date": "2026-12-14T15:59:30Z",
-      "source": "Biznesradar",
-      "confirmed_by": 1,
-      "summary": "Notowania ASE (ASSECOSEE) BiznesRadar."
-    },
-    {
-      "title": "Top Picks 2027: analitycy DM BOŚ - BiznesRadar",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBzZzczeFMwOEtqOUpPT3ZsQy1NUWpQR3pPdnVjeEk4R3oxMmROYUtrcVdPTng0c1ZKUU9DeDJQR0s1SmdvZGpQUi1qSjN0ZkpoYkVkX1d6WGJLai10ZlFGTi1UeXJOU2N1RU82T2FzWGlyWGVlamc?oc=5",
-      "date": "2026-12-14T15:56:00Z",
-      "source": "Biznesradar",
-      "confirmed_by": 1,
-      "summary": "Top Picks 2027: analitycy DM BOŚ BiznesRadar."
     },
     {
       "title": "Tytuł najwyższego budynku użytkowego w Nevadzie zdobyty. Zgarnął go luksusowy hotel Fontainebleau Las Vegas - Forbes",
@@ -1930,6 +2042,14 @@
       "source": "Money.pl",
       "confirmed_by": 1,
       "summary": "Dyrektor Narodowego Centrum Kultury Robert Piaskowski zrezygnował z członkostwa w prezydenckiej Radzie do spraw Kultury i Dziedzictwa Narodowego – poinformowała \"Rzeczpospolita\". Decyzję podjął po zawetowaniu przez Karola Nawrockiego ustawy przewidującej system zabezpieczenia społecznego dla osób wykonujących zawód artystyczny."
+    },
+    {
+      "title": "Jedyny wiszący blok w Polsce. 11 pięter zawieszonych na 12 stalowych linach. Luksus czasów PRL czeka na remont. Zobacz wizualizacje - Forsal.pl",
+      "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxQZGxQOUVwT2ZtdlhORm5KNzVEVlBsY0tnVW1QQzJGamVOQUZ3em9TWk1GRVJ6TTNJVGxyOUROQjFzMjdLZmdma29qMFFJRDQyMGFRSkhXaEhUSFloR01fYW5ldlhVLWpDU3p4YUNzNG41Q1lQanhpNUY4enkyRElTdTRtOFkzWnlnWW9YMloxMXVyekxxRk9mRGxUOXUwUkt1YWpnRmt4OGl0dXBKVEh6ZE1WNjQxQks4VmtDUlJFci04LUNPeUtUODBvVEF5N0xwbUNRUTZrYTlxbnJ2RWdrM0dWczdtNVZrQkZoQ29TNGtiemlFSHdsTGZNdzB3LXpBSGRVUmJTZWNkSzBhZ0ZlN3hJRnU3QWNZUEtz?oc=5",
+      "date": "2026-12-14T13:11:50Z",
+      "source": "Forsal.pl",
+      "confirmed_by": 1,
+      "summary": "Jedyny wiszący blok w Polsce. 11 pięter zawieszonych na 12 stalowych linach. Luksus czasów PRL czeka na remont."
     },
     {
       "title": "Akcje Orlen w górę. Polski rząd wynegocjował ustępstwo podatkowe Litwy odnośnie rafinerii Możejki",
@@ -2411,7 +2531,7 @@
       27661.43,
       27749.69,
       27709.26,
-      30559.63,
+      30561.47,
       27930.04,
       28234.04,
       28218.36,
@@ -2420,81 +2540,81 @@
       28294.39,
       28203.83,
       28555.17,
-      31479.53,
+      31481.43,
       28590.53,
       28538.61,
       28515.01,
       28464.47,
-      30990.43,
+      30992.29,
       28242.11,
       28493.29,
       28421.66,
       28189.4,
-      30800.48,
+      30802.33,
       28165.64,
       28207.97,
       27574.93,
       27784.38,
-      31123.53,
+      31125.4,
       28457.79,
       28810.03,
       28721.02,
       28756.22,
-      32236.87,
+      32238.81,
       28863.51,
       28775.88,
       28927.16,
       29131.49,
-      32353.72,
+      32355.67,
       28817.05,
       28699.19,
       28479.44,
       28209.41,
-      31890.84,
+      31892.76,
       28224.82,
       28283.18,
       28365.78,
       28731.45,
-      32046.22,
+      32048.14,
       28617.88,
       28533.69,
       28624.79,
       28783.13,
-      32074.64,
+      32076.57,
       28449.73,
       28313.03,
       28272.33,
-      31818.58,
+      31820.49,
       28610.74,
       28516.81,
       28689.18,
       28973.08,
-      31791.65,
+      31793.56,
       29405.7,
       29484.82,
       29623.98,
       29635.24,
-      32177.74,
+      32179.68,
       29519.82,
       29522.76,
       29455.9,
       29822.64,
-      32091.76,
+      32093.69,
       30354.09,
       30351.68,
       30482.76,
       30296.55,
-      32460.85,
+      32462.81,
       30665.59,
       30447.58,
       30132.97,
       30153.2,
-      31828.8,
+      31830.72,
       29945.78,
       29988.32,
       30052.05,
       29865.61,
-      31680.2,
+      31682.11,
       30100.92,
       30418.01,
       30609.55,
