@@ -1,6 +1,14 @@
 {
-  "last_updated": "2026-12-16T10:25:13Z",
+  "last_updated": "2026-12-16T10:26:20Z",
   "poland": [
+    {
+      "title": "Konfederacja usuwa posła z klubu. Dalsza współpraca \"wykluczona\"",
+      "url": "https://www.polsatnews.pl/wiadomosc/2026-12-16/konfederacja-usuwa-posla-z-klubu-dalsza-wspolpraca-wykluczona/",
+      "date": "2026-12-16T10:20:00Z",
+      "source": "Polsat News",
+      "confirmed_by": 1,
+      "summary": "Michał Połuboczek został usunięty z klubu poselskiego Konfederacji - poinformował Grzegorz Płaczek. Jak wskazał szef klubu poselskiego, powodem decyzji były zaawansowane rozmowy parlamentarzysty z innymi ugrupowaniami politycznymi dotyczące możliwości dołączenia do ich szeregów. Klub Konfederacji liczy więc obecnie 16 posłów."
+    },
     {
       "title": "Aplikacje dla kierowców uprzykrzają im życie. Mieszkańcy sami rozładowują zatory",
       "url": "https://www.polsatnews.pl/wiadomosc/2026-12-16/aplikacje-dla-kierowcow-uprzykrzaja-zycie-mieszkancom-hiszpanska-wioska-ma-dosc/",
@@ -296,14 +304,6 @@
       "source": "Polsat News",
       "confirmed_by": 1,
       "summary": "Po wybuchu w kopalni węgla we wschodnich Indiach zginęło co najmniej 18 z 50 uwięzionych górników - poinformowały lokalne władze. Do eksplozji doszło w niedzielę w stanie Bengal Zachodni. Przyczyną było prawdopodobnie nagromadzenie się metanu, który uwolnił się podczas prac wydobywczych."
-    },
-    {
-      "title": "Trump po szczycie G20 uderzył w Zełenskiego. \"Po prostu w to nie wierzę\"",
-      "url": "https://www.polsatnews.pl/wiadomosc/2026-12-16/trump-o-nastawieniu-do-putina-wskazal-na-zelenskiego-chce-zawierac-porozumienia/",
-      "date": "2026-12-16T04:42:00Z",
-      "source": "Polsat News",
-      "confirmed_by": 1,
-      "summary": "Donald Trump zapewnił, że nie był ani pozytywnie, ani negatywnie nastawiony do Władimira Putina, zapytany o różnicę między podejściem USA a Europy do rosyjskiego przywódcy podczas szczytu G20. - Wierzę, że Putin chce się dogadać, nie wierzę, że Zełenski chce się dogadać. Mogę się mylić, ale po prostu w to nie wierzę - dodał amerykański prezydent."
     },
     {
       "title": "Wszystkie - PAP - Polska Agencja Prasowa SA",
@@ -1410,12 +1410,28 @@
   ],
   "cybersecurity": [
     {
+      "title": "Downing Street's 'first' Russian cyberattack claim needs some explaining",
+      "url": "https://www.theregister.com/security/2026/12/16/downing-streets-first-russian-cyberattack-claim-needs-some-explaining/5316656",
+      "date": "2026-12-16T10:14:00Z",
+      "source": "The Register",
+      "confirmed_by": 1,
+      "summary": "UK has previously attributed energy sector intrusions to the same FSB unit, leaving questions over what makes this case different."
+    },
+    {
       "title": "Atak hakerski w Czechach. Było blisko paraliżu państwa",
       "url": "https://cyberdefence24.pl/atak-hakerski-w-czechach-bylo-blisko-paralizu-panstwa",
       "date": "2026-12-16T10:07:53Z",
       "source": "CyberDefence24",
       "confirmed_by": 1,
       "summary": "Czechy były o krok od paraliżu państwowych systemów informatycznych. Jak poinformował premier Andrej Babiš, dzięki szybkiej reakcji pracowników Ministerstwa Spraw Wewnętrznych udało się uniknąć poważniejszych konsekwencji cyberataku, które mogły dotknąć również sektora bankowego."
+    },
+    {
+      "title": "Airbus's all-hands bug alarms go off 65 times as AI flaw finding goes into overdrive",
+      "url": "https://www.theregister.com/cyber-crime/2026/12/16/airbuss-all-hands-bug-alarms-go-off-65-times-as-ai-flaw-finding-goes-into-overdrive/5316379",
+      "date": "2026-12-16T09:35:00Z",
+      "source": "The Register",
+      "confirmed_by": 1,
+      "summary": "Planemaker logged ten P-zero panics in 2025, and reckons attackers will soon only need an hour to pounce."
     },
     {
       "title": "Giganci technologiczni ostrzegają przed AI. Microsoft apeluje o pilne działania",
@@ -1442,6 +1458,14 @@
       "summary": "Rosja wykorzystała popularne modele AI, w tym Claude’a i ChataGPT, oraz platformy Mety do rekrutacji cudzoziemców do wojska. Osoby szukające pracy zamiast na swoje stanowiska, miały trafiać na pierwszą linię frontu w Ukrainie. Powstała nawet specjalna aplikacja do ich śledzenia."
     },
     {
+      "title": "Security through obscurity is over: All software must now be open source",
+      "url": "https://www.theregister.com/security/2026/12/16/security-through-obscurity-is-over-all-software-must-now-be-open-source/5316906",
+      "date": "2026-12-16T08:32:00Z",
+      "source": "The Register",
+      "confirmed_by": 1,
+      "summary": "Until we adopt radical transparency, the security beatings will continue."
+    },
+    {
       "title": "New RandReaper UEFI Wiper Targets Israeli Defense-Linked Firm to Destroy Disk Data",
       "url": "https://thehackernews.com/2026/12/new-randreaper-uefi-wiper-targets.html",
       "date": "2026-12-16T07:14:09Z",
@@ -1466,6 +1490,14 @@
       "summary": "Sztuczna inteligencja może napędzać gospodarkę i przyspieszać rozwój technologiczny, ale jednocześnie staje się coraz większym wyzwaniem dla cyberbezpieczeństwa. Państwa G20, w tym Polska, wskazały w Deklaracji z Dolar, jak należy podejść do rozwoju AI, ochrony własności intelektualnej i przygotowania społeczeństwa na zmiany."
     },
     {
+      "title": "Some RIPE Atlas location reports have been off the map for years",
+      "url": "https://www.theregister.com/networks/2026/12/16/some-ripe-atlas-location-reports-have-been-off-the-map-for-years/5316927",
+      "date": "2026-12-16T06:13:40Z",
+      "source": "The Register",
+      "confirmed_by": 1,
+      "summary": "Folks who host measurement probes aren’t updating geolocation data, creating impossible round trip times."
+    },
+    {
       "title": "Dywersja połączona z dezinformacją. Przed Polską fala zagranicznych operacji",
       "url": "https://cyberdefence24.pl/cyberbezpieczenstwo/dezinformacja/dywersja-polaczona-z-dezinformacja-przed-polska-fala-zagranicznych-operacji",
       "date": "2026-12-16T06:01:02Z",
@@ -1482,12 +1514,92 @@
       "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday added two critical security flaws impacting VMware vCenter and ONLYOFFICE Workspace to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerabilities are listed below - CVE-2026-123903 (CVSS score: 9.8) - An improper authentication vulnerability in vCenter Server's."
     },
     {
+      "title": "Security vendor Trend Micro’s Japanese operation succumbs to NemesIIS attack",
+      "url": "https://www.theregister.com/security/2026/12/16/security-vendor-trend-micros-japanese-operation-succumbs-to-nemesiis-attack/5316920",
+      "date": "2026-12-16T03:50:45Z",
+      "source": "The Register",
+      "confirmed_by": 1,
+      "summary": "Fixed 50,000 vulnerable servers. Attackers found one it missed."
+    },
+    {
       "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
       "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
       "date": "2026-12-16T03:00:29Z",
       "source": "Krebs on Security",
       "confirmed_by": 1,
       "summary": "The recent proliferation of easy to use AI-based cyberattack platforms has unleashed a torrent of data breaches and tech outages across corporate America and the U.S. government in recent weeks. Security experts warn these attack platforms help to streamline and speed up intrusions, and that cybercriminals are finding rampant success with them not by exploiting novel \"zero-day\" vulnerabilities but by rapidly pinpointing where organizations have buried their infosec skeletons."
+    },
+    {
+      "title": "OpenAI floats a technique that makes exploits become more effective as they run",
+      "url": "https://www.theregister.com/ai-and-ml/2026/12/16/openai-floats-a-technique-that-makes-exploits-become-more-effective-as-they-run/5316880",
+      "date": "2026-12-16T00:27:41Z",
+      "source": "The Register",
+      "confirmed_by": 1,
+      "summary": "Meet 'dynamic weird machine programming'."
+    },
+    {
+      "title": "Critical VMware vCenter auth-bypass bug exploited to hijack SSO directory and steal secrets",
+      "url": "https://www.theregister.com/security/2026/12/15/critical-vmware-vcenter-auth-bypass-bug-exploited-to-hijack-sso-directory-and-steal-secrets/5316858",
+      "date": "2026-12-15T22:21:04Z",
+      "source": "The Register",
+      "confirmed_by": 1,
+      "summary": "CISA adds CVE-2026-123903 to Known Exploited Vulns list."
+    },
+    {
+      "title": "Researcher forfeits bug bounty, publishes iOS sandbox escape zero day",
+      "url": "https://www.theregister.com/security/2026/12/15/researcher-forfeits-bug-bounty-publishes-ios-sandbox-escape-zero-day/5316850",
+      "date": "2026-12-15T21:58:23Z",
+      "source": "The Register",
+      "confirmed_by": 1,
+      "summary": "Bug hunter claims Apple has been sitting on their report since summer, so they're going public before someone beats them to it."
+    },
+    {
+      "title": "I spy with my little AI",
+      "url": "https://www.theregister.com/ai-and-ml/2026/12/15/i-spy-with-my-little-ai/5316838",
+      "date": "2026-12-15T21:08:31Z",
+      "source": "The Register",
+      "confirmed_by": 1,
+      "summary": "Bots are faster and cheaper than private investigators."
+    },
+    {
+      "title": "NemesIIS worm comes alive, hunts and infects unpatched Microsoft IIS servers",
+      "url": "https://www.theregister.com/security/2026/12/15/nemesiis-worm-comes-alive-hunts-and-infects-unpatched-microsoft-iis-servers/5316807",
+      "date": "2026-12-15T19:44:59Z",
+      "source": "The Register",
+      "confirmed_by": 1,
+      "summary": "Crims put victim discovery on autopilot."
+    },
+    {
+      "title": "Oracle AI cloud backlog takes a hit from US chip restrictions",
+      "url": "https://www.theregister.com/ai-and-ml/2026/12/15/oracle-ai-cloud-backlog-takes-a-hit-from-us-chip-restrictions/5316690",
+      "date": "2026-12-15T18:38:00Z",
+      "source": "The Register",
+      "confirmed_by": 1,
+      "summary": "Contracted revenue falls $26B quarter on quarter, but Big Red says canceled business has already been replaced."
+    },
+    {
+      "title": "MacBook jiggles caught on sensors let researchers log keystrokes",
+      "url": "https://www.theregister.com/security/2026/12/15/macbook-jiggles-caught-on-sensors-let-researchers-log-keystrokes/5316780",
+      "date": "2026-12-15T17:59:00Z",
+      "source": "The Register",
+      "confirmed_by": 1,
+      "summary": "Wanna snoop on someone's typing? IMU data accessible without a permission prompt could help."
+    },
+    {
+      "title": "Mailbird tells Windows users to reinstall OS after malware found in official downloads",
+      "url": "https://www.theregister.com/security/2026/12/15/mailbird-tells-windows-users-to-reinstall-os-after-malware-found-in-official-downloads/5316702",
+      "date": "2026-12-15T17:33:00Z",
+      "source": "The Register",
+      "confirmed_by": 1,
+      "summary": "Email client maker patches supply chain compromise but can't rule out data theft."
+    },
+    {
+      "title": "Windows 11 throws a TPM tantrum after November update",
+      "url": "https://www.theregister.com/os-platforms/2026/12/15/windows-11-throws-a-tpm-tantrum-after-november-update/5316678",
+      "date": "2026-12-15T16:28:00Z",
+      "source": "The Register",
+      "confirmed_by": 1,
+      "summary": "Missing security modules and some virtual configurations linked to CPU spikes, slow sign-ins, and freezes."
     },
     {
       "title": "Cyberatak na hiszpańskiego operatora płatności. Zagrożone dane pół miliona kart",
@@ -1520,6 +1632,14 @@
       "source": "The Hacker News",
       "confirmed_by": 1,
       "summary": "Signatures generated by unidentified signing software carried a hidden pattern that allowed researchers to work out 678 Bitcoin Taproot private keys, according to a study dated late last week. Those keys held about 102.83 BTC in August, and each key alone is sufficient to move any Bitcoin it holds. The researchers never used the keys, and they are not publishing them or the addresses they."
+    },
+    {
+      "title": "AI agents: be prepared to fail",
+      "url": "https://www.theregister.com/ai-and-ml/2026/12/15/sponsored-ai-agents-be-prepared-to-fail/5315802",
+      "date": "2026-12-15T16:00:00Z",
+      "source": "The Register",
+      "confirmed_by": 1,
+      "summary": "SPONSORED FEATURE: Getting the business process up and running again takes clear leadership, a coordinated team and a rehearsed recovery plan."
     },
     {
       "title": "Cyberatak na rządowe serwisy Korei Południowej. Wyciek danych cudzoziemców",
@@ -1692,6 +1812,14 @@
   ],
   "finance": [
     {
+      "title": "CDPROJEKT [CDR] - StockWatch.pl",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNSTJTazhJck9rLWthM2dnNVhuRHdONTBOT0d2VnpFbU55a1N2b2djSVFla0NlTVdkNGVRMTFtd19UdExJTFF5aEZSZ0pubDR4M2VCazJ5dW9FazZGMkw1UWU3X0hSS3JndFdMUEFnSndPLUUtSmNvMjRXRzNBei1RN0lNVlJPcVl4cHoycXJB?oc=5",
+      "date": "2026-12-16T10:03:00Z",
+      "source": "StockWatch.pl",
+      "confirmed_by": 1,
+      "summary": "CDPROJEKT [CDR] StockWatch.pl."
+    },
+    {
       "title": "Dni bez sesji na giełdzie w USA w 2027 r. Kiedy Wall Street będzie zamknięta",
       "url": "https://strefainwestorow.pl/wydarzenia/dni-bez-sesji-usa-2027",
       "date": "2026-12-16T09:44:23Z",
@@ -1754,6 +1882,14 @@
       "source": "Strefa Inwestorów",
       "confirmed_by": 1,
       "summary": "WIG-Banki mocno w dół, a sWIG80 w górę Paweł Biedrzycki śr., 16.12.2026 WIG-banki swig80 Wstęp do wpisu Podsumowanie sesji z 15 grudnia 2026: #WIGBanki, #sWIG80 WIG-Banki mocno w dół, a sWIG80 w górę Paweł Biedrzycki."
+    },
+    {
+      "title": "TELESTRADA SA (53/2026) Zawiadomienie o znacznych pakietach akcji - BiznesRadar",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQNzVjelIxZEtxSDFUZGFCSWNyVHpzWkNSbzN1R1dqUnNINko5SW1lSHE3VFN4WTBWdFVkRXhmZVRNdnZ5TUZCbFJWQ0k4cERpVUFMWS1ScWt0QW5rQ0VYUXdJZDQ4VDZLaklKcjVNaXEySlBSX0RNQnFNYnNlb0VoMXBmTzNqNGlrenRTNXhFV2R4YlJjVGN5cXpmLThPLTVm?oc=5",
+      "date": "2026-12-16T07:28:00Z",
+      "source": "Biznesradar",
+      "confirmed_by": 1,
+      "summary": "TELESTRADA SA (53/2026) Zawiadomienie o znacznych pakietach akcji BiznesRadar."
     },
     {
       "title": "Dotarły do Polski z drugiego końca świata. Potężna broń trafiła pod granicę z Rosją - Forsal.pl",
@@ -1988,14 +2124,6 @@
       "summary": "BENEFIT SYSTEMS SA (58/2026) Powołanie Członków Rady Nadzorczej Benefit Systems S.A. BiznesRadar."
     },
     {
-      "title": "PZU TFI (192/2026) Informacja o pokrywaniu kosztów Funduszu przez Towarzystwo - BiznesRadar",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPMUNkTFZGU2VQTnluT2h5N3ZOUGIxcGU4dE8tMUFlSkE3MTQ4REVjVnZlM01EYmR5MFd1VlBxYzRlb1lCcWcwLXhSWlNBeXVROFVGY2h1ZFFNSXM0ZnJEWE9GOGxtSEFSSlZBYkNqTTF2QmFIUkp6RFVkZWluR1RVWTJoNjhDckZHZ3JjYnZXSjVRLVdaVzB5RUlKdG5iZEd1QXpsSHFzMldUaExnMUM5Qg?oc=5",
-      "date": "2026-12-15T15:10:00Z",
-      "source": "Biznesradar",
-      "confirmed_by": 1,
-      "summary": "PZU TFI (192/2026) Informacja o pokrywaniu kosztów Funduszu przez Towarzystwo BiznesRadar."
-    },
-    {
       "title": "Milioner od Tindera inwestuje w start-upy. Po cichu wyprzedza gigantów VC - Forbes",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZi0xclFlb3VsUDBsSElWZ3RNNWludEZINmkyREhhN3BZYzN3QVRxZXRldFI0UWlnVlVVYjJxbGkteUJHanItRm5MMjRFRzdxQXhNeEcybFhCV3BobUtNVDZwTHNzcTN6NHlWYnJaY1JPdzBQQk5jSzRORXBuZF81VGpGeVJkY1ozMXRpekhUWTBmYVFUOGg2bnhsc2hXbEJRUnpZU2s2Z2N6aDhUdFlCQ3FtTFc?oc=5",
       "date": "2026-12-15T14:48:47Z",
@@ -2082,14 +2210,6 @@
       "source": "300Gospodarka",
       "confirmed_by": 1,
       "summary": "Zbliża się rok od zmiany przepisów dotyczących jawności płac, a pracodawcy nadal niechętnie ujawniają stawki. Według wrześniowego badania eRecruiter 49 proc. firm nie podaje wynagrodzenia w ogłoszeniach o pracę, choć od 24 grudnia 2025 r."
-    },
-    {
-      "title": "Debiut na NewConnect i plany rozwoju SIGNIUS S.A. [webinar z prezesem]",
-      "url": "https://strefainwestorow.pl/webinary/2026-12-16/debiut-na-newconnect-signius-2026",
-      "date": "2026-12-14T09:15:41Z",
-      "source": "Strefa Inwestorów",
-      "confirmed_by": 1,
-      "summary": "Debiut na NewConnect i plany rozwoju SIGNIUS S.A. [webinar z prezesem] Webinary pon., 14.12.2026 Kanał Strefa Inwestorów debiut ipo Debiut NewConnect NewConnect Debiut na NewConnect i plany rozwoju SIGNIUS S.A. [webinar z prezesem] Webinary."
     }
   ],
   "critical_alerts": [
@@ -2459,7 +2579,7 @@
       27661.43,
       27749.69,
       27709.26,
-      30673.25,
+      30682.44,
       27930.04,
       28234.04,
       28218.36,
@@ -2468,81 +2588,81 @@
       28294.39,
       28203.83,
       28555.17,
-      31596.57,
+      31606.04,
       28590.53,
       28538.61,
       28515.01,
       28464.47,
-      31105.65,
+      31114.98,
       28242.11,
       28493.29,
       28421.66,
       28189.4,
-      30915.0,
+      30924.26,
       28165.64,
       28207.97,
       27574.93,
       27784.38,
-      31239.25,
+      31248.61,
       28457.79,
       28810.03,
       28721.02,
       28756.22,
-      32356.73,
+      32366.43,
       28863.51,
       28775.88,
       28927.16,
       29131.49,
-      32474.01,
+      32483.75,
       28817.05,
       28699.19,
       28479.44,
       28209.41,
-      32009.41,
+      32019.01,
       28224.82,
       28283.18,
       28365.78,
       28731.45,
-      32165.36,
+      32175.01,
       28617.88,
       28533.69,
       28624.79,
       28783.13,
-      32193.89,
+      32203.54,
       28449.73,
       28313.03,
       28272.33,
-      31936.88,
+      31946.45,
       28610.74,
       28516.81,
       28689.18,
       28973.08,
-      31909.85,
+      31919.42,
       29405.7,
       29484.82,
       29623.98,
       29635.24,
-      32297.38,
+      32307.06,
       29519.82,
       29522.76,
       29455.9,
       29822.64,
-      32211.08,
+      32220.73,
       30354.09,
       30351.68,
       30482.76,
       30296.55,
-      32581.54,
+      32591.31,
       30665.59,
       30447.58,
       30132.97,
       30153.2,
-      31947.14,
+      31956.72,
       29945.78,
       29988.32,
       30052.05,
       29865.61,
-      31797.99,
+      31807.52,
       30100.92,
       30418.01,
       30609.55,
