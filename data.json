@@ -1,13 +1,21 @@
 {
-  "last_updated": "2026-12-17T12:20:22Z",
+  "last_updated": "2026-12-17T12:21:10Z",
   "poland": [
     {
       "title": "Owsiak rezygnuje z kierowania WOŚP. \"Fala nienawiści\"",
       "url": "https://wiadomosci.gazeta.pl/polska/7,198072,33185341,owsiak-rezygnuje-z-kierowania-wosp-ogromna-ilosc-wrogich-maili.html?utm_source=RSS&utm_medium=RSS&utm_campaign=10199882",
       "date": "2026-12-17T12:00:00Z",
       "source": "Gazeta Wyborcza",
-      "confirmed_by": 2,
+      "confirmed_by": 3,
       "summary": "Jerzy Owsiak był prezesem zarządu fundacji Wielka Orkiestra Świątecznej Pomocy. Zapewnił, że - pomimo jego rezygnacji - WOŚP będzie grała dalej."
+    },
+    {
+      "title": "Orlen zaatakowany przez hakerów. Ślady prowadzą do Rosji",
+      "url": "https://www.polsatnews.pl/wiadomosc/2026-12-17/orlen-zaatakowany-przez-hakerow-slady-prowadza-do-rosji/",
+      "date": "2026-12-17T11:53:00Z",
+      "source": "Polsat News",
+      "confirmed_by": 1,
+      "summary": "Doszło do poważnego cyberataku na infrastrukturę Orlen - poinformował koncern, dodając, że wobec incydentu podjęto działania zabezpieczające pracę rafinerii i zakładów energetycznych."
     },
     {
       "title": "Kosiniak-Kamysz uderza w reformę PIP. PSL chce zmian",
@@ -66,12 +74,28 @@
       "summary": "Proceder naruszania sankcji Unii Europejskiej wciąż kwitnie w Polsce. Prokuratura Okręgowa w Gdańsku poinformowała o kolejnych zatrzymaniach w śledztwie, które toczy się od 2023 r. Zatrzymani sprowadzili do Polski produkty objęte sankcjami o wartości blisko 200 mln zł."
     },
     {
+      "title": "Rosja wyklucza rozejm na Morzu Czarnym. Kreml zabrał głos",
+      "url": "https://www.polsatnews.pl/wiadomosc/2026-12-17/rosja-wyklucza-rozejm-na-morzu-czarnym-kreml-zabral-glos/",
+      "date": "2026-12-17T11:22:00Z",
+      "source": "Polsat News",
+      "confirmed_by": 1,
+      "summary": "Zapowiedziane na okres Bożego Narodzenia i Nowego Roku zawieszenie broni w Ukrainie nie obejmie Morza Czarnego - przekazał rzecznik Kremla Dmitrij Pieskow. Dodał, że Rosja nie prowadzi obecnie negocjacji ze Stanami Zjednoczonymi ani Unią Europejską w sprawie zapewnienia bezpieczeństwa żeglugi w regionie."
+    },
+    {
+      "title": "Nowe ceny paliw w piątek. Tyle maksymalnie zapłacimy na stacjach",
+      "url": "https://www.polsatnews.pl/wiadomosc/2026-12-17/nowe-ceny-paliw-w-piatek-tyle-maksymalnie-zaplacimy-na-stacjach/",
+      "date": "2026-12-17T11:16:00Z",
+      "source": "Polsat News",
+      "confirmed_by": 1,
+      "summary": "Ile będzie kosztować paliwo w piątek? Decyzją ministra energii za litr benzyny 95 kierowcy zapłacą nie więcej niż 5,87 zł, za benzynę 98 – 6,50 zł, a za diesla - 6,82 zł. Oznacza to wzrost względem czwartkowych cen."
+    },
+    {
       "title": "Poważny atak hakerski na Orlen. Sprawcą niemal na pewno Rosja",
       "url": "https://businessinsider.com.pl/wiadomosci/atak-hakerski-na-orlen-rosyjscy-cyberprzestepcy-podejrzani-o-sabotaz/st720dc",
       "date": "2026-12-17T11:12:32Z",
       "source": "Business Insider Polska",
       "confirmed_by": 1,
-      "summary": "Poważny atak hakerski na Orlen. Wszystko wskazuje na to, że za incydentem mogą stać rosyjscy hakerzy, a całe zdarzenie może być elementem wojny hybrydowej wymierzonej w polską infrastrukturę krytyczną - dowiaduje się Business Insider Polska."
+      "summary": "Poważny atak hakerski na Orlen. Wszystko wskazuje na to, że za incydentem mogą stać rosyjscy hakerzy, a całe zdarzenie może być elementem wojny hybrydowej wymierzonej w polską infrastrukturę krytyczną - dowiaduje się Business Insider Polska. Orlen oficjalnie potwierdził już atak."
     },
     {
       "title": "Minister podał ceny paliw na piątek. Wiadomości nie są dobre dla kierowców",
@@ -122,20 +146,12 @@
       "summary": "Minister sprawiedliwości Waldemar Żurek chce podważyć rozwiązania wprowadzone jeszcze za rządów PiS, które uniemożliwiają mu dokonywanie ruchów kadrowych wśród swoich zastępców."
     },
     {
-      "title": "Francuski koncern rozbuduje fabrykę w Polsce. Zakład zatrudnia już tysiąc osób",
-      "url": "https://businessinsider.com.pl/firmy/francuska-firma-inwestuje-w-polsce-w-fabryce-pracuje-juz-1000-osob/ev41650",
-      "date": "2026-12-17T10:54:50Z",
-      "source": "Business Insider Polska",
+      "title": "Szlak migracyjny do Niemiec. Domniemany boss gangu sprowadzony do Polski",
+      "url": "https://www.polsatnews.pl/wiadomosc/2026-12-17/szlak-migracyjny-do-niemiec-domniemany-boss-gangu-sprowadzony-do-polski/",
+      "date": "2026-12-17T10:31:00Z",
+      "source": "Polsat News",
       "confirmed_by": 1,
-      "summary": "Francuska grupa Lacroix zwiększy możliwości produkcyjne swojego zakładu w Kwidzynie. Inwestycja ma objąć przede wszystkim automatyzację, robotykę oraz rozwój zaplecza badawczo-rozwojowego. Firma otrzymała już wsparcie w ramach programu Polska Strefa Inwestycji."
-    },
-    {
-      "title": "TSUE zdecydował w sprawie darmowych kredytów. Klienci banków będą mieć łatwiej",
-      "url": "https://businessinsider.com.pl/prawo/tsue-wyjasnia-zasady-sankcji-kredytu-darmowego-sady-sprawdza-umowy-dokladniej/2gddhzz",
-      "date": "2026-12-17T10:42:53Z",
-      "source": "Business Insider Polska",
-      "confirmed_by": 1,
-      "summary": "Trybunał Sprawiedliwości Unii Europejskiej wydał wyrok mogący wpłynąć na liczne sprawy, w których kredytobiorcy domagają się prawa do niespłacania odsetek. TSUE stwierdził, że polskie sądy muszą same sprawdzać, czy umowa nie zawiera naruszeń, nawet tych, na które konsument się nie powołał. Prawnicy oceniają skutki dzisiejszego wyroku."
+      "summary": "Domniemany boss gangu przemytników został deportowany z Wielkiej Brytanii do Polski. To 37-letni obywatel Iraku, podejrzany o przerzut migrantów z państw Bliskiego Wschodu poprzez Białoruś i Polskę do Niemiec. W śledztwie zatrzymano 10 osób - poinformował minister spraw wewnętrznych Marcin Kierwiński."
     },
     {
       "title": "Rosja zaatakowała obwód charkowski. Cztery osoby nie żyją, 36 zostało rannych",
@@ -162,6 +178,14 @@
       "summary": "Niebezpieczne substancje znajdowały się w wiejskim gospodarstwie w Lubogoszczy pod Szczecinkiem. Policja zatrzymała w tej sprawie trzy osoby w wieku od 33 do 46 lat."
     },
     {
+      "title": "Trump przedstawił \"stanowisko\" Rosji. Propaganda Kremla zareagowała natychmiast",
+      "url": "https://www.polsatnews.pl/wiadomosc/2026-12-17/trump-przestawil-stanowisko-rosji-propaganda-kremla-zareagowala-natychmiast/",
+      "date": "2026-12-17T10:04:00Z",
+      "source": "Polsat News",
+      "confirmed_by": 1,
+      "summary": "Kirył Dmitrijew, specjalny przedstawiciel Władimira Putina, który uczestniczył w szczycie G20 w Miami, stwierdził, że konflikt w Ukrainie był spowodowany dążeniem Kijowa do przystąpienia do NATO. Ocenił też, że Donald Trump potwierdził stanowisko Rosji, zauważając, że Moskwa podnosiła tę kwestię jeszcze przed objęciem władzy przez Władimira Putina."
+    },
+    {
       "title": "Poseł Konfederacji Brauna szarpał operatora TVN24. Czarzasty zapowiada konsekwencje",
       "url": "https://wiadomosci.gazeta.pl/polityka/7,198012,33184741,posel-konfederacji-brauna-szarpal-operatora-tvn24-czarzasty.html?utm_source=RSS&utm_medium=RSS&utm_campaign=10199882",
       "date": "2026-12-17T10:02:00Z",
@@ -170,12 +194,12 @@
       "summary": "Sejm przyjrzy się incydentowi z udziałem Włodzimierza Skalika oraz operatora TVN24 i przeanalizuje nagrania z monitoringu. Marszałek Włodzimierz Czarzasty z drwiną zwrócił się do prezesa PiS Jarosława Kaczyńskiego: - Przy wigilijnym stole może refleksja mądra na pana z nieba spłynie."
     },
     {
-      "title": "Skradziony dzwon z Polski odzyskany po latach. Odnalazł się w Niemczech",
-      "url": "https://businessinsider.com.pl/lifestyle/skradziony-dzwon-odnaleziony-w-niemczech-teraz-wroci-do-polskiego-kosciola/w0s469r",
-      "date": "2026-12-17T09:59:52Z",
-      "source": "Business Insider Polska",
+      "title": "Grudzień coraz mniej zimowy. IMGW kreśli scenariusz na święta",
+      "url": "https://www.polsatnews.pl/wiadomosc/2026-12-17/grudzien-coraz-mniej-zimowy-imgw-kresli-scenariusz-na-swieta/",
+      "date": "2026-12-17T09:57:00Z",
+      "source": "Polsat News",
       "confirmed_by": 1,
-      "summary": "Skradziony w nieznanych okolicznościach dzwon z kościoła w Dalewicach (woj. małopolskie) został odnaleziony w Niemczech i po prawie trzech dekadach wróci na swoje miejsce. Jego właściciel — po tym, jak dowiedział się o pochodzeniu zabytkowego przedmiotu — postanowił go zwrócić."
+      "summary": "Gęste mgły, które zaskoczyły kierowców, to zapowiedź kolejnych zmian w pogodzie. W wielu miejscach po szklankach na drogach nie ma już śladu, a od zachodu nad Polskę nadciągają deszczowe chmury. Jak prognozuje IMGW, nadchodzące święta mogą rozczarować wielu sympatyków zimowego klimatu."
     },
     {
       "title": "Nowe znaki na polskich drogach. Pierwsze już stoją, będą kolejne - Polskie Radio 24",
@@ -184,6 +208,14 @@
       "source": "Polskie Radio 24",
       "confirmed_by": 1,
       "summary": "Nowe znaki na polskich drogach. Pierwsze już stoją, będą kolejne Polskie Radio 24."
+    },
+    {
+      "title": "Ambasador Ukrainy wraca do Kijowa. Bodnar kończy misję dyplomatyczną w Polsce",
+      "url": "https://www.polsatnews.pl/wiadomosc/2026-12-17/nowy-ambasador-ukrainy-na-horyzoncie-wasyl-bodnar-wraca-do-kijowa/",
+      "date": "2026-12-17T09:49:00Z",
+      "source": "Polsat News",
+      "confirmed_by": 1,
+      "summary": "Ambasador Ukrainy w Polsce Wasyl Bodnar kończy misję dyplomatyczną w Warszawie i wraca do Kijowa - poinformował w środę za pośrednictwem mediów społecznościowych. W pożegnalnym wpisie podziękował dotychczasowym współpracownikom z polskiego MSZ. Jak dotąd nie pojawił się komunikat w sprawie powołania nowego ambasadora."
     },
     {
       "title": "Wszystkie - PAP - Polska Agencja Prasowa SA",
@@ -218,12 +250,36 @@
       "summary": "- Rosja jest nieobliczalna - stwierdził Władysław Kosiniak-Kamysz. - Będzie prowokować, przekraczać granice sabotażu, dywersji - powiedział minister obrony w rozmowie z Wirtualną Polską."
     },
     {
+      "title": "Wielki stres przy wigilijnym stole. Tego młodzi boją się najbardziej",
+      "url": "https://www.polsatnews.pl/wiadomosc/2026-12-17/wielki-stres-przy-wigilijnym-stole-tego-mlodzi-boja-sie-najbardziej/",
+      "date": "2026-12-17T09:03:00Z",
+      "source": "Polsat News",
+      "confirmed_by": 1,
+      "summary": "Młodzi najbardziej obawiają się rodzinnych kłótni przy wigilijnym stole, osoby w średnim wieku są zestresowane przedświątecznymi porządkami, a seniorzy w dużej mierze nie czują przed Bożym Narodzeniem jakiejkolwiek presji - wynika z badania przeprowadzonego przez Barometr Providenta. Różnice pokoleniowe zwracają uwagę również w podejściu do prezentów oraz tradycyjnych potraw."
+    },
+    {
+      "title": "Potężny cios Ukrainy. Rosjanie mówią o atakach na dziesiątki miejscowości",
+      "url": "https://www.polsatnews.pl/wiadomosc/2026-12-17/potezny-atak-ukrainy-rosjanie-mowia-o-atakach-na-dziesiatki-miejscowosci/",
+      "date": "2026-12-17T08:52:00Z",
+      "source": "Polsat News",
+      "confirmed_by": 1,
+      "summary": "Ukraińskie drony uderzyły w rosyjskim Riazaniu, trafiając prawdopodobnie w podstację zasilającą kolej w energię elektryczną. Głównym celem ataku była jednak najpewniej rafineria ropy naftowej. Uderzenie nastąpiło dzień po serii zmasowanych ataków Rosji na ukraińskie miejscowości."
+    },
+    {
       "title": "Śnieg na święta i przed sylwestrem. W tych regionach może sypać najmocniej - Polskie Radio 24",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSkJobVJ2Q2lwaUpVdDlEcFlDVnp2STNoN2dpZ05weWVwb0IySTdpanpFSWtjd0IyQzc0M3J0Yy1zZ3ZLWWxkTFpmLThWNUhCaVptYTQtX2FZMUFoVkNtSUVYZDNpWjMxM1phamx4RmRLZ0xONEJQbUl3LXlPaWdUNkwydDdfMFptcGltY1hCT0RuWXRLcS1EekFQWjU5dTVKQWhrRWRIT1c0UQ?oc=5",
       "date": "2026-12-17T08:51:03Z",
       "source": "Polskie Radio 24",
       "confirmed_by": 1,
       "summary": "Śnieg na święta i przed sylwestrem. W tych regionach może sypać najmocniej Polskie Radio 24."
+    },
+    {
+      "title": "Europejskie państwa połączyły siły przeciwko Rosji. Media ujawniają tajną operację",
+      "url": "https://www.polsatnews.pl/wiadomosc/2026-12-17/europejskie-panstwa-polaczyly-sily-przeciwko-rosji-media-ujawniaja-tajna-operacje/",
+      "date": "2026-12-17T08:37:00Z",
+      "source": "Polsat News",
+      "confirmed_by": 1,
+      "summary": "Grupa państw Europy Północnej utworzyła tajną jednostkę do przeprowadzania cyberataków na Rosję - informuje brytyjski The Telegraph. Przedsięwzięcie otrzymało kryptonim Legoland, nawiązujący do potocznej nazwy siedziby brytyjskiego wywiadu MI6. Celem operacji ma być zakłócanie funkcjonowania rosyjskiej machiny wojennej oraz przeciwdziałanie aktom sabotażu Moskwy."
     },
     {
       "title": "Polish consumers' inflation expectations ease slightly in December - stats office - PAP Biznes",
@@ -240,6 +296,14 @@
       "source": "Gazeta Wyborcza",
       "confirmed_by": 1,
       "summary": "Karol Nawrocki przekonuje, że Donald Trump jest zdecydowany na utworzenie stałej bazy wojskowej USA w Polsce. - Usłyszałem stałą deklarację - przyznał polski prezydent."
+    },
+    {
+      "title": "Jak Polacy ocenili Nawrockiego po szczycie G20? Jest nowy sondaż - Polskie Radio 24",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQT2RvM0tOdDFvOW8tb2ttVWFtdFdPbUhxMUtkYkJOWnlEZTFiQ1dyWGhqY3IwZEhmZ3pVRlVtMHgxdVBDZHRGU3gtRkNkak9ONjJjX3BfcHk0VnA4ckdJS2dqTGc1N2JjQ1dVdGhCTERneGxTbGhpVmVLSWQzQXpJVEhRNkNCRGNoSzNVZ0xXZEROdy0yWEJ4ZEt3aC0?oc=5",
+      "date": "2026-12-17T08:19:14Z",
+      "source": "Polskie Radio 24",
+      "confirmed_by": 1,
+      "summary": "Jak Polacy ocenili Nawrockiego po szczycie G20? Jest nowy sondaż Polskie Radio 24."
     },
     {
       "title": "Trump nie chce ujawnienia kolejnych akt Epsteina. Zawetował ustawę",
@@ -282,14 +346,6 @@
       "summary": "Akta Epsteina miały zostać ujawnione. Donald Trump zawetował ustawę Polskie Radio 24."
     },
     {
-      "title": "Węgry nie ustępują ws. migracji. Magyar żąda zniesienia kary nałożonej przez UE",
-      "url": "https://wiadomosci.gazeta.pl/polityka/7,198013,33184479,wegry-nie-ustepuja-ws-migracji-magyar-zada-zniesienia-kary.html?utm_source=RSS&utm_medium=RSS&utm_campaign=10199882",
-      "date": "2026-12-17T06:08:00Z",
-      "source": "Gazeta Wyborcza",
-      "confirmed_by": 1,
-      "summary": "Węgry nie zamierzają ustępować w sprawie migrantów. Premier Peter Magyar zapowiada utrzymanie twardej polityki granicznej i przedłużenie stanu wyjątkowego. Jednocześnie chce zakończyć kosztowny spór z Unią Europejską."
-    },
-    {
       "title": "Bogdan Święczkowski straci immunitet? TK zajmie się sprawą Pegasusa - Polskie Radio 24",
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOckpKSEh6c2pyOEYzR0NZSERfOWd6V3FUS1BBbnIxM2lESGROTkJLMlhsNGNfOGoyZ0NPR3ZnWkZJQkhkVDVUTm1ZVzJYQWc3c3FjeXRyN0JkZ3F4QkE1dGhsbFJrUTJMeWNvcUtwWm5MZ3Jsekt3SG9FNWxyREtlQWxIbEItdmo5Y3BNenhuS1JiZWJqZHlTNkNhSk00aE1E?oc=5",
       "date": "2026-12-17T06:01:28Z",
@@ -304,46 +360,6 @@
       "source": "PAP",
       "confirmed_by": 1,
       "summary": "Kalendarium rynku kapitałowego GPW 2026-12-17 PAP Biznes."
-    },
-    {
-      "title": "Zderzenie radiowozów w Warszawie. Troje policjantów potrzebowało pomocy",
-      "url": "https://wiadomosci.gazeta.pl/polska/7,198073,33184509,zderzenie-radiowozow-w-warszawie-troje-policjantow-w-szpitalu.html?utm_source=RSS&utm_medium=RSS&utm_campaign=10199882",
-      "date": "2026-12-17T05:56:00Z",
-      "source": "Gazeta Wyborcza",
-      "confirmed_by": 1,
-      "summary": "Strażacy użyli narzędzi hydraulicznych, aby uwolnić policjantkę, której nogi zakleszczyły się wewnątrz pojazdu. Do szpitala trafiło łącznie troje funkcjonariuszy."
-    },
-    {
-      "title": "Nowe sankcje na Rosję. Polskie Radio ustaliło, kiedy wejdą w życie - Polskie Radio 24",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPRWZsWFhHYXFFaE5oV0xwenh2SjhMS2F2bkJIem5jalA5YVNOVnVidzljc180amtmcXBwdC01N0ZGcnRMWFExcG9DcGJ6bm96b1hRUi1VTm5GTFh3R3BTRVlJMldRbThidkFKbnRiUjNMVXA2SUg5bmJMdUl6ZXpsSWVydGFNMXVfckR0dXp6RDhOZ3Q3eWZUY0ZaaHM?oc=5",
-      "date": "2026-12-17T05:55:42Z",
-      "source": "Polskie Radio 24",
-      "confirmed_by": 1,
-      "summary": "Nowe sankcje na Rosję. Polskie Radio ustaliło, kiedy wejdą w życie Polskie Radio 24."
-    },
-    {
-      "title": "Rosyjska \"ekonomia śmierci\". Putin musiałby podwoić żołd, by utrzymać napływ rekrutów",
-      "url": "https://wiadomosci.gazeta.pl/swiat/7,198075,33184478,rosyjska-ekonomia-smierci-putin-musialby-podwoic-zold-by.html?utm_source=RSS&utm_medium=RSS&utm_campaign=10199882",
-      "date": "2026-12-17T05:47:00Z",
-      "source": "Gazeta Wyborcza",
-      "confirmed_by": 1,
-      "summary": "Utrzymanie systemu rekrutacji staje się coraz większym obciążeniem dla rosyjskiego budżetu. Jednocześnie bez podniesienia wynagrodzeń Kreml może mieć coraz większe trudności z pozyskiwaniem ochotników do walki na froncie."
-    },
-    {
-      "title": "Przełom na szczycie UE. Węgry zgodziły się na negocjacje z Ukrainą - Polskie Radio 24",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQYVNZTnpmWGpaUURNSWpTeEdoZi1LTlZVUl9JaWJ1Q1h2cHlidmZoemNRcVZSUUhqRkRONnU2SWJDS1BLWnFYaE55U1FTcTFVQzV4MlFuYXYwVGhEM0gzVDU3aC1tQnBmQnMzc0UwTTdTZmhkTWZZaW1idkJ6a0NCVWxXeURyTHpiR3hfWHczWi1MNm14RlkyZGtYUzJ2QQ?oc=5",
-      "date": "2026-12-17T05:35:49Z",
-      "source": "Polskie Radio 24",
-      "confirmed_by": 1,
-      "summary": "Przełom na szczycie UE. Węgry zgodziły się na negocjacje z Ukrainą Polskie Radio 24."
-    },
-    {
-      "title": "\"Sprawa właściwie załatawiona\". Tusk ogłasza wieści ws. ETS - Polskie Radio 24",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQSGdhSmVGVkpONnNVZDUzZEFWZ0J4czUwVE5DMVR2a1hkNi0yb1hSSkc0cGNDV2hmQ1ZhQzdtc2xmMDhaTTNvSkxpazdWZ0M2QkVhMmdfSmlVUi1LeTdUbjJNMGNDTWo2ZHF6ampUOGUzNW5odl9pYmNsOVQxZDBndDV2RXZWVUhkUTMwcGYwVVMxUQ?oc=5",
-      "date": "2026-12-16T19:33:07Z",
-      "source": "Polskie Radio 24",
-      "confirmed_by": 1,
-      "summary": "\"Sprawa właściwie załatawiona\". Tusk ogłasza wieści ws. ETS Polskie Radio 24."
     },
     {
       "title": "Europejska Agencja Kosmiczna otworzy ośrodek w Polsce - Polska Agencja Prasowa SA",
@@ -384,25 +400,17 @@
       "source": "PAP",
       "confirmed_by": 1,
       "summary": "Warmia/ W braniewskim klasztorze sióstr Katarzynek rozpoczęły się przygotowania do Bożego Narodzenia (pion) PAP - serwis wideo."
-    },
-    {
-      "title": "Warszawa/ „Kraina wiecznej cyfrowości” - nowa wystawa w Centrum Nauki Kopernik , Oglądaj na PAP - serwis wideo - PAP - serwis wideo",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOanFseDR6NW51YXU0ZDRfTVF0ekkzck1JUmdNa2hOS0Noc2ZxOXdsTTlHN01UdkxhcHlSRTJWOUV5VGZZUWpYLW13UzZ6VmlxcFNqeHIwR2NqZUlIS28tNGE3SUF4Sm9PWWZtWjdkcnFHRmFaUlVIb091TUJRT2k2ZDBaQXZEUE9fTEgybjNmcDJGckFCaEZHX3JiMmFQQzhhc2laNkoyN0ZXajlUT0pqekt2SnNJSHhw?oc=5",
-      "date": "2026-12-16T15:17:17Z",
-      "source": "PAP",
-      "confirmed_by": 1,
-      "summary": "Warszawa/ „Kraina wiecznej cyfrowości” - nowa wystawa w Centrum Nauki Kopernik , Oglądaj na PAP - serwis wideo PAP - serwis wideo."
-    },
-    {
-      "title": "PGZ i WZM w Poznaniu podpisały umowę społeczną (pion), Oglądaj na PAP - serwis wideo - PAP - serwis wideo",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOS1I4bm1GbDBCeGdJLXhBREFWM2Z1djJOeWJQYVdPZTJkS3FOYl93bXh5Qk85SUl3WmJ3RmhrVVJjNmdRVUY3ZG9zWmpLWlNHbE1iQjNIY2lPM2tVblNJcE5Ddk5SOHg1UDFVYzFMZlFCUUYxNzlYTW43QWxiY0pKWVh4ZGZRU3FaOFQ4Q24wc0ZBYVNzejctQg?oc=5",
-      "date": "2026-12-16T15:17:02Z",
-      "source": "PAP",
-      "confirmed_by": 1,
-      "summary": "PGZ i WZM w Poznaniu podpisały umowę społeczną (pion), Oglądaj na PAP - serwis wideo PAP - serwis wideo."
     }
   ],
   "world_security": [
+    {
+      "title": "Congress to vote on overriding Trump after he vetoes new Epstein bill",
+      "url": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-17T12:13:04Z",
+      "source": "BBC News",
+      "confirmed_by": 1,
+      "summary": "The president blocked the bill at the last minute, but lawmakers look poised to defy him on Thursday."
+    },
     {
       "title": "EU formalises 22nd sanctions package against Russia as Zelenskyy visits Brussels – Europe live",
       "url": "https://www.theguardian.com/world/live/2026/dec/17/ukraine-zelenskyy-brussels-europe-russia-eu-serbia-latest-news-updates",
@@ -426,6 +434,30 @@
       "source": "Reuters",
       "confirmed_by": 1,
       "summary": "Djibouti says 19 rescued, 7 missing after oil tanker catches fire Reuters."
+    },
+    {
+      "title": "Music labels seek to overturn OpenAI's landmark court win in India - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNOHpJRXhpMDM1Snl4VHZPTUFvTUhHaHI5MFRZaTRYcEppN0VsZUxSSkdfZG5vXzFmcG5EWnR6allqRXJiUTR1VHFWNmlqNkVLalZtMmJIYkVjMlJLUGo1dEtHY3NkYVB0Z2FtZkhiOWNWVGVaUUV3aXZtMjF0U25wTUhqMHdZVDI3amdDMU5GbVJmZUc3b3NiWkJtR1ZoMURJaUhN?oc=5",
+      "date": "2026-12-17T11:47:50Z",
+      "source": "Reuters",
+      "confirmed_by": 1,
+      "summary": "Music labels seek to overturn OpenAI's landmark court win in India Reuters."
+    },
+    {
+      "title": "Dollar retreats from 21-month peak ahead of central bank decisions - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxON0dDYUZ2LVYtTWI5R2h3aFdKblR6a1UzMEVQakFSdkJZczJzdUM0ODlab2ptd1dKMnZjdThHV0dtYVBfTHBUTVFHZGNyQ0ZaV2dBTTVjY1ZYVVBrenNkZDJGQ0FYN3lmSU9XWnRiMDBTdkw5VF9hWXc3bjVrSUNGUkhaOVY3eHFack01UWp4OXhDYTBXVW9EWjBJbTc3N0pYOFkyQ19sV3BlTEc2cVE?oc=5",
+      "date": "2026-12-17T11:44:08Z",
+      "source": "Reuters",
+      "confirmed_by": 1,
+      "summary": "Dollar retreats from 21-month peak ahead of central bank decisions Reuters."
+    },
+    {
+      "title": "Deadly Israeli strike on UN peacekeepers in Syria prompts mounting calls for probe - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOZmZYZm5FOVlCNkxCMnMxcnZfWHF3bEpJTnYtWm0tbkN3bFRyUkUtTXZIb0pnRFdEM2pzbklsRlNaYWFkZUl6b243MnpGTmlzeV9QODhuVENLTm5KdWcydHhRZkhIMUlYZFZsVHA5eWJtX1I2VUdVa3hwbWJHOHpSMndQa0dUTllXOFIwQ1dkU193Qk03bUlkZzQ3c0NGQWdjbEQwVWpFemgxYl90U1VCUnpEeUR6WW9hcWpLYjZ6d2Zydw?oc=5",
+      "date": "2026-12-17T11:42:35Z",
+      "source": "Reuters",
+      "confirmed_by": 1,
+      "summary": "Deadly Israeli strike on UN peacekeepers in Syria prompts mounting calls for probe Reuters."
     },
     {
       "title": "Tech bounce lifts stocks ahead of ECB, BoE rate decisions - Reuters",
@@ -528,7 +560,7 @@
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNGJ5NzVXNXB3bmw5RTA1a1pyUGRMODBtTWFValJnSGgwQlByM1p0bkJVWDVWd0VpWnJ6U2FZQ2phU3A4TTlzUXZjX0VOcXZMcHdPc2FrSUx4eTk5VGlhQXZDQV9ZTWdYTW5tbGZxTlFKWm45SWFfaUZRQkFEd1ZDLXBhY1BSV1MyWHBmY1dVLUF3Y1R4WVRNSzllT1I3NlB5UDRacjhHREc0UQ?oc=5",
       "date": "2026-12-17T10:50:53Z",
       "source": "Reuters",
-      "confirmed_by": 2,
+      "confirmed_by": 1,
       "summary": "Trump vetoes Epstein bill requiring release of more files Reuters."
     },
     {
@@ -596,36 +628,12 @@
       "summary": "Nvidia's H200 is most advanced chip US will sell to China but limit will rise, Bessent says Reuters."
     },
     {
-      "title": "Peacemakers turned preppers, Nordics unite air power to deter Russia - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPcFY5TG1Ha1BsOXVHMjdBX0xBTFdNWWlqS1V6cjZiMHF4SThHY1dKY3E1M3RlSGZLZWwtckZYaDlINVhEZHl0cW9yUXpMVF90b0VETWdRaU9KSUVhUjdUMzZ1aWRTVmpreWRWMVlRUXBSVDhnSnZZSW5oVFhlalo3MllqdWRlMzU4REw2bU11dkRqeXB2WTRfUkNjNGE0Q0l2b3BsQ2VDUGp1Q1FXYjRxcUthVFBXZzRjalRjcl9MMHdCMjJ2aXc?oc=5",
-      "date": "2026-12-17T09:40:09Z",
-      "source": "Reuters",
-      "confirmed_by": 1,
-      "summary": "Peacemakers turned preppers, Nordics unite air power to deter Russia Reuters."
-    },
-    {
-      "title": "Philippine Senate convicts VP Duterte, disqualifies her from future office - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNU0ExbXlrMTdMNmZkWFZra09HZklTOHRCTlpiTHA5Y0s1bWNHbHhSTDFqN0NpTE5Obm5zX0ctRV8ycFVZbDlXQ2w1NnNndGJ0Z0xIZjFhUU1XUEVFdHc3SW9HS1ZHZFFxLXI0RTJIc1U0elhBTUpILUlNeEZJVUloZzJZVXFIcThuVXAtQVZoUlczV05SNElLWTlRR1pyQjliRnNFemZsQzM2VGRvcHlRaWptaGVLWE9qZXB1V1JiMzM?oc=5",
-      "date": "2026-12-17T09:35:06Z",
-      "source": "Reuters",
-      "confirmed_by": 1,
-      "summary": "Philippine Senate convicts VP Duterte, disqualifies her from future office Reuters."
-    },
-    {
       "title": "Nigeria hit by nationwide blackout after power grid collapse",
       "url": "https://www.bbc.co.uk/news/articles/cqx2eegnde7zo?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-17T09:33:39Z",
       "source": "BBC News",
       "confirmed_by": 1,
       "summary": "Nigeria grid collapse exposes long-standing challenges in the country's electricity sector."
-    },
-    {
-      "title": "Music labels seek to overturn OpenAI's landmark court win in India - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNOHpJRXhpMDM1Snl4VHZPTUFvTUhHaHI5MFRZaTRYcEppN0VsZUxSSkdfZG5vXzFmcG5EWnR6allqRXJiUTR1VHFWNmlqNkVLalZtMmJIYkVjMlJLUGo1dEtHY3NkYVB0Z2FtZkhiOWNWVGVaUUV3aXZtMjF0U25wTUhqMHdZVDI3amdDMU5GbVJmZUc3b3NiWkJtR1ZoMURJaUhN?oc=5",
-      "date": "2026-12-17T09:27:47Z",
-      "source": "Reuters",
-      "confirmed_by": 1,
-      "summary": "Music labels seek to overturn OpenAI's landmark court win in India Reuters."
     },
     {
       "title": "Tobacco group Imperial Brands rejects £28.8bn offer from US and Japanese rivals",
@@ -754,21 +762,37 @@
       "source": "BBC News",
       "confirmed_by": 1,
       "summary": "The BBC's Shaimaa Khalil breaks down the latest on the lawsuit between Gotye and Doechii over the use of his song Somebody That I Used to Know."
-    },
-    {
-      "title": "Covid disrupted Radhika's schooling at 10. Five years on, has she caught up?",
-      "url": "https://www.bbc.co.uk/news/articles/c6gm304ey2yko?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-17T01:42:43Z",
-      "source": "BBC News",
-      "confirmed_by": 1,
-      "summary": "Radhika was 10 when the BBC first met her in India's Jharkhand state in 2021. Five years on, she still struggles to read."
     }
   ],
   "world_politics": [
     {
+      "title": "Troy Hunt, Creator of ‘Have I Been Pwned,’ Has Been Pwned 35 Times",
+      "url": "https://www.nytimes.com/2026/12/17/world/australia/ai-troy-hunt-cyberattack-pwned.html",
+      "date": "2026-12-17T12:16:40Z",
+      "source": "The New York Times",
+      "confirmed_by": 1,
+      "summary": "As rolling cyberattacks disrupt life in Australia, Troy Hunt says that in the age of artificial intelligence and mass digitization breaches are almost inevitable."
+    },
+    {
+      "title": "UK Leader Burnham Vows to Abolish House of Lords and Replace With Elected Senate",
+      "url": "https://www.nytimes.com/2026/12/17/world/europe/burnham-uk-abolish-house-of-lords.html",
+      "date": "2026-12-17T12:10:00Z",
+      "source": "The New York Times",
+      "confirmed_by": 1,
+      "summary": "Prime Minister Andy Burnham unveiled a proposal to abolish the centuries-old unelected chamber as part of a 10-year plan for the country."
+    },
+    {
+      "title": "How Iran Uses Billions in Gold to Evade U.S. Sanctions",
+      "url": "https://www.nytimes.com/2026/12/17/world/middleeast/iran-gold-economy-trade-war-us-sanctions.html",
+      "date": "2026-12-17T12:09:36Z",
+      "source": "The New York Times",
+      "confirmed_by": 1,
+      "summary": "Gold is a financial lifeline for Tehran. Iran’s central bank, military financiers and companies tied to the supreme leader import the precious metal in bulk."
+    },
+    {
       "title": "Trump’s Board of Peace and Egypt Sign Deal to Train New Gaza Police Force",
       "url": "https://www.nytimes.com/2026/12/17/world/middleeast/gaza-police-board-of-peace-israel.html",
-      "date": "2026-12-17T12:08:40Z",
+      "date": "2026-12-17T12:08:41Z",
       "source": "The New York Times",
       "confirmed_by": 1,
       "summary": "Board of Peace officials are optimistic about working with Prime Minister Gadi Eisenkot of Israel on their plans for the Palestinian enclave after he ousted Benjamin Netanyahu from office."
@@ -780,14 +804,6 @@
       "source": "The New York Times",
       "confirmed_by": 1,
       "summary": "The family of Ginette Kolinka, who died last week, asked the far-right National Rally not to attend. But the party refused, igniting a painful debate over antisemitism."
-    },
-    {
-      "title": "Andy Burnham Lays Out 10 Year Plan for UK",
-      "url": "https://www.nytimes.com/2026/12/17/world/europe/burnham-10-year-plan-uk.html",
-      "date": "2026-12-17T11:26:31Z",
-      "source": "The New York Times",
-      "confirmed_by": 1,
-      "summary": "Prime Minister Andy Burnham is outlining a long-term policy agenda that could reshape the country if voters give him the time in office."
     },
     {
       "title": "How the Ebola Response Collapsed in This Congolese Town",
@@ -820,14 +836,6 @@
       "source": "The New York Times",
       "confirmed_by": 1,
       "summary": "Health officials are racing to stop the virus from traveling down the Congo River to Kinshasa, a city of about 17 million people. But their efforts are faltering."
-    },
-    {
-      "title": "How Iran Uses Billions in Gold to Evade U.S. Sanctions",
-      "url": "https://www.nytimes.com/2026/12/17/world/middleeast/iran-gold-economy-trade-war-us-sanctions.html",
-      "date": "2026-12-17T10:03:22Z",
-      "source": "The New York Times",
-      "confirmed_by": 1,
-      "summary": "Gold is a financial lifeline for Tehran. Iran’s central bank, military financiers and companies tied to the supreme leader import the precious metal in bulk."
     },
     {
       "title": "Chimp Once Rescued From a Lab Is First to Receive a Pacemaker",
@@ -918,14 +926,6 @@
       "summary": "After men posing as a coach, umpire, trainer and player failed to answer a U.S. official’s questions about the rules of the game, the Pakistani authorities arrested six in a visa fraud scheme."
     },
     {
-      "title": "Troy Hunt, Creator of ‘Have I Been Pwned,’ Has Been Pwned 35 Times",
-      "url": "https://www.nytimes.com/2026/12/17/world/australia/ai-troy-hunt-cyberattack-pwned.html",
-      "date": "2026-12-17T05:01:05Z",
-      "source": "The New York Times",
-      "confirmed_by": 1,
-      "summary": "As rolling cyberattacks disrupt life in Australia, Troy Hunt says that in the age of artificial intelligence and mass digitization breaches are almost inevitable."
-    },
-    {
       "title": "Israel’s new government is reversing some Netanyahu policies, hoping to ease its isolation - AP News",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPeEdHNzh0cWlpUXF0OERCbC1hQkRpamYxMGYyQmwzV0xjYktKQk4ybXFkRE5sQUMteEttbENGYTEwZlJiYk5Zd2lMbmRGQUlvU05VTGFCblkyRXhqZmc3YVFGX3RBa1k3cDl6TTJmMWtuOUZJX3ExazRFS0hrQ0lhVkV6OUkzbGc1cV84ZjY3dlVzVW9JTG5jcEIyMExPWDNEMkhuYy1EdG1OZ1Q4UFE?oc=5",
       "date": "2026-12-17T05:01:00Z",
@@ -984,7 +984,7 @@
     {
       "title": "The Trump administration says AI so far is changing jobs, not eliminating them, in a new tracker - AP News",
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNWGFCNUc1TU5fdXpaWGhtZXNSUHlKMGFaUXBvSU9nbUxCMHZwWFhYTGlDbUZIMGVKWVl3amNKN2RteEh5ZEVUX0ZnODZJODVSNkxwMEM1QWxVV2szQzN3QU5SZHZBY1lHczNEZWh4bzdPaS1JV0F2NFkzWnlaWjZfdjU1RUNMM1owbER1eGxGRQ?oc=5",
-      "date": "2026-12-16T17:17:00Z",
+      "date": "2026-12-16T16:12:51Z",
       "source": "Associated Press",
       "confirmed_by": 1,
       "summary": "The Trump administration says AI so far is changing jobs, not eliminating them, in a new tracker AP News."
@@ -1007,6 +1007,38 @@
     }
   ],
   "technology": [
+    {
+      "title": "Wielka kradzież w USA. Dwie ciężarówki i ładunek warty 200 mln dolarów",
+      "url": "https://www.benchmark.pl/wielka-kradziez-w-usa-dwie-ciezarowki-i-ladunek-warty-200-mln-dolarow-7362549876983936a",
+      "date": "2026-12-17T12:19:24Z",
+      "source": "Benchmark.pl",
+      "confirmed_by": 1,
+      "summary": "W Kalifornii śledczy odzyskali skradzione chipy komputerowe Nvidia o szacowanej wartości przekraczającej 200 mln dolarów. Jak podaje \"The Guardian\", ładunek znajdował się w dwóch ciężarówkach, a w sprawie zatrzymano dwóch podejrzanych."
+    },
+    {
+      "title": "Taiwanese media: Foxconn says it fired all staff at subsidiary Ingrasys implicated in an alleged scheme to steal and smuggle Nvidia chips to China and Hong Kong (Bloomberg)",
+      "url": "https://www.techmeme.com/261217/p24#a261217p24",
+      "date": "2026-12-17T12:19:01Z",
+      "source": "Techmeme",
+      "confirmed_by": 1,
+      "summary": "Bloomberg: Taiwanese media: Foxconn says it fired all staff at subsidiary Ingrasys implicated in an alleged scheme to steal and smuggle Nvidia chips to China and Hong Kong &mdash; Hon Hai Precision Industry Co. said it dismissed all employees at a subsidiary linked to the alleged sale of stolen Nvidia Corp. chips to China &hellip;."
+    },
+    {
+      "title": "Nie masz jeszcze YouTube Premium? Google ma nowe sposoby, by przekonać cię do płacenia",
+      "url": "https://antyweb.pl/nie-masz-jeszcze-youtube-premium-google-ma-nowe-sposoby-by-przekonac-cie-do-placenia",
+      "date": "2026-12-17T12:15:52Z",
+      "source": "Antyweb",
+      "confirmed_by": 1,
+      "summary": "Google dodało do YouTube Premium kolejne funkcje, które mają uprzyjemnić korzystanie z serwisu na smartfonach, komputerach i telewizorach. Jedna z nich zaskakuje faktem, że trzeba za nią zapłacić."
+    },
+    {
+      "title": "Teleskop Nancy Grace Roman na orbicie L2. NASA szykuje start obserwacji",
+      "url": "https://www.benchmark.pl/teleskop-nancy-grace-roman-na-orbicie-l2-nasa-szykuje-start-obserwacji-7362574139341024a",
+      "date": "2026-12-17T12:13:00Z",
+      "source": "Benchmark.pl",
+      "confirmed_by": 1,
+      "summary": "Kosmiczny Teleskop Nancy Grace Roman, nowe flagowe obserwatorium NASA, zakończył przelot do punktu Lagrange’a L2 – około 1,5 mln km od Ziemi. Z tej lokalizacji ma przez lata prowadzić szeroko zakrojone obserwacje nieba, dostarczając danych m.in. o ciemnej materii, ciemnej energii i planetach pozasłonecznych."
+    },
     {
       "title": "How Huawei, CXMT, SMIC, YMTC, and other Chinese companies are leaning on novel chip design techniques to mitigate US export curbs and a lack of ASML EUV tools (Bloomberg)",
       "url": "https://www.techmeme.com/261217/p23#a261217p23",
@@ -1104,28 +1136,12 @@
       "summary": "Sztuczna inteligencja ma pomóc nam w codziennych sprawach, ale coraz częściej wykorzystywana jest przez cyberprzestępców. Ministerstwo Cyfryzacji wskazuje, jak ograniczyć zagrożenia związane z jej dynamicznym rozwojem."
     },
     {
-      "title": "AI robotics startup Physical Intelligence raised $1.5B at a $20.6B valuation to grow its physical real-world data collection, taking its total funding to $3.5B+ (New York Times)",
-      "url": "https://www.techmeme.com/261217/p17#a261217p17",
-      "date": "2026-12-17T10:55:53Z",
-      "source": "Techmeme",
-      "confirmed_by": 1,
-      "summary": "New York Times: AI robotics startup Physical Intelligence raised $1.5B at a $20.6B valuation to grow its physical real-world data collection, taking its total funding to $3.5B+ &mdash; A pair of robot arms at the Autolab of the University of California, Berkeley, were trained on agentic A.I. to learn &hellip;."
-    },
-    {
-      "title": "Sources: Howard Lutnick repeatedly slowed actions that could stymie Nvidia chip sales to China; officials were barred from contacting Nvidia without approval (Ana Swanson/New York Times)",
-      "url": "https://www.techmeme.com/261217/p16#a261217p16",
-      "date": "2026-12-17T10:45:00Z",
-      "source": "Techmeme",
-      "confirmed_by": 1,
-      "summary": "Ana Swanson / New York Times: Sources: Howard Lutnick repeatedly slowed actions that could stymie Nvidia chip sales to China; officials were barred from contacting Nvidia without approval &mdash; Commerce Secretary Howard Lutnick is claiming credit for pursuing chip smuggling cases he once seemed inclined to ignore."
-    },
-    {
       "title": "Ask HN: Anyone nervous we'll see an explosion in cyber attacks over Christmas?",
       "url": "https://news.ycombinator.com/item?id=50933620",
       "date": "2026-12-17T10:19:50Z",
       "source": "Hacker News",
       "confirmed_by": 1,
-      "summary": "It feels like the first Christmas with near infinite scalable attacks. With security teams running on a skeleton crews in most western countries, I'm wondering if nation states or regular cybercriminals will use the break to see how much they can get away with.Anyone else nervous for the period? I'm dreading the inevitable page during Christmas lunch but also quietly nervous that the usual \"see you in the new year\" might be optimistic this time Comments URL: https://news.ycombinator.com/item?id=50933620 Points: 64 # Comments: 74."
+      "summary": "It feels like the first Christmas with near infinite scalable attacks. With security teams running on a skeleton crews in most western countries, I'm wondering if nation states or regular cybercriminals will use the break to see how much they can get away with.Anyone else nervous for the period? I'm dreading the inevitable page during Christmas lunch but also quietly nervous that the usual \"see you in the new year\" might be optimistic this time Comments URL: https://news.ycombinator.com/item?id=50933620 Points: 70 # Comments: 86."
     },
     {
       "title": "Scanway szykuje cztery misje na 2027 r. Jeden z teleskopów trafi na orbitę Księżyca",
@@ -1264,20 +1280,12 @@
       "summary": "Upadła największa piracka biblioteka świata. \"To prawdopodobnie koniec Anna's Archive\"."
     },
     {
-      "title": "Dwa przydatne gadżety w Action za grosze. Trudno się powstrzymać",
-      "url": "https://antyweb.pl/dwa-przydatne-gadzety-w-action-za-grosze-trudno-sie-powstrzymac",
-      "date": "2026-12-17T08:30:44Z",
-      "source": "Antyweb",
-      "confirmed_by": 1,
-      "summary": "Action ma nie lada promocje na ciekawe gadżety w tym tygodniu. Czym warto się zainteresować?"
-    },
-    {
       "title": "The case of the bug that caused network cards to catch fire",
       "url": "https://devblogs.microsoft.com/oldnewthing/20261215-00/?p=112952/",
       "date": "2026-12-17T08:25:49Z",
       "source": "Hacker News",
       "confirmed_by": 1,
-      "summary": "Article URL: https://devblogs.microsoft.com/oldnewthing/20261215-00/?p=112952/ Comments URL: https://news.ycombinator.com/item?id=50932698 Points: 13 # Comments: 2."
+      "summary": "Article URL: https://devblogs.microsoft.com/oldnewthing/20261215-00/?p=112952/ Comments URL: https://news.ycombinator.com/item?id=50932698 Points: 15 # Comments: 2."
     },
     {
       "title": "Wiedźmin 4 bije rekordy popularności. Wystarczyło kilka dni, by osiągnąć kolejny kamień milowy",
@@ -1293,7 +1301,7 @@
       "date": "2026-12-17T08:09:41Z",
       "source": "Hacker News",
       "confirmed_by": 1,
-      "summary": "Article URL: https://www.worksinprogress.news/p/will-we-ever-love-modern-architecture Comments URL: https://news.ycombinator.com/item?id=50932572 Points: 80 # Comments: 82."
+      "summary": "Article URL: https://www.worksinprogress.news/p/will-we-ever-love-modern-architecture Comments URL: https://news.ycombinator.com/item?id=50932572 Points: 82 # Comments: 87."
     },
     {
       "title": "OSIRIS-APEX spojrzała na Ziemię z 17 mln km. NASA sprawdza, jak szukać egzoplanet",
@@ -1302,14 +1310,6 @@
       "source": "Benchmark.pl",
       "confirmed_by": 1,
       "summary": "NASA przeprowadziła nietypowe obserwacje Ziemi, wykorzystując sondę OSIRIS-APEX, która znajdowała się około 17 mln kilometrów od naszej planety. Chodziło o sprawdzenie, jakie \"ślady\" Ziemia zostawia w świetle odbitym i jak mogłaby wyglądać dla astronomów szukających światów nadających się do życia poza Układem Słonecznym."
-    },
-    {
-      "title": "Intel Nova Lake już przetestowany. Nowe procesory pokazały pazur",
-      "url": "https://www.benchmark.pl/intel-nova-lake-juz-przetestowany-nowe-procesory-pokazaly-pazur-7362525400070272a",
-      "date": "2026-12-17T07:26:00Z",
-      "source": "Benchmark.pl",
-      "confirmed_by": 1,
-      "summary": "Intel szykuje się do premiery zupełnie nowych procesorów Nova Lake, które mają zastąpić obecne układy z rodziny Arrow Lake. Nadchodząca generacja przyniesie nie tylko nową architekturę, ale również podstawkę LGA 1954. Więcej informacji powinniśmy poznać na początku przyszłego roku, ale w sieci już pojawiają się pierwsze testy wydajności."
     },
     {
       "title": "\"Wygląda jak martwy produkt\". Apple po cichu wygasza gogle za 3,5 tys. dol.",
@@ -1341,7 +1341,7 @@
       "date": "2026-12-17T01:49:38Z",
       "source": "Hacker News",
       "confirmed_by": 1,
-      "summary": "Article URL: https://theconversation.com/a-woman-buried-in-france-23-000-years-ago-carried-siberian-dna-revealing-long-distance-contacts-during-the-ice-age-298635 Comments URL: https://news.ycombinator.com/item?id=50929378 Points: 96 # Comments: 35."
+      "summary": "Article URL: https://theconversation.com/a-woman-buried-in-france-23-000-years-ago-carried-siberian-dna-revealing-long-distance-contacts-during-the-ice-age-298635 Comments URL: https://news.ycombinator.com/item?id=50929378 Points: 98 # Comments: 37."
     },
     {
       "title": "PgBouncer 1.26.2 fixes 10 CVEs, including login with the password 'MD5'",
@@ -1349,7 +1349,7 @@
       "date": "2026-12-17T01:12:08Z",
       "source": "Hacker News",
       "confirmed_by": 1,
-      "summary": "Article URL: https://www.pgbouncer.org/changelog.html#pgbouncer-126x Comments URL: https://news.ycombinator.com/item?id=50928992 Points: 211 # Comments: 54."
+      "summary": "Article URL: https://www.pgbouncer.org/changelog.html#pgbouncer-126x Comments URL: https://news.ycombinator.com/item?id=50928992 Points: 217 # Comments: 55."
     },
     {
       "title": "Linux privilege escalation on every kernel from v4.20",
@@ -1357,7 +1357,7 @@
       "date": "2026-12-17T00:04:32Z",
       "source": "Hacker News",
       "confirmed_by": 1,
-      "summary": "https://agus.red/DirtyWrap Comments URL: https://news.ycombinator.com/item?id=50928210 Points: 467 # Comments: 174."
+      "summary": "https://agus.red/DirtyWrap Comments URL: https://news.ycombinator.com/item?id=50928210 Points: 473 # Comments: 179."
     },
     {
       "title": "LG TV firmware suggests performance tuned for reviews site, not real-life content",
@@ -1409,6 +1409,14 @@
     }
   ],
   "cybersecurity": [
+    {
+      "title": "ORLEN potwierdza atak hakerski",
+      "url": "https://cyberdefence24.pl/cyberbezpieczenstwo/cyberataki/orlen-potwierdza-atak-hakerski",
+      "date": "2026-12-17T12:12:30Z",
+      "source": "CyberDefence24",
+      "confirmed_by": 1,
+      "summary": "„Dzisiaj przed południem doszło do poważnego cyberataku na infrastrukturę ORLEN” – przekazała spółka w oficjalnym komunikacie. Na stacjach występują problemy z bezgotówkowymi płatnościami za paliwo."
+    },
     {
       "title": "Cyberatak na Orlen. Możliwe problemy z płatnościami",
       "url": "https://cyberdefence24.pl/cyberbezpieczenstwo/cyberataki/cyberatak-na-orlen",
@@ -1762,14 +1770,6 @@
       "summary": "GitLab has released security updates for Community Edition (CE) and Enterprise Edition (EE) to address a critical flaw in the Image::ExifTool library that could be exploited to execute arbitrary Perl code. The vulnerability, tracked as CVE-2026-151084, affects Image::ExifTool versions from 13.20 before 13.68 for Perl. \"This release addresses the security issue CVE-2026-151084, a vulnerability."
     },
     {
-      "title": "Niszczarki tracą sens. AI bez problemu odtwarza zniszczone dokumenty",
-      "url": "https://cyberdefence24.pl/cyberbezpieczenstwo/prywatnosc/niszczarki-traca-sens-ai-bez-problemu-odtwarza-zniszczone-dokumenty",
-      "date": "2026-12-16T11:14:24Z",
-      "source": "CyberDefence24",
-      "confirmed_by": 1,
-      "summary": "Wystarczy zdjęcie ścinków papieru i kilkanaście minut pracy sztucznej inteligencji, by odzyskać informacje, które miały zostać bezpowrotnie zniszczone. Eksperyment studenta Uniwersytetu Stanforda pokazuje, jak rozwój AI podważa skuteczność powszechnie stosowanych metod niszczenia poufnej dokumentacji."
-    },
-    {
       "title": "Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts",
       "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html",
       "date": "2026-12-16T10:24:02Z",
@@ -1842,14 +1842,6 @@
       "source": "Strefa Inwestorów",
       "confirmed_by": 1,
       "summary": "Fundusze grają na spadek akcji JSW. \"Wycena walorów na 21 zł\" Piotr Maciążek czw., 17.12.2026 Kanał W Zielonej Strefie shorty jsw notowania jsw perspektywy jsw jsw walory jsw wycena Treść Zagraniczne fundusze utrzymują znaczące pozycje krótkie na akcjach Jastrzębskiej Spółki Węglowej. Łączna ekspozycja trzech ujawnionych podmiotów przekracza 3 proc."
-    },
-    {
-      "title": "YOSHI INNOVATION SA (24/2026) Zawarcie umowy dystrybucyjnej na rynkach Afryki Północnej i Bliskiego Wschodu - BiznesRadar",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNTjFQMW9zZ1UwRzVEbUpFczN4dWtEUGhiUjJpcEdEM2oybDhTM1dzMjBCY3lvS3FsNU95VDdmMWRLU2hWTm13SElzZ1NLOS1TZzFmN3FRS3p1U0YwREo5TEw3Z0puZXlQMWlRLUJ4bGYwRmk5LVItWFk5Ny1qSl84SnZIbkM4dEdKSE9sOVQ5MDliTkpqSXlId29oeG9sdy1fRmxMM2tOQmhQeFVkdXBOdXIzUTZ2YlFMaXJYQTJMbTcxZDM4QnZ2RXRhNWszQ2tBd3FIVXNlVUE?oc=5",
-      "date": "2026-12-17T10:01:00Z",
-      "source": "Biznesradar",
-      "confirmed_by": 1,
-      "summary": "YOSHI INNOVATION SA (24/2026) Zawarcie umowy dystrybucyjnej na rynkach Afryki Północnej i Bliskiego Wschodu BiznesRadar."
     },
     {
       "title": "Notowania INTSEUD05711 INGBANK - BiznesRadar",
@@ -1984,7 +1976,7 @@
       "url": "https://strefainwestorow.pl/nieruchomosci/prognozy-rynek-mieszkaniowy-2027",
       "date": "2026-12-17T08:00:00Z",
       "source": "Strefa Inwestorów",
-      "confirmed_by": 1,
+      "confirmed_by": 2,
       "summary": "Co z cenami i sprzedażą mieszkań? Prognozy dla rynku nieruchomości na 2027 rok Wioletta Hass czw., 17.12.2026 Kanał Strefa Inwestorów ceny mieszkań rynek deweloperski sprzedaż mieszkań kredyty hipoteczne oferta mieszkań rabaty deweloperskie stopy procentowe zdolność kredytowa Treść Deweloperzy zamykają bieżący rok z bardzo dobrym wynikiem, ale w końcówce sprzedaż wyraźnie wyhamowała. Eksperci przewidują, że 2027 r."
     },
     {
@@ -2172,6 +2164,14 @@
       "summary": "SOHO DEVELOPMENT SA (24/2026) Dopuszczenie i wprowadzenie do obrotu giełdowego na Głównym Rynku GPW akcji serii G BiznesRadar."
     },
     {
+      "title": "ANALIZY ONLINE SA (17/2026) Informacje o walnym zgromadzeniu - treść uchwał podjętych przez WZ (w tym informacje o ogłoszeniu przerwy w obradach) - BiznesRadar",
+      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQQ3pCU2FscEgtRl9iTlNHdGF4dlB5MUw2RDV6cjJaQmlwaGtBNGFZRXVNRFc4ZUtkeWg3Y0JPbU4wVkhnRkg5QUh4a3BoOFdubVdaNjFBX3pZNThlWFZjNG9wRXUwUEFIaVBiaWJ4ZnhGVW4zUEJOQ3FnNnNIODlZajYwMEZ6MTBpOVFZVUMwZHNBSTg2UVlaVkQwMmR3a2VDWDhmZkNVclpicE9lVHJ4WGlxUDB5b29ld1U5WEpJWUxLdXpjMzBLVjFXTDBjelYwOXRGXzJPaDEya09GZm9Oa0RkWVZIaXBuQUFTNXdSUW9xWjUtVFJ5dGFxSmZKSFdXOVIxOWJB?oc=5",
+      "date": "2026-12-16T14:21:00Z",
+      "source": "Biznesradar",
+      "confirmed_by": 1,
+      "summary": "ANALIZY ONLINE SA (17/2026) Informacje o walnym zgromadzeniu - treść uchwał podjętych przez WZ (w tym informacje o ogłoszeniu przerwy w obradach) BiznesRadar."
+    },
+    {
       "title": "Co piąty inżynier szuka pracy za granicą. Młodzi mogą powiedzieć, co Polska robi źle",
       "url": "https://300gospodarka.pl/tylko-w-300gospodarce/co-piaty-inzynier-szuka-pracy-za-granica-mlodzi-moga-powiedziec-co-polska-robi-zle",
       "date": "2026-12-16T12:57:18Z",
@@ -2236,8 +2236,8 @@
       "lng": 31.18,
       "type": "conflict",
       "region": "Ukraina",
-      "description": "Najważniejszymi tematami szczytu było ograniczenie wydawania wiz turystycznych Rosjanom oraz dalsze wsparcie dla Ukrainy.",
-      "url": "https://wiadomosci.gazeta.pl/polityka/7,198013,33184519,ue-oglasza-kolejny-krok-w-sprawie-akcesji-ukrainy-do-konca.html?utm_source=RSS&utm_medium=RSS&utm_campaign=10199882"
+      "description": "Zapowiedziane na okres Bożego Narodzenia i Nowego Roku zawieszenie broni w Ukrainie nie obejmie Morza Czarnego - przekazał rzecznik Kremla Dmitrij Pieskow.",
+      "url": "https://www.polsatnews.pl/wiadomosc/2026-12-17/rosja-wyklucza-rozejm-na-morzu-czarnym-kreml-zabral-glos/"
     },
     {
       "lat": 32.43,
@@ -2332,8 +2332,8 @@
       "lng": 38.99,
       "type": "conflict",
       "region": "Syria",
-      "description": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN position in the Golan Heights.",
-      "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss"
+      "description": "Deadly Israeli strike on UN peacekeepers in Syria prompts mounting calls for probe Reuters.",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOZmZYZm5FOVlCNkxCMnMxcnZfWHF3bEpJTnYtWm0tbkN3bFRyUkUtTXZIb0pnRFdEM2pzbklsRlNaYWFkZUl6b243MnpGTmlzeV9QODhuVENLTm5KdWcydHhRZkhIMUlYZFZsVHA5eWJtX1I2VUdVa3hwbWJHOHpSMndQa0dUTllXOFIwQ1dkU193Qk03bUlkZzQ3c0NGQWdjbEQwVWpFemgxYl90U1VCUnpEeUR6WW9hcWpLYjZ6d2Zydw?oc=5"
     },
     {
       "lat": 41.0,
@@ -2424,7 +2424,19 @@
       "url": "https://cyberdefence24.pl/cyberbezpieczenstwo/podejrzane-zaproszenie-ws-szczytu-g20-za-atakami-moze-stac-fsb"
     }
   ],
-  "instability": [],
+  "instability": [
+    {
+      "name": "Ukraina",
+      "score": 100,
+      "reasons": [
+        {
+          "title": "Potężny cios Ukrainy. Rosjanie mówią o atakach na dziesiątki miejscowości",
+          "url": "https://www.polsatnews.pl/wiadomosc/2026-12-17/potezny-atak-ukrainy-rosjanie-mowia-o-atakach-na-dziesiatki-miejscowosci/",
+          "source": "Polsat News"
+        }
+      ]
+    }
+  ],
   "investment_picks": [
     {
       "sector": "Sektor obronny",
@@ -2576,7 +2588,7 @@
       27661.43,
       27749.69,
       27709.26,
-      30682.08,
+      30678.03,
       27930.04,
       28234.04,
       28218.36,
@@ -2585,81 +2597,81 @@
       28294.39,
       28203.83,
       28555.17,
-      31605.66,
+      31601.5,
       28590.53,
       28538.61,
       28515.01,
       28464.47,
-      31114.6,
+      31110.5,
       28242.11,
       28493.29,
       28421.66,
       28189.4,
-      30923.89,
+      30919.81,
       28165.64,
       28207.97,
       27574.93,
       27784.38,
-      31248.24,
+      31244.12,
       28457.79,
       28810.03,
       28721.02,
       28756.22,
-      32366.04,
+      32361.77,
       28863.51,
       28775.88,
       28927.16,
       29131.49,
-      32483.36,
+      32479.07,
       28817.05,
       28699.19,
       28479.44,
       28209.41,
-      32018.62,
+      32014.4,
       28224.82,
       28283.18,
       28365.78,
       28731.45,
-      32174.62,
+      32170.38,
       28617.88,
       28533.69,
       28624.79,
       28783.13,
-      32203.16,
+      32198.91,
       28449.73,
       28313.03,
       28272.33,
-      31946.07,
+      31941.86,
       28610.74,
       28516.81,
       28689.18,
       28973.08,
-      31919.03,
+      31914.82,
       29405.7,
       29484.82,
       29623.98,
       29635.24,
-      32306.67,
+      32302.41,
       29519.82,
       29522.76,
       29455.9,
       29822.64,
-      32220.35,
+      32216.1,
       30354.09,
       30351.68,
       30482.76,
       30296.55,
-      32590.92,
+      32586.62,
       30665.59,
       30447.58,
       30132.97,
       30153.2,
-      31956.33,
+      31952.12,
       29945.78,
       29988.32,
       30052.05,
       29865.61,
-      31807.14,
+      31802.94,
       30100.92,
       30418.01,
       30609.55,
