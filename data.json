@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-17T03:08:17Z",
+  "last_updated": "2026-12-17T03:13:22Z",
   "poland": [
     {
       "title": "Spięcie w studio Polsat News. Poszło o generała Kukułę i Mentzena",
@@ -404,6 +404,14 @@
   ],
   "world_security": [
     {
+      "title": "Chinese companies hunt for access to AI chips in cat-and-mouse game with US - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNeWdsSWt5TEhQb0dsRElmSGJ0OVUxUng2WTBCRk1BTF9yZkVUT2pFY3BydnZ6dUs5dEVGOEVFUWwxeFlMVkNDRkljbGpQU3gzNy13eEdNSm1tNkswal96YmZpc3kxWlZkU0FWSmZpamMwbldLcTZERFgyaXY1WHRqMERqR1dNSFRuTmlZWldVSi1IMVJyc1FEQW5mUUJ2RTVod1NxaEhJbzczcWtfVnBpNFc0UFk3dXRVc0E?oc=5",
+      "date": "2026-12-17T03:06:06Z",
+      "source": "Reuters",
+      "confirmed_by": 1,
+      "summary": "Chinese companies hunt for access to AI chips in cat-and-mouse game with US Reuters."
+    },
+    {
       "title": "Australia cyber-attack live updates: Woolworths sheds $7bn in share market value; ANZ boss urges customers to bank as normal",
       "url": "https://www.theguardian.com/business/live/2026/dec/17/australian-cyber-attacks-woolworths-online-shopping-ntwnfb",
       "date": "2026-12-17T02:59:29Z",
@@ -514,14 +522,6 @@
       "source": "BBC News",
       "confirmed_by": 1,
       "summary": "Around 60 Ukrainian soldiers have fallen victim to the tactic, police say, and a number of the suspects were children."
-    },
-    {
-      "title": "Chinese companies hunt for access to AI chips in cat-and-mouse game with US - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNeWdsSWt5TEhQb0dsRElmSGJ0OVUxUng2WTBCRk1BTF9yZkVUT2pFY3BydnZ6dUs5dEVGOEVFUWwxeFlMVkNDRkljbGpQU3gzNy13eEdNSm1tNkswal96YmZpc3kxWlZkU0FWSmZpamMwbldLcTZERFgyaXY1WHRqMERqR1dNSFRuTmlZWldVSi1IMVJyc1FEQW5mUUJ2RTVod1NxaEhJbzczcWtfVnBpNFc0UFk3dXRVc0E?oc=5",
-      "date": "2026-12-17T00:26:18Z",
-      "source": "Reuters",
-      "confirmed_by": 1,
-      "summary": "Chinese companies hunt for access to AI chips in cat-and-mouse game with US Reuters."
     },
     {
       "title": "EU leaders show support for Zelenskiy after Trump's G20 criticism - Reuters",
@@ -1410,38 +1410,6 @@
   ],
   "cybersecurity": [
     {
-      "title": "HPE displaces VMware at Japanese managed cloud provider iNet",
-      "url": "https://www.theregister.com/virtualization/2026/12/17/hpe-displaces-vmware-at-japanese-managed-cloud-provider-inet/5317171",
-      "date": "2026-12-17T00:29:16Z",
-      "source": "The Register",
-      "confirmed_by": 1,
-      "summary": "After cost increases hurt margins, move brings 'a sustainable cloud service infrastructure'."
-    },
-    {
-      "title": "AI's leading labs are acting unsafely, 4 state AGs say in group lawsuit",
-      "url": "https://www.theregister.com/ai-and-ml/2026/12/16/ais-leading-labs-are-acting-unsafely-4-state-ags-say-in-group-lawsuit/5317165",
-      "date": "2026-12-16T22:06:52Z",
-      "source": "The Register",
-      "confirmed_by": 1,
-      "summary": "If OpenAI, Anthropic, and others can't manage 'high-risk AI' themselves, perhaps a court can make them."
-    },
-    {
-      "title": "Merry Chipmas — TSMC, Samsung, Micron cap off banner year with massive US investments",
-      "url": "https://www.theregister.com/public-sector/2026/12/16/merry-chipmas-tsmc-samsung-micron-cap-off-banner-year-with-massive-us-investments/5317155",
-      "date": "2026-12-16T21:21:28Z",
-      "source": "The Register",
-      "confirmed_by": 1,
-      "summary": "Chipmakers earmark nearly $100B for new fab capacity."
-    },
-    {
-      "title": "Undertext promises to record whether work came from humans or bots",
-      "url": "https://www.theregister.com/ai-and-ml/2026/12/16/undertext-promises-to-record-whether-work-came-from-humans-or-bots/5317146",
-      "date": "2026-12-16T21:03:34Z",
-      "source": "The Register",
-      "confirmed_by": 1,
-      "summary": "Instead of detecting AI, we could document human work."
-    },
-    {
       "title": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
       "url": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
       "date": "2026-12-16T19:26:51Z",
@@ -1456,22 +1424,6 @@
       "source": "The Hacker News",
       "confirmed_by": 1,
       "summary": "A critical flaw in Cisco Secure Firewall ASA and FTD software has been exploited in the wild, Cisco warned yesterday. Tracked as CVE-2026-131524 (CVSS score: 10.0), the bug could allow a remote attacker with no login access to run code as root or crash the device. It sits in the VPN web server, which runs when remote-access VPN is turned on."
-    },
-    {
-      "title": "Critical Fortinet authentication bypass flaw under attack",
-      "url": "https://www.theregister.com/security/2026/12/16/critical-fortinet-authentication-bypass-flaw-under-attack/5317115",
-      "date": "2026-12-16T18:26:52Z",
-      "source": "The Register",
-      "confirmed_by": 1,
-      "summary": "The vendor disclosed CVE-2026-142383 last week. Six days later, researchers spotted exploitation in the wild."
-    },
-    {
-      "title": "Nvidia cargo theft bust by Cali cops, $200M-plus in stolen chips recovered",
-      "url": "https://www.theregister.com/offbeat/2026/12/16/nvidia-cargo-theft-bust-by-cali-cops-200m-plus-in-stolen-chips-recovered/5317105",
-      "date": "2026-12-16T18:08:14Z",
-      "source": "The Register",
-      "confirmed_by": 1,
-      "summary": "'Sophisticated criminal syndicate' believed to be behind Grand Theft Auto mission real-life plot to steal tractor-trailer loads of AI hardware."
     },
     {
       "title": "Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself",
@@ -1490,22 +1442,6 @@
       "summary": "Attackers stole live secrets from the continuous integration (CI) systems that build and ship the Julia programming language, including 4 AWS access keys and 2 PyPI publishing tokens, the project's maintainers disclosed this week. The access issue has been mitigated, and the maintainers do not believe users need to take any action. The project's own checks have turned up no tampered artifacts."
     },
     {
-      "title": "Democrats want AI datacenters to pay for their power habit",
-      "url": "https://www.theregister.com/on-prem/2026/12/16/democrats-want-ai-datacenters-to-pay-for-their-power-habit/5317077",
-      "date": "2026-12-16T16:45:00Z",
-      "source": "The Register",
-      "confirmed_by": 1,
-      "summary": "Sponsors say levy could raise $440B over a decade to support workers and families."
-    },
-    {
-      "title": "Gimlet Labs serves up Nvidia GPUs on Cerebras' dinner-plate-sized chips for super-fast inference",
-      "url": "https://www.theregister.com/systems/2026/12/16/gimlet-labs-serves-up-nvidia-gpus-on-cerebras-dinner-plate-sized-chips-for-super-fast-inference/5316845",
-      "date": "2026-12-16T16:00:00Z",
-      "source": "The Register",
-      "confirmed_by": 1,
-      "summary": "Offering promises to squeeze more than 1,600 tok/s from Meta's Muse Spark Open model by making long-time rivals play nice."
-    },
-    {
       "title": "Niemcy odcinają cyberprzestępców od zainfekowanych urządzeń",
       "url": "https://cyberdefence24.pl/technologie/niemcy-odcinaja-cyberprzestepcow-od-zainfekowanych-urzadzen",
       "date": "2026-12-16T15:24:51Z",
@@ -1522,14 +1458,6 @@
       "summary": "Cybersecurity researchers have disclosed details of a new Rust backdoor called Pendlock that executes only on machines the operator has approved. The backdoor, according to Bitdefender, has been detected in two intrusions at a U.K. and an Italian organization."
     },
     {
-      "title": "Autonomy for the Europeans: ESA given the go for astro launching",
-      "url": "https://www.theregister.com/offbeat/2026/12/16/autonomy-for-the-europeans-esa-given-the-go-for-astro-launching/5316972",
-      "date": "2026-12-16T14:44:00Z",
-      "source": "The Register",
-      "confirmed_by": 1,
-      "summary": "European Space Agency clambers into the pilot's seat. Or at least starts thinking about it."
-    },
-    {
       "title": "Europejczycy wolą słabszą, ale własną sztuczną inteligencję",
       "url": "https://cyberdefence24.pl/technologie/europejczycy-wola-slabsza-ale-wlasna-sztuczna-inteligencje",
       "date": "2026-12-16T14:41:50Z",
@@ -1538,28 +1466,12 @@
       "summary": "Większa niezależność technologiczna okazuje się dla obywateli ważniejsza niż dostęp do najbardziej zaawansowanych narzędzi sztucznej inteligencji. Z badania Seismic Foundation wynika, że zdecydowana większość ankietowanych wolałaby korzystać z AI pozostającej pod kontrolą własnego państwa, nawet gdyby ustępowała ona możliwościami rozwiązaniom technologicznych gigantów."
     },
     {
-      "title": "Microsoft extends classic Outlook's life support to at least 2035",
-      "url": "https://www.theregister.com/saas/2026/12/16/microsoft-extends-classic-outlooks-life-support-to-at-least-2035/5317008",
-      "date": "2026-12-16T14:00:00Z",
-      "source": "The Register",
-      "confirmed_by": 1,
-      "summary": "Automatic migration shelved as Redmond insists new client enjoys 'strong adoption'."
-    },
-    {
       "title": "Atak z użyciem AI na polskiego hostingodawcę. Incydent w CyberFolks",
       "url": "https://cyberdefence24.pl/cyberbezpieczenstwo/cyberataki/atak-z-uzyciem-ai-na-polskiego-hostingodawce-incydent-w-cyberfolks",
       "date": "2026-12-16T13:40:02Z",
       "source": "CyberDefence24",
       "confirmed_by": 1,
       "summary": "CyberFolks poinformowało o uzyskaniu dostępu przez osobę nieuprawnioną do jednego z serwerów, który był wykorzystywany do świadczenia usług hostingowych. Wykorzystano podatność w oprogramowaniu open-source. Atak miał być wsparty przez sztuczną inteligencję."
-    },
-    {
-      "title": "NHS board's 5-character password minimum earns it a £103k telling off",
-      "url": "https://www.theregister.com/cyber-crime/2026/12/16/nhs-boards-5-character-password-minimum-earns-it-a-103k-telling-off/5317017",
-      "date": "2026-12-16T13:15:00Z",
-      "source": "The Register",
-      "confirmed_by": 1,
-      "summary": "No MFA, poor monitoring, and 4.7TB of data gone proved too much for even the ICO, usually shy about fining public sector orgs."
     },
     {
       "title": "Cyberatak na giganta cyberbezpieczeństwa. Trend Micro potwierdza wyciek danych",
@@ -1586,14 +1498,6 @@
       "summary": "Chyba każdy z nas obserwuje z mniejszą lub większą uwagą, a nawet obawą, trwający od kilku lat boom AI – w „chatach” co chwilę pojawia się nowa (lepsza) wersja modelu, aplikacje stworzone przy użyciu AI rosną jak grzyby po deszczu (czy to już koniec software house’ów? Nie! Ale na pewno..."
     },
     {
-      "title": "UK government clears BT's TalkTalk takeover despite competition alarm bells",
-      "url": "https://www.theregister.com/networks/2026/12/16/uk-government-clears-bts-talktalk-takeover-despite-competition-alarm-bells/5316996",
-      "date": "2026-12-16T12:33:49Z",
-      "source": "The Register",
-      "confirmed_by": 1,
-      "summary": "Ministers cite risks to vital services, while watchdog says other buyers offered a realistic alternative."
-    },
-    {
       "title": "Rosyjskie oprogramowanie w monitoringu polskich miast i dworców?",
       "url": "https://cyberdefence24.pl/cyberbezpieczenstwo/rosyjskie-oprogramowanie-w-monitoringu-polskich-miast-i-dworcow",
       "date": "2026-12-16T11:57:53Z",
@@ -1618,14 +1522,6 @@
       "summary": "For the last twelve months, I’ve worried that I was overestimating how fast this would change. Every time I looked back, I’d underestimated it. I hope I’m not making that mistake again right now."
     },
     {
-      "title": "Cybercrooks go shopping for customer data at The Range, Homebase, and Wilko",
-      "url": "https://www.theregister.com/security/2026/12/16/cybercrooks-go-shopping-for-customer-data-at-the-range-homebase-and-wilko/5316969",
-      "date": "2026-12-16T11:45:00Z",
-      "source": "The Register",
-      "confirmed_by": 1,
-      "summary": "Retail group urges password changes as breach exposes personal, order, and limited card details."
-    },
-    {
       "title": "GitLab Patches Critical ExifTool Flaw That Could Enable Code Execution via Crafted Images",
       "url": "https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html",
       "date": "2026-12-16T11:24:34Z",
@@ -1642,14 +1538,6 @@
       "summary": "Wystarczy zdjęcie ścinków papieru i kilkanaście minut pracy sztucznej inteligencji, by odzyskać informacje, które miały zostać bezpowrotnie zniszczone. Eksperyment studenta Uniwersytetu Stanforda pokazuje, jak rozwój AI podważa skuteczność powszechnie stosowanych metod niszczenia poufnej dokumentacji."
     },
     {
-      "title": "UK awards Rolls-Royce £600M to design reactor factories for British and Australian subs",
-      "url": "https://www.theregister.com/offbeat/2026/12/16/uk-awards-rolls-royce-600m-to-design-reactor-factories-for-british-and-australian-subs/5316757",
-      "date": "2026-12-16T11:00:00Z",
-      "source": "The Register",
-      "confirmed_by": 1,
-      "summary": "Three-year deal covers four new manufacturing facilities at Derby site as part of wider £6B program."
-    },
-    {
       "title": "Wyciek z Vienna Life objął dane klientów z Polski. Ubezpieczyciel komentuje",
       "url": "https://cyberdefence24.pl/cyberbezpieczenstwo/wycieki-danych/wyciek-z-vienna-life-objal-dane-klientow-z-polski-ubezpieczyciel-komentuje",
       "date": "2026-12-16T10:35:59Z",
@@ -1664,14 +1552,6 @@
       "source": "The Hacker News",
       "confirmed_by": 1,
       "summary": "Threat actors are actively exploiting a now-patched, maximum-severity security flaw impacting the SAP NetWeaver AS ABAP and ABAP Platform, according to Onapsis. The vulnerability in question is CVE-2026-120017 (CVSS score: 10.0), which relates to a case of missing authentication in SAP NetWeaver AS ABAP and ABAP Platform. It was patched by SAP last month."
-    },
-    {
-      "title": "Downing Street's 'first' Russian cyberattack claim needs some explaining",
-      "url": "https://www.theregister.com/security/2026/12/16/downing-streets-first-russian-cyberattack-claim-needs-some-explaining/5316656",
-      "date": "2026-12-16T10:14:00Z",
-      "source": "The Register",
-      "confirmed_by": 1,
-      "summary": "UK has previously attributed energy sector intrusions to the same FSB unit, leaving questions over what makes this case different."
     },
     {
       "title": "Atak hakerski w Czechach. Było blisko paraliżu państwa",
@@ -1932,6 +1812,14 @@
       "summary": "W stoczni Remontowa Shipbuilding S.A. w Gdańsku dokonano tzw. palenia pierwszych blach pod budowę pierwszego z dwóch okrętów hydrograficznych."
     },
     {
+      "title": "Czytasz kilka książek biznesowych rocznie? Sprawdź, kiedy abonament na audiobooki zaczyna się opłacać - BiznesRadar",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOZFRVSjBDV1docFhVeTdYU18wS0F6SGVRTmtNRVdZSEotMjFtcU5haGZkZEVId2dXZ3Y4REhjaUdQRzhsZ3ljbFBlbG9HbXVKSVJRTXVVWlFTSXctOTNVLUI4dEN4VzNzRm5fVEpZSTBPNHJadjlpdUNUc2h3dFdDYjNzZlU0aWNMMU9TazlGSU0zcjFOb1RCSkRmS3FjekhHenRLS3U5MlVwRlhLMVJkLUhQQ2NlNzZBLTlhcDA3TllsbV85cWtKcHVldm5mOGJ0?oc=5",
+      "date": "2026-12-16T16:59:00Z",
+      "source": "Biznesradar",
+      "confirmed_by": 1,
+      "summary": "Czytasz kilka książek biznesowych rocznie? Sprawdź, kiedy abonament na audiobooki zaczyna się opłacać BiznesRadar."
+    },
+    {
       "title": "Polska dołączy do elitarnego grona. Jest ważna decyzja ESA dla polskiego sektora kosmicznego - Forsal.pl",
       "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPYlI5QVZETGVId0JhR0RueUVweF9hS0ptbF9zNTJBdW03NXFkNVdib2F1T1FPQWVhTUhjSzAtQ2haQ2kzZlZsZ05fZ1RaVmxndlRsNFFVMGRTLU5lUlpWUDV5TV9vemtVSFdxaE9KMEVVX3FvR3ltX3doOTY4b2hHLXRfcGJYVDlrd1N6bTg3bVBJSm90RHVNNXkwSk04UjUta1ZYYk42THFia1QwYkltV0dmNkFvcWMyZjlGQUZXdXpFN2ZYQnIyQ2RRZHU2cGVhQnZlQnpJUXZoeTg?oc=5",
       "date": "2026-12-16T16:44:37Z",
@@ -1964,14 +1852,6 @@
       "summary": "Ile kosztują dolar, euro i frank? Kursy walut 16.12.2026 Forsal.pl."
     },
     {
-      "title": "IDM SA (22/2026) Umowa o wartości istotnej dla IDM S.A. - BiznesRadar",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPTkdSbHpnc1dYYmFiamNuNmVkdkl1M0RMVEx3TjkwaU5wang3YjhQNUVzRGxOeHNjMm1kcDRvekY1YURucmkwa1BYMXZQS1did2U5THJ0Q1lyVWMzRVFScEktejhZMzNwbG9HODdYaHRWLWNZOTZQSzUzTkVaOXAwYTNsZUlzeXJCUWpoWGlhM2xjQQ?oc=5",
-      "date": "2026-12-16T16:18:00Z",
-      "source": "Biznesradar",
-      "confirmed_by": 1,
-      "summary": "IDM SA (22/2026) Umowa o wartości istotnej dla IDM S.A. BiznesRadar."
-    },
-    {
       "title": "Inflacja bazowa w Polsce. NBP opublikował dane za listopad 2026 r. - Forsal.pl",
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNQ0NPUVdfVlN2b29wdDJIc3NFN0I1bEY0ZGVNcFA2US0xXzF2YVREczVkeXY4N25sbUpENncwOTFWdU9IYnZNZmo4ZTlHZjNoV2hHdVowbXZYcGwzRTAxUVFhSE1pdmkyRUVqWFBRQlJTTGlxSHk3UUZvbno3blp6eGVPSTRPenF0dlcwaV9iT3ljc1pKTUFTSzJLVW1aLWtxeTBrNkNVTzVfUTUxRGdpbndWRG5WNU0?oc=5",
       "date": "2026-12-16T16:08:22Z",
@@ -1996,28 +1876,12 @@
       "summary": "WASKO [WAS] StockWatch.pl."
     },
     {
-      "title": "ONDE SA (62/2026) Otrzymanie polecenia rozpoczęcia prac o wartości ok. 58,9 mln zł netto dla Magazynu Energii - BiznesRadar",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPa19QY3QzRkczenBVYTlPeUJMZ2k1WGJGaW1vZmU2eGx0RGtjYWdwajB5Vmo4TVE3NXN1LUdJVEJQeklINi1QNHFJVFY5X0lzTjNuUUppVlB0LUc0N0oxdEhidHZVeU0xakRFWmhhd2l1V2xTX0F3N2VablJyeGtOU2RzUGl1OGJjUUQ2U3A5LWVmNkEtV19nWUJXOWdPdWR6T0FFc2xHWkFHR0gwdlluY0doU1dFMUpMNFJoZkJPMGljc0FRTkxPRkFucnIwYnVJMHdjZmJwNndOdw?oc=5",
-      "date": "2026-12-16T15:44:00Z",
-      "source": "Biznesradar",
-      "confirmed_by": 1,
-      "summary": "ONDE SA (62/2026) Otrzymanie polecenia rozpoczęcia prac o wartości ok. 58,9 mln zł netto dla Magazynu Energii BiznesRadar."
-    },
-    {
       "title": "Sukces polskiej firmy. „Wiedźmin 4” ma już ponad 2 mln zapisów na listach życzeń - Forsal.pl",
       "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNN3p2R3ZPalI5b0xKcVBaaGdTeTdJV19GR3BKVUpxQ21hSUc1TVBpUFUzQ1hXY21uejNwaVNQbFZvZHZMZjV3eUJGOXlhN1I5RnJHTzNESGNJS0NqNzVNSVpKYkQzeXgxZS1vemVWb3ViUUtzVlNSZ2dfbTFfeDdHN2JzTV95X0RSZEZMWmVGb1ZFcjAxY09xWkFUMlB6UlJrMjVLZmpQd1R0czV5OUZaa2tIaVozY0hEbG15YnB4Y29CVEVDSkE5ck1OVFVkY3EzMmVn?oc=5",
       "date": "2026-12-16T15:39:26Z",
       "source": "Forsal.pl",
       "confirmed_by": 1,
       "summary": "Sukces polskiej firmy. „Wiedźmin 4” ma już ponad 2 mln zapisów na listach życzeń Forsal.pl."
-    },
-    {
-      "title": "SOHO DEVELOPMENT SA (24/2026) Dopuszczenie i wprowadzenie do obrotu giełdowego na Głównym Rynku GPW akcji serii G - BiznesRadar",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNTWxobDVGZUk5RjlhWjhLdHNBdlZyRXM3azZKQ0lIRF9kejBpbmpsLXUzbW9xV3VxMGZjSU9SNjhVaC1Hb01NNFRMRVNrSkFvOHNzNVNaN1NmNmxERVItWWQ3NG0zNmcycXBrVUE3RXZMbDR3b1dhR1hBSVY1MjdGQUQ0d1U3Rmx0TGRyTXpPdTZsSnJVY2Naa1dpVUJKUTQ4NUJTQ0djVWVWVXdZVGdZNVZxSHVhZHhPNGhxdnB3MGNBalJVdjFJWUdfR3U0SGFXS1RsZkw4VXNXSUxPUlR2ZQ?oc=5",
-      "date": "2026-12-16T15:09:00Z",
-      "source": "Biznesradar",
-      "confirmed_by": 1,
-      "summary": "SOHO DEVELOPMENT SA (24/2026) Dopuszczenie i wprowadzenie do obrotu giełdowego na Głównym Rynku GPW akcji serii G BiznesRadar."
     },
     {
       "title": "Quercus TFI wchodzi na GPW z pierwszym ETF. OK ETF mWIG40TR+ z dźwignią pod OKI - StockWatch.pl",
@@ -2148,12 +2012,12 @@
       "summary": "Kupujesz z Chin? Spodenki, koszulka i skarpetki w jednej paczce to od lipca 9 euro samej opłaty celnej. Prezes Allegro Marcin Kuśmierz w Biznes Klasie mówi, że to nie premia dla europejskich platform, tylko koniec przewagi cenowej opartej na niespełnianiu wymogów podatkowych i prawnych."
     },
     {
-      "title": "IDM SA (21/2026) Zawarcie aneksów do umów pożyczek, których łączna suma stanowi wartość istotną dla IDMSA - przedłużenie terminu spłaty - BiznesRadar",
-      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPUVZIUDZ5MElDa3RXWkk3RFVlTnYyU0N2ZXFNX29ZcUtzbTNBUm1vVTdPTXZkc09pR1BLMDFpVGZVcTlJY05hYl9iTHg3dHZneS1hQ3ZLZ2FVbWd5NXFoVHREVnJoMFU2WGt5ODZ0SXNHTXo0VWRCcDVsbkZkcVh5XzRMbDlwYTdaamxHMXUxbk0yWlJRTnZDR21JeUVqbVZQR2RPNWFOdzN0aWFaNlE1Qk5EUVh3UTNqaGN4S2hXZUJkeGgtQ0JudmowNTVaeXV4UDJtWDdDUTBQVElkNFJCMy1xcnFFc3drMXZjb3pIWkNRNjZtNHhUMGxB?oc=5",
-      "date": "2026-12-16T09:13:00Z",
+      "title": "PZU TFI (232/2026) - BiznesRadar",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBHck5HSUp3d0pFSUFyMmZLVGpUTzhnMzJHMWRMQjI0THZmdE9heG1ydEM3UzBiY2pVdFpWcHBtVDFPNXhEUVhxMFNPWi1uckp4SWdyMUtPTzNOSTY3d1RXLTlB?oc=5",
+      "date": "2026-12-16T08:31:00Z",
       "source": "Biznesradar",
       "confirmed_by": 1,
-      "summary": "IDM SA (21/2026) Zawarcie aneksów do umów pożyczek, których łączna suma stanowi wartość istotną dla IDMSA - przedłużenie terminu spłaty BiznesRadar."
+      "summary": "PZU TFI (232/2026) BiznesRadar."
     },
     {
       "title": "Akcje CD PROJEKT RED po ponad 300 zł po raz pierwszy od pięciu lat. Oczekiwanie na Wiedźmina 4 decydujące dla kursu",
@@ -2178,6 +2042,14 @@
       "source": "Strefa Inwestorów",
       "confirmed_by": 1,
       "summary": "WIG-Banki mocno w dół, a sWIG80 w górę Paweł Biedrzycki śr., 16.12.2026 WIG-banki swig80 Wstęp do wpisu Podsumowanie sesji z 15 grudnia 2026: #WIGBanki, #sWIG80 WIG-Banki mocno w dół, a sWIG80 w górę Paweł Biedrzycki."
+    },
+    {
+      "title": "TELESTRADA SA (53/2026) Zawiadomienie o znacznych pakietach akcji - BiznesRadar",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQNzVjelIxZEtxSDFUZGFCSWNyVHpzWkNSbzN1R1dqUnNINko5SW1lSHE3VFN4WTBWdFVkRXhmZVRNdnZ5TUZCbFJWQ0k4cERpVUFMWS1ScWt0QW5rQ0VYUXdJZDQ4VDZLaklKcjVNaXEySlBSX0RNQnFNYnNlb0VoMXBmTzNqNGlrenRTNXhFV2R4YlJjVGN5cXpmLThPLTVm?oc=5",
+      "date": "2026-12-16T07:28:00Z",
+      "source": "Biznesradar",
+      "confirmed_by": 1,
+      "summary": "TELESTRADA SA (53/2026) Zawiadomienie o znacznych pakietach akcji BiznesRadar."
     },
     {
       "title": "Środa z Siłą Relatywną (SzSR): 16 grudnia 2026 r.",
@@ -2210,6 +2082,14 @@
       "source": "300Gospodarka",
       "confirmed_by": 1,
       "summary": "Ponad 800 zł brutto miesięcznie – tyle w czwartym roku po zakończeniu nauki wynosi średnia różnica między medianą zarobków osób z dyplomem licencjata a tych, które przerwały studia. Z najnowszych analiz Ośrodka Przetwarzania Informacji (OPI) wynika, że absolwenci studiów pierwszego stopnia rzadziej doświadczają również bezrobocia i częściej utrzymują stabilne zatrudnienie. Ich przewaga nad osobami rezygnującymi z nauki zwiększa się wraz z upływem czasu."
+    },
+    {
+      "title": "UNIBEP SA (76/2026) Zawarcie przez spółki zależne umowy dotyczącej nabycia nieruchomości położonych w dzielnicy Chylonia w Gdyni - BiznesRadar",
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNWFBzUFZOTkVuS2MxWElXbEcwR1VUTktaZ0VfczhKdGt3VFQtWnVIQXF5LW9YOE41ZXpDY2hJUnVUV3dFOGJqUHVuS1FMbVNaT1Q4UXA5NS14RkEtMUtTaDNtU3kzNVlKQVNwM1NiMXVFcHppTnBoSE5fUE9feUhzenJYUjVFcnF6dHpXQkJSRVJab09zRXRhbkYxcFBaSnJGTXF0bU05QUtzYmVvZDJSYi1WcWZEY0V0aGx3RlB0Rm5jd2xlZmN3bUUzNXZHZHlodHFXVUcwaThnRWU4VEs3cmI3Wm5pSGdRTjZiMVJLOW9IT0Fi?oc=5",
+      "date": "2026-12-15T18:56:00Z",
+      "source": "Biznesradar",
+      "confirmed_by": 1,
+      "summary": "UNIBEP SA (76/2026) Zawarcie przez spółki zależne umowy dotyczącej nabycia nieruchomości położonych w dzielnicy Chylonia w Gdyni BiznesRadar."
     }
   ],
   "critical_alerts": [
