@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-17T19:36:48Z",
+  "last_updated": "2026-12-17T19:46:27Z",
   "poland": [
     {
       "title": "Kolejne dokumenty z akt Epsteina ujrzą światło dzienne. Kongres odrzucił weto Trumpa",
@@ -404,6 +404,14 @@
   ],
   "world_security": [
     {
+      "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
+      "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-17T19:29:17Z",
+      "source": "BBC News",
+      "confirmed_by": 1,
+      "summary": "Lutnick often appeared agitated during the committee hearing, accusing senators of quoting \"fake news\"."
+    },
+    {
       "title": "Iran hits at least eight oil tankers in a day, sources say - Reuters",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQbFU5VDMxWFU4aXgwaUR4QlhqRjFBdkU5THZGSjVhdWh3RlZfNmpOdTFhQVQtYmowR3FGODVXR200ZTdkTG5rdEVSdE9sUDdhU0RmbW90Q1FoZTQxc2RnbHgyVWF1TGdLbUtwTDk2ODVHcEl3SDZMZjZDbWU5a1lPU3BSb0VOeE5qYUg0Q0xnSDVqbE9RaWFBdU9jWkRhSGFPQ2xn?oc=5",
       "date": "2026-12-17T18:40:11Z",
@@ -418,14 +426,6 @@
       "source": "Reuters",
       "confirmed_by": 1,
       "summary": "Commerce Secretary Lutnick, facing bipartisan anger, deflects blame for Nvidia scandal Reuters."
-    },
-    {
-      "title": "Key moments: Lutnick grilled in Senate over Nvidia chips",
-      "url": "https://www.bbc.co.uk/news/videos/c5dj118z222eo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-17T18:36:14Z",
-      "source": "BBC News",
-      "confirmed_by": 1,
-      "summary": "US Commerce Secretary Howard Lutnick defended his department against claims it failed to stop Nvidia AI chip smuggling to China during Senate testimony."
     },
     {
       "title": "TikTok fined record $2 billion by EU over harmful addictive designs - Reuters",
@@ -766,6 +766,14 @@
   ],
   "world_politics": [
     {
+      "title": "What Is the UK’s House of Lords and Why Does Burnham Want to Abolish It?",
+      "url": "https://www.nytimes.com/2026/12/17/world/europe/what-is-house-lords-uk-burnham.html",
+      "date": "2026-12-17T19:31:23Z",
+      "source": "The New York Times",
+      "confirmed_by": 1,
+      "summary": "Prime Minister Andy Burnham’s plan to abolish the Lords and replace it with an elected British senate would represent a profound shift, likely to face robust opposition."
+    },
+    {
       "title": "Nepal Seeks Answers After Israeli Strike Killed 4 Peacekeepers",
       "url": "https://www.nytimes.com/2026/12/17/world/asia/nepal-peacekeepers-killed-israel-syria.html",
       "date": "2026-12-17T18:57:04Z",
@@ -780,14 +788,6 @@
       "source": "Associated Press",
       "confirmed_by": 1,
       "summary": "Commerce Secretary Lutnick shifts blame over Nvidia AI chip sales in combative Senate hearing AP News."
-    },
-    {
-      "title": "S&P 500 leaps 3% toward one of Wall Street’s best days of the year as Nvidia, other AI stocks jump - AP News",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOQ3o0dlJNT3laN3dmUlZzcU5tQmtadE1qbHBwWFdWLU00RVljSE5zTENwSFFiV3JVR3A0U0J0dEF5NTNnV0FGWUdRWVcwaXFMSjBQUW1taEc0Y0FvZzFhNGIzcDlDWlFuMzVIRm1lX2lNenA1TXF6ZjhlX0dobWdPeGRnUzlQa0haMnhmYzJiT2g?oc=5",
-      "date": "2026-12-17T18:45:00Z",
-      "source": "Associated Press",
-      "confirmed_by": 1,
-      "summary": "S&P 500 leaps 3% toward one of Wall Street’s best days of the year as Nvidia, other AI stocks jump AP News."
     },
     {
       "title": "Israel advances approval for more settler homes in the West Bank, and other Mideast news - AP News",
@@ -844,14 +844,6 @@
       "source": "The New York Times",
       "confirmed_by": 1,
       "summary": "Gold is a financial lifeline for Tehran. Iran’s central bank, military financiers and companies tied to the supreme leader import the precious metal in bulk."
-    },
-    {
-      "title": "What Is the UK’s House of Lords and Why Does Burnham Want to Abolish It?",
-      "url": "https://www.nytimes.com/2026/12/17/world/europe/what-is-house-lords-uk-burnham.html",
-      "date": "2026-12-17T17:09:09Z",
-      "source": "The New York Times",
-      "confirmed_by": 1,
-      "summary": "Prime Minister Andy Burnham’s plan to abolish the Lords and replace it with an elected British senate would represent a profound shift, likely to face robust opposition."
     },
     {
       "title": "Witnessing a Russia-Ukraine Prisoner Swap",
@@ -958,12 +950,20 @@
       "summary": "The family of Ginette Kolinka, who died last week, asked the far-right National Rally not to attend. But the party refused, igniting a painful debate over antisemitism."
     },
     {
-      "title": "Japanese police arrest 5 men over alleged assault of army lieutenant who later died - AP News",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOZnEwNkpNRTgxTkdreG1oaUNia1gzSEx5YlRJa2V4aUgwdklZSjZjcjJST3FXemVpeDgyRm95VVZtamMwaUE4dU5wWFFiVUQ5cjVlanZkWU8ybVhwQ3dtYnA4WEU2Q3ZtaDJ5UVZkZ3JlZUswV25tWEQ1ZTl5OW5tdEVBam5CRnVTY1dMaFMtUWk0UkFvU0lGaHR3?oc=5",
-      "date": "2026-12-17T11:03:47Z",
+      "title": "S&P 500 leaps 3% toward one of Wall Street’s best days of the year as Nvidia, other AI stocks jump - AP News",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOQ3o0dlJNT3laN3dmUlZzcU5tQmtadE1qbHBwWFdWLU00RVljSE5zTENwSFFiV3JVR3A0U0J0dEF5NTNnV0FGWUdRWVcwaXFMSjBQUW1taEc0Y0FvZzFhNGIzcDlDWlFuMzVIRm1lX2lNenA1TXF6ZjhlX0dobWdPeGRnUzlQa0haMnhmYzJiT2g?oc=5",
+      "date": "2026-12-17T10:57:33Z",
       "source": "Associated Press",
       "confirmed_by": 1,
-      "summary": "Japanese police arrest 5 men over alleged assault of army lieutenant who later died AP News."
+      "summary": "S&P 500 leaps 3% toward one of Wall Street’s best days of the year as Nvidia, other AI stocks jump AP News."
+    },
+    {
+      "title": "California police chase uncovers more than $200M worth of stolen Nvidia chips - AP News",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPOHZENkZzMnlMd19ZTDM5dF94MmdNc3ZvRVB3dTlpQldFU0xrQ2tULVczMWpYUUp0UWptVG9UeDhkeVh3NFlxTUp6ZEhZY2JWbHVCc0tDbjBkaEhjTmhTb21DVGFrZHg4MzZ4Z1VxMHZuVmhGblRCQ2hmLUNvclpRdDhXcEtIQQ?oc=5",
+      "date": "2026-12-17T10:09:00Z",
+      "source": "Associated Press",
+      "confirmed_by": 1,
+      "summary": "California police chase uncovers more than $200M worth of stolen Nvidia chips AP News."
     },
     {
       "title": "Trump vetoes Epstein files bill, rejecting calls for transparency and daring Congress to override - AP News",
@@ -990,23 +990,31 @@
       "summary": "Cutting power to data centers may be only way to prevent rolling outages in summer, grid agency says AP News."
     },
     {
+      "title": "CFP warns Texas Tech it will forfeit its playoff game if QB Castellanos plays while ineligible - AP News",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQQlFxNHVqVm5tSUNsWUtqSk1Eak10QVlLLXIwSVE0TEhfM3pyb1Nhdl9JOG01OXBfcTBwZ1hUU1BoNDcwZmxlSkZoaDVKOW9uTlVKZmwwWWppUFQybHZiUzFfNXZEVzJTaDhoTXd2Z1lvZmhmZ1V4ZkZOQXpyNVc0RXZ0TDNUVUdJcUE?oc=5",
+      "date": "2026-12-16T23:46:00Z",
+      "source": "Associated Press",
+      "confirmed_by": 1,
+      "summary": "CFP warns Texas Tech it will forfeit its playoff game if QB Castellanos plays while ineligible AP News."
+    },
+    {
       "title": "Google says it will let schools turn off its AI features following a $1B settlement - AP News",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPV09sZ0d6bnF1S1VkMkhydnFBLUg3OFZqcHcwcDhRR1NhcTgzQTBHT183cjR5aDV6bDVkajl4aENHbkptS2h0RHVhdGZqZFNBbmpzOXp6R3lLRkdaZGdsc1pPUVVoeFVMb2RBNHA0UXZOUDcta1FidThTMC1UOXdnVUYxckpzb1RvOHhSaE1iVERaWUxURlVIMy1LNGhQMURJTjE0STd6eXVYZ2Zrdnc?oc=5",
       "date": "2026-12-16T21:31:00Z",
       "source": "Associated Press",
       "confirmed_by": 1,
       "summary": "Google says it will let schools turn off its AI features following a $1B settlement AP News."
-    },
-    {
-      "title": "The Trump administration says AI so far is changing jobs, not eliminating them, in a new tracker - AP News",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNWGFCNUc1TU5fdXpaWGhtZXNSUHlKMGFaUXBvSU9nbUxCMHZwWFhYTGlDbUZIMGVKWVl3amNKN2RteEh5ZEVUX0ZnODZJODVSNkxwMEM1QWxVV2szQzN3QU5SZHZBY1lHczNEZWh4bzdPaS1JV0F2NFkzWnlaWjZfdjU1RUNMM1owbER1eGxGRQ?oc=5",
-      "date": "2026-12-16T17:17:00Z",
-      "source": "Associated Press",
-      "confirmed_by": 1,
-      "summary": "The Trump administration says AI so far is changing jobs, not eliminating them, in a new tracker AP News."
     }
   ],
   "technology": [
+    {
+      "title": "Nvidia stock jumps 10%+, on track for its best day since Jensen Huang was reinstated, as traders conclude Lutnick's testimony did not intensify the scandal (Matt Egan/CNN)",
+      "url": "https://www.techmeme.com/261217/p53#a261217p53",
+      "date": "2026-12-17T19:35:01Z",
+      "source": "Techmeme",
+      "confirmed_by": 1,
+      "summary": "Matt Egan / CNN: Nvidia stock jumps 10%+, on track for its best day since Jensen Huang was reinstated, as traders conclude Lutnick's testimony did not intensify the scandal &mdash; US stocks raced back to life Thursday as traders concluded the bipartisan grilling of Commerce Secretary Howard Lutnick did not intensify the Nvidia scandal."
+    },
     {
       "title": "Anthropic launches quick write in beta in the Claude desktop app, letting users talk instead of type in almost any app, and adds live translation on mobile (Claude)",
       "url": "https://www.techmeme.com/261217/p52#a261217p52",
@@ -1048,6 +1056,14 @@
       "summary": "Włączył Secure Boot i komputer już nie wstał. Czarny ekran na płytach MSI, ASUS, Gigabyte i ASRock."
     },
     {
+      "title": "Mojo v1.3.0 Release",
+      "url": "https://mojolang.org/releases/v1.3.0/",
+      "date": "2026-12-17T19:02:31Z",
+      "source": "Hacker News",
+      "confirmed_by": 1,
+      "summary": "Article URL: https://mojolang.org/releases/v1.3.0/ Comments URL: https://news.ycombinator.com/item?id=50940786 Points: 6 # Comments: 0."
+    },
+    {
       "title": "Meta opens Muse Realtime Voice, the speech-to-speech model powering Muse, to developers via its API; it ranks #5 on Artificial Analysis' Speech to Speech Index (Frederic Lardinois/The New Stack)",
       "url": "https://www.techmeme.com/261217/p49#a261217p49",
       "date": "2026-12-17T19:01:09Z",
@@ -1077,7 +1093,7 @@
       "date": "2026-12-17T18:30:56Z",
       "source": "Hacker News",
       "confirmed_by": 1,
-      "summary": "Article URL: https://www.tomshardware.com/pc-components/ddr5/finished-32gb-ddr5-rdimm-spot-prices-fall-roughly-38-percent-signaling-possible-downstream-relief-while-contract-pricing-remains-stubbornly-high Comments URL: https://news.ycombinator.com/item?id=50940265 Points: 27 # Comments: 0."
+      "summary": "Article URL: https://www.tomshardware.com/pc-components/ddr5/finished-32gb-ddr5-rdimm-spot-prices-fall-roughly-38-percent-signaling-possible-downstream-relief-while-contract-pricing-remains-stubbornly-high Comments URL: https://news.ycombinator.com/item?id=50940265 Points: 40 # Comments: 3."
     },
     {
       "title": "Czy smartwatch naprawdę wykrywa bezdech senny? Naukowcy już to sprawdzili",
@@ -1141,7 +1157,7 @@
       "date": "2026-12-17T17:45:38Z",
       "source": "Hacker News",
       "confirmed_by": 1,
-      "summary": "Article URL: https://www.economist.com/science-and-technology/2026/12/16/a-newly-discovered-material-superconducts-at-a-record-breaking-0c Comments URL: https://news.ycombinator.com/item?id=50939470 Points: 36 # Comments: 13."
+      "summary": "Article URL: https://www.economist.com/science-and-technology/2026/12/16/a-newly-discovered-material-superconducts-at-a-record-breaking-0c Comments URL: https://news.ycombinator.com/item?id=50939470 Points: 47 # Comments: 19."
     },
     {
       "title": "1Password Autofill Leaked Name, Email and Card Digits",
@@ -1149,7 +1165,7 @@
       "date": "2026-12-17T17:43:42Z",
       "source": "Hacker News",
       "confirmed_by": 1,
-      "summary": "Article URL: https://www.terra.security/blog/1leak-1password-autofill-leak Comments URL: https://news.ycombinator.com/item?id=50939439 Points: 55 # Comments: 33."
+      "summary": "Article URL: https://www.terra.security/blog/1leak-1password-autofill-leak Comments URL: https://news.ycombinator.com/item?id=50939439 Points: 65 # Comments: 45."
     },
     {
       "title": "Tak wygląda HONOR Power3. Może zawstydzić niejeden powerbank",
@@ -1165,15 +1181,7 @@
       "date": "2026-12-17T17:40:40Z",
       "source": "Hacker News",
       "confirmed_by": 1,
-      "summary": "Article URL: https://1password.com/blog/security-incident-technical-analysis-nov-2026 Comments URL: https://news.ycombinator.com/item?id=50939388 Points: 112 # Comments: 81."
-    },
-    {
-      "title": "Anthropic launches Claude Conjectures, an open catalog of hundreds of biological candidates discovered using Claude agents, and offers $100M in research grants (Anthropic)",
-      "url": "https://www.techmeme.com/261217/p45#a261217p45",
-      "date": "2026-12-17T17:35:01Z",
-      "source": "Techmeme",
-      "confirmed_by": 2,
-      "summary": "Anthropic: Anthropic launches Claude Conjectures, an open catalog of hundreds of biological candidates discovered using Claude agents, and offers $100M in research grants &mdash; Our scientists have been working with Claude to search public scientific data for noteworthy patterns."
+      "summary": "Article URL: https://1password.com/blog/security-incident-technical-analysis-nov-2026 Comments URL: https://news.ycombinator.com/item?id=50939388 Points: 122 # Comments: 95."
     },
     {
       "title": "MediaMarkt najtańszym sklepem w Black Friday. Konkurencja się schowała",
@@ -1189,7 +1197,7 @@
       "date": "2026-12-17T17:08:18Z",
       "source": "Hacker News",
       "confirmed_by": 1,
-      "summary": "Article URL: https://go.dev/doc/go1.28 Comments URL: https://news.ycombinator.com/item?id=50938897 Points: 63 # Comments: 34."
+      "summary": "Article URL: https://go.dev/doc/go1.28 Comments URL: https://news.ycombinator.com/item?id=50938897 Points: 70 # Comments: 39."
     },
     {
       "title": "Google chciało ratować roztargnionych. Szybko się poddało",
@@ -1213,7 +1221,7 @@
       "date": "2026-12-17T17:02:18Z",
       "source": "Hacker News",
       "confirmed_by": 1,
-      "summary": "Article URL: https://edwingao.com/posts/shrinking-half-life-of-an-inference-advantage Comments URL: https://news.ycombinator.com/item?id=50938821 Points: 34 # Comments: 2."
+      "summary": "Article URL: https://edwingao.com/posts/shrinking-half-life-of-an-inference-advantage Comments URL: https://news.ycombinator.com/item?id=50938821 Points: 35 # Comments: 2."
     },
     {
       "title": "Tryb Persistent wyciąga z ChatGPT bestię. Czym jest i jak go włączyć?",
@@ -1222,14 +1230,6 @@
       "source": "Antyweb",
       "confirmed_by": 1,
       "summary": "Twój ChatGPT może przez kilka godzin sprawdzać i poprawiać swoją robotę bez Twoich ciągłych próśb o kolejne rundy łatania niedoróbek. Może analizować długo zadanie i szukać metod alternatywnych: samodzielnie. W Codeksie służy do tego przycisk z symbolem ∞ (nieskończoności) i pozwala pracować modelowi jeszcze wytrwalej w dążeniu do celu."
-    },
-    {
-      "title": "Tasklet (YC P26) Is Hiring for Customer Success in SF",
-      "url": "https://tasklet.ai/careers/customer-success-engineer",
-      "date": "2026-12-17T17:00:14Z",
-      "source": "Hacker News",
-      "confirmed_by": 1,
-      "summary": "Article URL: https://tasklet.ai/careers/customer-success-engineer Comments URL: https://news.ycombinator.com/item?id=50938786 Points: 0 # Comments: 0."
     },
     {
       "title": "To koniec jednej z największych bibliotek internetu. Wszystko było za darmo",
@@ -1410,12 +1410,28 @@
   ],
   "cybersecurity": [
     {
+      "title": "Incydent / wyciek w CyberFolks. Atak z wykorzystaniem AI.",
+      "url": "https://sekurak.pl/incydent-wyciek-w-cyberfolks-atak-z-wykorzystaniem-ai/",
+      "date": "2026-12-17T19:32:07Z",
+      "source": "Sekurak",
+      "confirmed_by": 2,
+      "summary": "Cyberfolks informuje (wytłuszczenia moje): W nocy z 12 na 13 grudnia 2026 r. odnotowaliśmy incydent bezpieczeństwa polegający na uzyskaniu przez osobę nieuprawnioną dostępu do jednego z serwerów wykorzystywanych do świadczenia usług hostingowych. Korzystając z luki w oprogramowaniu klienta (popularny system open-source wraz z dodatkami), atakujący umieścił na serwerze złośliwe oprogramowanie,..."
+    },
+    {
       "title": "ThreatsDay: 18-Second Account Hijack, AI-Powered Bank Hacks, 100+ Critical Flaws and 17 More Stories",
       "url": "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html",
       "date": "2026-12-17T18:55:47Z",
       "source": "The Hacker News",
       "confirmed_by": 1,
       "summary": "How much work does a hacker actually have to do these days? Less than you might think. Taking over an account can be a matter of seconds."
+    },
+    {
+      "title": "US power grid operator warns of rolling blackouts next summer due to datacenter electricity demand",
+      "url": "https://www.theregister.com/on-prem/2026/12/17/us-power-grid-operator-warns-of-rolling-blackouts-next-summer-due-to-datacenter-electricity-demand/5317437",
+      "date": "2026-12-17T18:09:41Z",
+      "source": "The Register",
+      "confirmed_by": 1,
+      "summary": "PJM wants authority to force new bit barns onto backup power to help keep the lights on in the Washington, D.C., area."
     },
     {
       "title": "Incydent w Comarch BI Point. Zagrożone dane klientów",
@@ -1752,22 +1768,6 @@
       "source": "The Register",
       "confirmed_by": 1,
       "summary": "After cost increases hurt margins, move brings 'a sustainable cloud service infrastructure'."
-    },
-    {
-      "title": "AI's leading labs are acting unsafely, 4 state AGs say in group lawsuit",
-      "url": "https://www.theregister.com/legal/2026/12/16/ais-leading-labs-are-acting-unsafely-4-state-ags-say-in-group-lawsuit/5317165",
-      "date": "2026-12-16T22:06:52Z",
-      "source": "The Register",
-      "confirmed_by": 1,
-      "summary": "If OpenAI, Anthropic, and others can't manage 'high-risk AI' themselves, perhaps a court can make them."
-    },
-    {
-      "title": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
-      "url": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
-      "date": "2026-12-16T19:26:51Z",
-      "source": "The Hacker News",
-      "confirmed_by": 1,
-      "summary": "A newly disclosed flaw in the Linux kernel, called Dirty Wrap, lets an unprivileged local user gain root on affected systems. A security researcher also reported using it to escape from Docker containers to the host under certain conditions. The flaw is tracked as CVE-2026-145930 and sits in kTLS, the part of the kernel that handles TLS encryption for programs."
     },
     {
       "title": "Co ma ze sobą wspólnego składany pecet z agentami AI i ARTEX-em?",
@@ -2388,8 +2388,8 @@
       "lng": -98.1,
       "type": "cyber",
       "region": "Stany Zjednoczone",
-      "description": "Hakerzy zaatakowali federalny system komunikacji kryzysowej w Stanach Zjednoczonych.",
-      "url": "https://cyberdefence24.pl/cyberbezpieczenstwo/cyberataki/zhakowano-departament-sprawiedliwosci-usa-skradziono-dane-pracownikow-organow-scigania"
+      "description": "PJM wants authority to force new bit barns onto backup power to help keep the lights on in the Washington, D.C., area.",
+      "url": "https://www.theregister.com/on-prem/2026/12/17/us-power-grid-operator-warns-of-rolling-blackouts-next-summer-due-to-datacenter-electricity-demand/5317437"
     },
     {
       "lat": 51.7,
@@ -2585,7 +2585,7 @@
       27661.43,
       27749.69,
       27709.26,
-      30530.22,
+      30510.36,
       27930.04,
       28234.04,
       28218.36,
@@ -2594,81 +2594,81 @@
       28294.39,
       28203.83,
       28555.17,
-      31449.23,
+      31428.78,
       28590.53,
       28538.61,
       28515.01,
       28464.47,
-      30960.6,
+      30940.46,
       28242.11,
       28493.29,
       28421.66,
       28189.4,
-      30770.84,
+      30750.82,
       28165.64,
       28207.97,
       27574.93,
       27784.38,
-      31093.58,
+      31073.35,
       28457.79,
       28810.03,
       28721.02,
       28756.22,
-      32205.84,
+      32184.9,
       28863.51,
       28775.88,
       28927.16,
       29131.49,
-      32322.58,
+      32301.56,
       28817.05,
       28699.19,
       28479.44,
       28209.41,
-      31860.15,
+      31839.43,
       28224.82,
       28283.18,
       28365.78,
       28731.45,
-      32015.37,
+      31994.55,
       28617.88,
       28533.69,
       28624.79,
       28783.13,
-      32043.77,
+      32022.93,
       28449.73,
       28313.03,
       28272.33,
-      31787.95,
+      31767.28,
       28610.74,
       28516.81,
       28689.18,
       28973.08,
-      31761.05,
+      31740.39,
       29405.7,
       29484.82,
       29623.98,
       29635.24,
-      32146.77,
+      32125.86,
       29519.82,
       29522.76,
       29455.9,
       29822.64,
-      32060.87,
+      32040.02,
       30354.09,
       30351.68,
       30482.76,
       30296.55,
-      32429.61,
+      32408.52,
       30665.59,
       30447.58,
       30132.97,
       30153.2,
-      31798.17,
+      31777.48,
       29945.78,
       29988.32,
       30052.05,
       29865.61,
-      31649.71,
+      31629.12,
       30100.92,
       30418.01,
       30609.55,
@@ -2706,7 +2706,7 @@
       28911.06,
       28634.95,
       28889.22,
-      29772.57
+      29761.04
     ],
     "currency": "PLN"
   }
