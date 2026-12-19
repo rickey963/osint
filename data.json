@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-19T04:42:47Z",
+  "last_updated": "2026-12-19T04:43:32Z",
   "poland": [
     {
       "title": "Od szpiegowania do ataków. Tak działają rosyjscy hakerzy",
@@ -1021,7 +1021,7 @@
       "date": "2026-12-19T03:07:18Z",
       "source": "Hacker News",
       "confirmed_by": 1,
-      "summary": "in the wake of anthropic's restrictions on pretraining research, i am curious, how can one help improve open models? Comments URL: https://news.ycombinator.com/item?id=50960937 Points: 50 # Comments: 15."
+      "summary": "in the wake of anthropic's restrictions on pretraining research, i am curious, how can one help improve open models? Comments URL: https://news.ycombinator.com/item?id=50960937 Points: 62 # Comments: 25."
     },
     {
       "title": "OpenAI study of its researchers: Codex-made research design decisions rose 16x from April to November; staff were unsure what their agent did 43% of the time (OpenAI)",
@@ -1048,6 +1048,14 @@
       "summary": "Kate Knibbs / Wired: A US jury convicts a soldier of wire fraud for using classified info on Polymarket bets on Maduro's ouster, but clears him of commodities fraud &mdash; The split verdict in the trial of a special forces soldier who made more than $400,000 betting on Nicol&aacute;s Maduro's capture is a setback &hellip;."
     },
     {
+      "title": "Expanding our safeguards on AI research",
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "date": "2026-12-19T01:45:19Z",
+      "source": "Hacker News",
+      "confirmed_by": 1,
+      "summary": "Article URL: https://www.anthropic.com/news/expanding-safeguards-ai-research Comments URL: https://news.ycombinator.com/item?id=50960304 Points: 154 # Comments: 85."
+    },
+    {
       "title": "OpenAI says its models can write inference software for unfamiliar chips, building a Kimi K3 kernel for Etched in 28 hours that neared its performance ceiling (OpenAI)",
       "url": "https://www.techmeme.com/261218/p44#a261218p44",
       "date": "2026-12-19T01:35:01Z",
@@ -1061,7 +1069,7 @@
       "date": "2026-12-19T01:31:44Z",
       "source": "Hacker News",
       "confirmed_by": 1,
-      "summary": "Article URL: https://weirdware.io/aurora/cyberpunk-performance.html Comments URL: https://news.ycombinator.com/item?id=50960211 Points: 94 # Comments: 59."
+      "summary": "Article URL: https://weirdware.io/aurora/cyberpunk-performance.html Comments URL: https://news.ycombinator.com/item?id=50960211 Points: 98 # Comments: 67."
     },
     {
       "title": "Muse Video 2",
@@ -1069,7 +1077,7 @@
       "date": "2026-12-19T01:23:13Z",
       "source": "Hacker News",
       "confirmed_by": 1,
-      "summary": "Article URL: https://dev.meta.ai/models/muse-video Comments URL: https://news.ycombinator.com/item?id=50960160 Points: 71 # Comments: 49."
+      "summary": "Article URL: https://dev.meta.ai/models/muse-video Comments URL: https://news.ycombinator.com/item?id=50960160 Points: 74 # Comments: 52."
     },
     {
       "title": "Meta adds a feature called Interests letting Muse share users' interests and shopping preferences with Facebook and Instagram; it is on by default for new users (Ina Fried/Axios)",
@@ -1109,15 +1117,7 @@
       "date": "2026-12-18T23:17:24Z",
       "source": "Hacker News",
       "confirmed_by": 1,
-      "summary": "Article URL: https://modulovalue.com/blog/bugs-in-a-verified-parser/ Comments URL: https://news.ycombinator.com/item?id=50958822 Points: 360 # Comments: 86."
-    },
-    {
-      "title": "LePallas: Lean-Assisted Formal Verification of TPU Pallas Kernels",
-      "url": "https://arxiv.org/abs/2612.14168",
-      "date": "2026-12-18T23:14:46Z",
-      "source": "Hacker News",
-      "confirmed_by": 1,
-      "summary": "Article URL: https://arxiv.org/abs/2612.14168 Comments URL: https://news.ycombinator.com/item?id=50958793 Points: 23 # Comments: 3."
+      "summary": "Article URL: https://modulovalue.com/blog/bugs-in-a-verified-parser/ Comments URL: https://news.ycombinator.com/item?id=50958822 Points: 373 # Comments: 88."
     },
     {
       "title": "PBS station learned “important lessons” after losing access to 50TB of data",
@@ -1133,7 +1133,7 @@
       "date": "2026-12-18T22:32:29Z",
       "source": "Hacker News",
       "confirmed_by": 1,
-      "summary": "Article URL: https://arxiv.org/abs/2612.28930 Comments URL: https://news.ycombinator.com/item?id=50958326 Points: 60 # Comments: 2."
+      "summary": "Article URL: https://arxiv.org/abs/2612.28930 Comments URL: https://news.ycombinator.com/item?id=50958326 Points: 63 # Comments: 2."
     },
     {
       "title": "Mom sues Google, says Gemini urged teen daughter to run away",
@@ -1149,7 +1149,7 @@
       "date": "2026-12-18T21:51:46Z",
       "source": "Hacker News",
       "confirmed_by": 1,
-      "summary": "Article URL: https://immich.app/blog/v4.0.0-release Comments URL: https://news.ycombinator.com/item?id=50957839 Points: 210 # Comments: 84."
+      "summary": "Article URL: https://immich.app/blog/v4.0.0-release Comments URL: https://news.ycombinator.com/item?id=50957839 Points: 215 # Comments: 87."
     },
     {
       "title": "Here's the roadmap for Starship's first flight from Florida's Space Coast",
@@ -1820,12 +1820,52 @@
       "summary": "238 tys. urodzeń w Polsce. Spadek o 40,7 proc."
     },
     {
+      "title": "Polska wymienia liczniki prądu. Szansa na niższe rachunki, ale i większe ryzyko cyberataków",
+      "url": "https://300gospodarka.pl/news/polska-wymienia-liczniki-pradu-szansa-na-nizsze-rachunki-ale-i-wieksze-ryzyko-cyberatakow",
+      "date": "2026-12-18T22:55:00Z",
+      "source": "300Gospodarka",
+      "confirmed_by": 1,
+      "summary": "Ponad 11,7 mln liczników energii elektrycznej działających w Polsce na początku października 2026 r. umożliwiało zdalny odczyt zużycia prądu. To już 60 proc."
+    },
+    {
+      "title": "9,1 mld zł zaległości przed świątecznym szczytem. Hurtownicy odpowiadają za połowę",
+      "url": "https://300gospodarka.pl/news/91-mld-zl-zaleglosci-przed-swiatecznym-szczytem-hurtownicy-odpowiadaja-za-polowe",
+      "date": "2026-12-18T22:26:45Z",
+      "source": "300Gospodarka",
+      "confirmed_by": 1,
+      "summary": "Długi handlu przekroczyły 9,1 mld zł. Aż 97 proc. przedsiębiorstw handlowych sprzedających z odroczonym terminem płatności ma kontrahentów, którzy regulują należności po czasie."
+    },
+    {
+      "title": "Polakom szkoda pieniędzy na fajerwerki. Argument budżetowy wygrywa z troską o zwierzęta",
+      "url": "https://300gospodarka.pl/news/polakom-szkoda-pieniedzy-na-fajerwerki-argument-budzetowy-wygrywa-z-troska-o-zwierzeta",
+      "date": "2026-12-18T21:40:56Z",
+      "source": "300Gospodarka",
+      "confirmed_by": 1,
+      "summary": "Aż 74 proc. Polaków nie zamierza odpalać fajerwerków podczas tegorocznej nocy sylwestrowej – wynika z październikowego badania przeprowadzonego na zlecenie Rankomat.pl. Co ciekawe, argument finansowy nieznacznie wyprzedza troskę o zwierzęta wśród powodów rezygnacji z tej formy świętowania."
+    },
+    {
+      "title": "Trendy OW20N274200 GPW - ORGANIZATOR OBROTU - BiznesRadar",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE0zbmdvNTB1RnJJNVRHWUlURTg0TG1qNWdtN2Z1TnBncnhEdHBKMkJoenljLUVCb012cURiU0RJZTk2aWpUMEpjeG51ZmxnYjJLSlZwaHNMZnNYOWMwMzloai1lbGVyTElnOEl0cHR1OU4tZw?oc=5",
+      "date": "2026-12-18T21:34:52Z",
+      "source": "Biznesradar",
+      "confirmed_by": 1,
+      "summary": "Trendy OW20N274200 GPW - ORGANIZATOR OBROTU BiznesRadar."
+    },
+    {
       "title": "3R GAMES SA (45/2026) Aktualizacja gry \"Cave Crave\" i premiera płatnych dodatków na platformie Steam - BiznesRadar",
       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPZC11T2hUSFdJZUFlWkMwZEJ0ZWxvbE10ak9MTWJGbzlZVkJJanVPQm1DNE5GR25ORXl5bDAxd09XcmFPQnVyRFlQMEVwdk5lNUhVdUV6OFNUS0YxNzYxdEpTMDdDanBQaExwbHlORUVCLWxnM2xwX1BvRHRIbFFrYTRueWV2c1pwdXBIWnVQbmVSZnJibWRTdm1sUzhNV2xld1hXU3BDc0QwaEkyNklsWlhBazJlNHNBbHgzR3N2NTV6QjRVN2ZwajNBWnk?oc=5",
       "date": "2026-12-18T19:08:00Z",
       "source": "Biznesradar",
       "confirmed_by": 1,
       "summary": "3R GAMES SA (45/2026) Aktualizacja gry \"Cave Crave\" i premiera płatnych dodatków na platformie Steam BiznesRadar."
+    },
+    {
+      "title": "Kary dopiero w 2028 r., ale obowiązkowy KSeF już od stycznia. Małe firmy stracą ostatni wyjątek",
+      "url": "https://300gospodarka.pl/news/kary-przesuniete-ale-obowiazek-zostaje-male-firmy-w-ksef-od-2027-roku",
+      "date": "2026-12-18T18:55:37Z",
+      "source": "300Gospodarka",
+      "confirmed_by": 1,
+      "summary": "Od 1 stycznia 2027 r. obowiązek wystawiania faktur w Krajowym Systemie e-Faktur obejmie także najmniejsze firmy, które dotąd mogły wystawiać faktury poza systemem dzięki miesięcznemu limitowi 10 tys. zł brutto."
     },
     {
       "title": "Cyberatak na Orlen. Koncern przywrócił pracę wszystkich baz paliwowych - Forsal.pl",
@@ -1858,14 +1898,6 @@
       "source": "Forsal.pl",
       "confirmed_by": 1,
       "summary": "Mieszkanie w SIM „z dojściem do własności”? Ministerstwo przyznaje, że to często nieprawda i szykuje zmiany Forsal.pl."
-    },
-    {
-      "title": "BBI DEVELOPMENT SA (42/2026) Informacja o transakcjach uzyskana w trybie art. 19 Rozporządzenia MAR (nabycie akcji) - BiznesRadar",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOTGQyRUgyOUNNdnJDM196SlQ5b3AtWDc4a21NLUhiN0lWRURLVXJKMmlucTJ3R3JsMkEyUkhDR0diRXBOUWhXbEhUcVFEWTdRZXI1dTBUa1Fjc0pzdjVhMXo0U21SVjJoSlVCZUxiNWVFbXVqbVBkaUE3M2pfV3A3c1RqUDN1UUMtMVZzYjJYcTU2Q1ZUS0x6Zzl3dGhCTk9aMVJHam1xcHJWc2p4QUMtc1dDUTRabVlMNDNvTUd4R2Z0cXQ5c2RwWmxGWEpBOGIzb0l5RGdvSjdENmJwWXdR?oc=5",
-      "date": "2026-12-18T16:08:00Z",
-      "source": "Biznesradar",
-      "confirmed_by": 1,
-      "summary": "BBI DEVELOPMENT SA (42/2026) Informacja o transakcjach uzyskana w trybie art. 19 Rozporządzenia MAR (nabycie akcji) BiznesRadar."
     },
     {
       "title": "COMP SA (41/2026) Nabycie akcji własnych - BiznesRadar",
@@ -1906,6 +1938,22 @@
       "source": "Forbes Polska",
       "confirmed_by": 1,
       "summary": "Ekspertka HR ostrzega: Doświadczenie w korporacji nie daje już gwarancji pracy Forbes."
+    },
+    {
+      "title": "Notowania OW20L264025 GPW - ORGANIZATOR OBROTU - BiznesRadar",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0wY0xCTzZKQ05fSDhXRXhjSWVBNDNtd3VuUUk1WC0yMFlGVS1XSUlBSzJSamFiMVRtcmQxLVMwNEpwVWpnUjdrQjdhbVBLQXhUcmtvMWctZTRpUjYw?oc=5",
+      "date": "2026-12-18T15:12:22Z",
+      "source": "Biznesradar",
+      "confirmed_by": 1,
+      "summary": "Notowania OW20L264025 GPW - ORGANIZATOR OBROTU BiznesRadar."
+    },
+    {
+      "title": "Forbes Ukraine - Forbes - wiadomości gospodarcze i finansowe - Forbes",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE44NTVOQTlkQ1pkNHFTdzVITEhleFZBNFotZHdfdHMtdGZKeHpLQjBmVjk2cUFYMlN0emgtcE9PUGhVd1pvdU41Tm50SXZJMUJUTkFnTWNn?oc=5",
+      "date": "2026-12-18T14:36:34Z",
+      "source": "Forbes Polska",
+      "confirmed_by": 1,
+      "summary": "Forbes Ukraine - Forbes - wiadomości gospodarcze i finansowe Forbes."
     },
     {
       "title": "Odpoczynek w ogrodzie na dachu? Już nie tylko w drogich hotelach - Forbes",
@@ -1988,14 +2036,6 @@
       "summary": "PGE zmienia partnera w Baltica 3. Kim jest Skyborn? StockWatch.pl."
     },
     {
-      "title": "MARVIPOL DEVELOPMENT SA (29/2026) Emisja niezabezpieczonych obligacji serii P2026A Emitenta - BiznesRadar",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQTWpPVC1OTlFTZG1mSFg2bUJVUFpLX3laNW41M1dMN0VGTmVHa0VPeUFHS05LOFdFaFBlOC1ZWGQ4SzhRV3lsT09zZ3FScnM3OVVuM09OSFdhY3phRU5ETktVSHRkRXhIaE15alNqNV9xb25TWXA2WTdmUlprU3hXUjJ0SWtsQnE4Zi03c0VmZmdtMUtIcmlyaXl0VVdkdG1DeHZBV2lTWldEby12a0YzMFN1R0V5VUMzSFdhWW8za2F6UUU?oc=5",
-      "date": "2026-12-18T13:05:00Z",
-      "source": "Biznesradar",
-      "confirmed_by": 1,
-      "summary": "MARVIPOL DEVELOPMENT SA (29/2026) Emisja niezabezpieczonych obligacji serii P2026A Emitenta BiznesRadar."
-    },
-    {
       "title": "Analiza Decora: Sprzedaż rośnie, surowce zjadają marżę - StockWatch.pl",
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPNUFmeW1zWVp2cGdpc0ViYlo4cGZ6RHJSX24tbEJfVk5kVFVOT09MSmpudVVrb1FuMkVqMVZUQXlPX094ZmNWRm42US1aZC1kMGE0a0I5NEVYNzg3UUhlT2k0cDFZYzZWN1JHY2VTRVBEWGZ1NDdDUUl2OHNEMXRZSDQyWUtwbENIQkpzbTc3VU12QTVRZnMzekhYWlZnT3cyQUs2aA?oc=5",
       "date": "2026-12-18T12:57:49Z",
@@ -2010,14 +2050,6 @@
       "source": "Forbes Polska",
       "confirmed_by": 1,
       "summary": "Twórca CCC sprzedał połowę HalfPrice'a. Zdradza powody [TYLKO U NAS] - Biznes Forbes."
-    },
-    {
-      "title": "Analiza Auto Partner: Młodszy brat zarabia szybciej niż starszy - StockWatch.pl",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPWWtUTE4wX3U4Smx0OW9HMUo2ODVQcU0tNl9LQkRLTEdITXRfQW5kTV9fbjFWUldvR0FMZHFyYUl5RDE2MkhVWk5IcTBYR3A1ekFLOC1RR1ZKaUlpTjB3RUhuZWxkUFVsYkJlY19xbzQ4emhEZDJodW5KWVZvc05JRUJQUjVKMjBaY0hjYUgwY3BDdEhkbk1idW5KbnVjYnJ5Z0NJcHEzTEc1ZllVME9kZEhR?oc=5",
-      "date": "2026-12-18T12:46:47Z",
-      "source": "StockWatch.pl",
-      "confirmed_by": 1,
-      "summary": "Analiza Auto Partner: Młodszy brat zarabia szybciej niż starszy StockWatch.pl."
     },
     {
       "title": "Nowe przetargi na S11. Powstanie blisko 50 km trasy, która zmieni układ komunikacyjny Wielkopolski - Forsal.pl",
@@ -2036,52 +2068,12 @@
       "summary": "System kaucyjny sięgnie po „małpki” — tylko, czy ktoś go najpierw poprawi? Forbes."
     },
     {
-      "title": "W co zainwestować 50, 100, 500 tys. zł? Przedsiębiorczynie radzą - Forbes",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQMFByVkhWdzZBMHBjQ0JjYndVbTJJazJ1NVY3bnd5MHdSYkxyV0VadVlJdnBabnI1NkJWTHFxTVhPQThlb3J4SHNsYlJhVkxETG52YWkzNlZMeF8waktWbW1qcGhSMmpPZjdkakwyN3FYWjhaSnYtOGtQd2RrRHR3YUt0c0VuWmQ5dmJCdlZqOEhmYXN3dG5RTXpNT2xHWm9naWdOblVn?oc=5",
-      "date": "2026-12-18T12:25:00Z",
-      "source": "Forbes Polska",
-      "confirmed_by": 1,
-      "summary": "W co zainwestować 50, 100, 500 tys. zł? Przedsiębiorczynie radzą Forbes."
-    },
-    {
-      "title": "Polska Akcja Humanitarna - Forbes",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1JaWZ2MkRXY3Nmd1dmNVpydTR4MGlYc19zZDJ4YldCWG44a0cxOTVKeUF2VEtBWlQ3bWc2ZFlJbUlhTVhzc3lwSmtSTm1rdjJTZlhMMHBHQ1p2bTgxMVpSNVFucw?oc=5",
-      "date": "2026-12-18T12:11:52Z",
-      "source": "Forbes Polska",
-      "confirmed_by": 1,
-      "summary": "Polska Akcja Humanitarna Forbes."
-    },
-    {
-      "title": "MBANK HIPOTECZNY (57/2026) Powiadomienie o transakcjach na instrumentach finansowych mBanku Hipotecznego S.A. dokonanych przez mBank S.A. - BiznesRadar",
-      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPVUpDbjJneUROZkJUR2ZkNVhBUkJHTjFDaFhFQVRXY0NWX2ttM2x3TjJqcW1vZ3pGQXVYWF9uZ3JodTFGTDV2OE1zVmVpSUlodmJ0TFk5NVRPWl9hZ2hhek5RenFpazR5M3ZvejlBOGpkYUsyTTNLWkJzWUJhTHpiZkVDTEFmREZYdU1lRzVSU1lEbkxJLUUxNVQyNDNGOGFxSlVZVG4yMDB4d3h0czY5V0t2YVUtbVJTMkUtSnZXZzFMWmRQY0JkTUNKTGRiTWNoWVA4QzRSN29YTlA1Wl9zS2dZMS1lYlBia1JMY0Q1N3VBWktBUFpIZkFaRnAzZw?oc=5",
-      "date": "2026-12-18T12:10:00Z",
-      "source": "Biznesradar",
-      "confirmed_by": 1,
-      "summary": "MBANK HIPOTECZNY (57/2026) Powiadomienie o transakcjach na instrumentach finansowych mBanku Hipotecznego S.A. dokonanych przez mBank S.A. BiznesRadar."
-    },
-    {
       "title": "Ceny maksymalne paliw 19-21.12.2026. Tyle będziemy płacić za paliwo w weekend i poniedziałek - Forsal.pl",
       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQaFVIRHRGNjZVTmI1TTFfLW95czRCREQwemExNTdYLTAzSjFNTVI3ckVZVlNqb0t2Nms4Tm5wRjk2QVplZVlxSFl5ZXdlRExDYmlKVHBITko5VWkwS095X0hUREhaWnktc3QyczZPbkU1Z1Rpa1NvNHFPaVNVb0JKR1FaR0VtZlE2cEZOeGJ1TjRub3VlQXFmYThBWDY4SVdQM2hhU3VHZWJwWjY2Uk9XV21lQi01Wmw2a0FhWWR3VWgtbGVOV3FIbi1R?oc=5",
       "date": "2026-12-18T12:06:54Z",
       "source": "Forsal.pl",
       "confirmed_by": 1,
       "summary": "Ceny maksymalne paliw 19-21.12.2026. Tyle będziemy płacić za paliwo w weekend i poniedziałek Forsal.pl."
-    },
-    {
-      "title": "RAFAMET SA W RESTRUKTURYZACJI (67/2026) Zawarcie istotnej umowy z POLREGIO S.A. przez konsorcjum z udziałem spółki zależnej Emitenta. - BiznesRadar",
-      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQVC1wUVdpQi05THhab3N0WHB3OGJwaV9YWUtLaHVSODk4SnZwNnBsbVBUVEZpRG9renNwQUlpTEZsbHNGZy1WVWV3S05iNU0wbXlLWGxRUFJLRS1LN3ZVbjU2a0pudGVUZ2EzMS1VelhFTjZ5a3Z6M3NxRGl6NzZITHl4ZGRtQmFodExGdUhRRGk2NmJjdVpjUWxQS0drQ19Yc3RqNFJEVDV6MGJZdTJ1U2Q5YlptS1ZJQlhhQ0VKX0lpeS1JLUQwQjlJOTFEZzNhQ0JENGpULTgySVdrRFVNRElqYlFRcXVXbXFnQng4VW0xVlM3Z1V6aw?oc=5",
-      "date": "2026-12-18T11:57:00Z",
-      "source": "Biznesradar",
-      "confirmed_by": 1,
-      "summary": "RAFAMET SA W RESTRUKTURYZACJI (67/2026) Zawarcie istotnej umowy z POLREGIO S.A. przez konsorcjum z udziałem spółki zależnej Emitenta. BiznesRadar."
-    },
-    {
-      "title": "Cyberatak na portal biznes.gov.pl. Rząd ujawnia skalę zagrożenia - Forsal.pl",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOeVZiQjY1Z0VGbUppS0d1QmtNYkNtaUlQZzdxME9vRUlZOXYwcUJsaTFMUHZITWhLTmJrd2ZoZlVLb20zd05tX1BjRG5JN3FQYnBtWmduSm1wYmJySVVDTW90T3FyLWZsVjlvWDNBdUh3a2t0dWFCWHJISlIwYUlIQ2U1X254bTgzaTNUR3p5MkdoUnpRUURVMzR5VENmQ2lDOU03bHNDYi1NWTkxSFY1dFdzWS03N1NqVkE?oc=5",
-      "date": "2026-12-18T11:47:34Z",
-      "source": "Forsal.pl",
-      "confirmed_by": 1,
-      "summary": "Cyberatak na portal biznes.gov.pl. Rząd ujawnia skalę zagrożenia Forsal.pl."
     },
     {
       "title": "Komentarz rynkowy DPD Polska: szczyt paczkowy 2026 – wysokie koszty niskiej ceny",
@@ -2180,6 +2172,30 @@
       "summary": "Ministerstwo Finansów wyklucza w tym momencie możliwość wejścia do strefy euro, gdyż na obecnym etapie rozwoju gospodarczego to \"mogłoby stanowić źródło zaburzeń w gospodarce\". Polska nie spełnia kryteriów konwergencji oraz nie ma politycznej woli w tej kwestii. – Wejście do strefy euro jest możliwe za 20 lat – mówi ekonomista Rafał Mundry."
     },
     {
+      "title": "Mieli konkurować ceną, ale się dogadali. UOKiK ukarał dziesięć firm",
+      "url": "https://300gospodarka.pl/news/mieli-konkurowac-cena-ale-sie-dogadali-uokik-ukaral-dziesiec-firm",
+      "date": "2026-12-17T22:30:22Z",
+      "source": "300Gospodarka",
+      "confirmed_by": 1,
+      "summary": "Prezes Urzędu Ochrony Konkurencji i Konsumentów (UOKiK) nałożył ponad 62,5 mln zł kar na dziesięciu przewoźników autobusowych działających w aglomeracji śląskiej. Według Urzędu przedsiębiorcy zawarli zmowę przetargową, dzięki której zamiast konkurować ceną, podzielili między siebie zamówienie publiczne o wartości ponad 1,3 mld zł. Na takim porozumieniu mogli stracić podatnicy, którzy współfinansują funkcjonowanie transportu publicznego."
+    },
+    {
+      "title": "Niemal połowa Polaków może wyprowadzić oszczędności za granicę",
+      "url": "https://300gospodarka.pl/news/748125",
+      "date": "2026-12-17T21:09:37Z",
+      "source": "300Gospodarka",
+      "confirmed_by": 1,
+      "summary": "Do 24 grudnia każde państwo UE ma udostępnić co najmniej jeden Europejski Portfel Tożsamości Cyfrowej. Narzędzie ma m.in. ułatwić zdalne otwieranie rachunków w zagranicznych bankach."
+    },
+    {
+      "title": "TSUE wydał ważny wyrok dla kredytobiorców. W sporach z bankami zmienia się rola sądu",
+      "url": "https://300gospodarka.pl/news/tsue-wydal-wazny-wyrok-dla-kredytobiorcow-w-sporach-z-bankami-zmienia-sie-rola-sadu",
+      "date": "2026-12-17T18:30:47Z",
+      "source": "300Gospodarka",
+      "confirmed_by": 1,
+      "summary": "Konsumenci walczący z bankami o zwrot kosztów kredytu zyskali mocniejszą pozycję w sądach. W wyroku z 17 grudnia 2026 roku Trybunał Sprawiedliwości Unii Europejskiej (TSUE) orzekł, że sądy mają obowiązek samodzielnie badać, czy kredytodawca wywiązał się z obowiązków informacyjnych, nawet jeśli klient nie wymienił konkretnych naruszeń. Rozstrzygnięcie może mieć wpływ na tysiące toczących się w Polsce postępowań dotyczących sankcji kredytu darmowego."
+    },
+    {
       "title": "Signius, spółka oferująca platformę do zdalnego podpisywania dokumentów, debiutuje na NewConnect. Co warto wiedzieć?",
       "url": "https://strefainwestorow.pl/debiut-ipo/signius-model-biznesowy-debiut-na-newconnect",
       "date": "2026-12-17T14:56:56Z",
@@ -2194,22 +2210,6 @@
       "source": "Strefa Inwestorów",
       "confirmed_by": 1,
       "summary": "Inwestowanie w ETF na GPW z kolejnym rekordem. Jak wykorzystać limity IKE i IKZE przed końcem roku? Piotr Kwestarz czw., 17.12.2026 Kanał Strefa Inwestorów BetaETF ETF Fundusze ETF inwestowanie pasywne fundusze indeksowe Treść Polska giełda doświadcza bezprecedensowego boomu na fundusze ETF."
-    },
-    {
-      "title": "Moderna rośnie o 40,8% przed sesją. Wspólnie z Merckiem kontynuuje badanie w raku pęcherza",
-      "url": "https://strefainwestorow.pl/strefa-global-market/spolki/moderna-merck-mrna-szczepionka-na-raka-pecherza",
-      "date": "2026-12-17T12:57:58Z",
-      "source": "Strefa Inwestorów",
-      "confirmed_by": 1,
-      "summary": "Moderna rośnie o 40,8% przed sesją. Wspólnie z Merckiem kontynuuje badanie w raku pęcherza Szymon Machalica czw., 17.12.2026 Kanał Strefa Global Market Moderna Merck Treść Akcje Moderny rosły w czwartek przed otwarciem sesji o 40,8%, a Mercka o 6,8%. Spółki poinformowały, że wstępna analiza badania w raku pęcherza daje podstawę do dalszych prac nad eksperymentalną szczepionką mRNA."
-    },
-    {
-      "title": "Tyle zarabia Allegro. Prezes ujawnia",
-      "url": "https://www.money.pl/pieniadze/tyle-zarabia-allegro-prezes-ujawnia-7361613990963232v.html",
-      "date": "2026-12-17T10:33:45Z",
-      "source": "Money.pl",
-      "confirmed_by": 1,
-      "summary": "- Tych przykładów, gdzie ktoś startuje i naprawdę po pojedynczych miesiącach ma milionowe obroty, później wielo-, wielomilionowe obroty, jest cała masa - mówi Marcin Kuśmierz. Prezes Allegro, odpowiada w Biznes Klasie, gdzie szukać marży, które kategorie rosną najszybciej i ile prowizji bierze platforma. Zobacz fragment rozmowy."
     }
   ],
   "critical_alerts": [
