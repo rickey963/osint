@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-19T09:00:05Z",
+  "last_updated": "2026-12-19T09:05:26Z",
   "poland": [
     {
       "title": "Oni mogli stać za atakiem na Orlen. To cybernajemnicy",
@@ -1008,6 +1008,22 @@
   ],
   "technology": [
     {
+      "title": "Ciężki trening, lekkie nogi. Z tej technologii korzystają zawodowi sportowcy",
+      "url": "https://spidersweb.pl/2026/12/masazer-limfatyczny-skg-yy-a01l.html",
+      "date": "2026-12-19T09:00:00Z",
+      "source": "Spider's Web",
+      "confirmed_by": 1,
+      "summary": "Ciężki trening, lekkie nogi. Z tej technologii korzystają zawodowi sportowcy."
+    },
+    {
+      "title": "Google dogoniło Claude’a i wyprzedziło GPT. Przy okazji jest dużo taniej",
+      "url": "https://www.instalki.pl/news/internet/google-dogonilo-claudea-i-wyprzedzilo-gpt-przy-okazji-jest-duzo-taniej/",
+      "date": "2026-12-19T09:00:00Z",
+      "source": "Instalki.pl",
+      "confirmed_by": 1,
+      "summary": "Amerykanie udowadniają, że większa wydajność sztucznej inteligencji nie musi oznaczać wyższych kosztów. Co więcej, nowy model sprawdzimy nawet za darmo. Google oficjalnie zaprezentowało Gemini Helium, czyli następcę Gemini 4 Hydrogen."
+    },
+    {
       "title": "Wielka zmiana na stacjach kontroli pojazdów. Rząd bierze się za fikcyjne badania techniczne",
       "url": "https://www.instalki.pl/news/motoryzacja/wielka-zmiana-na-stacjach-kontroli-pojazdow-rzad-bierze-sie-za-fikcyjne-badania-techniczne/",
       "date": "2026-12-19T08:59:29Z",
@@ -1104,14 +1120,6 @@
       "summary": "Odkryli galaktykę, która nie powinna istnieć. To kosmiczna kapsuła czasu."
     },
     {
-      "title": "Polujesz na promocje w internecie? Lepiej szybko zmień hasło",
-      "url": "https://www.instalki.pl/news/bezpieczenstwo/polujesz-na-promocje-w-internecie-lepiej-szybko-zmien-haslo/",
-      "date": "2026-12-19T07:30:00Z",
-      "source": "Instalki.pl",
-      "confirmed_by": 1,
-      "summary": "Jeden z najpopularniejszych w Polsce serwisów z okazjami padł ofiarą ataku. Co gorsza, o włamaniu administratorzy dowiedzieli się z dużym opóźnieniem. W piątek późnym wieczorem do użytkowników Pepper.pl zaczęły trafiać wiadomości z informacją o incydencie bezpieczeństwa."
-    },
-    {
       "title": "Indeed: US and UK software jobs mentioning agentic AI rose from ~5% in January to ~12.5% in November; such roles often offer higher salaries across industries (Clara Murray/Financial Times)",
       "url": "https://www.techmeme.com/261219/p7#a261219p7",
       "date": "2026-12-19T07:20:00Z",
@@ -1142,14 +1150,6 @@
       "source": "Spider's Web",
       "confirmed_by": 1,
       "summary": "Jak usunąć wirusa z komputera? To prostsze, niż się wydaje."
-    },
-    {
-      "title": "Szukasz ciekawych aplikacji na Androida? Oto 5 propozycji na ten tydzień",
-      "url": "https://www.instalki.pl/news/software/android-aplikacje-tygodnia-504/",
-      "date": "2026-12-19T07:00:00Z",
-      "source": "Instalki.pl",
-      "confirmed_by": 1,
-      "summary": "W tym tygodniu prezentujemy ciekawe narzędzie do analizy kosmetyków, nowoczesną aplikację dietetyczną, a także interaktywny tytuł dla osób zainteresowanych nauką języków obcych. Mobilni gracze będą mogli spróbować swoich sił w minimalistycznej grze logicznej oraz kolorowym tytule pełnym układanek. ShelfCare Cena: 0 zł / Zakupy w aplikacji: 19,99 zł – 219,99 zł / Android: 7.0 i [&#8230;] Artykuł Szukasz ciekawych aplikacji na Androida?"
     },
     {
       "title": "Sources: Anthropic staff have discussed whether sentient AI might one day be entitled to moral rights; Anthropic says the discussions were speculative in nature (Cristina Criddle/Financial Times)",
@@ -1466,30 +1466,6 @@
       "summary": "Pepper poinformował właśnie swoich użytkowników: 16 grudnia 2026 r., podczas rutynowego audytu bezpieczeństwa, stwierdziliśmy, że nieuprawniona osoba trzecia uzyskała dostęp do części naszych systemów. Dostęp ten rozpoczął się w nocy z 3 na 4 grudnia 2026 r. Atakujący dostał się do systemów przez narzędzie zewnętrznego dostawcy, z którego korzystamy wewnętrznie,..."
     },
     {
-      "title": "Perplexity's new agent collaborates with a medley of models",
-      "url": "https://www.theregister.com/ai-and-ml/2026/12/18/perplexitys-new-agent-collaborates-with-a-medley-of-models/5317816",
-      "date": "2026-12-18T21:24:17Z",
-      "source": "The Register",
-      "confirmed_by": 1,
-      "summary": "Perplexity for Engineering adds to its namesake company's confusing product lineup."
-    },
-    {
-      "title": "Open-weight models as good as frontier LLMs for diagnosing outages",
-      "url": "https://www.theregister.com/ai-and-ml/2026/12/18/open-weight-models-as-good-as-frontier-llms-for-diagnosing-outages/5317820",
-      "date": "2026-12-18T20:47:01Z",
-      "source": "The Register",
-      "confirmed_by": 1,
-      "summary": "Turns out LLMs are far better at pinning down problems when the clues are already in context."
-    },
-    {
-      "title": "Five charged with selling US security clearances to fed jobseekers for as much as $3,500 a pop",
-      "url": "https://www.theregister.com/security/2026/12/18/five-charged-with-selling-us-security-clearances-to-fed-jobseekers-for-as-much-as-3500-a-pop/5317773",
-      "date": "2026-12-18T18:06:04Z",
-      "source": "The Register",
-      "confirmed_by": 1,
-      "summary": "Around 240 allegedly used their clearances for government work, including 180 working for the Pentagon."
-    },
-    {
       "title": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
       "url": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
       "date": "2026-12-18T17:45:31Z",
@@ -1522,14 +1498,6 @@
       "summary": "Orlen przywrócił działanie wszystkich baz paliwowych – przekazał koncern w oficjalnym komunikacie. Stacje mają już obsługiwać płatności kartą."
     },
     {
-      "title": "If Google can turn off AI Overviews for school kids, what about the rest of us?",
-      "url": "https://www.theregister.com/ai-and-ml/2026/12/18/if-google-can-turn-off-ai-overviews-for-school-kids-what-about-the-rest-of-us/5317788",
-      "date": "2026-12-18T16:55:00Z",
-      "source": "The Register",
-      "confirmed_by": 1,
-      "summary": "The EFF wants to know."
-    },
-    {
       "title": "Dostęp do pornografii na nowych zasadach. Sejm przyjął ustawę",
       "url": "https://cyberdefence24.pl/polityka-i-prawo/dostep-do-pornografii-na-nowych-zasadach-sejm-przyjal-ustawe",
       "date": "2026-12-18T16:32:00Z",
@@ -1546,28 +1514,12 @@
       "summary": "Cyberbezpieczeństwo samorządów odgrywa coraz większą rolę w ochronie ludności. Na inwestycje, które mają pomóc lokalnym władzom i spółkom komunalnym skuteczniej bronić się przed cyberatakami, może trafić nawet 3 mld zł z Funduszu Bezpieczeństwa i Obronności. Pierwsze umowy zostały już podpisane."
     },
     {
-      "title": "Anthropic offers scientists $100 million to find out whether its AI is talking nonsense",
-      "url": "https://www.theregister.com/science/2026/12/18/anthropic-offers-scientists-100-million-to-find-out-whether-its-ai-is-talking-nonsense/5317779",
-      "date": "2026-12-18T16:23:46Z",
-      "source": "The Register",
-      "confirmed_by": 1,
-      "summary": "AI biz enlists scientists to test hundreds of unproven theories about the natural world."
-    },
-    {
       "title": "Ustawa budżetowa trafi do Prezydenta. Wielkie pieniądze na cyfryzację i pensje",
       "url": "https://cyberdefence24.pl/biznes-i-finanse/ustawa-budzetowa-trafi-do-prezydenta-wielkie-pieniadze-na-cyfryzacje-i-pensje",
       "date": "2026-12-18T16:00:14Z",
       "source": "CyberDefence24",
       "confirmed_by": 1,
       "summary": "Plany budżetowe na 2027 r. przewidują znaczący wzrost puli środków na obszary związane z cyfryzacją, cyberbezpieczeństwem i technologiami. Więcej pieniędzy zostanie też przeznaczonych na wynagrodzenia dla specjalistów."
-    },
-    {
-      "title": "1Password to ditch corporate Linux devices after bogus job interview led to breach",
-      "url": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
-      "date": "2026-12-18T14:27:00Z",
-      "source": "The Register",
-      "confirmed_by": 1,
-      "summary": "Password manager's postmortem reveals holes in endpoint security and software release controls."
     },
     {
       "title": "Ustawa o pornografii coraz bliżej. Komisje rozpatrzyły poprawki",
@@ -1586,14 +1538,6 @@
       "summary": "mLeasing i Alvernia Planet podpisały umowę na finansowanie zakupu 32 robotów humanoidalnych chińskiej firmy Agibot. Maszyny zostaną wykorzystane w kompleksie filmowo-rozrywkowym pod Krakowem, gdzie będą mogli je testować również przedsiębiorcy. Należąca do Grupy mBanku spółka deklaruje gotowość do finansowania podobnych inwestycji w innych sektorach gospodarki."
     },
     {
-      "title": "Qualcomm puts Alphawave jobs on the chopping block a year after $2.4B takeover",
-      "url": "https://www.theregister.com/systems/2026/12/18/qualcomm-puts-alphawave-jobs-on-the-chopping-block-a-year-after-24b-takeover/5317696",
-      "date": "2026-12-18T13:29:00Z",
-      "source": "The Register",
-      "confirmed_by": 1,
-      "summary": "Not much Christmas cheer for staff at chipmaker's datacenter business."
-    },
-    {
       "title": "Media: sprawcy ataku na Tauron zażądali okupu",
       "url": "https://cyberdefence24.pl/cyberbezpieczenstwo/cyberataki/media-sprawcy-ataku-na-tauron-zazadali-okupu",
       "date": "2026-12-18T13:11:22Z",
@@ -1610,14 +1554,6 @@
       "summary": "Wiadomość o pilnym zamówieniu przesłana za pośrednictwem Telegrama posłużyła cyberprzestępcom do zainfekowania komputera jednej z białoruskich organizacji. Za atakiem prawdopodobnie stoi powiązana z Chinami grupa Silver Fox, która – jak spekulują eksperci – może rozszerzać swoją działalność na Europę Wschodnią."
     },
     {
-      "title": "'Techflation' will swallow much of next year's IT budget increases",
-      "url": "https://www.theregister.com/on-prem/2026/12/18/techflation-will-swallow-much-of-next-years-it-budget-increases/5317619",
-      "date": "2026-12-18T12:29:00Z",
-      "source": "The Register",
-      "confirmed_by": 1,
-      "summary": "IDC reckons higher prices will absorb 40% of extra spending among firms planning significant rises."
-    },
-    {
       "title": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
       "url": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
       "date": "2026-12-18T12:02:23Z",
@@ -1632,14 +1568,6 @@
       "source": "CyberDefence24",
       "confirmed_by": 1,
       "summary": "Grupa Impel opublikowała komunikat dotyczący „incydentu cyberbezpieczeństwa”. Stwierdzono nieuprawniony dostęp do infrastruktury informatycznej. Co wiadomo o sprawie?"
-    },
-    {
-      "title": "Three UK councils suffer disruption amid suspected NemesIIS fallout",
-      "url": "https://www.theregister.com/security/2026/12/18/three-uk-councils-suffer-disruption-amid-suspected-nemesiis-fallout/5317639",
-      "date": "2026-12-18T11:45:00Z",
-      "source": "The Register",
-      "confirmed_by": 1,
-      "summary": "South Cambridgeshire restores services while Cambridge and Huntingdonshire work through remaining outages."
     },
     {
       "title": "Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors",
@@ -1674,36 +1602,12 @@
       "summary": "Cyberatak na portal Biznes.gov.pl mógł doprowadzić do ujawnienia danych osobowych około 5 tys. osób, w tym numerów PESEL. Ministerstwo Rozwoju i Technologii poinformowało o incydencie odpowiednie służby i użytkowników, których dane mogły zostać przejęte."
     },
     {
-      "title": "Enterprises eye PostgreSQL escape route from Oracle",
-      "url": "https://www.theregister.com/databases/2026/12/18/enterprises-eye-postgresql-escape-route-from-oracle/5317213",
-      "date": "2026-12-18T11:00:00Z",
-      "source": "The Register",
-      "confirmed_by": 1,
-      "summary": "Survey finds strong interest in open source database, but skills gaps and application compatibility complicate the move."
-    },
-    {
       "title": "Cyberataki na Orlen i Tauron. Donald Tusk zapowiada zmiany w prawie",
       "url": "https://cyberdefence24.pl/polityka-i-prawo/cyberataki-na-orlen-i-tauron-donald-tusk-zapowiada-zmiany-w-prawie",
       "date": "2026-12-18T10:35:16Z",
       "source": "CyberDefence24",
       "confirmed_by": 1,
       "summary": "W obliczu rosnącej liczby cyberataków rząd przygotowuje nowe rekomendacje dotyczące cyberbezpieczeństwa oraz zmiany w przepisach. Premier Donald Tusk, odnosząc się do incydentów w Orlenie i Tauronie, zapowiedział działania mające zwiększyć ochronę instytucji publicznych i spółek Skarbu Państwa oraz skuteczność działania służb."
-    },
-    {
-      "title": "When changing a Windows network setting could set your laptop on fire",
-      "url": "https://www.theregister.com/offbeat/2026/12/18/when-changing-a-windows-network-setting-could-set-your-laptop-on-fire/5317284",
-      "date": "2026-12-18T10:15:00Z",
-      "source": "The Register",
-      "confirmed_by": 1,
-      "summary": "One developer needed ten computers to fix a bug with a hardware body count."
-    },
-    {
-      "title": "Blue Badge holders' personal details exposed in parking supplier breach",
-      "url": "https://www.theregister.com/security/2026/12/18/blue-badge-holders-personal-details-exposed-in-parking-supplier-breach/5317266",
-      "date": "2026-12-18T09:30:00Z",
-      "source": "The Register",
-      "confirmed_by": 1,
-      "summary": "APCOA warns customers addresses, vehicle registrations, and transaction histories affected, but payment data untouched."
     },
     {
       "title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
@@ -1720,22 +1624,6 @@
       "source": "Sekurak",
       "confirmed_by": 1,
       "summary": "Incydent miał miejsce w listopadzie 2026, teraz pojawiło się szczegółowe opracowanie ścieżki ataku. W telegraficznym skrócie (celowo pominąłem różne ślepe uliczki, po których czasem błądził atakujący): Do pracownika-programisty zgłosił się fałszywy rekruter z LinkedIn, z super ofertą pracy Pracownik uruchomił &#8220;zadanie programistyczne&#8221; na swoim prywatnym komputerze W zadaniu było złośliwe... Artykuł Włamanie do 1Password rozpoczęło się od fałszywej rekrutacji na LinkedIn."
-    },
-    {
-      "title": "'Twas the night before Christmas and the angry client couldn't identify an Ethernet cable",
-      "url": "https://www.theregister.com/networks/2026/12/18/twas-the-night-before-christmas-and-the-angry-client-couldnt-identify-an-ethernet-cable/5316864",
-      "date": "2026-12-18T08:30:00Z",
-      "source": "The Register",
-      "confirmed_by": 1,
-      "summary": "Support chap missed team drinks and made sure the client got a dose of humbug."
-    },
-    {
-      "title": "Three critical VMware vulns allow attackers to execute code on the host",
-      "url": "https://www.theregister.com/virtualization/2026/12/18/three-critical-vmware-vulns-allow-attackers-to-execute-code-on-the-host/5317592",
-      "date": "2026-12-18T06:11:16Z",
-      "source": "The Register",
-      "confirmed_by": 1,
-      "summary": "One’s a VM escape made possible by a virtual SVGA device."
     },
     {
       "title": "1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft",
@@ -1768,6 +1656,14 @@
       "source": "The Hacker News",
       "confirmed_by": 1,
       "summary": "SonicWall has released security fixes to address a critical vulnerability impacting SMA 1000 Series appliances that's believed to have witnessed exploitation attempts in the wild. The vulnerability, tracked as CVE-2026-152654 (CVSS score: 9.8), has been described as a case of authentication bypass in the management API. \"The management console REST API of SonicWall SMA 1000 Series appliances."
+    },
+    {
+      "title": "Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
+      "url": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html",
+      "date": "2026-12-18T05:18:19Z",
+      "source": "The Hacker News",
+      "confirmed_by": 1,
+      "summary": "Broadcom on Thursday released updates to address 13 security vulnerabilities impacting VMware ESX, vCenter, Workstation, Fusion, and Remote Console, including three critical-severity issues that could be exploited to execute arbitrary code on the system. Four of the 13 vulnerabilities can lead to code execution on the system running the affected VMware software CVE-2026-149556 (CVSS score:."
     },
     {
       "title": "Incydent / wyciek w CyberFolks. Atak z wykorzystaniem AI.",
@@ -1852,30 +1748,6 @@
       "summary": "Ekspertka HR ostrzega: Doświadczenie w korporacji nie daje już gwarancji pracy Forbes."
     },
     {
-      "title": "Polska wymienia liczniki prądu. Szansa na niższe rachunki, ale i większe ryzyko cyberataków",
-      "url": "https://300gospodarka.pl/news/polska-wymienia-liczniki-pradu-szansa-na-nizsze-rachunki-ale-i-wieksze-ryzyko-cyberatakow",
-      "date": "2026-12-18T22:55:00Z",
-      "source": "300Gospodarka",
-      "confirmed_by": 1,
-      "summary": "Ponad 11,7 mln liczników energii elektrycznej działających w Polsce na początku października 2026 r. umożliwiało zdalny odczyt zużycia prądu. To już 60 proc."
-    },
-    {
-      "title": "9,1 mld zł zaległości przed świątecznym szczytem. Hurtownicy odpowiadają za połowę",
-      "url": "https://300gospodarka.pl/news/91-mld-zl-zaleglosci-przed-swiatecznym-szczytem-hurtownicy-odpowiadaja-za-polowe",
-      "date": "2026-12-18T22:26:45Z",
-      "source": "300Gospodarka",
-      "confirmed_by": 1,
-      "summary": "Długi handlu przekroczyły 9,1 mld zł. Aż 97 proc. przedsiębiorstw handlowych sprzedających z odroczonym terminem płatności ma kontrahentów, którzy regulują należności po czasie."
-    },
-    {
-      "title": "Polakom szkoda pieniędzy na fajerwerki. Argument budżetowy wygrywa z troską o zwierzęta",
-      "url": "https://300gospodarka.pl/news/polakom-szkoda-pieniedzy-na-fajerwerki-argument-budzetowy-wygrywa-z-troska-o-zwierzeta",
-      "date": "2026-12-18T21:40:56Z",
-      "source": "300Gospodarka",
-      "confirmed_by": 1,
-      "summary": "Aż 74 proc. Polaków nie zamierza odpalać fajerwerków podczas tegorocznej nocy sylwestrowej – wynika z październikowego badania przeprowadzonego na zlecenie Rankomat.pl. Co ciekawe, argument finansowy nieznacznie wyprzedza troskę o zwierzęta wśród powodów rezygnacji z tej formy świętowania."
-    },
-    {
       "title": "3R GAMES SA (45/2026) Aktualizacja gry \"Cave Crave\" i premiera płatnych dodatków na platformie Steam - BiznesRadar",
       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPZC11T2hUSFdJZUFlWkMwZEJ0ZWxvbE10ak9MTWJGbzlZVkJJanVPQm1DNE5GR25ORXl5bDAxd09XcmFPQnVyRFlQMEVwdk5lNUhVdUV6OFNUS0YxNzYxdEpTMDdDanBQaExwbHlORUVCLWxnM2xwX1BvRHRIbFFrYTRueWV2c1pwdXBIWnVQbmVSZnJibWRTdm1sUzhNV2xld1hXU3BDc0QwaEkyNklsWlhBazJlNHNBbHgzR3N2NTV6QjRVN2ZwajNBWnk?oc=5",
       "date": "2026-12-18T19:08:00Z",
@@ -1890,14 +1762,6 @@
       "source": "Biznesradar",
       "confirmed_by": 1,
       "summary": "MENNICA POLSKA SA (53/2026) Złożenie przez Emitenta oferty w przetargu BiznesRadar."
-    },
-    {
-      "title": "Kary dopiero w 2028 r., ale obowiązkowy KSeF już od stycznia. Małe firmy stracą ostatni wyjątek",
-      "url": "https://300gospodarka.pl/news/kary-przesuniete-ale-obowiazek-zostaje-male-firmy-w-ksef-od-2027-roku",
-      "date": "2026-12-18T18:55:37Z",
-      "source": "300Gospodarka",
-      "confirmed_by": 1,
-      "summary": "Od 1 stycznia 2027 r. obowiązek wystawiania faktur w Krajowym Systemie e-Faktur obejmie także najmniejsze firmy, które dotąd mogły wystawiać faktury poza systemem dzięki miesięcznemu limitowi 10 tys. zł brutto."
     },
     {
       "title": "Cyberatak na Orlen. Koncern przywrócił pracę wszystkich baz paliwowych - Forsal.pl",
@@ -2068,6 +1932,14 @@
       "summary": "PGE zmienia partnera w Baltica 3. Kim jest Skyborn? StockWatch.pl."
     },
     {
+      "title": "MARVIPOL DEVELOPMENT SA (29/2026) Emisja niezabezpieczonych obligacji serii P2026A Emitenta - BiznesRadar",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQTWpPVC1OTlFTZG1mSFg2bUJVUFpLX3laNW41M1dMN0VGTmVHa0VPeUFHS05LOFdFaFBlOC1ZWGQ4SzhRV3lsT09zZ3FScnM3OVVuM09OSFdhY3phRU5ETktVSHRkRXhIaE15alNqNV9xb25TWXA2WTdmUlprU3hXUjJ0SWtsQnE4Zi03c0VmZmdtMUtIcmlyaXl0VVdkdG1DeHZBV2lTWldEby12a0YzMFN1R0V5VUMzSFdhWW8za2F6UUU?oc=5",
+      "date": "2026-12-18T13:05:00Z",
+      "source": "Biznesradar",
+      "confirmed_by": 1,
+      "summary": "MARVIPOL DEVELOPMENT SA (29/2026) Emisja niezabezpieczonych obligacji serii P2026A Emitenta BiznesRadar."
+    },
+    {
       "title": "Analiza Decora: Sprzedaż rośnie, surowce zjadają marżę - StockWatch.pl",
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPNUFmeW1zWVp2cGdpc0ViYlo4cGZ6RHJSX24tbEJfVk5kVFVOT09MSmpudVVrb1FuMkVqMVZUQXlPX094ZmNWRm42US1aZC1kMGE0a0I5NEVYNzg3UUhlT2k0cDFZYzZWN1JHY2VTRVBEWGZ1NDdDUUl2OHNEMXRZSDQyWUtwbENIQkpzbTc3VU12QTVRZnMzekhYWlZnT3cyQUs2aA?oc=5",
       "date": "2026-12-18T12:57:49Z",
@@ -2084,12 +1956,36 @@
       "summary": "Twórca CCC sprzedał połowę HalfPrice'a. Zdradza powody [TYLKO U NAS] - Biznes Forbes."
     },
     {
+      "title": "Analiza Auto Partner: Młodszy brat zarabia szybciej niż starszy - StockWatch.pl",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPWWtUTE4wX3U4Smx0OW9HMUo2ODVQcU0tNl9LQkRLTEdITXRfQW5kTV9fbjFWUldvR0FMZHFyYUl5RDE2MkhVWk5IcTBYR3A1ekFLOC1RR1ZKaUlpTjB3RUhuZWxkUFVsYkJlY19xbzQ4emhEZDJodW5KWVZvc05JRUJQUjVKMjBaY0hjYUgwY3BDdEhkbk1idW5KbnVjYnJ5Z0NJcHEzTEc1ZllVME9kZEhR?oc=5",
+      "date": "2026-12-18T12:46:47Z",
+      "source": "StockWatch.pl",
+      "confirmed_by": 1,
+      "summary": "Analiza Auto Partner: Młodszy brat zarabia szybciej niż starszy StockWatch.pl."
+    },
+    {
       "title": "Nowe przetargi na S11. Powstanie blisko 50 km trasy, która zmieni układ komunikacyjny Wielkopolski - Forsal.pl",
       "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPWEFHWW5POFBjQ0hXc0lYTTZRUmRCa1ZhUUZZTUdoRW9zVXBjRmVvSFRPd3h3dU92UFVIcFZLUmNKYXhPaDFZcEQ2MXBTeldmQ19KS0lXWmlUczlFdEdxdXIzaS1nOTUtUVNyZU44blN1VEZxUlB5Q0lqQmJfbnR3c1U0S3plNGZUQjJRQW5DOGRhYlZfeklrUHdmRGoxaXFGQWRoSHNIUUhvVmFRaTdlbXVUS0l2cEg4Z0RZMk8tNTlqdTNWQkVaVFkwc0IzU1lMck5LSW15ZFRoUEZqd1VKaVFFSmpJd3RJ?oc=5",
       "date": "2026-12-18T12:40:41Z",
       "source": "Forsal.pl",
       "confirmed_by": 1,
       "summary": "Nowe przetargi na S11. Powstanie blisko 50 km trasy, która zmieni układ komunikacyjny Wielkopolski Forsal.pl."
+    },
+    {
+      "title": "Forum giełdowe StockWatch.pl: XTB - StockWatch.pl",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE15Q0pVaFh0RVdUV2RzZWx2MkFGdDNndEVRT2s4ODNNSFE0Z2x2b0hZcFVxRV9KU3pXZ2ZpX2ZHTFBfbExfTldDaklQWXR3YUFCOFptdmF4ZEItUkJqOWN3TzBTd2lNWll4bmZlQkJ0cw?oc=5",
+      "date": "2026-12-18T12:39:00Z",
+      "source": "StockWatch.pl",
+      "confirmed_by": 1,
+      "summary": "Forum giełdowe StockWatch.pl: XTB StockWatch.pl."
+    },
+    {
+      "title": "Forum giełdowe StockWatch.pl: KETY - StockWatch.pl",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE83WDdpWlNzX2lKNjNLdWwwTzZfSS1yNXZYSmh1NmpBMGxhQUxtQ3Q3bFc0SWV1TXotamZxRk04MlVjN3JDU0QtV1J3dGY1MDRrZ094VGdXcTg1T1ZjR1pjZkVsajhGbVczZWdrSG9hVU0?oc=5",
+      "date": "2026-12-18T12:39:00Z",
+      "source": "StockWatch.pl",
+      "confirmed_by": 1,
+      "summary": "Forum giełdowe StockWatch.pl: KETY StockWatch.pl."
     },
     {
       "title": "W co zainwestować 50, 100, 500 tys. zł? Przedsiębiorczynie radzą - Forbes",
@@ -2100,6 +1996,54 @@
       "summary": "W co zainwestować 50, 100, 500 tys. zł? Przedsiębiorczynie radzą Forbes."
     },
     {
+      "title": "Polska Akcja Humanitarna - Forbes",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1JaWZ2MkRXY3Nmd1dmNVpydTR4MGlYc19zZDJ4YldCWG44a0cxOTVKeUF2VEtBWlQ3bWc2ZFlJbUlhTVhzc3lwSmtSTm1rdjJTZlhMMHBHQ1p2bTgxMVpSNVFucw?oc=5",
+      "date": "2026-12-18T12:11:52Z",
+      "source": "Forbes Polska",
+      "confirmed_by": 1,
+      "summary": "Polska Akcja Humanitarna Forbes."
+    },
+    {
+      "title": "MBANK HIPOTECZNY (57/2026) Powiadomienie o transakcjach na instrumentach finansowych mBanku Hipotecznego S.A. dokonanych przez mBank S.A. - BiznesRadar",
+      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPVUpDbjJneUROZkJUR2ZkNVhBUkJHTjFDaFhFQVRXY0NWX2ttM2x3TjJqcW1vZ3pGQXVYWF9uZ3JodTFGTDV2OE1zVmVpSUlodmJ0TFk5NVRPWl9hZ2hhek5RenFpazR5M3ZvejlBOGpkYUsyTTNLWkJzWUJhTHpiZkVDTEFmREZYdU1lRzVSU1lEbkxJLUUxNVQyNDNGOGFxSlVZVG4yMDB4d3h0czY5V0t2YVUtbVJTMkUtSnZXZzFMWmRQY0JkTUNKTGRiTWNoWVA4QzRSN29YTlA1Wl9zS2dZMS1lYlBia1JMY0Q1N3VBWktBUFpIZkFaRnAzZw?oc=5",
+      "date": "2026-12-18T12:10:00Z",
+      "source": "Biznesradar",
+      "confirmed_by": 1,
+      "summary": "MBANK HIPOTECZNY (57/2026) Powiadomienie o transakcjach na instrumentach finansowych mBanku Hipotecznego S.A. dokonanych przez mBank S.A. BiznesRadar."
+    },
+    {
+      "title": "Ceny maksymalne paliw 19-21.12.2026. Tyle będziemy płacić za paliwo w weekend i poniedziałek - Forsal.pl",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQaFVIRHRGNjZVTmI1TTFfLW95czRCREQwemExNTdYLTAzSjFNTVI3ckVZVlNqb0t2Nms4Tm5wRjk2QVplZVlxSFl5ZXdlRExDYmlKVHBITko5VWkwS095X0hUREhaWnktc3QyczZPbkU1Z1Rpa1NvNHFPaVNVb0JKR1FaR0VtZlE2cEZOeGJ1TjRub3VlQXFmYThBWDY4SVdQM2hhU3VHZWJwWjY2Uk9XV21lQi01Wmw2a0FhWWR3VWgtbGVOV3FIbi1R?oc=5",
+      "date": "2026-12-18T12:06:54Z",
+      "source": "Forsal.pl",
+      "confirmed_by": 1,
+      "summary": "Ceny maksymalne paliw 19-21.12.2026. Tyle będziemy płacić za paliwo w weekend i poniedziałek Forsal.pl."
+    },
+    {
+      "title": "RAFAMET SA W RESTRUKTURYZACJI (67/2026) Zawarcie istotnej umowy z POLREGIO S.A. przez konsorcjum z udziałem spółki zależnej Emitenta. - BiznesRadar",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQVC1wUVdpQi05THhab3N0WHB3OGJwaV9YWUtLaHVSODk4SnZwNnBsbVBUVEZpRG9renNwQUlpTEZsbHNGZy1WVWV3S05iNU0wbXlLWGxRUFJLRS1LN3ZVbjU2a0pudGVUZ2EzMS1VelhFTjZ5a3Z6M3NxRGl6NzZITHl4ZGRtQmFodExGdUhRRGk2NmJjdVpjUWxQS0drQ19Yc3RqNFJEVDV6MGJZdTJ1U2Q5YlptS1ZJQlhhQ0VKX0lpeS1JLUQwQjlJOTFEZzNhQ0JENGpULTgySVdrRFVNRElqYlFRcXVXbXFnQng4VW0xVlM3Z1V6aw?oc=5",
+      "date": "2026-12-18T11:57:00Z",
+      "source": "Biznesradar",
+      "confirmed_by": 1,
+      "summary": "RAFAMET SA W RESTRUKTURYZACJI (67/2026) Zawarcie istotnej umowy z POLREGIO S.A. przez konsorcjum z udziałem spółki zależnej Emitenta. BiznesRadar."
+    },
+    {
+      "title": "Cyberatak na portal biznes.gov.pl. Rząd ujawnia skalę zagrożenia - Forsal.pl",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOeVZiQjY1Z0VGbUppS0d1QmtNYkNtaUlQZzdxME9vRUlZOXYwcUJsaTFMUHZITWhLTmJrd2ZoZlVLb20zd05tX1BjRG5JN3FQYnBtWmduSm1wYmJySVVDTW90T3FyLWZsVjlvWDNBdUh3a2t0dWFCWHJISlIwYUlIQ2U1X254bTgzaTNUR3p5MkdoUnpRUURVMzR5VENmQ2lDOU03bHNDYi1NWTkxSFY1dFdzWS03N1NqVkE?oc=5",
+      "date": "2026-12-18T11:47:34Z",
+      "source": "Forsal.pl",
+      "confirmed_by": 1,
+      "summary": "Cyberatak na portal biznes.gov.pl. Rząd ujawnia skalę zagrożenia Forsal.pl."
+    },
+    {
+      "title": "Transport wokół nas - Forbes",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAxRFlDRFM2RVJQXy1SeUR4NzBaSlNxV21EOXFpb3dYOUtFTUFRS2kwSkQ3b2NSckJPUnhXb0lxTzlHZ19FeDNNYU05Y2hBd0U5Zk5IWDNUbU5fenZHaC1yang4UEN2bGc?oc=5",
+      "date": "2026-12-18T11:02:14Z",
+      "source": "Forbes Polska",
+      "confirmed_by": 1,
+      "summary": "Transport wokół nas Forbes."
+    },
+    {
       "title": "Komentarz rynkowy DPD Polska: szczyt paczkowy 2026 – wysokie koszty niskiej ceny",
       "url": "https://www.money.pl/gospodarka/komentarz-rynkowy-dpd-polska-szczyt-paczkowy-2026-wysokie-koszty-niskiej-ceny-7362930380954080a.html",
       "date": "2026-12-18T10:48:46Z",
@@ -2108,44 +2052,12 @@
       "summary": "Szczyt sezonu paczkowego to dla małych i średnich firm czas, w którym decyzje o wyborze dostawców i przewoźników przechodzą najtrudniejszy test. Zamówień jest więcej, czasu na ich realizację mniej, a każde opóźnienie uderza w sprzedaż w okresie, który dla wielu firm przesądza o wyniku całego roku. To wtedy najlepiej widać, ile naprawdę kosztuje wybór oparty wyłącznie na cenie."
     },
     {
-      "title": "Signius zadebiutował na NewConnect. Kurs akcji gwałtownie spadł",
-      "url": "https://strefainwestorow.pl/debiut-ipo/signius-debiut-newconnect-2026",
-      "date": "2026-12-18T10:05:35Z",
-      "source": "Strefa Inwestorów",
+      "title": "Japończycy podzielą się z Polską unikalną technologią. W Bydgoszczy powstanie specjalny ośrodek [OPINIA] - Forbes",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdTBDYVE0cWdDNXkyWEt4ajRGaVNCemJZZms4LVdOdWRwTFFPMFZlczQ0ekIxbmRnTXl6ZUM3QXRlWnczM2ZlNVFHOGMxUE85RVFXWDJja1BmdXJUSi1Ya1llQnN3UDlvYjFaZGZkdXJRUllfcjF4YTI0VE80UEZOQ004VUZTNGlJZlJYcW95MjgwdjZDeHJIeXc3YVZoeEFBV1JGMXlsOWdIUEU?oc=5",
+      "date": "2026-12-18T09:20:35Z",
+      "source": "Forbes Polska",
       "confirmed_by": 1,
-      "summary": "Signius zadebiutował na NewConnect. Kurs akcji gwałtownie spadł Piotr Kwestarz pt., 18.12.2026 Kanał Strefa Inwestorów Treść W piątek na rynku NewConnect zadebiutowała spółka Signius, dostawca rozwiązań do elektronicznego podpisywania i pieczętowania dokumentów oraz zdalnej weryfikacji tożsamości. Kurs akcji po pierwszych kilku minutach notowań spadł o kilkadziesiąt procent.Signius rozpoczął notowania na rynku NewConnect w piątek 18 grudnia 2026 r."
-    },
-    {
-      "title": "5 spółek, które biura maklerskie najczęściej polecają na 2027 rok",
-      "url": "https://strefainwestorow.pl/analizy/najlepsze-spolki-2027",
-      "date": "2026-12-18T09:39:39Z",
-      "source": "Strefa Inwestorów",
-      "confirmed_by": 1,
-      "summary": "5 spółek, które biura maklerskie najczęściej polecają na 2027 rok Paweł Biedrzycki pt., 18.12.2026 Kanał Strefa Inwestorów Top Picks 2027 Treść Trwa sezon strategii na 2027 rok. Zebraliśmy top picks pięciu biur maklerskich: Trigon DM, Noble Securities, Erste, mBanku i DM BOŚ. Na ich listach jest ok."
-    },
-    {
-      "title": "Dni bez sesji na niemieckiej giełdzie w 2027 r. Kiedy inwestorzy na Börse Frankfurt będą mieli wolne?",
-      "url": "https://strefainwestorow.pl/wydarzenia/dni-bez-sesji-niemcy-borse-frankfurt-2027",
-      "date": "2026-12-18T09:13:14Z",
-      "source": "Strefa Inwestorów",
-      "confirmed_by": 1,
-      "summary": "Dni bez sesji na niemieckiej giełdzie w 2027 r. Kiedy inwestorzy na Börse Frankfurt będą mieli wolne? Piotr Kwestarz pt., 18.12.2026 Kanał Strefa Inwestorów Treść Podobnie jak w poprzednich latach, dni przerwy od handlu na Börse Frankfurt są nieliczne, jednak ich daty warto znać."
-    },
-    {
-      "title": "Portal DOM, zakaz podwyżek i wyższy zwrot rezerwacji. Nowelizacja ustawy deweloperskiej",
-      "url": "https://strefainwestorow.pl/nieruchomosci/rzad-zaostrza-przepisy-ustawa-deweloperska",
-      "date": "2026-12-18T07:30:00Z",
-      "source": "Strefa Inwestorów",
-      "confirmed_by": 1,
-      "summary": "Portal DOM, zakaz podwyżek i wyższy zwrot rezerwacji. Nowelizacja ustawy deweloperskiej Wioletta Hass pt., 18.12.2026 Kanał Strefa Inwestorów ustawa dewloperska nowelizacja ustawy deweloperskiej ochrona praw nabywcy mieszkania rynek mieszkaniowy portal DOM deweloper ceny mieszkań Treść Rada Ministrów przyjęła projekt nowelizacji ustawy deweloperskiej. Wśród najważniejszych zmian należy wymienić zakaz podwyższania ceny po podpisaniu umowy, większą ochronę przy wadach nieruchomości oraz wyższy zwrot opłaty rezerwacyjnej.Rząd przyjął projekt ustawy, której celem jest zwiększenie przejrzystości rynku mieszkaniowego i ułatwienie kupującym podejmowania świadomych decyzji."
-    },
-    {
-      "title": "WIG-Banki zatrzymuje się na średniej SMA200",
-      "url": "https://strefainwestorow.pl/blog/podsumowanie-sesji/wig-banki-zatrzymuje-sie-na-sredniej-sma200",
-      "date": "2026-12-18T06:25:25Z",
-      "source": "Strefa Inwestorów",
-      "confirmed_by": 1,
-      "summary": "WIG-Banki zatrzymuje się na średniej SMA200 Paweł Biedrzycki pt., 18.12.2026 WIG-banki swig80 Wstęp do wpisu Podsumowanie sesji z 17 grudnia 2026: #WIGBanki, #sWIG80, spółki godne uwagi WIG-Banki zatrzymuje się na średniej SMA200 Paweł Biedrzycki."
+      "summary": "Japończycy podzielą się z Polską unikalną technologią. W Bydgoszczy powstanie specjalny ośrodek [OPINIA] Forbes."
     },
     {
       "title": "Ile kosztuje euro? Kurs euro do złotego PLN/EUR 18.12.2026",
@@ -2172,44 +2084,28 @@
       "summary": "Kurs franka szwajcarskiego - 18.12.2026. W piątek za jednego franka (CHF) trzeba zapłacić 4.7829 zł."
     },
     {
-      "title": "Mieli konkurować ceną, ale się dogadali. UOKiK ukarał dziesięć firm",
-      "url": "https://300gospodarka.pl/news/mieli-konkurowac-cena-ale-sie-dogadali-uokik-ukaral-dziesiec-firm",
-      "date": "2026-12-17T22:30:22Z",
-      "source": "300Gospodarka",
+      "title": "Ile kosztuje funt? Kurs funta do złotego PLN/GBP 18.12.2026",
+      "url": "https://www.money.pl/pieniadze/ile-kosztuje-funt-kurs-funta-do-zlotego-pln-gbp-18-12-2026-7362862123550944a.html",
+      "date": "2026-12-18T06:02:43Z",
+      "source": "Money.pl",
       "confirmed_by": 1,
-      "summary": "Prezes Urzędu Ochrony Konkurencji i Konsumentów (UOKiK) nałożył ponad 62,5 mln zł kar na dziesięciu przewoźników autobusowych działających w aglomeracji śląskiej. Według Urzędu przedsiębiorcy zawarli zmowę przetargową, dzięki której zamiast konkurować ceną, podzielili między siebie zamówienie publiczne o wartości ponad 1,3 mld zł. Na takim porozumieniu mogli stracić podatnicy, którzy współfinansują funkcjonowanie transportu publicznego."
+      "summary": "Kurs funta szterlinga - 18.12.2026. W piątek za jednego funta brytyjskiego (GBP) trzeba zapłacić 5.3011 zł."
     },
     {
-      "title": "Niemal połowa Polaków może wyprowadzić oszczędności za granicę",
-      "url": "https://300gospodarka.pl/news/748125",
-      "date": "2026-12-17T21:09:37Z",
-      "source": "300Gospodarka",
+      "title": "Oto główna słabość polskiej gospodarki. MFW zaleca gorzkie lekarstwo. Jest raport",
+      "url": "https://www.money.pl/podatki/oto-glowna-slabosc-polskiej-gospodarki-mfw-zaleca-gorzkie-lekarstwo-jest-raport-7362765782153472a.html",
+      "date": "2026-12-18T05:00:11Z",
+      "source": "Money.pl",
       "confirmed_by": 1,
-      "summary": "Do 24 grudnia każde państwo UE ma udostępnić co najmniej jeden Europejski Portfel Tożsamości Cyfrowej. Narzędzie ma m.in. ułatwić zdalne otwieranie rachunków w zagranicznych bankach."
+      "summary": "Polska zdołała utrzymać wysokie tempo rozwoju mimo globalnego szoku energetycznego. Ale narastający szybko dług publiczny zmniejsza zdolność rządu do reagowania na przyszłe wstrząsy – oceniają przedstawiciele MFW. Dlatego zalecają Polsce szereg trudnych reform: lepsze ukierunkowanie świadczeń społecznych, wyższe opodatkowanie najlepiej zarabiających osób, w tym samozatrudnionych, a także zrównanie wieku emerytalnego kobiet i mężczyzn i zgodę na ETS2."
     },
     {
-      "title": "TSUE wydał ważny wyrok dla kredytobiorców. W sporach z bankami zmienia się rola sądu",
-      "url": "https://300gospodarka.pl/news/tsue-wydal-wazny-wyrok-dla-kredytobiorcow-w-sporach-z-bankami-zmienia-sie-rola-sadu",
-      "date": "2026-12-17T18:30:47Z",
-      "source": "300Gospodarka",
+      "title": "Euro w Polsce? Rząd Tuska wysłał jasny sygnał. Ekspert: dwie dekady",
+      "url": "https://www.money.pl/finanse/euro-w-polsce-rzad-tuska-wyslal-jasny-sygnal-ekspert-dwie-dekady-7362571420391680a.html",
+      "date": "2026-12-18T04:49:06Z",
+      "source": "Money.pl",
       "confirmed_by": 1,
-      "summary": "Konsumenci walczący z bankami o zwrot kosztów kredytu zyskali mocniejszą pozycję w sądach. W wyroku z 17 grudnia 2026 roku Trybunał Sprawiedliwości Unii Europejskiej (TSUE) orzekł, że sądy mają obowiązek samodzielnie badać, czy kredytodawca wywiązał się z obowiązków informacyjnych, nawet jeśli klient nie wymienił konkretnych naruszeń. Rozstrzygnięcie może mieć wpływ na tysiące toczących się w Polsce postępowań dotyczących sankcji kredytu darmowego."
-    },
-    {
-      "title": "Signius, spółka oferująca platformę do zdalnego podpisywania dokumentów, debiutuje na NewConnect. Co warto wiedzieć?",
-      "url": "https://strefainwestorow.pl/debiut-ipo/signius-model-biznesowy-debiut-na-newconnect",
-      "date": "2026-12-17T14:56:56Z",
-      "source": "Strefa Inwestorów",
-      "confirmed_by": 1,
-      "summary": "Signius, spółka oferująca platformę do zdalnego podpisywania dokumentów, debiutuje na NewConnect. Co warto wiedzieć? Piotr Kwestarz czw., 17.12.2026 Kanał Strefa Inwestorów Treść W piątek, 18 grudnia 2026 r., na rynku NewConnect zadebiutuje Signius, spółka technologiczna z obszaru cyfrowych usług zaufania."
-    },
-    {
-      "title": "Inwestowanie w ETF na GPW z kolejnym rekordem. Jak wykorzystać limity IKE i IKZE przed końcem roku?",
-      "url": "https://strefainwestorow.pl/fundusze-inwestycyjne/etf-limity-ike-ikze-oki",
-      "date": "2026-12-17T14:29:51Z",
-      "source": "Strefa Inwestorów",
-      "confirmed_by": 1,
-      "summary": "Inwestowanie w ETF na GPW z kolejnym rekordem. Jak wykorzystać limity IKE i IKZE przed końcem roku? Piotr Kwestarz czw., 17.12.2026 Kanał Strefa Inwestorów BetaETF ETF Fundusze ETF inwestowanie pasywne fundusze indeksowe Treść Polska giełda doświadcza bezprecedensowego boomu na fundusze ETF."
+      "summary": "Ministerstwo Finansów wyklucza w tym momencie możliwość wejścia do strefy euro, gdyż na obecnym etapie rozwoju gospodarczego to \"mogłoby stanowić źródło zaburzeń w gospodarce\". Polska nie spełnia kryteriów konwergencji oraz nie ma politycznej woli w tej kwestii. – Wejście do strefy euro jest możliwe za 20 lat – mówi ekonomista Rafał Mundry."
     }
   ],
   "critical_alerts": [
