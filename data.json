@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-20T16:03:01Z",
+  "last_updated": "2026-12-20T16:08:19Z",
   "poland": [
     {
       "title": "Wynajmujesz nieruchomość? Wyjaśniamy, czy musisz założyć działalność gospodarczą w 2027 r.",
@@ -1008,6 +1008,14 @@
   ],
   "technology": [
     {
+      "title": "AI pożera procesory. Cloudflare chce uruchamiać swoje usługi na sprzęcie klientów",
+      "url": "https://www.benchmark.pl/ai-pozera-procesory-cloudflare-chce-uruchamiac-swoje-uslugi-na-sprzecie-klientow-7362254599112896a",
+      "date": "2026-12-20T16:03:00Z",
+      "source": "Benchmark.pl",
+      "confirmed_by": 1,
+      "summary": "Sztuczna inteligencja potrzebuje coraz większej mocy obliczeniowej, a na rynku zaczyna brakować procesorów. Cloudflare chce rozwiązać ten problem w nietypowy sposób – przenosząc swoje usługi na serwery należące do klientów."
+    },
+    {
       "title": "Nvidia drwi z twórców Claude’a. „Ograniczanie badań nas dezorientuje”",
       "url": "https://spidersweb.pl/2026/12/claude-opus-blokada-badan-otwarte-modele-ai.html",
       "date": "2026-12-20T15:20:00Z",
@@ -1294,14 +1302,6 @@
       "source": "Spider's Web",
       "confirmed_by": 1,
       "summary": "Gastronomia zakochała się w AI. Nie jestem w stanie tego przełknąć."
-    },
-    {
-      "title": "Z pobliskiej gwiazdy dotarł tajemniczy sygnał radiowy. To ukryta planeta?",
-      "url": "https://spidersweb.pl/2026/12/z-pobliskiej-gwiazdy-dotarl-tajemniczy-sygnal-radiowy.html",
-      "date": "2026-12-20T07:15:00Z",
-      "source": "Spider's Web",
-      "confirmed_by": 1,
-      "summary": "Z pobliskiej gwiazdy dotarł tajemniczy sygnał radiowy. To ukryta planeta?"
     },
     {
       "title": "S&P Global: 60% to 80% of data centers in India, Asia's second-largest data center market, could face high water stress this decade, as public backlash grows (Financial Times)",
@@ -1924,20 +1924,28 @@
       "summary": "W tym europejskim kraju święta są najdroższe. Wzrost cen uderzy po kieszeni Forsal.pl."
     },
     {
-      "title": "Wiadomości RBITLSILVE59 RAIFFEISEN BANK INTERNATIONAL - BiznesRadar",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE81czk0NEpPWXdJb2xQUUV3TGJrd0FZT3JEWURfRHRRNXQ0TmxCTXN3cGdKWURUcUFDRjNZeGd4MmFrc2FWb1BYUndjdDJBMlpINlR3eC1VVVNHOWY5ODZJ?oc=5",
-      "date": "2026-12-19T19:20:35Z",
+      "title": "Notowania historyczne OW20L263875 GPW - ORGANIZATOR OBROTU - BiznesRadar",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9HdndSVDktellZRENNT2FuSE9tNEpsazNYSTV6NTlMekt3NGJ1ektDOVNQVDJ6WXRlbjAyRWZwcl9jS0NkZUdicF84VkZ3V0FGQktlMkR0b21Ra2o0cEExVkp4cHdTMzJOMDVGbw?oc=5",
+      "date": "2026-12-19T23:33:53Z",
       "source": "Biznesradar",
       "confirmed_by": 1,
-      "summary": "Wiadomości RBITLSILVE59 RAIFFEISEN BANK INTERNATIONAL BiznesRadar."
+      "summary": "Notowania historyczne OW20L263875 GPW - ORGANIZATOR OBROTU BiznesRadar."
     },
     {
-      "title": "Trendy INTLAMD05380 INGBANK - BiznesRadar",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5fa2pFZnhpVE5DcjkwN1JsaVlKXzh3bnh3cWZfbDJqMjBIYUR3Vk1BaTNwNE9rTTJDdVhxZ25UQm52aUxfX2pVanF2Z08wNWdWb3cwYW9kSHAtWXM1ZDBQMG0ycVhHZnlQdEk4UEJiSWZ1SUU?oc=5",
-      "date": "2026-12-19T17:45:59Z",
+      "title": "Analiza techniczna RBIWC0327CDPRO2 RAIFFEISEN BANK INTERNATIONAL - BiznesRadar",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1IWWNLWFhrYlJya3plV0JNVkwteXJnS1oyZDNYSWtndkRhdjV3QmRJWlF3YmlhbTZtZEVtbmtneW9oajJkbzQ2dVd0Vk1Mb05iSlVRaDVScVUwNWlFRmVyZ04yYTU5elFGQl9FMmxfRjN3U1VYQlRTczlfZw?oc=5",
+      "date": "2026-12-19T17:37:52Z",
       "source": "Biznesradar",
       "confirmed_by": 1,
-      "summary": "Trendy INTLAMD05380 INGBANK BiznesRadar."
+      "summary": "Analiza techniczna RBIWC0327CDPRO2 RAIFFEISEN BANK INTERNATIONAL BiznesRadar."
+    },
+    {
+      "title": "Analiza techniczna OW20B273500 GPW - ORGANIZATOR OBROTU - BiznesRadar",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1MRV85VEowV21MRTVDb1hFTDhYR3NHYWFaOEVMaFJZUWVwczhGcW9ZaHNOdEt1emFNaVc2bGYzQTg0NG1Ub29yZEpiWlV4QlhxaUpTbXYxelZlV2pSamRTT203b0s2akdyYWg2Q1N6aGttZw?oc=5",
+      "date": "2026-12-19T16:42:22Z",
+      "source": "Biznesradar",
+      "confirmed_by": 1,
+      "summary": "Analiza techniczna OW20B273500 GPW - ORGANIZATOR OBROTU BiznesRadar."
     },
     {
       "title": "Koniec limitu cen paliw na stacjach w całej Polsce. Od tego momentu droższe paliwo - Forsal.pl",
@@ -2028,6 +2036,14 @@
       "summary": "Notowania Gold Spot - Złoto (GC.FUT) BiznesRadar."
     },
     {
+      "title": "Notowania USD/PLN 1:1 - dolar/złoty (USDPLN) - BiznesRadar",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9jb19zd0k2SzBSV3h6VG16SGRObG9COHl3NkRfRlFQdEZPZkdkS0ZoS1liWVFVNHhGNWlueXVCVUthR0RTSERNVURGS1hKQW41SnpuQXZR?oc=5",
+      "date": "2026-12-18T21:59:42Z",
+      "source": "Biznesradar",
+      "confirmed_by": 1,
+      "summary": "Notowania USD/PLN 1:1 - dolar/złoty (USDPLN) BiznesRadar."
+    },
+    {
       "title": "Polakom szkoda pieniędzy na fajerwerki. Argument budżetowy wygrywa z troską o zwierzęta",
       "url": "https://300gospodarka.pl/news/polakom-szkoda-pieniedzy-na-fajerwerki-argument-budzetowy-wygrywa-z-troska-o-zwierzeta",
       "date": "2026-12-18T21:40:56Z",
@@ -2060,28 +2076,20 @@
       "summary": "Od 1 stycznia 2027 r. obowiązek wystawiania faktur w Krajowym Systemie e-Faktur obejmie także najmniejsze firmy, które dotąd mogły wystawiać faktury poza systemem dzięki miesięcznemu limitowi 10 tys. zł brutto."
     },
     {
-      "title": "Formacje analizy technicznej INTLTNF04268 INGBANK - BiznesRadar",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9ueVR4RXNZd3FKeTJWYWRTLUhJQXE0MG9yZnRvZGtaV1VzdnlpWFhTZzVvRUVlLV9WVHgyQ3BkdlltWG1rdlVjSW8zWUxXc1VCOGRtem1zV3VsWFo1NXVqcjVJOWYxSFpjd0xaZVBncEF3ZHFPekE?oc=5",
-      "date": "2026-12-18T18:12:33Z",
-      "source": "Biznesradar",
-      "confirmed_by": 1,
-      "summary": "Formacje analizy technicznej INTLTNF04268 INGBANK BiznesRadar."
-    },
-    {
-      "title": "Analiza techniczna OW20A273650 GPW - ORGANIZATOR OBROTU - BiznesRadar",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9sOUhkQ19XdmRuUHFuVFNUQWpxT3NjR2txRk00ZERoNTRKcGpjbU81WTYxYUV2cW9MT2ZZN0pnOUZSVXZHcHF5elVzZUljX1l6WElraFAwc1p0MWd1Mm5xVXBhTEVWamZIYzhBcUNwam9CS3BnSXc?oc=5",
-      "date": "2026-12-18T17:08:28Z",
-      "source": "Biznesradar",
-      "confirmed_by": 1,
-      "summary": "Analiza techniczna OW20A273650 GPW - ORGANIZATOR OBROTU BiznesRadar."
-    },
-    {
       "title": "Forum giełdowe StockWatch.pl: PEPCO - StockWatch.pl",
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBCdUV2OUduTFZpVXEzQlZoRHdYM0hiUUZWTGxaSVk3cTc5b2VaUEtQSFBNdWtUa3NYbnZSSGYycHp0am1wbjN6bVRnTTJXbktOWE1ualFxcFhPaVNkcWpVcjhUdXpGVGJVVUNHRXdIRWd2dw?oc=5",
       "date": "2026-12-18T16:03:00Z",
       "source": "StockWatch.pl",
       "confirmed_by": 1,
       "summary": "Forum giełdowe StockWatch.pl: PEPCO StockWatch.pl."
+    },
+    {
+      "title": "CDPROJEKT [CDR] - StockWatch.pl",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE03RW1qaDVMUXF5bDc4UU56MjV5cW5YUGRMZkEwNDdOa1pTUTJ2Q3ZZempVWGZjd19ZbHNReGEwUFVHRUF5bUNDemlkSTBMYXZLRkpnMG5pZnJRVGxnY1k3RFNxcTZFU1J0cnlsbXUzalc4QnA3elhz?oc=5",
+      "date": "2026-12-18T16:01:00Z",
+      "source": "StockWatch.pl",
+      "confirmed_by": 1,
+      "summary": "CDPROJEKT [CDR] StockWatch.pl."
     },
     {
       "title": "SYNEKTIK [SNT] - StockWatch.pl",
@@ -2130,14 +2138,6 @@
       "source": "StockWatch.pl",
       "confirmed_by": 1,
       "summary": "Ceny paliw przed świętami. Benzyna lekko w dół, olej napędowy może zdrożeć StockWatch.pl."
-    },
-    {
-      "title": "Rentowność obligacji wraca nad 6 proc. Zła wróżba na 2027? - StockWatch.pl",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPYng0S0xpNVFzZkV3djZMWkdIcUIwOWZlMzJyV3lSSlRGR2RQdGQycmI2UnVfdUhkal80NWtIYzZMR2ttb0hMaDV2NFZ0cW1hU2hzeTIzZlZWQkt5d05qQ2Jqc2tUSk8wMll4VXJNMDBEMEZCN2pQSXpXNjNvR3dzU2FlSEZxNUNUZjdmS3oxTlZxMElVcm5WUXp5LVotRjdZMVE2WUxmZVRBNDhVOGJ1OHN3?oc=5",
-      "date": "2026-12-18T13:55:16Z",
-      "source": "StockWatch.pl",
-      "confirmed_by": 1,
-      "summary": "Rentowność obligacji wraca nad 6 proc. Zła wróżba na 2027? StockWatch.pl."
     },
     {
       "title": "Komentarz rynkowy DPD Polska: szczyt paczkowy 2026 – wysokie koszty niskiej ceny",
