@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-20T02:44:00Z",
+  "last_updated": "2026-12-20T02:53:32Z",
   "poland": [
     {
       "title": "Co Trump podarował Nawrockiemu? Zdjęcia z Miami ujawniły szczegół - Polskie Radio 24",
@@ -404,6 +404,14 @@
   ],
   "world_security": [
     {
+      "title": "Australia’s summer of cyber-attacks: why there may be no end in sight for the hackpocalypse | Josh Taylor",
+      "url": "https://www.theguardian.com/technology/2026/dec/20/australias-summer-of-cyber-attacks-why-there-may-be-no-end-in-sight-for-the-hackpocalypse",
+      "date": "2026-12-20T02:27:23Z",
+      "source": "The Guardian",
+      "confirmed_by": 1,
+      "summary": "With scores of businesses and millions of customers already affected, Australians are being warned to expect more AI-fuelled data breachesReader callout: tell us your experience with the Woolworths online outage and other cyber-attacksAs December rolls on, the arrival each day of the now-familiar “we are informing you we have been the victim of a cyber-attack and your information was compromised” email from seemingly every retailer we’ve ever bought something from has some comparing it to an advent calendar but for hackers.It could just be the start. Continue reading..."
+    },
+    {
       "title": "Hiking boom draws more Kenyans to the mountains despite safety concerns",
       "url": "https://www.bbc.co.uk/news/articles/crgj3p62pw05o?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-20T01:15:27Z",
@@ -473,7 +481,7 @@
       "date": "2026-12-19T22:46:48Z",
       "source": "The Guardian",
       "confirmed_by": 1,
-      "summary": "Gadi Eisenkot calls for calm as Netanyahu supporters throw rocks at officers and fire pyrotechnic devicesTwenty-nine Israeli police officers were wounded and 20 rioters were arrested on Saturday, as protests by supporters of former prime minister Benjamin Netanyahu in Tel Aviv against his newly elected replacement, Gadi Eisenkot, turned violent.Earlier, Netanyahu had told his supporters he would fight against his rival’s new government “in the streets and everywhere”. Continue reading..."
+      "summary": "Gadi Eisenkot calls for calm as Netanyahu supporters throw rocks at officers and fire pyrotechnic devicesTwenty-nine Israeli police officers were wounded and rioters were arrested on Saturday, as protests by supporters of former prime minister Benjamin Netanyahu in Tel Aviv against his newly elected replacement Gadi Eisenkot turned violent.Earlier, Netanyahu had told his supporters he would fight against his rival’s new government “in the streets and everywhere”. Continue reading..."
     },
     {
       "title": "Melania Trump accuses Republican lawmaker of 'baseless lies' about Epstein files - Reuters",
@@ -658,14 +666,6 @@
       "source": "The Guardian",
       "confirmed_by": 1,
       "summary": "About 500 problem drinkers in Kent, Surrey and Sussex to take part in £2m trial of Australia programme• You’re getting your life back’: success stories from alcohol addiction schemeDependent drinkers in England will be offered a “game-changing” new way of treating alcohol addiction in an NHS trial where they will be remotely monitored at home instead of spending weeks in rehabilitation.The £2m study, which is about to launch, will examine if that approach helps people who drink dangerously large amounts of alcohol to dramatically reduce their consumption or quit altogether. Continue reading..."
-    },
-    {
-      "title": "Joe and Lauren have jobs waiting in Australia. But thanks to visa go-slow, they’re stuck in immigration limbo",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/20/australia-uk-working-holiday-visa-rules-delays-processing-time-backpackers-albanese-labor-immigration",
-      "date": "2026-12-19T14:00:38Z",
-      "source": "The Guardian",
-      "confirmed_by": 1,
-      "summary": "As Australia works to cut migration, young British travellers face personal and career turmoil amid delays on working holiday visasHundreds of British working holidaymakers and young professionals have been waiting months to come to Australia, with a go-slow on visa approvals put in place by the Albanese government causing many personal and career turmoil.Nearly 90,000 UK backpackers came to Australia last year, among the beneficiaries of a generous working holidaymaker visa deal that exempts British travellers from a requirement to work for 88 days in regional areas to be granted a second and third year in the country. Continue reading..."
     },
     {
       "title": "Dune distributor apologises for costume designer's comments after China premiere cancelled",
@@ -1008,12 +1008,20 @@
   ],
   "technology": [
     {
+      "title": "Claudnt: A chatbot that refuses every request",
+      "url": "https://www.daniellitt.com/research-preview/",
+      "date": "2026-12-20T02:16:33Z",
+      "source": "Hacker News",
+      "confirmed_by": 1,
+      "summary": "Article URL: https://www.daniellitt.com/research-preview/ Comments URL: https://news.ycombinator.com/item?id=50972693 Points: 26 # Comments: 3."
+    },
+    {
       "title": "OpenAI's proof of the rank conjecture of Birch and Swinnerton-Dyer for EC over ℚ",
       "url": "https://github.com/openai/math/tree/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026",
       "date": "2026-12-20T01:22:26Z",
       "source": "Hacker News",
       "confirmed_by": 1,
-      "summary": "Article URL: https://github.com/openai/math/tree/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026 Comments URL: https://news.ycombinator.com/item?id=50972351 Points: 58 # Comments: 15."
+      "summary": "Article URL: https://github.com/openai/math/tree/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026 Comments URL: https://news.ycombinator.com/item?id=50972351 Points: 65 # Comments: 16."
     },
     {
       "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
@@ -1021,7 +1029,7 @@
       "date": "2026-12-20T00:59:15Z",
       "source": "Hacker News",
       "confirmed_by": 1,
-      "summary": "Article URL: https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture Comments URL: https://news.ycombinator.com/item?id=50972208 Points: 39 # Comments: 8."
+      "summary": "Article URL: https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture Comments URL: https://news.ycombinator.com/item?id=50972208 Points: 59 # Comments: 22."
     },
     {
       "title": "A Russian national gets 8+ years in US prison for helping a Russian government-backed group hack oil and gas systems in the US and Europe (Ionut Arghire/SecurityWeek)",
@@ -1053,7 +1061,7 @@
       "date": "2026-12-19T22:47:07Z",
       "source": "Hacker News",
       "confirmed_by": 1,
-      "summary": "Article URL: https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html Comments URL: https://news.ycombinator.com/item?id=50971112 Points: 432 # Comments: 211."
+      "summary": "Article URL: https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html Comments URL: https://news.ycombinator.com/item?id=50971112 Points: 455 # Comments: 219."
     },
     {
       "title": "SSHush – a policy-aware SSH agent",
@@ -1061,7 +1069,7 @@
       "date": "2026-12-19T22:27:57Z",
       "source": "Hacker News",
       "confirmed_by": 1,
-      "summary": "Article URL: https://sshu.sh/ Comments URL: https://news.ycombinator.com/item?id=50970919 Points: 35 # Comments: 8."
+      "summary": "Article URL: https://sshu.sh/ Comments URL: https://news.ycombinator.com/item?id=50970919 Points: 38 # Comments: 9."
     },
     {
       "title": "Review: With Dune Part III, we have a sci-fi trilogy for the ages",
@@ -1085,7 +1093,7 @@
       "date": "2026-12-19T20:49:45Z",
       "source": "Hacker News",
       "confirmed_by": 1,
-      "summary": "Article URL: https://resident.ngo/lab/writeups/signals-of-contact-what-signal-desktop-keeps-after-you-delete-a-chat/ Comments URL: https://news.ycombinator.com/item?id=50969998 Points: 45 # Comments: 16."
+      "summary": "Article URL: https://resident.ngo/lab/writeups/signals-of-contact-what-signal-desktop-keeps-after-you-delete-a-chat/ Comments URL: https://news.ycombinator.com/item?id=50969998 Points: 47 # Comments: 17."
     },
     {
       "title": "Mateo Flórez, 90-year-old inventor creating paintings with X-ray and a scalpel",
@@ -1093,7 +1101,7 @@
       "date": "2026-12-19T20:02:01Z",
       "source": "Hacker News",
       "confirmed_by": 1,
-      "summary": "Article URL: https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html Comments URL: https://news.ycombinator.com/item?id=50969462 Points: 70 # Comments: 4."
+      "summary": "Article URL: https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html Comments URL: https://news.ycombinator.com/item?id=50969462 Points: 72 # Comments: 4."
     },
     {
       "title": "Taijing-6 już działa na orbicie. Ma największą antenę radarową świata",
@@ -1102,14 +1110,6 @@
       "source": "Benchmark.pl",
       "confirmed_by": 1,
       "summary": "Chiński satelita Taijing-6 rozpoczął pracę na orbicie po starcie 16 grudnia. Konstrukcja wyróżnia się rekordową anteną radarową o powierzchni przekraczającej 30 m kw., co ma przełożyć się na wyjątkowo dokładną obserwację Ziemi niezależnie od pory dnia i warunków pogodowych."
-    },
-    {
-      "title": "Tell HN: LinkedIn is resorting to fraud to sell premium",
-      "url": "https://news.ycombinator.com/item?id=50968901",
-      "date": "2026-12-19T19:18:21Z",
-      "source": "Hacker News",
-      "confirmed_by": 1,
-      "summary": "I offer \"services\" - a feature offered by LinkedIn to showcase the services on your profile that people can connect with you for, Eg. Consulting, Development, Designing. It's arbitrary."
     },
     {
       "title": "Wrzucasz dokumenty do niszczarki? AI bez problemu odtworzy ich treść",
@@ -1924,6 +1924,14 @@
       "summary": "Ekspertka HR ostrzega: Doświadczenie w korporacji nie daje już gwarancji pracy Forbes."
     },
     {
+      "title": "Formacje analizy technicznej OW20L263375 GPW - ORGANIZATOR OBROTU - BiznesRadar",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE94OWJNQVpFdWFmZWFRVHNGRFNlVEE3cEpKZnVuZ2NYVjZhRWFEOFpkdW9fVUNVa3BjMUFVNGVBUWlRTmpWdGprYlZDT0hWdjhqcnhfZXRUZkJYWmpoeUVSZW11MUFPbUY5R2dNZWk5WGJIZFBo?oc=5",
+      "date": "2026-12-19T03:17:44Z",
+      "source": "Biznesradar",
+      "confirmed_by": 1,
+      "summary": "Formacje analizy technicznej OW20L263375 GPW - ORGANIZATOR OBROTU BiznesRadar."
+    },
+    {
       "title": "Marta Morświnek - Forsal.pl",
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9nWnhFVW5CQWdOM3NuN2VkdzUwSDA0N1AtS2RiTi1JUWJoTWozRGlEYVpFdGlTNWFKbWQtbk1VWGJ1SXhPd1pudWpNVmN1Snp0emRRWElSV04wTXAwRDBuZlJlYjNRQQ?oc=5",
       "date": "2026-12-19T01:09:00Z",
@@ -1986,14 +1994,6 @@
       "source": "300Gospodarka",
       "confirmed_by": 1,
       "summary": "Od 1 stycznia 2027 r. obowiązek wystawiania faktur w Krajowym Systemie e-Faktur obejmie także najmniejsze firmy, które dotąd mogły wystawiać faktury poza systemem dzięki miesięcznemu limitowi 10 tys. zł brutto."
-    },
-    {
-      "title": "Formacje analizy technicznej INTLTNF04268 INGBANK - BiznesRadar",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9ueVR4RXNZd3FKeTJWYWRTLUhJQXE0MG9yZnRvZGtaV1VzdnlpWFhTZzVvRUVlLV9WVHgyQ3BkdlltWG1rdlVjSW8zWUxXc1VCOGRtem1zV3VsWFo1NXVqcjVJOWYxSFpjd0xaZVBncEF3ZHFPekE?oc=5",
-      "date": "2026-12-18T18:12:33Z",
-      "source": "Biznesradar",
-      "confirmed_by": 1,
-      "summary": "Formacje analizy technicznej INTLTNF04268 INGBANK BiznesRadar."
     },
     {
       "title": "COMP SA (41/2026) Nabycie akcji własnych - BiznesRadar",
