@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-20T01:47:39Z",
+  "last_updated": "2026-12-20T01:52:57Z",
   "poland": [
     {
       "title": "Wyniki Lotto na 19 grudnia 2026. Sprawdź szczęśliwe liczby",
@@ -1008,6 +1008,22 @@
   ],
   "technology": [
     {
+      "title": "OpenAI's proof of the rank conjecture of Birch and Swinnerton-Dyer for EC over ℚ",
+      "url": "https://github.com/openai/math/tree/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026",
+      "date": "2026-12-20T01:22:26Z",
+      "source": "Hacker News",
+      "confirmed_by": 1,
+      "summary": "Article URL: https://github.com/openai/math/tree/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026 Comments URL: https://news.ycombinator.com/item?id=50972351 Points: 23 # Comments: 3."
+    },
+    {
+      "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
+      "url": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
+      "date": "2026-12-20T00:59:15Z",
+      "source": "Hacker News",
+      "confirmed_by": 1,
+      "summary": "Article URL: https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture Comments URL: https://news.ycombinator.com/item?id=50972208 Points: 10 # Comments: 2."
+    },
+    {
       "title": "A Russian national gets 8+ years in US prison for helping a Russian government-backed group hack oil and gas systems in the US and Europe (Ionut Arghire/SecurityWeek)",
       "url": "https://www.techmeme.com/261219/p16#a261219p16",
       "date": "2026-12-20T00:20:00Z",
@@ -1029,7 +1045,7 @@
       "date": "2026-12-19T23:40:53Z",
       "source": "Hacker News",
       "confirmed_by": 1,
-      "summary": "Article URL: https://mrbruh.com/zoom/#exploitation Comments URL: https://news.ycombinator.com/item?id=50971585 Points: 10 # Comments: 1."
+      "summary": "Article URL: https://mrbruh.com/zoom/#exploitation Comments URL: https://news.ycombinator.com/item?id=50971585 Points: 10 # Comments: 2."
     },
     {
       "title": "Don't pay Claude API rates",
@@ -1037,7 +1053,7 @@
       "date": "2026-12-19T22:47:07Z",
       "source": "Hacker News",
       "confirmed_by": 1,
-      "summary": "Article URL: https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html Comments URL: https://news.ycombinator.com/item?id=50971112 Points: 357 # Comments: 183."
+      "summary": "Article URL: https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html Comments URL: https://news.ycombinator.com/item?id=50971112 Points: 382 # Comments: 196."
     },
     {
       "title": "SSHush – a policy-aware SSH agent",
@@ -1069,7 +1085,7 @@
       "date": "2026-12-19T20:49:45Z",
       "source": "Hacker News",
       "confirmed_by": 1,
-      "summary": "Article URL: https://resident.ngo/lab/writeups/signals-of-contact-what-signal-desktop-keeps-after-you-delete-a-chat/ Comments URL: https://news.ycombinator.com/item?id=50969998 Points: 37 # Comments: 12."
+      "summary": "Article URL: https://resident.ngo/lab/writeups/signals-of-contact-what-signal-desktop-keeps-after-you-delete-a-chat/ Comments URL: https://news.ycombinator.com/item?id=50969998 Points: 38 # Comments: 14."
     },
     {
       "title": "Mateo Flórez, 90-year-old inventor creating paintings with X-ray and a scalpel",
@@ -1077,7 +1093,7 @@
       "date": "2026-12-19T20:02:01Z",
       "source": "Hacker News",
       "confirmed_by": 1,
-      "summary": "Article URL: https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html Comments URL: https://news.ycombinator.com/item?id=50969462 Points: 63 # Comments: 3."
+      "summary": "Article URL: https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html Comments URL: https://news.ycombinator.com/item?id=50969462 Points: 65 # Comments: 4."
     },
     {
       "title": "Taijing-6 już działa na orbicie. Ma największą antenę radarową świata",
@@ -1102,14 +1118,6 @@
       "source": "Instalki.pl",
       "confirmed_by": 1,
       "summary": "Przez lata pocięcie kartki przez niszczarkę na drobne kawałki załatwiało sprawę. Poufne informacje znikały raz na zawsze. Ten sposób właśnie przestaje działać."
-    },
-    {
-      "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
-      "url": "https://news.ycombinator.com/item?id=50968353",
-      "date": "2026-12-19T18:29:30Z",
-      "source": "Hacker News",
-      "confirmed_by": 1,
-      "summary": "I'm a postdoc and work in biomedical research. Our group focuses on computational analysis of human blood cells and we routinely train deep learning models on our data.I've been using OpenAI and OpenCode for most of my code for some time now. Recently, we got a Claude For Science where scientific teams get a 100$ pro sub with a massive discount."
     },
     {
       "title": "Anthropic releases Rattle, a Rust-like language with built-in formal verification for AI-written code, as an unaudited research preview it will not maintain (Amanda Caswell/The New Stack)",
@@ -1334,14 +1342,6 @@
       "source": "Instalki.pl",
       "confirmed_by": 1,
       "summary": "Ceny pamięci RAM wciąż szybują w górę, a użytkownicy komputerów szukają oszczędności. Microsoft zdaje się planować odpowiedź na ten kryzys, a jednym z ruchów ma być planowana na początek roku aktualizacja. Firma szykuje się na kolejną rundę poprawek systemu, a ta ma rozpocząć się jeszcze w styczniu 2027 roku."
-    },
-    {
-      "title": "A look at Micron's planned $100B megafab near Syracuse, NY, which aims to employ 9,000 people and is broadly popular locally despite national anti-AI sentiment (CNBC)",
-      "url": "https://www.techmeme.com/261219/p9#a261219p9",
-      "date": "2026-12-19T10:35:01Z",
-      "source": "Techmeme",
-      "confirmed_by": 1,
-      "summary": "CNBC: A look at Micron's planned $100B megafab near Syracuse, NY, which aims to employ 9,000 people and is broadly popular locally despite national anti-AI sentiment &mdash; An abandoned Nestl&eacute; factory in upstate New York, roughly 90 miles south of the Canadian border by car &hellip;."
     },
     {
       "title": "iPhone 18 bez wyspy aparatów? Ten wyciek może zaskoczyć fanów Apple",
