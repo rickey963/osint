@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-20T21:37:13Z",
+  "last_updated": "2026-12-20T21:42:14Z",
   "poland": [
     {
       "title": "\"Kule ognia\" nad USA. Niezwykłe zjawisko zarejestrowano na filmie",
@@ -1410,6 +1410,14 @@
   ],
   "cybersecurity": [
     {
+      "title": "Go vs. Rust: PlanetScale programmer helps you pick your poison",
+      "url": "https://www.theregister.com/devops/2026/12/20/go-vs-rust-planetscale-programmer-helps-you-pick-your-poison/5317840",
+      "date": "2026-12-20T13:30:00Z",
+      "source": "The Register",
+      "confirmed_by": 1,
+      "summary": "Sluggish builds or garbage-collected chaos."
+    },
+    {
       "title": "Deichmann, JYSK, Douglas. Trzy wycieki i jedna lekcja dla każdej organizacji",
       "url": "https://cyberdefence24.pl/cyberbezpieczenstwo/wycieki-danych/deichmann-jysk-douglas-trzy-wycieki-i-jedna-lekcja-dla-kazdej-organizacji",
       "date": "2026-12-20T11:52:51Z",
@@ -1464,6 +1472,22 @@
       "source": "CyberDefence24",
       "confirmed_by": 1,
       "summary": "Rosyjska propaganda i dezinformacja to rozbudowany ekosystem, którego finansowanie może sięgać co najmniej 7 mld euro rocznie. Pieniądze pochodzą nie tylko z budżetu państwa i niejawnych funduszy służb, ale również od oligarchów, korporacji i fundacji. Część środków przepływa przez sieć pośredników, a do finansowania operacji zagranicznych coraz częściej wykorzystywane są kryptowaluty."
+    },
+    {
+      "title": "Never-before-seen cyberweapon used in US water system attacks",
+      "url": "https://www.theregister.com/security/2026/12/19/never-before-seen-cyberweapon-used-in-us-water-system-attacks/5317848",
+      "date": "2026-12-19T10:39:00Z",
+      "source": "The Register",
+      "confirmed_by": 1,
+      "summary": "Turntag is the tenth known strain of ICS malware."
+    },
+    {
+      "title": "British space worms splash down to help long-term space missions",
+      "url": "https://www.theregister.com/science/2026/12/19/british-space-worms-splash-down-to-help-long-term-space-missions/5317706",
+      "date": "2026-12-19T09:19:00Z",
+      "source": "The Register",
+      "confirmed_by": 1,
+      "summary": "Tiny wrigglers return from ISS as part of UK project to help improve human health in space flight."
     },
     {
       "title": "Zmiany w prokuraturze. Zniknie Departament ds. cyberprzestępczości jako osobny pion",
@@ -1522,6 +1546,30 @@
       "summary": "Pepper poinformował właśnie swoich użytkowników: 16 grudnia 2026 r., podczas rutynowego audytu bezpieczeństwa, stwierdziliśmy, że nieuprawniona osoba trzecia uzyskała dostęp do części naszych systemów. Dostęp ten rozpoczął się w nocy z 3 na 4 grudnia 2026 r. Atakujący dostał się do systemów przez narzędzie zewnętrznego dostawcy, z którego korzystamy wewnętrznie,..."
     },
     {
+      "title": "Perplexity's new agent collaborates with a medley of models",
+      "url": "https://www.theregister.com/ai-and-ml/2026/12/18/perplexitys-new-agent-collaborates-with-a-medley-of-models/5317816",
+      "date": "2026-12-18T21:24:17Z",
+      "source": "The Register",
+      "confirmed_by": 1,
+      "summary": "Perplexity for Engineering adds to its namesake company's confusing product lineup."
+    },
+    {
+      "title": "Open-weight models as good as frontier LLMs for diagnosing outages",
+      "url": "https://www.theregister.com/ai-and-ml/2026/12/18/open-weight-models-as-good-as-frontier-llms-for-diagnosing-outages/5317820",
+      "date": "2026-12-18T20:47:01Z",
+      "source": "The Register",
+      "confirmed_by": 1,
+      "summary": "Turns out LLMs are far better at pinning down problems when the clues are already in context."
+    },
+    {
+      "title": "Five charged with selling US security clearances to fed jobseekers for as much as $3,500 a pop",
+      "url": "https://www.theregister.com/security/2026/12/18/five-charged-with-selling-us-security-clearances-to-fed-jobseekers-for-as-much-as-3500-a-pop/5317773",
+      "date": "2026-12-18T18:06:04Z",
+      "source": "The Register",
+      "confirmed_by": 1,
+      "summary": "Around 240 allegedly used their clearances for government work, including 180 working for the Pentagon."
+    },
+    {
       "title": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
       "url": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
       "date": "2026-12-18T17:45:31Z",
@@ -1554,6 +1602,14 @@
       "summary": "Orlen przywrócił działanie wszystkich baz paliwowych – przekazał koncern w oficjalnym komunikacie. Stacje mają już obsługiwać płatności kartą."
     },
     {
+      "title": "If Google can turn off AI Overviews for school kids, what about the rest of us?",
+      "url": "https://www.theregister.com/ai-and-ml/2026/12/18/if-google-can-turn-off-ai-overviews-for-school-kids-what-about-the-rest-of-us/5317788",
+      "date": "2026-12-18T16:55:00Z",
+      "source": "The Register",
+      "confirmed_by": 1,
+      "summary": "The EFF wants to know."
+    },
+    {
       "title": "Dostęp do pornografii na nowych zasadach. Sejm przyjął ustawę",
       "url": "https://cyberdefence24.pl/polityka-i-prawo/dostep-do-pornografii-na-nowych-zasadach-sejm-przyjal-ustawe",
       "date": "2026-12-18T16:32:00Z",
@@ -1570,12 +1626,28 @@
       "summary": "Cyberbezpieczeństwo samorządów odgrywa coraz większą rolę w ochronie ludności. Na inwestycje, które mają pomóc lokalnym władzom i spółkom komunalnym skuteczniej bronić się przed cyberatakami, może trafić nawet 3 mld zł z Funduszu Bezpieczeństwa i Obronności. Pierwsze umowy zostały już podpisane."
     },
     {
+      "title": "Anthropic offers scientists $100 million to find out whether its AI is talking nonsense",
+      "url": "https://www.theregister.com/science/2026/12/18/anthropic-offers-scientists-100-million-to-find-out-whether-its-ai-is-talking-nonsense/5317779",
+      "date": "2026-12-18T16:23:46Z",
+      "source": "The Register",
+      "confirmed_by": 1,
+      "summary": "AI biz enlists scientists to test hundreds of unproven theories about the natural world."
+    },
+    {
       "title": "Ustawa budżetowa trafi do Prezydenta. Wielkie pieniądze na cyfryzację i pensje",
       "url": "https://cyberdefence24.pl/biznes-i-finanse/ustawa-budzetowa-trafi-do-prezydenta-wielkie-pieniadze-na-cyfryzacje-i-pensje",
       "date": "2026-12-18T16:00:14Z",
       "source": "CyberDefence24",
       "confirmed_by": 1,
       "summary": "Plany budżetowe na 2027 r. przewidują znaczący wzrost puli środków na obszary związane z cyfryzacją, cyberbezpieczeństwem i technologiami. Więcej pieniędzy zostanie też przeznaczonych na wynagrodzenia dla specjalistów."
+    },
+    {
+      "title": "1Password to ditch corporate Linux devices after bogus job interview led to breach",
+      "url": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
+      "date": "2026-12-18T14:27:00Z",
+      "source": "The Register",
+      "confirmed_by": 1,
+      "summary": "Password manager's postmortem reveals holes in endpoint security and software release controls."
     },
     {
       "title": "Ustawa o pornografii coraz bliżej. Komisje rozpatrzyły poprawki",
@@ -1586,12 +1658,36 @@
       "summary": "Prace nad ustawą o ochronie małoletnich przed dostępem do treści pornograficznych w internecie wchodzą w kolejny etap. Po drugim czytaniu na sali plenarnej, projekt ponownie trafił pod obrady połączonych komisji sejmowych. Przepisy mają wprowadzić obowiązkową weryfikację wieku użytkowników i umożliwić blokowanie serwisów, które łamią nowe zasady."
     },
     {
+      "title": "Qualcomm puts Alphawave jobs on the chopping block a year after $2.4B takeover",
+      "url": "https://www.theregister.com/systems/2026/12/18/qualcomm-puts-alphawave-jobs-on-the-chopping-block-a-year-after-24b-takeover/5317696",
+      "date": "2026-12-18T13:29:00Z",
+      "source": "The Register",
+      "confirmed_by": 1,
+      "summary": "Not much Christmas cheer for staff at chipmaker's datacenter business."
+    },
+    {
+      "title": "'Techflation' will swallow much of next year's IT budget increases",
+      "url": "https://www.theregister.com/on-prem/2026/12/18/techflation-will-swallow-much-of-next-years-it-budget-increases/5317619",
+      "date": "2026-12-18T12:29:00Z",
+      "source": "The Register",
+      "confirmed_by": 1,
+      "summary": "IDC reckons higher prices will absorb 40% of extra spending among firms planning significant rises."
+    },
+    {
       "title": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
       "url": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
       "date": "2026-12-18T12:02:23Z",
       "source": "The Hacker News",
       "confirmed_by": 1,
       "summary": "Flaws in the LiteLLM proxy could let a caller with any valid key take full administrative control of the gateway and read the secrets it holds, including AI provider keys and its master key, the project's maintainers disclosed today in five security advisories. LiteLLM is an open-source AI gateway that sits between a company's applications and its AI model providers, holding the keys for those."
+    },
+    {
+      "title": "Three UK councils suffer disruption amid suspected NemesIIS fallout",
+      "url": "https://www.theregister.com/security/2026/12/18/three-uk-councils-suffer-disruption-amid-suspected-nemesiis-fallout/5317639",
+      "date": "2026-12-18T11:45:00Z",
+      "source": "The Register",
+      "confirmed_by": 1,
+      "summary": "South Cambridgeshire restores services while Cambridge and Huntingdonshire work through remaining outages."
     },
     {
       "title": "Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors",
@@ -1616,6 +1712,30 @@
       "source": "The Hacker News",
       "confirmed_by": 1,
       "summary": "The Apache Software Foundation has fixed 39 security flaws in Apache Traffic Server, an open-source caching proxy that sits in front of websites and content delivery networks. Two of the most serious let an attacker slip hidden requests past the proxy, and a third makes it skip IP-based access rules in some 10.2.x configurations. The fixes are in versions 9.2.17 and 10.2.2, released on."
+    },
+    {
+      "title": "Enterprises eye PostgreSQL escape route from Oracle",
+      "url": "https://www.theregister.com/databases/2026/12/18/enterprises-eye-postgresql-escape-route-from-oracle/5317213",
+      "date": "2026-12-18T11:00:00Z",
+      "source": "The Register",
+      "confirmed_by": 1,
+      "summary": "Survey finds strong interest in open source database, but skills gaps and application compatibility complicate the move."
+    },
+    {
+      "title": "When changing a Windows network setting could set your laptop on fire",
+      "url": "https://www.theregister.com/offbeat/2026/12/18/when-changing-a-windows-network-setting-could-set-your-laptop-on-fire/5317284",
+      "date": "2026-12-18T10:15:00Z",
+      "source": "The Register",
+      "confirmed_by": 1,
+      "summary": "One developer needed ten computers to fix a bug with a hardware body count."
+    },
+    {
+      "title": "Blue Badge holders' personal details exposed in parking supplier breach",
+      "url": "https://www.theregister.com/security/2026/12/18/blue-badge-holders-personal-details-exposed-in-parking-supplier-breach/5317266",
+      "date": "2026-12-18T09:30:00Z",
+      "source": "The Register",
+      "confirmed_by": 1,
+      "summary": "APCOA warns customers addresses, vehicle registrations, and transaction histories affected, but payment data untouched."
     },
     {
       "title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
@@ -1676,12 +1796,28 @@
   ],
   "finance": [
     {
+      "title": "Podsumowanie tygodnia - Nasdaq odrabia straty",
+      "url": "https://strefainwestorow.pl/blog/podsumowanie-sesji/podsumowanie-tygodnia-nasdaq-odrabia-straty",
+      "date": "2026-12-20T18:34:34Z",
+      "source": "Strefa Inwestorów",
+      "confirmed_by": 1,
+      "summary": "Podsumowanie tygodnia - Nasdaq odrabia straty Paweł Biedrzycki ndz., 20.12.2026 Nasdaq DAX WIG WIG-banki WIG.Games USDPLN Wstęp do wpisu Podsumowanie tygodnia 14 - 18 grudnia 2026: #Nasdaq, #DAX, #WIG, #WIGBanki, #WIGGames, #USDPLN, spółki portfelowe, spółki godne uwagi Podsumowanie tygodnia - Nasdaq odrabia straty Paweł Biedrzycki."
+    },
+    {
       "title": "Tajemnicza choroba, która nie daje spać. Czy zaatakował nas nowy wirus? Czy grozi nam epidemia? - Forsal.pl",
       "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOaGQwcWk4NFM2VUthdEpDc08ySVU5QUpucWFVLXB6WkNPS2pMbTJRRnhacTlqNElVT2RqcWtQd2V3N1dqWnljYm9pN1ZQQlJYUGROYUFOektRMDlvMmVnX3pOdi03YVBnS2pPdXYtWGMwQWxwTHB0M1RPRGMzZ29Lc3VhQzZnSTlBNUV5OTJJVnJqNGlCN0F0X0dIVG1wY2ViQnNGSW5WSWRCcGh4bWM2YnBHZ2hyR25tcnNCNWZHRzcwM25iYVN2bW9wajgwNl9tR0pXN1ZqckZZQkk4b1BSczNVSQ?oc=5",
       "date": "2026-12-20T17:45:16Z",
       "source": "Forsal.pl",
       "confirmed_by": 1,
       "summary": "Tajemnicza choroba, która nie daje spać. Czy zaatakował nas nowy wirus? Czy grozi nam epidemia?"
+    },
+    {
+      "title": "Szczyt hossy za nami? Czas sprzedawać akcje i kupować obligacje skarbowe - Piotr Osiecki | Procent Składany",
+      "url": "https://strefainwestorow.pl/wideo/piotr-osiecki-podcast",
+      "date": "2026-12-20T17:36:36Z",
+      "source": "Strefa Inwestorów",
+      "confirmed_by": 1,
+      "summary": "Szczyt hossy za nami? Czas sprzedawać akcje i kupować obligacje skarbowe - Piotr Osiecki | Procent Składany Paweł Biedrzycki ndz., 20.12.2026 Kanał Strefa Inwestorów Podcast Podcast Procent Składany Treść Rok temu Piotr Osiecki przekonywał, że 2026 będzie rokiem sprzedawania ryzykownych aktywów. Dziś, po nerwowym roku na Nasdaqu, złocie i rynku obligacji, podtrzymuje tę tezę jeszcze mocniej."
     },
     {
       "title": "Atrakcyjne mieszkania tylko \"spod lady\". Nie znajdziesz na portalach, a tam - Forbes",
@@ -1722,6 +1858,14 @@
       "source": "Forbes Polska",
       "confirmed_by": 1,
       "summary": "„Kontroferta jest jak plaster na złamaną nogę”. Awans i podwyżka od szefa po groźbie odejścia? Podziękuj Forbes."
+    },
+    {
+      "title": "Impuls i korekta - 20 grudnia 2026",
+      "url": "https://strefainwestorow.pl/impuls-i-korekta/impuls-i-korekta-20-grudnia-2026",
+      "date": "2026-12-20T10:58:50Z",
+      "source": "Strefa Inwestorów",
+      "confirmed_by": 1,
+      "summary": "Impuls i korekta - 20 grudnia 2026 tchoman ndz., 20.12.2026 Treść Wig rysując ABC na razie odbił się od wsparcia. Tak to powinno wyglądać. Innym pytaniem jest czy cała struktura korygująca jest już zakończona i teraz indeks znów będzie szedł do góry włącznie z wybiciem maksimów?, czy jednak przerodzi się w coś bardziej rozbudowanego?"
     },
     {
       "title": "Drugi dzień świąt w sobotę. Pracownikom należy się dodatkowy dzień wolny - Forsal.pl",
@@ -1844,28 +1988,20 @@
       "summary": "Kto jest najbogatszy w Europie? Jak nie dać się nabrać na „rankingi PKB” Forsal.pl."
     },
     {
+      "title": "W poszukiwaniu sygnałów - 19 grudnia 2026 - Dzień zmiany serii z dużymi obrotami i odbiciem, SWIG80 bliski wejścia w tygodniowy trend wzrostowy",
+      "url": "https://strefainwestorow.pl/blog/w-poszukiwaniu-sygnalow/w-poszukiwaniu-sygnalow-19-grudnia-2026-dzien-zmiany-serii-z-duzymi",
+      "date": "2026-12-19T12:27:42Z",
+      "source": "Strefa Inwestorów",
+      "confirmed_by": 1,
+      "summary": "W poszukiwaniu sygnałów - 19 grudnia 2026 - Dzień zmiany serii z dużymi obrotami i odbiciem, SWIG80 bliski wejścia w tygodniowy trend wzrostowy Ewa sob., 19.12.2026 Wstęp Indeksy GPW, #DAX, Indeksy USA, #Ropa, #Miedź, #usdpln, #Eurpln, Spółki wcześniej sygnalizowane, Kącik życzeń W poszukiwaniu sygnałów - 19 grudnia 2026 - Dzień zmiany serii z dużymi obrotami i odbiciem, SWIG80 bliski wejścia w tygodniowy trend wzrostowy Ewa."
+    },
+    {
       "title": "Komponenty indeksu WIG-MEDIA - BiznesRadar",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPcmNyalpMN2NEUE1oMEQzTTg4NC1BZTJTOF9xbjU1RnM3a1JBUGN4YVh3Mnl5a2Z3eXhjZ0c2R0VtRVdiWlVMNEhRbGpraUFxU1h2anl4YW5IZF9NUGl0NkotdS1ZcDRXMTRjWjVzY0EwYU1NbGQ2TlFDR3NOcE8zWFduNDE?oc=5",
       "date": "2026-12-19T12:17:52Z",
       "source": "Biznesradar",
       "confirmed_by": 1,
       "summary": "Komponenty indeksu WIG-MEDIA BiznesRadar."
-    },
-    {
-      "title": "Najdłuższa nazwa ulicy w Polsce ma aż 92 znaki. Najkrótsza zaledwie jeden - Forsal.pl",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPc2pVcGZBNTkyV0xmUDJNQkpDdFU3UlBnUHJfOFA1NW9LakJkMVp2OHBmYkhaM3Q1SjJ5bUNGVGhvMzF6b1VkUTBWTXJXMjlBeTl4WjFnNGF1OXN2MFB1Z2YybTBFVzE3MjZSS3FmcHlMbGJfa1JPb2dXeEtNeWVrUGxvZmdJWjl4aFJING9LMkVncTdjcU1BNnhBS1B3SU5ScW5zWTJRR3p0QW82U2p6SWdia3VwekFBRkE?oc=5",
-      "date": "2026-12-19T09:48:58Z",
-      "source": "Forsal.pl",
-      "confirmed_by": 1,
-      "summary": "Najdłuższa nazwa ulicy w Polsce ma aż 92 znaki. Najkrótsza zaledwie jeden Forsal.pl."
-    },
-    {
-      "title": "Biznes, Gospodarka, Świat - Forsal.pl",
-      "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE5FdVNSYXBBeTRlbmt1dTdZV1dxUmVscS1GNmlCZVdaRWlaYmVnUmFkQ3h6eWxDSjNBdkcyUWpQMA?oc=5",
-      "date": "2026-12-19T06:59:56Z",
-      "source": "Forsal.pl",
-      "confirmed_by": 1,
-      "summary": "Biznes, Gospodarka, Świat Forsal.pl."
     },
     {
       "title": "500 dni prezydentury Nawrockiego. Tak wypada realizacja obietnic",
@@ -1916,6 +2052,22 @@
       "summary": "Wiadomości OW20L264475 GPW - ORGANIZATOR OBROTU BiznesRadar."
     },
     {
+      "title": "Polska wymienia liczniki prądu. Szansa na niższe rachunki, ale i większe ryzyko cyberataków",
+      "url": "https://300gospodarka.pl/news/polska-wymienia-liczniki-pradu-szansa-na-nizsze-rachunki-ale-i-wieksze-ryzyko-cyberatakow",
+      "date": "2026-12-18T22:55:00Z",
+      "source": "300Gospodarka",
+      "confirmed_by": 1,
+      "summary": "Ponad 11,7 mln liczników energii elektrycznej działających w Polsce na początku października 2026 r. umożliwiało zdalny odczyt zużycia prądu. To już 60 proc."
+    },
+    {
+      "title": "9,1 mld zł zaległości przed świątecznym szczytem. Hurtownicy odpowiadają za połowę",
+      "url": "https://300gospodarka.pl/news/91-mld-zl-zaleglosci-przed-swiatecznym-szczytem-hurtownicy-odpowiadaja-za-polowe",
+      "date": "2026-12-18T22:26:45Z",
+      "source": "300Gospodarka",
+      "confirmed_by": 1,
+      "summary": "Długi handlu przekroczyły 9,1 mld zł. Aż 97 proc. przedsiębiorstw handlowych sprzedających z odroczonym terminem płatności ma kontrahentów, którzy regulują należności po czasie."
+    },
+    {
       "title": "Notowania Gold Spot - Złoto (GC.FUT) - BiznesRadar",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9mb1pscGRLMHh2YlBNSno4anZ2SkZUVzRyS3ZFYjdZem1wZ21TMnJtbjhHbFdkekE2YWFGU3hFMVBqUEVKcTJEMzFES1QzQkppWEJEZkViNHN2T28?oc=5",
       "date": "2026-12-18T21:59:53Z",
@@ -1924,20 +2076,12 @@
       "summary": "Notowania Gold Spot - Złoto (GC.FUT) BiznesRadar."
     },
     {
-      "title": "Notowania USD/PLN 1:1 - dolar/złoty (USDPLN) - BiznesRadar",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9jb19zd0k2SzBSV3h6VG16SGRObG9COHl3NkRfRlFQdEZPZkdkS0ZoS1liWVFVNHhGNWlueXVCVUthR0RTSERNVURGS1hKQW41SnpuQXZR?oc=5",
-      "date": "2026-12-18T21:59:42Z",
-      "source": "Biznesradar",
+      "title": "Polakom szkoda pieniędzy na fajerwerki. Argument budżetowy wygrywa z troską o zwierzęta",
+      "url": "https://300gospodarka.pl/news/polakom-szkoda-pieniedzy-na-fajerwerki-argument-budzetowy-wygrywa-z-troska-o-zwierzeta",
+      "date": "2026-12-18T21:40:56Z",
+      "source": "300Gospodarka",
       "confirmed_by": 1,
-      "summary": "Notowania USD/PLN 1:1 - dolar/złoty (USDPLN) BiznesRadar."
-    },
-    {
-      "title": "Notowania RBIFS2OIL3 RAIFFEISEN BANK INTERNATIONAL - BiznesRadar",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB3dzNMSVE4UFFua1k4QS1NQjdUbWpwRmFkWHNkS0s5cTZDTlRFS1lqRkVuVy1pRkFuOVhkUy00dUpsRHgzUlNtYWUzRXJFWEYzZ1JtZDA0X0dSNzQ?oc=5",
-      "date": "2026-12-18T21:26:20Z",
-      "source": "Biznesradar",
-      "confirmed_by": 1,
-      "summary": "Notowania RBIFS2OIL3 RAIFFEISEN BANK INTERNATIONAL BiznesRadar."
+      "summary": "Aż 74 proc. Polaków nie zamierza odpalać fajerwerków podczas tegorocznej nocy sylwestrowej – wynika z październikowego badania przeprowadzonego na zlecenie Rankomat.pl. Co ciekawe, argument finansowy nieznacznie wyprzedza troskę o zwierzęta wśród powodów rezygnacji z tej formy świętowania."
     },
     {
       "title": "Komunikat ESPI Lichthund Spółka Akcyjna (lichthund): Zawarcie aneksu do umowy wydawniczej na grę Food Truck Empire z Sold Out Sales and Marketing Limited (Fireshine) - StockWatch.pl",
@@ -1948,12 +2092,12 @@
       "summary": "Komunikat ESPI Lichthund Spółka Akcyjna (lichthund): Zawarcie aneksu do umowy wydawniczej na grę Food Truck Empire z Sold Out Sales and Marketing Limited (Fireshine) StockWatch.pl."
     },
     {
-      "title": "Wiadomości OW20X264575 GPW - ORGANIZATOR OBROTU - BiznesRadar",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1SX1pmaHlYanBKX0pybnNfMEotMkZiZ0pDOUEyaG8yNHF3U1hXNW9PekJlWW5TbUhJQnhGWV9hZDhyTmVjWkprT1Y1SEJDanFoWnNUdlZ2MTJ2elpDZ1E?oc=5",
-      "date": "2026-12-18T16:45:43Z",
-      "source": "Biznesradar",
+      "title": "Kary dopiero w 2028 r., ale obowiązkowy KSeF już od stycznia. Małe firmy stracą ostatni wyjątek",
+      "url": "https://300gospodarka.pl/news/kary-przesuniete-ale-obowiazek-zostaje-male-firmy-w-ksef-od-2027-roku",
+      "date": "2026-12-18T18:55:37Z",
+      "source": "300Gospodarka",
       "confirmed_by": 1,
-      "summary": "Wiadomości OW20X264575 GPW - ORGANIZATOR OBROTU BiznesRadar."
+      "summary": "Od 1 stycznia 2027 r. obowiązek wystawiania faktur w Krajowym Systemie e-Faktur obejmie także najmniejsze firmy, które dotąd mogły wystawiać faktury poza systemem dzięki miesięcznemu limitowi 10 tys. zł brutto."
     },
     {
       "title": "Forum giełdowe StockWatch.pl: PEPCO - StockWatch.pl",
@@ -1962,6 +2106,14 @@
       "source": "StockWatch.pl",
       "confirmed_by": 1,
       "summary": "Forum giełdowe StockWatch.pl: PEPCO StockWatch.pl."
+    },
+    {
+      "title": "CDPROJEKT [CDR] - StockWatch.pl",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE03RW1qaDVMUXF5bDc4UU56MjV5cW5YUGRMZkEwNDdOa1pTUTJ2Q3ZZempVWGZjd19ZbHNReGEwUFVHRUF5bUNDemlkSTBMYXZLRkpnMG5pZnJRVGxnY1k3RFNxcTZFU1J0cnlsbXUzalc4QnA3elhz?oc=5",
+      "date": "2026-12-18T16:01:00Z",
+      "source": "StockWatch.pl",
+      "confirmed_by": 1,
+      "summary": "CDPROJEKT [CDR] StockWatch.pl."
     },
     {
       "title": "SYNEKTIK [SNT] - StockWatch.pl",
@@ -1996,22 +2148,6 @@
       "summary": "Forbes Ukraine - Forbes - wiadomości gospodarcze i finansowe Forbes."
     },
     {
-      "title": "Odpoczynek w ogrodzie na dachu? Już nie tylko w drogich hotelach - Forbes",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPcWFGTmlNY2FRVEQ2UzU4MzdDcGp2ME9OVHVvX2JvUlh0VzdEUnV0S0hOZDdhcFNuQktYQjNLQWcyWlZGak90Tm1Td0JRU2t0MGowZm1FZERaMWd1bWctSUwwaGVabF82a1RQcXhubllxcXRmN293NXREejlqNjhPeXpYTEsyRlZOS2JxSnotajZ1ckFnMFZpWFppNFZGLTdRbTRXU3hzNjdwZUlndE4w?oc=5",
-      "date": "2026-12-18T14:35:00Z",
-      "source": "Forbes Polska",
-      "confirmed_by": 1,
-      "summary": "Odpoczynek w ogrodzie na dachu? Już nie tylko w drogich hotelach Forbes."
-    },
-    {
-      "title": "Więcej cennego czasu na wodzie: przemyślany design jachtów Alfastreet - Forbes",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNeTVnTWRxZzJvSVAwRDJBTDloa0hzQmdOU2MxSEozU05US3JXSHRsYnk1dUJQR0tMUG1PQkExWERTUHdNTDdIbmpIREJQLXlaZjctREMtazN2Z0psUF9hTl8zeHdmMXhiVDVSb2c2Q2ozeWNrU25GVDZ2aFY3elZuMkEzc1dPMklNWEl6SUJ3Qi0zMnM2c3dHeWhGVTVCWnFvajhlaHYwNUw?oc=5",
-      "date": "2026-12-18T13:59:00Z",
-      "source": "Forbes Polska",
-      "confirmed_by": 1,
-      "summary": "Więcej cennego czasu na wodzie: przemyślany design jachtów Alfastreet Forbes."
-    },
-    {
       "title": "Ceny paliw przed świętami. Benzyna lekko w dół, olej napędowy może zdrożeć - StockWatch.pl",
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNc0VHNkN5VUxFT0FFc2ZlajNHbVdIZThvSzZlbzN1Sm5XanNKS2loVGRjQmsyZW00ZGpBOXlrNnZxYTNwY2R2UHJOc0VFN3hNNndBOUtTOXIzN25Fa0NlQWhTaXVyczBxSVh6cU1pZUtGbVFwWTVIT2pyd095RU40dk0yM3FETGdrUVNYbzFURDdSb0ZKWkRnRExockcybUE?oc=5",
       "date": "2026-12-18T13:57:21Z",
@@ -2020,60 +2156,44 @@
       "summary": "Ceny paliw przed świętami. Benzyna lekko w dół, olej napędowy może zdrożeć StockWatch.pl."
     },
     {
-      "title": "Rentowność obligacji wraca nad 6 proc. Zła wróżba na 2027? - StockWatch.pl",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPYng0S0xpNVFzZkV3djZMWkdIcUIwOWZlMzJyV3lSSlRGR2RQdGQycmI2UnVfdUhkal80NWtIYzZMR2ttb0hMaDV2NFZ0cW1hU2hzeTIzZlZWQkt5d05qQ2Jqc2tUSk8wMll4VXJNMDBEMEZCN2pQSXpXNjNvR3dzU2FlSEZxNUNUZjdmS3oxTlZxMElVcm5WUXp5LVotRjdZMVE2WUxmZVRBNDhVOGJ1OHN3?oc=5",
-      "date": "2026-12-18T13:55:16Z",
-      "source": "StockWatch.pl",
+      "title": "Signius zadebiutował na NewConnect. Kurs akcji gwałtownie spadł",
+      "url": "https://strefainwestorow.pl/debiut-ipo/signius-debiut-newconnect-2026",
+      "date": "2026-12-18T10:05:35Z",
+      "source": "Strefa Inwestorów",
       "confirmed_by": 1,
-      "summary": "Rentowność obligacji wraca nad 6 proc. Zła wróżba na 2027? StockWatch.pl."
+      "summary": "Signius zadebiutował na NewConnect. Kurs akcji gwałtownie spadł Piotr Kwestarz pt., 18.12.2026 Kanał Strefa Inwestorów Treść W piątek na rynku NewConnect zadebiutowała spółka Signius, dostawca rozwiązań do elektronicznego podpisywania i pieczętowania dokumentów oraz zdalnej weryfikacji tożsamości. Kurs akcji po pierwszych kilku minutach notowań spadł o kilkadziesiąt procent.Signius rozpoczął notowania na rynku NewConnect w piątek 18 grudnia 2026 r."
     },
     {
-      "title": "PGE zmienia partnera w Baltica 3. Kim jest Skyborn? - StockWatch.pl",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQdWhPd0s0cFo0dHp0Y3ZOWm40blduZEFFWktPakVxT2t4VmpmR0FhYWt0WGxEYmJKOVVTeWhTc0xnSHBwdUlBazFrVFNSM2xpYTM2clJrQlk4VkxnZHBTRHd1WThjTXdGQTZManExU25jWlJyQ0JRU2x2SGYtQ0NhejhXWWc?oc=5",
-      "date": "2026-12-18T13:09:54Z",
-      "source": "StockWatch.pl",
+      "title": "5 spółek, które biura maklerskie najczęściej polecają na 2027 rok",
+      "url": "https://strefainwestorow.pl/analizy/najlepsze-spolki-2027",
+      "date": "2026-12-18T09:39:39Z",
+      "source": "Strefa Inwestorów",
       "confirmed_by": 1,
-      "summary": "PGE zmienia partnera w Baltica 3. Kim jest Skyborn? StockWatch.pl."
+      "summary": "5 spółek, które biura maklerskie najczęściej polecają na 2027 rok Paweł Biedrzycki pt., 18.12.2026 Kanał Strefa Inwestorów Top Picks 2027 Treść Trwa sezon strategii na 2027 rok. Zebraliśmy top picks pięciu biur maklerskich: Trigon DM, Noble Securities, Erste, mBanku i DM BOŚ. Na ich listach jest ok."
     },
     {
-      "title": "Analiza Decora: Sprzedaż rośnie, surowce zjadają marżę - StockWatch.pl",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPNUFmeW1zWVp2cGdpc0ViYlo4cGZ6RHJSX24tbEJfVk5kVFVOT09MSmpudVVrb1FuMkVqMVZUQXlPX094ZmNWRm42US1aZC1kMGE0a0I5NEVYNzg3UUhlT2k0cDFZYzZWN1JHY2VTRVBEWGZ1NDdDUUl2OHNEMXRZSDQyWUtwbENIQkpzbTc3VU12QTVRZnMzekhYWlZnT3cyQUs2aA?oc=5",
-      "date": "2026-12-18T12:57:49Z",
-      "source": "StockWatch.pl",
+      "title": "Dni bez sesji na niemieckiej giełdzie w 2027 r. Kiedy inwestorzy na Börse Frankfurt będą mieli wolne?",
+      "url": "https://strefainwestorow.pl/wydarzenia/dni-bez-sesji-niemcy-borse-frankfurt-2027",
+      "date": "2026-12-18T09:13:14Z",
+      "source": "Strefa Inwestorów",
       "confirmed_by": 1,
-      "summary": "Analiza Decora: Sprzedaż rośnie, surowce zjadają marżę StockWatch.pl."
+      "summary": "Dni bez sesji na niemieckiej giełdzie w 2027 r. Kiedy inwestorzy na Börse Frankfurt będą mieli wolne? Piotr Kwestarz pt., 18.12.2026 Kanał Strefa Inwestorów Treść Podobnie jak w poprzednich latach, dni przerwy od handlu na Börse Frankfurt są nieliczne, jednak ich daty warto znać."
     },
     {
-      "title": "Analiza Auto Partner: Młodszy brat zarabia szybciej niż starszy - StockWatch.pl",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPWWtUTE4wX3U4Smx0OW9HMUo2ODVQcU0tNl9LQkRLTEdITXRfQW5kTV9fbjFWUldvR0FMZHFyYUl5RDE2MkhVWk5IcTBYR3A1ekFLOC1RR1ZKaUlpTjB3RUhuZWxkUFVsYkJlY19xbzQ4emhEZDJodW5KWVZvc05JRUJQUjVKMjBaY0hjYUgwY3BDdEhkbk1idW5KbnVjYnJ5Z0NJcHEzTEc1ZllVME9kZEhR?oc=5",
-      "date": "2026-12-18T12:46:47Z",
-      "source": "StockWatch.pl",
+      "title": "Portal DOM, zakaz podwyżek i wyższy zwrot rezerwacji. Nowelizacja ustawy deweloperskiej",
+      "url": "https://strefainwestorow.pl/nieruchomosci/rzad-zaostrza-przepisy-ustawa-deweloperska",
+      "date": "2026-12-18T07:30:00Z",
+      "source": "Strefa Inwestorów",
       "confirmed_by": 1,
-      "summary": "Analiza Auto Partner: Młodszy brat zarabia szybciej niż starszy StockWatch.pl."
+      "summary": "Portal DOM, zakaz podwyżek i wyższy zwrot rezerwacji. Nowelizacja ustawy deweloperskiej Wioletta Hass pt., 18.12.2026 Kanał Strefa Inwestorów ustawa dewloperska nowelizacja ustawy deweloperskiej ochrona praw nabywcy mieszkania rynek mieszkaniowy portal DOM deweloper ceny mieszkań Treść Rada Ministrów przyjęła projekt nowelizacji ustawy deweloperskiej. Wśród najważniejszych zmian należy wymienić zakaz podwyższania ceny po podpisaniu umowy, większą ochronę przy wadach nieruchomości oraz wyższy zwrot opłaty rezerwacyjnej.Rząd przyjął projekt ustawy, której celem jest zwiększenie przejrzystości rynku mieszkaniowego i ułatwienie kupującym podejmowania świadomych decyzji."
     },
     {
-      "title": "Komentarz rynkowy DPD Polska: szczyt paczkowy 2026 – wysokie koszty niskiej ceny",
-      "url": "https://www.money.pl/gospodarka/komentarz-rynkowy-dpd-polska-szczyt-paczkowy-2026-wysokie-koszty-niskiej-ceny-7362930380954080a.html",
-      "date": "2026-12-18T10:48:46Z",
-      "source": "Money.pl",
+      "title": "Mieli konkurować ceną, ale się dogadali. UOKiK ukarał dziesięć firm",
+      "url": "https://300gospodarka.pl/news/mieli-konkurowac-cena-ale-sie-dogadali-uokik-ukaral-dziesiec-firm",
+      "date": "2026-12-17T22:30:22Z",
+      "source": "300Gospodarka",
       "confirmed_by": 1,
-      "summary": "Szczyt sezonu paczkowego to dla małych i średnich firm czas, w którym decyzje o wyborze dostawców i przewoźników przechodzą najtrudniejszy test. Zamówień jest więcej, czasu na ich realizację mniej, a każde opóźnienie uderza w sprzedaż w okresie, który dla wielu firm przesądza o wyniku całego roku. To wtedy najlepiej widać, ile naprawdę kosztuje wybór oparty wyłącznie na cenie."
-    },
-    {
-      "title": "Ile kosztuje euro? Kurs euro do złotego PLN/EUR 18.12.2026",
-      "url": "https://www.money.pl/pieniadze/ile-kosztuje-euro-kurs-euro-do-zlotego-pln-eur-18-12-2026-7362862288636160a.html",
-      "date": "2026-12-18T06:03:23Z",
-      "source": "Money.pl",
-      "confirmed_by": 1,
-      "summary": "Kurs euro - 18.12.2026. W piątek za jedno euro (EUR) trzeba zapłacić 4.4453 zł."
-    },
-    {
-      "title": "Ile kosztuje dolar? Kurs dolara do złotego PLN/USD 18.12.2026",
-      "url": "https://www.money.pl/pieniadze/ile-kosztuje-dolar-kurs-dolara-do-zlotego-pln-usd-18-12-2026-7362862263433472a.html",
-      "date": "2026-12-18T06:03:17Z",
-      "source": "Money.pl",
-      "confirmed_by": 1,
-      "summary": "Kurs dolara - 18.12.2026. W piątek za jednego dolara (USD) trzeba zapłacić 4.1403 zł."
+      "summary": "Prezes Urzędu Ochrony Konkurencji i Konsumentów (UOKiK) nałożył ponad 62,5 mln zł kar na dziesięciu przewoźników autobusowych działających w aglomeracji śląskiej. Według Urzędu przedsiębiorcy zawarli zmowę przetargową, dzięki której zamiast konkurować ceną, podzielili między siebie zamówienie publiczne o wartości ponad 1,3 mld zł. Na takim porozumieniu mogli stracić podatnicy, którzy współfinansują funkcjonowanie transportu publicznego."
     }
   ],
   "critical_alerts": [
@@ -2245,6 +2365,10 @@
     {
       "sector": "Sektor energetyczny/surowcowy",
       "instrument": "np. ETF Energy Select Sector (XLE)"
+    },
+    {
+      "sector": "Sektor cyberbezpieczeństwa",
+      "instrument": "np. ETF Global X Cybersecurity (BUG)"
     }
   ],
   "sp500_trend": {
@@ -2382,7 +2506,7 @@
       27661.43,
       27749.69,
       27709.26,
-      30483.15,
+      30469.91,
       27930.04,
       28234.04,
       28218.36,
@@ -2391,81 +2515,81 @@
       28294.39,
       28203.83,
       28555.17,
-      31400.75,
+      31387.11,
       28590.53,
       28538.61,
       28515.01,
       28464.47,
-      30912.87,
+      30899.45,
       28242.11,
       28493.29,
       28421.66,
       28189.4,
-      30723.4,
+      30710.06,
       28165.64,
       28207.97,
       27574.93,
       27784.38,
-      31045.64,
+      31032.16,
       28457.79,
       28810.03,
       28721.02,
       28756.22,
-      32156.2,
+      32142.23,
       28863.51,
       28775.88,
       28927.16,
       29131.49,
-      32272.75,
+      32258.74,
       28817.05,
       28699.19,
       28479.44,
       28209.41,
-      31811.03,
+      31797.22,
       28224.82,
       28283.18,
       28365.78,
       28731.45,
-      31966.02,
+      31952.13,
       28617.88,
       28533.69,
       28624.79,
       28783.13,
-      31994.37,
+      31980.48,
       28449.73,
       28313.03,
       28272.33,
-      31738.95,
+      31725.17,
       28610.74,
       28516.81,
       28689.18,
       28973.08,
-      31712.09,
+      31698.32,
       29405.7,
       29484.82,
       29623.98,
       29635.24,
-      32097.21,
+      32083.27,
       29519.82,
       29522.76,
       29455.9,
       29822.64,
-      32011.45,
+      31997.55,
       30354.09,
       30351.68,
       30482.76,
       30296.55,
-      32379.62,
+      32365.55,
       30665.59,
       30447.58,
       30132.97,
       30153.2,
-      31749.15,
+      31735.36,
       29945.78,
       29988.32,
       30052.05,
       29865.61,
-      31600.92,
+      31587.19,
       30100.92,
       30418.01,
       30609.55,
