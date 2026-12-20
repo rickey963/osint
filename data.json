@@ -1,6 +1,14 @@
 {
-  "last_updated": "2026-12-20T18:40:24Z",
+  "last_updated": "2026-12-20T18:49:56Z",
   "poland": [
+    {
+      "title": "Były minister klimatu o pułapce ETS. \"Nikt już tego nie rozumie\"",
+      "url": "https://businessinsider.com.pl/gospodarka/byly-polski-minister-o-pulapce-ets-tego-boi-sie-bruksela/dveql1g",
+      "date": "2026-12-20T18:30:33Z",
+      "source": "Business Insider Polska",
+      "confirmed_by": 1,
+      "summary": "— ETS jest węzłem gordyjskim europejskiej polityki klimatycznej — mówi w Onet Rano Finansowo Michał Kurtyka, były minister klimatu w rządzie Mateusza Morawieckiego. Z jednej strony system handlu uprawnieniami do emisji CO2 coraz mocniej obciąża europejski przemysł, z drugiej zapewnia państwom członkowskim wpływy budżetowe, z których trudno zrezygnować."
+    },
     {
       "title": "Napiwek płacisz kartą? Nie wszystko trafia do kelnera",
       "url": "https://businessinsider.com.pl/prawo/podatki/napiwki-placone-karta-kto-rozlicza-podatek-restauracja-czy-kelner/8l863n5",
@@ -176,14 +184,6 @@
       "source": "Business Insider Polska",
       "confirmed_by": 1,
       "summary": "Rosyjskie operacje wymierzone w Polskę opierają się głównie na tanich \"jednorazowych agentach\", a nie na funkcjonariuszach rosyjskiego wywiadu — ocenia minister koordynator służb specjalnych Tomasz Siemoniak w rozmowie z dziennikiem \"New York Times\"."
-    },
-    {
-      "title": "Masz 10 tys. zł oszczędności? Ekspert podpowiada, jak je mądrze zainwestować",
-      "url": "https://businessinsider.com.pl/poradnik-finansowy/oszczedzanie/masz-wolne-10-tys-zl-ekspert-podpowiada-jak-najlepiej-je-zainwestowac/h9g0klk",
-      "date": "2026-12-20T08:50:23Z",
-      "source": "Business Insider Polska",
-      "confirmed_by": 1,
-      "summary": "10 tys. zł na koncie. Dla jednych to pierwsze oszczędności, dla innych kapitał, który od dawna czeka na dobry pomysł."
     },
     {
       "title": "Melania Trump ostro do republikańskiego kongresmena. \"Miej tyle godności\" - Polskie Radio 24",
@@ -830,6 +830,14 @@
       "summary": "A water crisis in the Amazon tests Brazil’s reliance on hydropower as data centers expand AP News."
     },
     {
+      "title": "US military kills 4 in strike on alleged drug boat in Caribbean while 3 survive in eastern Pacific - AP News",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNU2RYVU9QMU96TWN3OVB5eUVIMTdmT0FrNEpIS0pBZzMzMVdQWHN6QkVUeml6M3hfSmk0SGFoQVcyNVFncnczaEhkTE16dGczLW5TZ3k3ckJqR1R4YnctTjZvdGgwOVJPMzBTT0lGU201RnRZREE5TTRPUGpWWmt5dzRlM195S2pOY0x0UE5jX3BjRzB4ak95WmNyQzZxcGZrTHZxa2VaZHROelU?oc=5",
+      "date": "2026-12-20T13:23:00Z",
+      "source": "Associated Press",
+      "confirmed_by": 1,
+      "summary": "US military kills 4 in strike on alleged drug boat in Caribbean while 3 survive in eastern Pacific AP News."
+    },
+    {
       "title": "Senate refuses to confirm Trump’s nominee for critical watchdog agency - AP News",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQejdNR2xxajBCaWRLdHRXeWwwOTZTbC1qMHBGcUZMREZGN3lNZklmbjl1RU0ydXFkRDlCMXg5eWIwd3cwQnhMYXRyMDFyMHpCZVE3TzFhM3ctWHZrR3hiLVVUcTFuZE1xUTlFb0xqWGhvUU4wVUR6ZDNxb2pneDA3RzEtcU95ZGdLWVV1NVBESU9tM3Uxc0hTdExuMUxyYjRzdXJsZUdIQVBhalVLSEpBN2VB?oc=5",
       "date": "2026-12-20T12:23:00Z",
@@ -996,14 +1004,6 @@
       "source": "Associated Press",
       "confirmed_by": 1,
       "summary": "Major US retailers pull AI chatbot toys after consumer tests yield sex talk and dangerous advice AP News."
-    },
-    {
-      "title": "MLB Commissioner Rob Manfred sends memo to clubs that special Pride Night uniforms no longer allowed - AP News",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOYUMtVjU1UkhaWlRFOERKRmtoUUhhTFU0dkl6dG9hUm9pZE9QalIzb29aWWR2eW80Y2xwV24yT2FrRFFGMFlickRSVjQ0MWJZeDVFcmZVUk9yNzh0em5xLURWTG5CUXUta3VEeHlnQUl4VjB1bTExMmZPYUFORHU5VktfQzVScEpaZm9LTA?oc=5",
-      "date": "2026-12-19T02:54:52Z",
-      "source": "Associated Press",
-      "confirmed_by": 1,
-      "summary": "MLB Commissioner Rob Manfred sends memo to clubs that special Pride Night uniforms no longer allowed AP News."
     }
   ],
   "technology": [
@@ -1024,12 +1024,28 @@
       "summary": "Naukowcy alarmują, że na uskoku Alpine Fault wzdłuż Alp Południowych w Nowej Zelandii w kolejnych dekadach może dojść do trzęsienia ziemi o magnitudzie 8.0. Ze względu na cykliczność dużych pęknięć na tym uskoku geolodzy oceniają, że tak silny wstrząs jest tylko kwestią czasu."
     },
     {
+      "title": "Luxir: Open-source, Full-text, vector and faceted search with analytics engine",
+      "url": "https://luxir.org/",
+      "date": "2026-12-20T17:54:24Z",
+      "source": "Hacker News",
+      "confirmed_by": 1,
+      "summary": "Article URL: https://luxir.org/ Comments URL: https://news.ycombinator.com/item?id=50979538 Points: 5 # Comments: 0."
+    },
+    {
+      "title": "Lode Runner 2099 (now with online vs/coop play)",
+      "url": "https://loderunner2099.techpique.com",
+      "date": "2026-12-20T17:41:43Z",
+      "source": "Hacker News",
+      "confirmed_by": 1,
+      "summary": "Article URL: https://loderunner2099.techpique.com Comments URL: https://news.ycombinator.com/item?id=50979374 Points: 3 # Comments: 0."
+    },
+    {
       "title": "Rozz Games quits the game industry after someone used ChatGPT to clone his game",
       "url": "https://twitter.com/IndieGameJoe/status/2134655237818294442",
       "date": "2026-12-20T17:35:58Z",
       "source": "Hacker News",
       "confirmed_by": 1,
-      "summary": "Article URL: https://twitter.com/IndieGameJoe/status/2134655237818294442 Comments URL: https://news.ycombinator.com/item?id=50979301 Points: 27 # Comments: 11."
+      "summary": "Article URL: https://twitter.com/IndieGameJoe/status/2134655237818294442 Comments URL: https://news.ycombinator.com/item?id=50979301 Points: 37 # Comments: 18."
     },
     {
       "title": "The Senate passes a chip export package of the AI OVERWATCH, MATCH, and Chip Security Acts, which stalled in the defense bill; a House vote is expected Monday (Jake Conley/Yahoo Finance)",
@@ -1038,14 +1054,6 @@
       "source": "Techmeme",
       "confirmed_by": 1,
       "summary": "Jake Conley / Yahoo Finance: The Senate passes a chip export package of the AI OVERWATCH, MATCH, and Chip Security Acts, which stalled in the defense bill; a House vote is expected Monday &mdash; The US Senate early Sunday voted through a package of export control bills in a fast-track process, sending the legislation &hellip;."
-    },
-    {
-      "title": "Moral Deskilling: How AI Weakens the People Who Decide",
-      "url": "https://smarterarticles.co.uk/moral-deskilling-how-ai-quietly-weakens-the-people-who-decide",
-      "date": "2026-12-20T17:13:32Z",
-      "source": "Hacker News",
-      "confirmed_by": 1,
-      "summary": "Article URL: https://smarterarticles.co.uk/moral-deskilling-how-ai-quietly-weakens-the-people-who-decide Comments URL: https://news.ycombinator.com/item?id=50979008 Points: 11 # Comments: 2."
     },
     {
       "title": "Gwiazda Betlejemska pod lupą nauki. MIT nie znalazł kosmicznego wyjaśnienia",
@@ -1069,7 +1077,7 @@
       "date": "2026-12-20T16:57:50Z",
       "source": "Hacker News",
       "confirmed_by": 1,
-      "summary": "Article URL: https://www.kumc.edu/about/news/news-archive/blueberries-brain-health.html Comments URL: https://news.ycombinator.com/item?id=50978800 Points: 26 # Comments: 10."
+      "summary": "Article URL: https://www.kumc.edu/about/news/news-archive/blueberries-brain-health.html Comments URL: https://news.ycombinator.com/item?id=50978800 Points: 47 # Comments: 20."
     },
     {
       "title": "It's already too late",
@@ -1077,7 +1085,7 @@
       "date": "2026-12-20T16:41:00Z",
       "source": "Hacker News",
       "confirmed_by": 1,
-      "summary": "Article URL: https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html Comments URL: https://news.ycombinator.com/item?id=50978627 Points: 403 # Comments: 355."
+      "summary": "Article URL: https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html Comments URL: https://news.ycombinator.com/item?id=50978627 Points: 446 # Comments: 408."
     },
     {
       "title": "Quest Diagnostics says a breach found in October exposed ~2.45M people's data, which may include SSNs, diagnosis codes, lab test results, and insurance IDs (Lawrence Abrams/BleepingComputer)",
@@ -1109,7 +1117,7 @@
       "date": "2026-12-20T15:23:44Z",
       "source": "Hacker News",
       "confirmed_by": 1,
-      "summary": "Article URL: https://www.uab.edu/medicine/cinl/images/KFriston_FreeEnergy_BrainTheory.pdf Comments URL: https://news.ycombinator.com/item?id=50977830 Points: 33 # Comments: 6."
+      "summary": "Article URL: https://www.uab.edu/medicine/cinl/images/KFriston_FreeEnergy_BrainTheory.pdf Comments URL: https://news.ycombinator.com/item?id=50977830 Points: 37 # Comments: 10."
     },
     {
       "title": "Nvidia drwi z twórców Claude’a. „Ograniczanie badań nas dezorientuje”",
@@ -1165,7 +1173,7 @@
       "date": "2026-12-20T14:40:15Z",
       "source": "Hacker News",
       "confirmed_by": 1,
-      "summary": "Article URL: https://github.com/hitxueliang/cancel-without-pain Comments URL: https://news.ycombinator.com/item?id=50977377 Points: 73 # Comments: 4."
+      "summary": "Article URL: https://github.com/hitxueliang/cancel-without-pain Comments URL: https://news.ycombinator.com/item?id=50977377 Points: 76 # Comments: 5."
     },
     {
       "title": "Diament zamienił się w grafit w mikrosekundę. Niezwykły test z pociskiem",
@@ -1232,14 +1240,6 @@
       "summary": "Ile razy dziennie wciskacie kółko myszy? Ja zero i myślę, że wielu z Was. Jeżeli natomiast właśnie pomyśleliście o tym, że za każdym razem, gdy otwieracie link w nowej karcie, to od razu uprzedzam: tej sztuczki na liście nie ma."
     },
     {
-      "title": "Block Anthropic traffic from your websites",
-      "url": "https://github.com/LEXUGE/robotic",
-      "date": "2026-12-20T12:37:23Z",
-      "source": "Hacker News",
-      "confirmed_by": 1,
-      "summary": "Article URL: https://github.com/LEXUGE/robotic Comments URL: https://news.ycombinator.com/item?id=50976255 Points: 1068 # Comments: 443."
-    },
-    {
       "title": "Darmowych gier nigdy za wiele. Odbierz, nim będzie za późno",
       "url": "https://antyweb.pl/darmowych-gier-nigdy-za-wiele-odbierz-nim-bedzie-za-pozno",
       "date": "2026-12-20T12:30:51Z",
@@ -1276,7 +1276,7 @@
       "url": "https://www.techmeme.com/261220/p10#a261220p10",
       "date": "2026-12-20T11:00:16Z",
       "source": "Techmeme",
-      "confirmed_by": 2,
+      "confirmed_by": 1,
       "summary": "Harry McCracken / Fast Company: A look at the Chan Zuckerberg Initiative's Biohub, which released an open-source &ldquo;world model of protein biology&rdquo; in May to advance AI-driven medical research &mdash; &ldquo;You've got to be joking!&rdquo; &mdash; Priscilla Chan is remembering the stunned reaction to a video she and her husband &hellip;."
     },
     {
@@ -1804,6 +1804,14 @@
   ],
   "finance": [
     {
+      "title": "Podsumowanie tygodnia - Nasdaq odrabia straty",
+      "url": "https://strefainwestorow.pl/blog/podsumowanie-sesji/podsumowanie-tygodnia-nasdaq-odrabia-straty",
+      "date": "2026-12-20T18:34:34Z",
+      "source": "Strefa Inwestorów",
+      "confirmed_by": 1,
+      "summary": "Podsumowanie tygodnia - Nasdaq odrabia straty Paweł Biedrzycki ndz., 20.12.2026 Nasdaq DAX WIG WIG-banki WIG.Games USDPLN Wstęp do wpisu Podsumowanie tygodnia 14 - 18 grudnia 2026: #Nasdaq, #DAX, #WIG, #WIGBanki, #WIGGames, #USDPLN, spółki portfelowe, spółki godne uwagi Podsumowanie tygodnia - Nasdaq odrabia straty Paweł Biedrzycki."
+    },
+    {
       "title": "Szczyt hossy za nami? Czas sprzedawać akcje i kupować obligacje skarbowe - Piotr Osiecki | Procent Składany",
       "url": "https://strefainwestorow.pl/wideo/piotr-osiecki-podcast",
       "date": "2026-12-20T17:36:36Z",
@@ -1948,12 +1956,12 @@
       "summary": "Notowania historyczne OW20L263875 GPW - ORGANIZATOR OBROTU BiznesRadar."
     },
     {
-      "title": "Analiza techniczna INTSUSD04342 INGBANK - BiznesRadar",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9XaGZGMUpjVlBLNFdwU2F2eVJHdUVacEtxQ3pBemRTdFhQVEtWVjZxSHB6Szg3dHp0WEExMnQ0clBGOXpwSmdoNXRyUnN6aVZ4aGJEcHk5V0poRGdseUhqeEMwYjZMdE5HQ05RMVdqNUtzVHJQR2ZR?oc=5",
-      "date": "2026-12-19T23:14:29Z",
+      "title": "Komponenty indeksu WIG-BANKI - BiznesRadar",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBqejlhLXZObDladzlCUFUtRW12UUxFbTF4OERsb3owYngzTThsMGpSLXlqNk53QzZ4ZjE0S0RTc0lXZ1lFTkZxeldFTW4wNWQ0NUhTTmJlTklITDFETTc4MDI1TzNadGJnb04tNW5TdXFXYjRTYUE?oc=5",
+      "date": "2026-12-19T18:19:08Z",
       "source": "Biznesradar",
       "confirmed_by": 1,
-      "summary": "Analiza techniczna INTSUSD04342 INGBANK BiznesRadar."
+      "summary": "Komponenty indeksu WIG-BANKI BiznesRadar."
     },
     {
       "title": "Analiza techniczna RBIWC0327CDPRO2 RAIFFEISEN BANK INTERNATIONAL - BiznesRadar",
@@ -1962,6 +1970,22 @@
       "source": "Biznesradar",
       "confirmed_by": 1,
       "summary": "Analiza techniczna RBIWC0327CDPRO2 RAIFFEISEN BANK INTERNATIONAL BiznesRadar."
+    },
+    {
+      "title": "Analiza techniczna INTSNVD05372 INGBANK - BiznesRadar",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5zTDlocTBMQWQ2elpjTS05UGxjOHhwSG5keG1kV1BqUnJWRjZTS0g1SVhKaXBMMjdnWUlHNC1LYUI4dzhTdTJ1eEFDcTVMRVFyNUVCd0t2U3RiR0NkNEgzYXVVWnNuZVdjV0YwZGJNOUdsMW05WmU0?oc=5",
+      "date": "2026-12-19T17:20:22Z",
+      "source": "Biznesradar",
+      "confirmed_by": 1,
+      "summary": "Analiza techniczna INTSNVD05372 INGBANK BiznesRadar."
+    },
+    {
+      "title": "Wiadomości EBP1129 ERSTE BANK POLSKA - BiznesRadar",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9SdlJETXhWWWU2RThCaE5VWndxM0Rpa0lHZ29VLTJsUzk5Q1B4Q3hBa0x4eTUyWkNTbVhxem9RcWNBRjhFRC1CZ29EM0w5MGtaaWpFZ0VfSGk?oc=5",
+      "date": "2026-12-19T16:06:24Z",
+      "source": "Biznesradar",
+      "confirmed_by": 1,
+      "summary": "Wiadomości EBP1129 ERSTE BANK POLSKA BiznesRadar."
     },
     {
       "title": "Koniec limitu cen paliw na stacjach w całej Polsce. Od tego momentu droższe paliwo - Forsal.pl",
@@ -1986,6 +2010,14 @@
       "source": "Strefa Inwestorów",
       "confirmed_by": 1,
       "summary": "W poszukiwaniu sygnałów - 19 grudnia 2026 - Dzień zmiany serii z dużymi obrotami i odbiciem, SWIG80 bliski wejścia w tygodniowy trend wzrostowy Ewa sob., 19.12.2026 Wstęp Indeksy GPW, #DAX, Indeksy USA, #Ropa, #Miedź, #usdpln, #Eurpln, Spółki wcześniej sygnalizowane, Kącik życzeń W poszukiwaniu sygnałów - 19 grudnia 2026 - Dzień zmiany serii z dużymi obrotami i odbiciem, SWIG80 bliski wejścia w tygodniowy trend wzrostowy Ewa."
+    },
+    {
+      "title": "Komponenty indeksu WIG-MEDIA - BiznesRadar",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPcmNyalpMN2NEUE1oMEQzTTg4NC1BZTJTOF9xbjU1RnM3a1JBUGN4YVh3Mnl5a2Z3eXhjZ0c2R0VtRVdiWlVMNEhRbGpraUFxU1h2anl4YW5IZF9NUGl0NkotdS1ZcDRXMTRjWjVzY0EwYU1NbGQ2TlFDR3NOcE8zWFduNDE?oc=5",
+      "date": "2026-12-19T12:17:52Z",
+      "source": "Biznesradar",
+      "confirmed_by": 1,
+      "summary": "Komponenty indeksu WIG-MEDIA BiznesRadar."
     },
     {
       "title": "500 dni prezydentury Nawrockiego. Tak wypada realizacja obietnic",
@@ -2044,14 +2076,6 @@
       "summary": "Notowania Gold Spot - Złoto (GC.FUT) BiznesRadar."
     },
     {
-      "title": "Notowania USD/PLN 1:1 - dolar/złoty (USDPLN) - BiznesRadar",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9jb19zd0k2SzBSV3h6VG16SGRObG9COHl3NkRfRlFQdEZPZkdkS0ZoS1liWVFVNHhGNWlueXVCVUthR0RTSERNVURGS1hKQW41SnpuQXZR?oc=5",
-      "date": "2026-12-18T21:59:42Z",
-      "source": "Biznesradar",
-      "confirmed_by": 1,
-      "summary": "Notowania USD/PLN 1:1 - dolar/złoty (USDPLN) BiznesRadar."
-    },
-    {
       "title": "Polakom szkoda pieniędzy na fajerwerki. Argument budżetowy wygrywa z troską o zwierzęta",
       "url": "https://300gospodarka.pl/news/polakom-szkoda-pieniedzy-na-fajerwerki-argument-budzetowy-wygrywa-z-troska-o-zwierzeta",
       "date": "2026-12-18T21:40:56Z",
@@ -2060,28 +2084,12 @@
       "summary": "Aż 74 proc. Polaków nie zamierza odpalać fajerwerków podczas tegorocznej nocy sylwestrowej – wynika z październikowego badania przeprowadzonego na zlecenie Rankomat.pl. Co ciekawe, argument finansowy nieznacznie wyprzedza troskę o zwierzęta wśród powodów rezygnacji z tej formy świętowania."
     },
     {
-      "title": "Notowania RBIFS2OIL3 RAIFFEISEN BANK INTERNATIONAL - BiznesRadar",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB3dzNMSVE4UFFua1k4QS1NQjdUbWpwRmFkWHNkS0s5cTZDTlRFS1lqRkVuVy1pRkFuOVhkUy00dUpsRHgzUlNtYWUzRXJFWEYzZ1JtZDA0X0dSNzQ?oc=5",
-      "date": "2026-12-18T21:26:20Z",
-      "source": "Biznesradar",
-      "confirmed_by": 1,
-      "summary": "Notowania RBIFS2OIL3 RAIFFEISEN BANK INTERNATIONAL BiznesRadar."
-    },
-    {
       "title": "Komunikat ESPI Lichthund Spółka Akcyjna (lichthund): Zawarcie aneksu do umowy wydawniczej na grę Food Truck Empire z Sold Out Sales and Marketing Limited (Fireshine) - StockWatch.pl",
       "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPNjBvQ3JrRWR5R3p1NWQ0WEtBNjY1UTVpeDB2MHJrWTBYN2QtSkpaVnhrdzVIMzJKd3pzNFI2M0hSbVB2NW16d3VwS1NSY2luakpTM2hTWWFqQ3VOMlc1UVRWWmNlSURzUkFLSWxEOWJhbjRfQ0pUb3hMYXl4dUNiVDV5UFdtMnFHV1VrdDNkcFhSN1BjUzQ3VVBjMlVaejE0OWFuUzJJTmc0OTMzYktmMmdWd1JxdjNHU21VSDlXRGJGbFNrUEw5ZG1pYlYxMm1xRlNOTnlXWERxZw?oc=5",
       "date": "2026-12-18T19:59:01Z",
       "source": "StockWatch.pl",
       "confirmed_by": 1,
       "summary": "Komunikat ESPI Lichthund Spółka Akcyjna (lichthund): Zawarcie aneksu do umowy wydawniczej na grę Food Truck Empire z Sold Out Sales and Marketing Limited (Fireshine) StockWatch.pl."
-    },
-    {
-      "title": "MENNICA POLSKA SA (53/2026) Złożenie przez Emitenta oferty w przetargu - BiznesRadar",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVjYxbUJVQlBoTFNCOUZmSmt1OGFrWGxxY3RDNzEtMVQyWncyQUdJV0NFM0hfeU9ZeGdfRVhPa0RfWmhLbEJKQ2RoV1RINXlBbzkwSmlDWGdaaE43d3Y3UlV5ZXEtaXAwVkYzOUFPYmRmZ2Q5MXJJX2YzdVpZeVhicnhua0xGbm9UQnlKR0JQNXlHWW1sRU1fN29KcE5SMzYxX3RKckZVcw?oc=5",
-      "date": "2026-12-18T18:56:00Z",
-      "source": "Biznesradar",
-      "confirmed_by": 1,
-      "summary": "MENNICA POLSKA SA (53/2026) Złożenie przez Emitenta oferty w przetargu BiznesRadar."
     },
     {
       "title": "Kary dopiero w 2028 r., ale obowiązkowy KSeF już od stycznia. Małe firmy stracą ostatni wyjątek",
@@ -2098,6 +2106,14 @@
       "source": "StockWatch.pl",
       "confirmed_by": 1,
       "summary": "Forum giełdowe StockWatch.pl: PEPCO StockWatch.pl."
+    },
+    {
+      "title": "CDPROJEKT [CDR] - StockWatch.pl",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE03RW1qaDVMUXF5bDc4UU56MjV5cW5YUGRMZkEwNDdOa1pTUTJ2Q3ZZempVWGZjd19ZbHNReGEwUFVHRUF5bUNDemlkSTBMYXZLRkpnMG5pZnJRVGxnY1k3RFNxcTZFU1J0cnlsbXUzalc4QnA3elhz?oc=5",
+      "date": "2026-12-18T16:01:00Z",
+      "source": "StockWatch.pl",
+      "confirmed_by": 1,
+      "summary": "CDPROJEKT [CDR] StockWatch.pl."
     },
     {
       "title": "SYNEKTIK [SNT] - StockWatch.pl",
@@ -2140,14 +2156,6 @@
       "summary": "Ceny paliw przed świętami. Benzyna lekko w dół, olej napędowy może zdrożeć StockWatch.pl."
     },
     {
-      "title": "Rentowność obligacji wraca nad 6 proc. Zła wróżba na 2027? - StockWatch.pl",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPYng0S0xpNVFzZkV3djZMWkdIcUIwOWZlMzJyV3lSSlRGR2RQdGQycmI2UnVfdUhkal80NWtIYzZMR2ttb0hMaDV2NFZ0cW1hU2hzeTIzZlZWQkt5d05qQ2Jqc2tUSk8wMll4VXJNMDBEMEZCN2pQSXpXNjNvR3dzU2FlSEZxNUNUZjdmS3oxTlZxMElVcm5WUXp5LVotRjdZMVE2WUxmZVRBNDhVOGJ1OHN3?oc=5",
-      "date": "2026-12-18T13:55:16Z",
-      "source": "StockWatch.pl",
-      "confirmed_by": 1,
-      "summary": "Rentowność obligacji wraca nad 6 proc. Zła wróżba na 2027? StockWatch.pl."
-    },
-    {
       "title": "Signius zadebiutował na NewConnect. Kurs akcji gwałtownie spadł",
       "url": "https://strefainwestorow.pl/debiut-ipo/signius-debiut-newconnect-2026",
       "date": "2026-12-18T10:05:35Z",
@@ -2178,14 +2186,6 @@
       "source": "Strefa Inwestorów",
       "confirmed_by": 1,
       "summary": "Portal DOM, zakaz podwyżek i wyższy zwrot rezerwacji. Nowelizacja ustawy deweloperskiej Wioletta Hass pt., 18.12.2026 Kanał Strefa Inwestorów ustawa dewloperska nowelizacja ustawy deweloperskiej ochrona praw nabywcy mieszkania rynek mieszkaniowy portal DOM deweloper ceny mieszkań Treść Rada Ministrów przyjęła projekt nowelizacji ustawy deweloperskiej. Wśród najważniejszych zmian należy wymienić zakaz podwyższania ceny po podpisaniu umowy, większą ochronę przy wadach nieruchomości oraz wyższy zwrot opłaty rezerwacyjnej.Rząd przyjął projekt ustawy, której celem jest zwiększenie przejrzystości rynku mieszkaniowego i ułatwienie kupującym podejmowania świadomych decyzji."
-    },
-    {
-      "title": "WIG-Banki zatrzymuje się na średniej SMA200",
-      "url": "https://strefainwestorow.pl/blog/podsumowanie-sesji/wig-banki-zatrzymuje-sie-na-sredniej-sma200",
-      "date": "2026-12-18T06:25:25Z",
-      "source": "Strefa Inwestorów",
-      "confirmed_by": 1,
-      "summary": "WIG-Banki zatrzymuje się na średniej SMA200 Paweł Biedrzycki pt., 18.12.2026 WIG-banki swig80 Wstęp do wpisu Podsumowanie sesji z 17 grudnia 2026: #WIGBanki, #sWIG80, spółki godne uwagi WIG-Banki zatrzymuje się na średniej SMA200 Paweł Biedrzycki."
     },
     {
       "title": "Mieli konkurować ceną, ale się dogadali. UOKiK ukarał dziesięć firm",
