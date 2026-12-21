@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-21T22:52:50Z",
+  "last_updated": "2026-12-21T22:53:33Z",
   "poland": [
     {
       "title": "Administracja Trumpa inwestuje w prywatne firmy. W grę wchodzi niemal 31 mld dolarów",
@@ -404,6 +404,14 @@
   ],
   "world_security": [
     {
+      "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+      "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-21T22:52:24Z",
+      "source": "BBC News",
+      "confirmed_by": 1,
+      "summary": "Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology."
+    },
+    {
       "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
       "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-21T22:46:57Z",
@@ -418,14 +426,6 @@
       "source": "BBC News",
       "confirmed_by": 1,
       "summary": "Israel's military says it was targeting Hamas fighters in the strikes, one of which killed a child sheltering in a closed UN office building."
-    },
-    {
-      "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
-      "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-21T22:31:20Z",
-      "source": "BBC News",
-      "confirmed_by": 1,
-      "summary": "Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology."
     },
     {
       "title": "Iraq PM says drone hit vehicle after report of US strike targeting Iranians - Reuters",
@@ -766,6 +766,14 @@
   ],
   "world_politics": [
     {
+      "title": "United Nations Set to Appoint a ‘Caretaker’ Leader as Crisis Looms",
+      "url": "https://www.nytimes.com/2026/12/21/world/americas/un-interim-secretary-general.html",
+      "date": "2026-12-21T22:51:03Z",
+      "source": "The New York Times",
+      "confirmed_by": 1,
+      "summary": "The selection process for a secretary general to lead the world body has been long and fraught, prompting the Security Council to recommend an interim chief."
+    },
+    {
       "title": "UK man gets life sentence for drugging, raping wife and advertising her for sex with others - AP News",
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOWDRCVDV2MDVMVFVYMGpzd2cwM0N6U0h1ajZPWDNYaWhJV0F2YmdOd0JNdTRiREFkMVBvel9nUXBvRXY0bnN5ZE9CQ1BmQWJZallGeTBZdndjcnNoYTNRc091M1lUdWJXM3UwV1lOM2xDTlRDQnNVV2pmYkoySFJrVnNQRDZ4RHItQ0dmNTVUdS1pRmpNZ01oNzN3RHBQYzQ?oc=5",
       "date": "2026-12-21T22:29:00Z",
@@ -796,14 +804,6 @@
       "source": "The New York Times",
       "confirmed_by": 1,
       "summary": "The Trump administration has turned the trade embargo on its head. The U.S. is now Cuba’s chief supplier of food and fuel."
-    },
-    {
-      "title": "United Nations Set to Appoint a ‘Caretaker’ Leader as Crisis Looms",
-      "url": "https://www.nytimes.com/2026/12/21/world/americas/un-interim-secretary-general.html",
-      "date": "2026-12-21T20:59:09Z",
-      "source": "The New York Times",
-      "confirmed_by": 1,
-      "summary": "The selection process for a secretary general to lead the world body has been long and fraught, prompting the Security Council to recommend an interim chief."
     },
     {
       "title": "Man found guilty of hate crimes in killing 10 Black people in New York, may receive a death sentence - AP News",
@@ -1029,7 +1029,7 @@
       "date": "2026-12-21T22:14:26Z",
       "source": "Hacker News",
       "confirmed_by": 1,
-      "summary": "Article URL: https://liorpachter.wordpress.com/2026/12/21/affine-transformations/ Comments URL: https://news.ycombinator.com/item?id=50998337 Points: 3 # Comments: 0."
+      "summary": "Article URL: https://liorpachter.wordpress.com/2026/12/21/affine-transformations/ Comments URL: https://news.ycombinator.com/item?id=50998337 Points: 7 # Comments: 0."
     },
     {
       "title": "EFF's new browser extension strips Google and Bing down to Just the Links",
@@ -1045,7 +1045,7 @@
       "date": "2026-12-21T22:00:36Z",
       "source": "Hacker News",
       "confirmed_by": 1,
-      "summary": "Article URL: https://www.tomshardware.com/tech-industry/artificial-intelligence/meta-allegedly-seeded-82-tib-of-pirated-books-via-annas-archive-in-largest-known-piracy-operation-lawsuit-claims-2-000-aws-servers-ran-torrents-for-21-months Comments URL: https://news.ycombinator.com/item?id=50998128 Points: 24 # Comments: 5."
+      "summary": "Article URL: https://www.tomshardware.com/tech-industry/artificial-intelligence/meta-allegedly-seeded-82-tib-of-pirated-books-via-annas-archive-in-largest-known-piracy-operation-lawsuit-claims-2-000-aws-servers-ran-torrents-for-21-months Comments URL: https://news.ycombinator.com/item?id=50998128 Points: 30 # Comments: 12."
     },
     {
       "title": "House votes 331-0 to pass a chip export control package with AI Overwatch, MATCH, and Chip Security acts, sending it to Trump after unanimous Senate approval (Justin Papp/CNBC)",
@@ -1061,7 +1061,7 @@
       "date": "2026-12-21T21:46:34Z",
       "source": "Hacker News",
       "confirmed_by": 1,
-      "summary": "Article URL: https://pluto.security/blog/ai-ides-zero-click-rce/ Comments URL: https://news.ycombinator.com/item?id=50997945 Points: 16 # Comments: 0."
+      "summary": "Article URL: https://pluto.security/blog/ai-ides-zero-click-rce/ Comments URL: https://news.ycombinator.com/item?id=50997945 Points: 25 # Comments: 1."
     },
     {
       "title": "Vibe coders take on Strava's $80 \"Year in Sport\" paywall",
@@ -1101,7 +1101,7 @@
       "date": "2026-12-21T21:10:34Z",
       "source": "Hacker News",
       "confirmed_by": 1,
-      "summary": "Article URL: https://www.spacex.com/launches/starship-flight-16 Comments URL: https://news.ycombinator.com/item?id=50997451 Points: 134 # Comments: 42."
+      "summary": "Article URL: https://www.spacex.com/launches/starship-flight-16 Comments URL: https://news.ycombinator.com/item?id=50997451 Points: 154 # Comments: 50."
     },
     {
       "title": "When AI can outthink us, what still makes humans special?",
@@ -1117,7 +1117,7 @@
       "date": "2026-12-21T21:03:46Z",
       "source": "Hacker News",
       "confirmed_by": 1,
-      "summary": "Started at 2pm (ET). Still happening.Dial: 833-990-9400Meeting ID: 707542903https://www.dcd.uscourts.gov/public-access-teleconference-information Comments URL: https://news.ycombinator.com/item?id=50997356 Points: 27 # Comments: 5."
+      "summary": "Started at 2pm (ET). Still happening.Dial: 833-990-9400Meeting ID: 707542903https://www.dcd.uscourts.gov/public-access-teleconference-information Comments URL: https://news.ycombinator.com/item?id=50997356 Points: 28 # Comments: 5."
     },
     {
       "title": "Meta launches Muse Network, letting users' Muse agents work with those of family, friends, and colleagues to compare calendars, coordinate plans, and more (Meta Newsroom)",
@@ -1133,7 +1133,7 @@
       "date": "2026-12-21T20:57:27Z",
       "source": "Hacker News",
       "confirmed_by": 1,
-      "summary": "Article URL: https://www.cgd.pt/ Comments URL: https://news.ycombinator.com/item?id=50997270 Points: 94 # Comments: 37."
+      "summary": "Article URL: https://www.cgd.pt/ Comments URL: https://news.ycombinator.com/item?id=50997270 Points: 108 # Comments: 40."
     },
     {
       "title": "macOS Golden Gate 27.3.1 Released",
@@ -1141,7 +1141,7 @@
       "date": "2026-12-21T20:56:46Z",
       "source": "Hacker News",
       "confirmed_by": 1,
-      "summary": "Article URL: https://support.apple.com/en-us/150285 Comments URL: https://news.ycombinator.com/item?id=50997263 Points: 37 # Comments: 20."
+      "summary": "Article URL: https://support.apple.com/en-us/150285 Comments URL: https://news.ycombinator.com/item?id=50997263 Points: 43 # Comments: 26."
     },
     {
       "title": "Robots build solar farms as US solar power growth faces labor shortage",
@@ -1804,6 +1804,14 @@
       "summary": "Polska miała w 2025 r. najbardziej emisyjną energię elektryczną w Unii Europejskiej. Wyprodukowanie 1 kWh wiązało się średnio z emisją 606 g CO₂, czyli trzykrotnie większą niż unijna średnia."
     },
     {
+      "title": "- Forbes",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1XTk53STM4OElabEc2Mmt0RXV1V1NHV2JHdnlYQTdwU05uX0c0SnNHR3psU0RxTkJfQXBxb3lMdW9TZzNybGRkQWhlZ0xXLUdTaUQ2cXhyRDBiZ2JST3psSjFSazI?oc=5",
+      "date": "2026-12-21T21:16:44Z",
+      "source": "Forbes Polska",
+      "confirmed_by": 1,
+      "summary": "Forbes."
+    },
+    {
       "title": "Jedni pod lupą, inni nietykalni. Tak polityka może wypaczać konkurencję",
       "url": "https://300gospodarka.pl/tylko-w-300gospodarce/jedni-pod-lupa-inni-nietykalni-tak-polityka-moze-wypaczac-konkurencje",
       "date": "2026-12-21T20:07:48Z",
@@ -1933,6 +1941,14 @@
     },
     {
       "title": "Gospodarka - Forsal.pl",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1qLThXOUh6M2lXMk13aEJLcURRa0NPUWdYSExENFBGempuSEphdGV0OVNETmJHUUlsYWl2b04xdW94RjdqTjhybFE1cGxIS2N6bUdYeFRuUU9CWVFwSHNhZHlGMXQ?oc=5",
+      "date": "2026-12-21T15:00:10Z",
+      "source": "Forsal.pl",
+      "confirmed_by": 1,
+      "summary": "Gospodarka Forsal.pl."
+    },
+    {
+      "title": "Gospodarka - Forsal.pl",
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE03ZG1zNmhleGMwclBxbGFvTjNtVDVRSkt1eFdVYjRnZi1kYVEtMWljZkc1Mi0zNERZUl9tQTJrcUFyRk0yY0d0b0d4Nk1hTVhadml5REh5U2ZPaDF3VjMwU1JRbkE?oc=5",
       "date": "2026-12-21T14:56:34Z",
       "source": "Forsal.pl",
@@ -1996,6 +2012,14 @@
       "summary": "SYGNIS SA (35/2026) Zakończenie subskrypcji akcji serii G BiznesRadar."
     },
     {
+      "title": "forsal - Forsal.pl",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA1dmdhSGxva0E0X19NbnBfRlNkOGRUSXRobERzaGFrajM3c1AwU2J4endDV1lfMk1LUzZNb2hJZFNKZW1FRGk5WVliQ3FHOVdtTTY0a2RR?oc=5",
+      "date": "2026-12-21T13:18:01Z",
+      "source": "Forsal.pl",
+      "confirmed_by": 1,
+      "summary": "forsal Forsal.pl."
+    },
+    {
       "title": "ENTER AIR SA (14/2026) Zawarcie umowy przez Enter Air sp. z o.o. z Coral Travel Poland sp. z o.o. - BiznesRadar",
       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQdENsMVRYeGN4SEtqcW5uM1RqckUyd2lBeC16SzlPMFhWaTh0V3pLdVpCbFBwUkxaTUR1Y3hYMW0wWFU0dWxfUExuMlUzQTNzUnpvLVpWMHBpbHF5UGk4MEtFQm1xS1c0RVdKN0RSQnpBcmtqX3hOUlo5cndZck9zOHZCdHNlNjJaMHVMZVcwb3NGQldJLUJOenJtazc1UTMxNFVqWlpxWU1GRk1paTZVOFM2WDYzY0VkaUJLU0ltaXR6TldyRFE?oc=5",
       "date": "2026-12-21T13:15:00Z",
@@ -2004,28 +2028,12 @@
       "summary": "ENTER AIR SA (14/2026) Zawarcie umowy przez Enter Air sp. z o.o. z Coral Travel Poland sp."
     },
     {
-      "title": "Gospodarka - Forsal.pl",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1TWXRzS091QnVJR2NsZlNPemtzWm9XQmRmbWtkNzFFTUZnR0s5VGVkek5fOV91LVpHUWNacTJEX0RUN3l3M1ZBTDMzVDZJZDhFaS1YWjR2X3gtcWZRSldENGdkazhHUQ?oc=5",
-      "date": "2026-12-21T12:53:43Z",
-      "source": "Forsal.pl",
-      "confirmed_by": 1,
-      "summary": "Gospodarka Forsal.pl."
-    },
-    {
       "title": "Matt Craig - Forbes",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBDd3YtOFN2Nmd1MUkzTzhWT2RqTGQ3VFJJdzBqZDJEMnJnOVNiV3JJTDFmb2ZBck02ZGFpTGNKeVBjUGY4eXI1SFc4enYzR0ZoQ3c?oc=5",
       "date": "2026-12-21T12:48:01Z",
       "source": "Forbes Polska",
       "confirmed_by": 1,
       "summary": "Matt Craig Forbes."
-    },
-    {
-      "title": "Ceny maksymalne paliw 22.12.2026. Kiedy najlepiej zatankować auto? - Forsal.pl",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQT0IteGdTV0VVWkxYNTVRb0tfVmdTUEd2SUhrY3Bxbk5vV1hpbXBZNUgzSm14OUdQZHBNX3A3QnlPcmxlMmE4Mi13S01NLXNQV3RTNm91RWFTQVVycjVPTHlyV3kyLXlXaGxnajhjaUl0Vk5GUENYVnJMa2ctUERjN2ZhXzRZSFdleXdEcFo5MG8xVFFlODNOQnpQZ2l0UFl3MVlOOS1iWmtldFlsMVkxS2RFTnk?oc=5",
-      "date": "2026-12-21T12:36:57Z",
-      "source": "Forsal.pl",
-      "confirmed_by": 1,
-      "summary": "Ceny maksymalne paliw 22.12.2026. Kiedy najlepiej zatankować auto? Forsal.pl."
     },
     {
       "title": "WITTCHEN SA (31/2026) Treść uchwał podjętych przez Nadzwyczajne Walne Zgromadzenie Wittchen S.A. w dniu 21 grudnia 2026 r. - BiznesRadar",
@@ -2066,14 +2074,6 @@
       "source": "Forbes Polska",
       "confirmed_by": 1,
       "summary": "Setki milionów powodów, dla których nie da się skancelować J.K. Rowling Forbes."
-    },
-    {
-      "title": "Barnett Newman w Warszawie. Jak minimalizm podbił świat sztuki? - Life - Forbes",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQeDRqWlpYekkyU0tBMnUwaVhUTWY1WnIycE1XN0JsNGotVVZVUzd0R3VfMGZQT3BVazFDT29nbFlTQVNodG1sdjJXNDR5Skd0UWhJV1drRUdPMnVDYTVURVo2aUFselRodnU5dnZNQ29seGFwOVlKVVlOLXFtWWpsUU9nVXpIUHEtZk5UTlRzWUZta1JHbVRVdVUzaE0?oc=5",
-      "date": "2026-12-21T11:00:00Z",
-      "source": "Forbes Polska",
-      "confirmed_by": 1,
-      "summary": "Barnett Newman w Warszawie. Jak minimalizm podbił świat sztuki? - Life Forbes."
     },
     {
       "title": "Budynki jako magazyny CO2. Nowy impuls dla GPW",
@@ -2515,7 +2515,7 @@
       27661.43,
       27749.69,
       27709.26,
-      30360.34,
+      30359.6,
       27930.04,
       28234.04,
       28218.36,
@@ -2524,81 +2524,81 @@
       28294.39,
       28203.83,
       28555.17,
-      31274.24,
+      31273.48,
       28590.53,
       28538.61,
       28515.01,
       28464.47,
-      30788.33,
+      30787.58,
       28242.11,
       28493.29,
       28421.66,
       28189.4,
-      30599.62,
+      30598.88,
       28165.64,
       28207.97,
       27574.93,
       27784.38,
-      30920.56,
+      30919.81,
       28457.79,
       28810.03,
       28721.02,
       28756.22,
-      32026.64,
+      32025.87,
       28863.51,
       28775.88,
       28927.16,
       29131.49,
-      32142.73,
+      32141.95,
       28817.05,
       28699.19,
       28479.44,
       28209.41,
-      31682.87,
+      31682.1,
       28224.82,
       28283.18,
       28365.78,
       28731.45,
-      31837.23,
+      31836.46,
       28617.88,
       28533.69,
       28624.79,
       28783.13,
-      31865.47,
+      31864.7,
       28449.73,
       28313.03,
       28272.33,
-      31611.07,
+      31610.31,
       28610.74,
       28516.81,
       28689.18,
       28973.08,
-      31584.32,
+      31583.56,
       29405.7,
       29484.82,
       29623.98,
       29635.24,
-      31967.89,
+      31967.12,
       29519.82,
       29522.76,
       29455.9,
       29822.64,
-      31882.48,
+      31881.71,
       30354.09,
       30351.68,
       30482.76,
       30296.55,
-      32249.16,
+      32248.38,
       30665.59,
       30447.58,
       30132.97,
       30153.2,
-      31621.23,
+      31620.47,
       29945.78,
       29988.32,
       30052.05,
       29865.61,
-      31473.6,
+      31472.84,
       30100.92,
       30418.01,
       30609.55,
@@ -2638,7 +2638,7 @@
       28889.22,
       30097.98,
       30250.87,
-      30340.27
+      30339.54
     ],
     "currency": "PLN"
   }
