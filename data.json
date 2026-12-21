@@ -1,6 +1,14 @@
 {
-  "last_updated": "2026-12-21T10:35:15Z",
+  "last_updated": "2026-12-21T10:40:32Z",
   "poland": [
+    {
+      "title": "Spór Pałacu Prezydenckiego z ABW. Bogucki zapowiada publikację dokumentów",
+      "url": "https://wiadomosci.gazeta.pl/polityka/7,198012,33189560,spor-palacu-prezydenckiego-z-abw-bogucki-zapowiada-publikacje.html?utm_source=RSS&utm_medium=RSS&utm_campaign=10199882",
+      "date": "2026-12-21T10:34:00Z",
+      "source": "Gazeta Wyborcza",
+      "confirmed_by": 1,
+      "summary": "Zbigniew Bogucki zadeklarował na antenie Telewizji Republika, że Pałac Prezydencki opublikuje procedury obiegu korespondencji niejawnej z Agencją Bezpieczeństwa Wewnętrznego."
+    },
     {
       "title": "Minister Żurek o \"księdzu salcesonie\". Oburzony biskup wydał oświadczenie",
       "url": "https://www.polsatnews.pl/wiadomosc/2026-12-21/minister-zurek-o-ksiedzu-salcesonie-oburzony-biskup-wydal-oswiadczenie/",
@@ -352,14 +360,6 @@
       "source": "Gazeta Wyborcza",
       "confirmed_by": 1,
       "summary": "Sztorm Diane nawiedził Półwysep Iberyjski. W San Sebastian na północy Hiszpanii od soboty trwają poszukiwania mężczyzny, który podczas wichury wpadł do rzeki Urumea."
-    },
-    {
-      "title": "Nie żyje nauczycielka ze szkoły na Dolnym Śląsku. Policja podejrzewa, że zabił ją mąż",
-      "url": "https://wiadomosci.gazeta.pl/polska/7,198073,33189072,nie-zyje-nauczycielka-ze-szkoly-na-dolnym-slasku-policja-podejrzewa.html?utm_source=RSS&utm_medium=RSS&utm_campaign=10199882",
-      "date": "2026-12-20T20:13:00Z",
-      "source": "Gazeta Wyborcza",
-      "confirmed_by": 1,
-      "summary": "45-letnia Barbara K., nauczycielka klas 1-3 najprawdopodobniej zmarła w nocy z piątku na sobotę. O zabicie kobiety podejrzewany jest jej mąż."
     },
     {
       "title": "Amerykanie uderzyli w łodzie przemytników. Jest nagranie z ataku - Polskie Radio 24",
@@ -1410,14 +1410,6 @@
   ],
   "cybersecurity": [
     {
-      "title": "Santa has a database... But how does it work?",
-      "url": "https://www.theregister.com/databases/2026/12/21/santa-has-a-database-but-how-does-it-work/5317407",
-      "date": "2026-12-21T10:34:00Z",
-      "source": "The Register",
-      "confirmed_by": 1,
-      "summary": "El Reg recruits experts to answer every year's thorniest computer challenge: making the naughty-vs-nice list and getting presents under the right trees. For 2 billion children. In 1 day."
-    },
-    {
       "title": "Carlsberg Polska potwierdza incydent dotyczący danych",
       "url": "https://cyberdefence24.pl/cyberbezpieczenstwo/wycieki-danych/carlsberg-polska-potwierdza-incydent-dotyczacy-danych",
       "date": "2026-12-21T10:11:28Z",
@@ -1434,14 +1426,6 @@
       "summary": "Firma nie wdraża sztucznej inteligencji, a mimo to płaci za jej rozwój. Taki scenariusz kreśli Satya Nadella. Szef Microsoftu ostrzega, że wraz z premierą każdego kolejnego modelu AI przedsiębiorstwa mogą być zmuszone wydać więcej na cyberbezpieczeństwo, żeby utrzymać dotychczasowy poziom ochrony."
     },
     {
-      "title": "Hey, AI labs. We have something you need and this time you can't steal it",
-      "url": "https://www.theregister.com/columnists/2026/12/21/hey-ai-labs-we-have-something-you-need-and-this-time-you-cant-steal-it/5317615",
-      "date": "2026-12-21T09:30:00Z",
-      "source": "The Register",
-      "confirmed_by": 1,
-      "summary": "Make us an offer. It's payback time."
-    },
-    {
       "title": "Okup za dane blisko pół miliona kont eToro. Sprawcy żądają 450 tys. dolarów",
       "url": "https://cyberdefence24.pl/cyberbezpieczenstwo/okup-za-dane-blisko-pol-miliona-kont-etoro-sprawcy-zadaja-450-tys-dolarow",
       "date": "2026-12-21T09:19:25Z",
@@ -1456,14 +1440,6 @@
       "source": "CyberDefence24",
       "confirmed_by": 1,
       "summary": "Południowokoreański operator elektrowni jądrowych Korea Hydro & Nuclear Power (KHNP) padł ofiarą cyberataku. W ręce cyberprzestępcy trafiły dane 16 993 osób (obecnych i byłych pracowników). Według zapewnień, incydent nie miał wpływu na funkcjonowanie i bezpieczeństwo obiektów jądrowych."
-    },
-    {
-      "title": "Tech support chap built The Great Wall of Floppy Disks to hide his boss",
-      "url": "https://www.theregister.com/storage/2026/12/21/tech-support-chap-built-the-great-wall-of-floppy-disks-to-hide-his-boss/5317193",
-      "date": "2026-12-21T08:35:00Z",
-      "source": "The Register",
-      "confirmed_by": 1,
-      "summary": "Another reader played God with floppies."
     },
     {
       "title": "NATO wzywa firmy: przygotujcie się na możliwość wojny",
@@ -1512,14 +1488,6 @@
       "source": "CyberDefence24",
       "confirmed_by": 1,
       "summary": "Rolex padł ofiarą cyberataku, w wyniku którego doszło do naruszenia bezpieczeństwa danych klientów. Znany producent zegarków ostrzega przed konsekwencjami wycieku."
-    },
-    {
-      "title": "Go vs. Rust: PlanetScale programmer helps you pick your poison",
-      "url": "https://www.theregister.com/devops/2026/12/20/go-vs-rust-planetscale-programmer-helps-you-pick-your-poison/5317840",
-      "date": "2026-12-20T13:30:00Z",
-      "source": "The Register",
-      "confirmed_by": 1,
-      "summary": "Sluggish builds or garbage-collected chaos."
     },
     {
       "title": "Deichmann, JYSK, Douglas. Trzy wycieki i jedna lekcja dla każdej organizacji",
@@ -1578,22 +1546,6 @@
       "summary": "Rosyjska propaganda i dezinformacja to rozbudowany ekosystem, którego finansowanie może sięgać co najmniej 7 mld euro rocznie. Pieniądze pochodzą nie tylko z budżetu państwa i niejawnych funduszy służb, ale również od oligarchów, korporacji i fundacji. Część środków przepływa przez sieć pośredników, a do finansowania operacji zagranicznych coraz częściej wykorzystywane są kryptowaluty."
     },
     {
-      "title": "Never-before-seen cyberweapon used in US water system attacks",
-      "url": "https://www.theregister.com/security/2026/12/19/never-before-seen-cyberweapon-used-in-us-water-system-attacks/5317848",
-      "date": "2026-12-19T10:39:00Z",
-      "source": "The Register",
-      "confirmed_by": 1,
-      "summary": "Turntag is the tenth known strain of ICS malware."
-    },
-    {
-      "title": "British space worms splash down to help long-term space missions",
-      "url": "https://www.theregister.com/science/2026/12/19/british-space-worms-splash-down-to-help-long-term-space-missions/5317706",
-      "date": "2026-12-19T09:19:00Z",
-      "source": "The Register",
-      "confirmed_by": 1,
-      "summary": "Tiny wrigglers return from ISS as part of UK project to help improve human health in space flight."
-    },
-    {
       "title": "Zmiany w prokuraturze. Zniknie Departament ds. cyberprzestępczości jako osobny pion",
       "url": "https://cyberdefence24.pl/polityka-i-prawo/polska/zmiany-w-prokuraturze-zniknie-departament-ds-cyberprzestepczosci-jako-osobny-pion",
       "date": "2026-12-19T08:23:29Z",
@@ -1634,30 +1586,6 @@
       "summary": "Pepper poinformował właśnie swoich użytkowników: 16 grudnia 2026 r., podczas rutynowego audytu bezpieczeństwa, stwierdziliśmy, że nieuprawniona osoba trzecia uzyskała dostęp do części naszych systemów. Dostęp ten rozpoczął się w nocy z 3 na 4 grudnia 2026 r. Atakujący dostał się do systemów przez narzędzie zewnętrznego dostawcy, z którego korzystamy wewnętrznie,..."
     },
     {
-      "title": "Perplexity's new agent collaborates with a medley of models",
-      "url": "https://www.theregister.com/ai-and-ml/2026/12/18/perplexitys-new-agent-collaborates-with-a-medley-of-models/5317816",
-      "date": "2026-12-18T21:24:17Z",
-      "source": "The Register",
-      "confirmed_by": 1,
-      "summary": "Perplexity for Engineering adds to its namesake company's confusing product lineup."
-    },
-    {
-      "title": "Open-weight models as good as frontier LLMs for diagnosing outages",
-      "url": "https://www.theregister.com/ai-and-ml/2026/12/18/open-weight-models-as-good-as-frontier-llms-for-diagnosing-outages/5317820",
-      "date": "2026-12-18T20:47:01Z",
-      "source": "The Register",
-      "confirmed_by": 1,
-      "summary": "Turns out LLMs are far better at pinning down problems when the clues are already in context."
-    },
-    {
-      "title": "Five charged with selling US security clearances to fed jobseekers for as much as $3,500 a pop",
-      "url": "https://www.theregister.com/security/2026/12/18/five-charged-with-selling-us-security-clearances-to-fed-jobseekers-for-as-much-as-3500-a-pop/5317773",
-      "date": "2026-12-18T18:06:04Z",
-      "source": "The Register",
-      "confirmed_by": 1,
-      "summary": "Around 240 allegedly used their clearances for government work, including 180 working for the Pentagon."
-    },
-    {
       "title": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
       "url": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
       "date": "2026-12-18T17:45:31Z",
@@ -1674,60 +1602,12 @@
       "summary": "Mitel on Thursday confirmed that threat actors are exploiting eight vulnerabilities in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI), days after it released an updated hardening script to help customers mitigate their exposure. The list of exploited vulnerabilities is below - CVE-2026-146888 (CVSS score: 9.0) - A command injection vulnerability in the Audio, Web and."
     },
     {
-      "title": "If Google can turn off AI Overviews for school kids, what about the rest of us?",
-      "url": "https://www.theregister.com/ai-and-ml/2026/12/18/if-google-can-turn-off-ai-overviews-for-school-kids-what-about-the-rest-of-us/5317788",
-      "date": "2026-12-18T16:55:00Z",
-      "source": "The Register",
-      "confirmed_by": 1,
-      "summary": "The EFF wants to know."
-    },
-    {
-      "title": "Anthropic offers scientists $100 million to find out whether its AI is talking nonsense",
-      "url": "https://www.theregister.com/science/2026/12/18/anthropic-offers-scientists-100-million-to-find-out-whether-its-ai-is-talking-nonsense/5317779",
-      "date": "2026-12-18T16:23:46Z",
-      "source": "The Register",
-      "confirmed_by": 1,
-      "summary": "AI biz enlists scientists to test hundreds of unproven theories about the natural world."
-    },
-    {
-      "title": "1Password to ditch corporate Linux devices after bogus job interview led to breach",
-      "url": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
-      "date": "2026-12-18T14:27:00Z",
-      "source": "The Register",
-      "confirmed_by": 1,
-      "summary": "Password manager's postmortem reveals holes in endpoint security and software release controls."
-    },
-    {
-      "title": "Qualcomm puts Alphawave jobs on the chopping block a year after $2.4B takeover",
-      "url": "https://www.theregister.com/systems/2026/12/18/qualcomm-puts-alphawave-jobs-on-the-chopping-block-a-year-after-24b-takeover/5317696",
-      "date": "2026-12-18T13:29:00Z",
-      "source": "The Register",
-      "confirmed_by": 1,
-      "summary": "Not much Christmas cheer for staff at chipmaker's datacenter business."
-    },
-    {
-      "title": "'Techflation' will swallow much of next year's IT budget increases",
-      "url": "https://www.theregister.com/on-prem/2026/12/18/techflation-will-swallow-much-of-next-years-it-budget-increases/5317619",
-      "date": "2026-12-18T12:29:00Z",
-      "source": "The Register",
-      "confirmed_by": 1,
-      "summary": "IDC reckons higher prices will absorb 40% of extra spending among firms planning significant rises."
-    },
-    {
       "title": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
       "url": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
       "date": "2026-12-18T12:02:23Z",
       "source": "The Hacker News",
       "confirmed_by": 1,
       "summary": "Flaws in the LiteLLM proxy could let a caller with any valid key take full administrative control of the gateway and read the secrets it holds, including AI provider keys and its master key, the project's maintainers disclosed today in five security advisories. LiteLLM is an open-source AI gateway that sits between a company's applications and its AI model providers, holding the keys for those."
-    },
-    {
-      "title": "Three UK councils suffer disruption amid suspected NemesIIS fallout",
-      "url": "https://www.theregister.com/security/2026/12/18/three-uk-councils-suffer-disruption-amid-suspected-nemesiis-fallout/5317639",
-      "date": "2026-12-18T11:45:00Z",
-      "source": "The Register",
-      "confirmed_by": 1,
-      "summary": "South Cambridgeshire restores services while Cambridge and Huntingdonshire work through remaining outages."
     },
     {
       "title": "Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors",
@@ -1804,6 +1684,22 @@
       "summary": "Średnia pensja przekroczyła 9,5 tys. zł. Zatrudnienie nadal maleje Forsal.pl."
     },
     {
+      "title": "Gospodarka - Forsal.pl",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1iNDZSZXFJNHAySXJnalR0RGt5amhWZC1GZXVQUS1pSG9qOFBRVVNJSkJnSXc2R1U0ZWlvVUF4S0RrTGVqSl9waDNkbW1aMUgyYmRyNGFBU3JIeHRYYTI4?oc=5",
+      "date": "2026-12-21T08:34:24Z",
+      "source": "Forsal.pl",
+      "confirmed_by": 1,
+      "summary": "Gospodarka Forsal.pl."
+    },
+    {
+      "title": "Biznes, Gospodarka, Świat - Forsal.pl",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9nMC1iOHM3NmVfREtEelF2dE5mdVBTaHZkNENwTXBoRGpXVUhsRU5JeGVSeFF3R2U3a1hmODhJX0JpemR0TkdUTzVqOGxtekFBQUFERQ?oc=5",
+      "date": "2026-12-21T08:32:56Z",
+      "source": "Forsal.pl",
+      "confirmed_by": 1,
+      "summary": "Biznes, Gospodarka, Świat Forsal.pl."
+    },
+    {
       "title": "Polska zaskoczyła tempem produkcji Borsuków. Ukraińcy są pod wrażeniem - Forsal.pl",
       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxORlNBVGdmZW5qVFh5R0JuaGY2WmhmT1lGMk0tSExoRi05cVZPS0RmUk9jdzhoV2RsSE5DTjFTS21wX0dPZ1o0SWNWUmpLN09SdmtwRW5HVkZOZ28wYmtaQUhNWE5pMmRSR2tlNktvcG1oTnFCbnVFYXpwUF9ja3B3WTBMQWNycDk2d05tN0FxdzBtTFdmZjJFTXVWdFlZVlRWeHp2N0NDbE5FMGxKcUR4WUtfSDJTSTJyUTZBT24wUzQ1OFJMa1ZRZWdR?oc=5",
       "date": "2026-12-21T08:26:07Z",
@@ -1868,14 +1764,6 @@
       "summary": "Zakaz kupowania i sprzedawania żywych karpi. Teraz za znęcanie się grozi więzienie i do 100 tys. zł Forsal.pl."
     },
     {
-      "title": "Gospodarka - Forsal.pl",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1mWENWUENEclFzYzZiblFONlNPaXdpN2ZMbzhzV2l2emdWUEpBdHRZa2pnVGxLaUlNSFRaNWlfNlNpblFZWUxtTF9NR1k1V2FJSTRWdg?oc=5",
-      "date": "2026-12-21T07:52:58Z",
-      "source": "Forsal.pl",
-      "confirmed_by": 1,
-      "summary": "Gospodarka Forsal.pl."
-    },
-    {
       "title": "Budynki jako magazyny CO2. Nowy impuls dla GPW",
       "url": "https://strefainwestorow.pl/w-zielonej-strefie/oze/zielone-budownictwo-magazyny-co2",
       "date": "2026-12-21T07:46:05Z",
@@ -1938,14 +1826,6 @@
       "source": "Money.pl",
       "confirmed_by": 1,
       "summary": "Kurs euro - 21.12.2026. W poniedziałek za jedno euro (EUR) trzeba zapłacić 4.427 zł."
-    },
-    {
-      "title": "Najlepsze spółki dywidendowe na 2027 rok – ranking 30 firm z GPW i NewConnect",
-      "url": "https://inwestomat.eu/najlepsze-spolki-dywidendowe-gpw-2027/",
-      "date": "2026-12-21T06:00:00Z",
-      "source": "Inwestomat (Albert Rokicki)",
-      "confirmed_by": 1,
-      "summary": "Zbuduj portfel dywidendowy z polskich spółek. W tym roku zacznę bez zbędnego przedłużania, od razu omawiając historyczne wyniki trzech portfeli na kilku grafikach, a następnie przejdę do prezentacji tegorocznych rankingów. Zrobię to z tego samego powodu, z jakiego wydaję ten materiał niestandardowo późno, bo tuż przed Świętami, a nie w pierwszy lub drugi poniedziałek grudnia [&#8230;]."
     },
     {
       "title": "AI zmienia reguły gry w tworzeniu leków. Chcą na tym skorzystać Polacy - Forbes",
@@ -2052,6 +1932,14 @@
       "summary": "Seniorzy, którzy pracowali przed 1999 r., mogą sprawdzić, czy ZUS uwzględnił cały ich staż i zarobki. Odnalezione dokumenty, takie jak świadectwa pracy lub zaświadczenia o wynagrodzeniu, mogą stać się podstawą do ponownego wyliczenia emerytury."
     },
     {
+      "title": "Rekordowa emerytura w Wielkopolsce. Senior otrzymuje prawie 40 tys. zł",
+      "url": "https://www.money.pl/finanse/rekordowa-emerytura-w-wielkopolsce-senior-otrzymuje-prawie-40-tys-zl-7363578988718560a.html",
+      "date": "2026-12-20T06:48:42Z",
+      "source": "Money.pl",
+      "confirmed_by": 1,
+      "summary": "Mężczyzna z Wielkopolski pobiera z Zakładu Ubezpieczeń Społecznych prawie 40 tys. zł emerytury miesięcznie. Na tak wysokie świadczenie pracował niemal 60 lat i zakończył aktywność zawodową dopiero w wieku 77 lat, jak informuje serwis zwielkopolski24.pl."
+    },
+    {
       "title": "\"Zaczynali od 10 tys. dol.\". Jak Mariusz Walter i Jan Wejchert stworzyli TVN - Forbes",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNX2JoR2NjMklnNVhGekgzTV9CUXA1bzJqNWNBWExxaDR5ZGxoSGdrdUtPUGRyOGwwR2tXTHN1WGR2TkM2TnBFdkZpWFdacEQ5SUp0NGxoZ2MwZkNid1lqRjJjTENEWVVwaWtMdVVoU0VNT2ZzeGxCQnNra0tnVWwzLXhZdm03bGZfdW5LdUJycmlYSkwtYVZNQi1IYWpHclJDSjVWM1hIUFlLWFp1?oc=5",
       "date": "2026-12-20T06:00:00Z",
@@ -2068,28 +1956,20 @@
       "summary": "Komunikat EBI Ruch Chorzów SA (ruchchorz): Informacje o walnym zgromadzeniu - treść uchwał podjętych przez WZ (w tym informacje o ogłoszeniu przerwy w obradach) StockWatch.pl."
     },
     {
-      "title": "Polska wymienia liczniki prądu. Szansa na niższe rachunki, ale i większe ryzyko cyberataków",
-      "url": "https://300gospodarka.pl/news/polska-wymienia-liczniki-pradu-szansa-na-nizsze-rachunki-ale-i-wieksze-ryzyko-cyberatakow",
-      "date": "2026-12-18T22:55:00Z",
-      "source": "300Gospodarka",
+      "title": "Komunikat EBI EKO-OZE SA (ekooze): Nałożenie na emitenta kary pieniężnej lub innego środka dyscyplinującego przez Organizatora Alternatywnego Systemu lub nałożeniu sankcji administracyjnej - StockWatch.pl",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQZHZtcXNnRGRxOEx3WHU0bnZMVThVSGhzb1FjQzVoSW9iaWFPa0lQem5adjc3N2MtXzJYSnI5ejVaajNaZXYwY1RMMDBWQkVWMFlaWlFiOWMxNE9pSjI0OEwyM002RmlfbTk0cGR6YzFrWG1vWGkyOF96RTJQVXV0d0dCeXVjUk1aNVI0N05GZHBmV3ZIS3g3OU5OVTFTUFAycXhUbUs5cEgzYk5JTjJaVElXeXVtdXN4SXdOZTQzLTRKeVdaVXU4eWV3bm5MV2lsRGhrMg?oc=5",
+      "date": "2026-12-19T13:03:50Z",
+      "source": "StockWatch.pl",
       "confirmed_by": 1,
-      "summary": "Ponad 11,7 mln liczników energii elektrycznej działających w Polsce na początku października 2026 r. umożliwiało zdalny odczyt zużycia prądu. To już 60 proc."
+      "summary": "Komunikat EBI EKO-OZE SA (ekooze): Nałożenie na emitenta kary pieniężnej lub innego środka dyscyplinującego przez Organizatora Alternatywnego Systemu lub nałożeniu sankcji administracyjnej StockWatch.pl."
     },
     {
-      "title": "9,1 mld zł zaległości przed świątecznym szczytem. Hurtownicy odpowiadają za połowę",
-      "url": "https://300gospodarka.pl/news/91-mld-zl-zaleglosci-przed-swiatecznym-szczytem-hurtownicy-odpowiadaja-za-polowe",
-      "date": "2026-12-18T22:26:45Z",
-      "source": "300Gospodarka",
+      "title": "W poszukiwaniu sygnałów - 19 grudnia 2026 - Dzień zmiany serii z dużymi obrotami i odbiciem, SWIG80 bliski wejścia w tygodniowy trend wzrostowy",
+      "url": "https://strefainwestorow.pl/blog/w-poszukiwaniu-sygnalow/w-poszukiwaniu-sygnalow-19-grudnia-2026-dzien-zmiany-serii-z-duzymi",
+      "date": "2026-12-19T12:27:42Z",
+      "source": "Strefa Inwestorów",
       "confirmed_by": 1,
-      "summary": "Długi handlu przekroczyły 9,1 mld zł. Aż 97 proc. przedsiębiorstw handlowych sprzedających z odroczonym terminem płatności ma kontrahentów, którzy regulują należności po czasie."
-    },
-    {
-      "title": "Polakom szkoda pieniędzy na fajerwerki. Argument budżetowy wygrywa z troską o zwierzęta",
-      "url": "https://300gospodarka.pl/news/polakom-szkoda-pieniedzy-na-fajerwerki-argument-budzetowy-wygrywa-z-troska-o-zwierzeta",
-      "date": "2026-12-18T21:40:56Z",
-      "source": "300Gospodarka",
-      "confirmed_by": 1,
-      "summary": "Aż 74 proc. Polaków nie zamierza odpalać fajerwerków podczas tegorocznej nocy sylwestrowej – wynika z październikowego badania przeprowadzonego na zlecenie Rankomat.pl. Co ciekawe, argument finansowy nieznacznie wyprzedza troskę o zwierzęta wśród powodów rezygnacji z tej formy świętowania."
+      "summary": "W poszukiwaniu sygnałów - 19 grudnia 2026 - Dzień zmiany serii z dużymi obrotami i odbiciem, SWIG80 bliski wejścia w tygodniowy trend wzrostowy Ewa sob., 19.12.2026 Wstęp Indeksy GPW, #DAX, Indeksy USA, #Ropa, #Miedź, #usdpln, #Eurpln, Spółki wcześniej sygnalizowane, Kącik życzeń W poszukiwaniu sygnałów - 19 grudnia 2026 - Dzień zmiany serii z dużymi obrotami i odbiciem, SWIG80 bliski wejścia w tygodniowy trend wzrostowy Ewa."
     },
     {
       "title": "Notowania International Business Machines Corporation (IBM.US) - BiznesRadar",
@@ -2098,14 +1978,6 @@
       "source": "Biznesradar",
       "confirmed_by": 1,
       "summary": "Notowania International Business Machines Corporation (IBM.US) BiznesRadar."
-    },
-    {
-      "title": "Kary dopiero w 2028 r., ale obowiązkowy KSeF już od stycznia. Małe firmy stracą ostatni wyjątek",
-      "url": "https://300gospodarka.pl/news/kary-przesuniete-ale-obowiazek-zostaje-male-firmy-w-ksef-od-2027-roku",
-      "date": "2026-12-18T18:55:37Z",
-      "source": "300Gospodarka",
-      "confirmed_by": 1,
-      "summary": "Od 1 stycznia 2027 r. obowiązek wystawiania faktur w Krajowym Systemie e-Faktur obejmie także najmniejsze firmy, które dotąd mogły wystawiać faktury poza systemem dzięki miesięcznemu limitowi 10 tys. zł brutto."
     },
     {
       "title": "Analiza techniczna sWIG80 - BiznesRadar",
@@ -2154,6 +2026,14 @@
       "source": "Biznesradar",
       "confirmed_by": 1,
       "summary": "Notowania MQR (MULTIQURE) BiznesRadar."
+    },
+    {
+      "title": "Trendy ARL (ARLEN) - BiznesRadar",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxObllHUThGTXB6SG9nZFFfdW92ZWYyVTB5cTkxQTRJYmRIRDkxUzg4VHo2blFVY3NQeU1KbGtLUlJiX3pGZ3lzX3VXLW9mdkdRX0k5Vmo1d1AtRk93OHFRZHlLQUFtVy1YdS0xR2U5dGpWVUp2dlN2MUFyLVdGMHIwVGVVQQ?oc=5",
+      "date": "2026-12-18T16:02:35Z",
+      "source": "Biznesradar",
+      "confirmed_by": 1,
+      "summary": "Trendy ARL (ARLEN) BiznesRadar."
     }
   ],
   "critical_alerts": [
@@ -2296,12 +2176,12 @@
   "instability": [],
   "investment_picks": [
     {
-      "sector": "Złoto i obligacje skarbowe",
-      "instrument": "np. ETF na złoto (GLD) lub obligacje skarbowe"
+      "sector": "Sektor energetyczny/surowcowy",
+      "instrument": "np. ETF Energy Select Sector (XLE)"
     },
     {
-      "sector": "Sektor cyberbezpieczeństwa",
-      "instrument": "np. ETF Global X Cybersecurity (BUG)"
+      "sector": "Złoto i obligacje skarbowe",
+      "instrument": "np. ETF na złoto (GLD) lub obligacje skarbowe"
     }
   ],
   "sp500_trend": {
@@ -2439,7 +2319,7 @@
       27661.43,
       27749.69,
       27709.26,
-      30421.74,
+      30420.27,
       27930.04,
       28234.04,
       28218.36,
@@ -2448,81 +2328,81 @@
       28294.39,
       28203.83,
       28555.17,
-      31337.5,
+      31335.98,
       28590.53,
       28538.61,
       28515.01,
       28464.47,
-      30850.6,
+      30849.11,
       28242.11,
       28493.29,
       28421.66,
       28189.4,
-      30661.51,
+      30660.03,
       28165.64,
       28207.97,
       27574.93,
       27784.38,
-      30983.1,
+      30981.6,
       28457.79,
       28810.03,
       28721.02,
       28756.22,
-      32091.42,
+      32089.87,
       28863.51,
       28775.88,
       28927.16,
       29131.49,
-      32207.74,
+      32206.18,
       28817.05,
       28699.19,
       28479.44,
       28209.41,
-      31746.95,
+      31745.42,
       28224.82,
       28283.18,
       28365.78,
       28731.45,
-      31901.62,
+      31900.08,
       28617.88,
       28533.69,
       28624.79,
       28783.13,
-      31929.92,
+      31928.37,
       28449.73,
       28313.03,
       28272.33,
-      31675.01,
+      31673.48,
       28610.74,
       28516.81,
       28689.18,
       28973.08,
-      31648.21,
+      31646.68,
       29405.7,
       29484.82,
       29623.98,
       29635.24,
-      32032.55,
+      32031.0,
       29519.82,
       29522.76,
       29455.9,
       29822.64,
-      31946.96,
+      31945.42,
       30354.09,
       30351.68,
       30482.76,
       30296.55,
-      32314.39,
+      32312.83,
       30665.59,
       30447.58,
       30132.97,
       30153.2,
-      31685.19,
+      31683.66,
       29945.78,
       29988.32,
       30052.05,
       29865.61,
-      31537.26,
+      31535.73,
       30100.92,
       30418.01,
       30609.55,
