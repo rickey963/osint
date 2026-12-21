@@ -4,9 +4,9 @@
     "lng": 31.18,
     "type": "conflict",
     "region": "Ukraina",
-    "description": "- Ukraina odzyskała kolejne 100 km kwadratowych w obwodach donieckim i ługańskim w ostatniej fazie operacji \"Vivaldi\" - przekazał gen.",
-    "url": "https://wiadomosci.gazeta.pl/swiat/7,198077,33189547,ukrainski-general-przed-nami-nowy-etap-walka-o-donbas-zdecyduje.html?utm_source=RSS&utm_medium=RSS&utm_campaign=10199882",
-    "last_seen": "2026-12-21T13:16:14Z"
+    "description": "Ukraiński rząd podjął decyzję w sprawie Strefy Wykluczenia pod Czarnobylem.",
+    "url": "https://businessinsider.com.pl/biznes/ukraina-przekazala-grunty-pod-czarnobylem-oligarcha-robi-tam-biznes/lkekxq8",
+    "last_seen": "2026-12-21T13:17:07Z"
   },
   "conflict|Iran": {
     "lat": 32.43,
@@ -15,7 +15,7 @@
     "region": "Iran",
     "description": "The armed forces have built a self-sustaining system that has allowed them to replenish their arsenal and hold their own in the U.S.-Israeli war, our reporting found.",
     "url": "https://www.nytimes.com/2026/12/21/world/middleeast/iran-military-budget-oil-takeaways.html",
-    "last_seen": "2026-12-21T13:16:14Z"
+    "last_seen": "2026-12-21T13:17:07Z"
   },
   "conflict|Strefa Gazy / Izrael": {
     "lat": 31.5,
@@ -33,7 +33,7 @@
     "region": "Wielka Brytania",
     "description": "Tiny wrigglers return from ISS as part of UK project to help improve human health in space flight.",
     "url": "https://www.theregister.com/science/2026/12/19/british-space-worms-splash-down-to-help-long-term-space-missions/5317706",
-    "last_seen": "2026-12-21T13:16:14Z"
+    "last_seen": "2026-12-21T13:17:07Z"
   },
   "conflict|Liban": {
     "lat": 33.89,
@@ -69,7 +69,7 @@
     "region": "Grecja",
     "description": "The U.S.",
     "url": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html",
-    "last_seen": "2026-12-21T13:16:14Z"
+    "last_seen": "2026-12-21T13:17:07Z"
   },
   "cyber|Rosja": {
     "lat": 62.0,
@@ -85,9 +85,9 @@
     "lng": 31.68,
     "type": "cyber",
     "region": "Ukraina",
-    "description": "Rosyjskie służby codziennie rozpowszechniają w Szwajcarii dezinformację i propagandę, zwłaszcza na temat Ukrainy, neutralności kraju i migracji.",
-    "url": "https://cyberdefence24.pl/cyberbezpieczenstwo/dezinformacja/rosyjskie-operacje-przeciwko-szwajcarii-moga-sie-nasilic",
-    "last_seen": "2026-12-21T13:16:14Z"
+    "description": "Planowali wysadzenie instalacji gazowej w Ukrainie, wyłączenie krajowej sieci elektroenergetycznej na trzy dni oraz dostęp do amerykańskiej infrastruktury naftowej.",
+    "url": "https://cyberdefence24.pl/cyberbezpieczenstwo/sabotaz-na-sprzedaz-rosjanin-skazany-za-plany-wysadzenia-instalacji-gazowej",
+    "last_seen": "2026-12-21T13:17:07Z"
   },
   "critical|Rumunia": {
     "lat": 45.6,
@@ -132,7 +132,7 @@
     "region": "Stany Zjednoczone",
     "description": "Amerykańska Federalna Administracja Lotnictwa (FAA), nadzorująca lotnictwo cywilne w USA, planuje oddać sztucznej inteligencji kontrolę nad samolotami na dużych wysokościach.",
     "url": "https://cyberdefence24.pl/technologie/ai-przejmuje-kontrole-nad-samolotami-odwazny-ruch-amerykanow",
-    "last_seen": "2026-12-21T13:16:14Z"
+    "last_seen": "2026-12-21T13:17:07Z"
   },
   "cyber|Polska": {
     "lat": 52.5,
@@ -141,6 +141,15 @@
     "region": "Polska",
     "description": "Carlsberg Polska potwierdza incydent dotyczący bezpieczeństwa danych swoich klientów biznesowych.",
     "url": "https://cyberdefence24.pl/cyberbezpieczenstwo/wycieki-danych/carlsberg-polska-potwierdza-incydent-dotyczacy-danych",
-    "last_seen": "2026-12-21T13:16:14Z"
+    "last_seen": "2026-12-21T13:17:07Z"
+  },
+  "cyber|Szwajcaria": {
+    "lat": 47.3,
+    "lng": 8.7,
+    "type": "cyber",
+    "region": "Szwajcaria",
+    "description": "Dane tysięcy pracowników sektora publicznego w Szwajcarii, w tym policjantów, sędziów i nauczycieli, mogły trafić w ręce cyberprzestępców.",
+    "url": "https://cyberdefence24.pl/cyberbezpieczenstwo/wycieki-danych/hakerzy-wiedza-gdzie-mieszkaja-policjanci-i-sedziowie-powazny-wyciek-danych",
+    "last_seen": "2026-12-21T13:17:07Z"
   }
 }
