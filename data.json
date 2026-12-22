@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-22T03:06:11Z",
+  "last_updated": "2026-12-22T03:07:22Z",
   "poland": [
     {
       "title": "FEnIKS: Ponad 900 milionów złotych na autobusy zeroemisyjne oraz trolejbusy rozdzielone (lista beneficjentów) - | Serwis Samorządowy PAP",
@@ -409,7 +409,7 @@
       "date": "2026-12-22T02:35:45Z",
       "source": "The Guardian",
       "confirmed_by": 1,
-      "summary": "Isaac Heeney and Chad Warner engage leading defamation lawyer Sue Chrysanthou over the matterGet our breaking news email, free app or daily news podcastSydney Swans players Isaac Heeney and Chad Warner have foreshadowed defamation action against two women who accused them of sexual assault and their lawyers in the latest chapter of the Pullman hotel scandal.The AFL club confirmed on Monday that Heeney and Warner had issued concern notices following an alleged sexual assault of adult entertainers at the East Melbourne hotel on 17 August. Continue reading..."
+      "summary": "Isaac Heeney and Chad Warner engage leading defamation lawyer Sue Chrysanthou over the matterGet our breaking news email, free app or daily news podcastSydney Swans players Isaac Heeney and Chad Warner have foreshadowed defamation action against two women who accused them of sexual assault and their lawyers in the latest chapter of the Pullman hotel scandal.The AFL club confirmed on Monday that Heeney and Warner had issued concern notices after an alleged sexual assault of adult entertainers at the East Melbourne hotel on 17 August. Continue reading..."
     },
     {
       "title": "The six bills Jess Wilson wants passed in Victoria before Christmas",
@@ -564,20 +564,20 @@
       "summary": "Andrew and Tristan Tate moved from special Miami jail unit, but remain behind bars Reuters."
     },
     {
+      "title": "US Senator Warren urges DOJ scrutiny of Nvidia's $13 billion Hugging Face acquisition - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQUGRBVUdVUWdDcm9yTEt1R0xNMVc3Y1B4TjJLcmlGLUpwSHEtWmxNOExqd1hZZGU4X3NGZ1ZZQlhiNzd2R2JRUzNDZTloZjZfRjRleXFJS2JzNnJWb2Q3ci05T1EwQk1SYVd4c0hCLXhMNmxsLWlyWWpvTm11UjY4dVRDUWhDY25pdTF5bmhfeUl6dXJKTHRQRHI1OXctOWpLWXpheUZadHZBVnR6a3I1aVhRal9hdmVjbHFwQ3J1VllDRWxMQWRYTko5cFNyUQ?oc=5",
+      "date": "2026-12-21T21:54:06Z",
+      "source": "Reuters",
+      "confirmed_by": 1,
+      "summary": "US Senator Warren urges DOJ scrutiny of Nvidia's $13 billion Hugging Face acquisition Reuters."
+    },
+    {
       "title": "US House of Representatives approves chips export-control legislation - Reuters",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOT0NzREpFaEZwZHB1c0RDZ0s2aDRyS1RGVUpld3Z4UmRYZDVSM2RyT0o5WWlmV050NHF6SE9LRTBHM1RtRXVUWXRnUGtwbmFBdHRhT0tWekROMDJoOEtHSXVfYkxlSVJ2X2VtOFhpWms5YW10ZUFVSDZJcDBZOHJwLThHNGZhZDFKTGtMLXpFckpIRnRodkROcnJIZDlweXAzNnR6ZnJPajlIUUxR?oc=5",
       "date": "2026-12-21T21:45:36Z",
       "source": "Reuters",
       "confirmed_by": 1,
       "summary": "US House of Representatives approves chips export-control legislation Reuters."
-    },
-    {
-      "title": "Musk, SpaceX begin distributing shares to millions of children in US - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOLW9sMUdXXzYwWm5ORFNJcUFUa0VpXzU1amNjUjM3OE9mM0s3VUR4VFRSVlFfR2RWYjhONEVCVnJGRVRjSl9CaXpzX1NibVgtT0ZDV3U1UU1udHZmYzZmRGRSY3pyRzlLWTI1bDJLRXBvOUMyek5UZ1owUXl5WDFGakphbGVfTGt0UUpVVFJVV0tiRjd4cEpnV1h3SHhWWldwTFo1VnZFbVR1LWpuZGJ2Mw?oc=5",
-      "date": "2026-12-21T21:34:10Z",
-      "source": "Reuters",
-      "confirmed_by": 1,
-      "summary": "Musk, SpaceX begin distributing shares to millions of children in US Reuters."
     },
     {
       "title": "Sydney woman charged with domestic violence murder over death of one-year-old",
@@ -1410,6 +1410,30 @@
   ],
   "cybersecurity": [
     {
+      "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
+      "url": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
+      "date": "2026-12-22T02:39:40Z",
+      "source": "The Hacker News",
+      "confirmed_by": 1,
+      "summary": "Apple on Monday released a new version of iOS and iPadOS to address a security flaw that it said may have been exploited in sophisticated attacks. The vulnerability, tracked as CVE-2026-145459 (CVSS score: 7.0), impacts MobileBackup and could allow arbitrary code execution when processing a maliciously crafted SQLite database. The iPhone maker said the issue was addressed by restricting."
+    },
+    {
+      "title": "Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign",
+      "url": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html",
+      "date": "2026-12-22T02:28:11Z",
+      "source": "The Hacker News",
+      "confirmed_by": 1,
+      "summary": "Microsoft on Monday disclosed details of an artificial intelligence (AI)-assisted campaign that has targeted Ivanti's service principals and application integrations created under Entra ID tenants since December 19, 2026. The campaign is being tracked by the tech giant under the moniker Storm-3429. \"The activity involved unauthorized access and use of application credentials used to access."
+    },
+    {
+      "title": "ClickDimensions Takes Platform Offline as Hackers Abuse App Secrets Across 18 Tenants",
+      "url": "https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html",
+      "date": "2026-12-22T02:26:28Z",
+      "source": "The Hacker News",
+      "confirmed_by": 1,
+      "summary": "Marketing automation platform Click (formerly ClickDimensions) has taken its service offline amid reports of \"unauthorized abuse\" of customer application secrets. \"As a precautionary measure, we have temporarily taken our platform offline while our technical teams investigate and assess unusual activity,\" Click said in an alert. \"We are treating this matter as a high priority and are working."
+    },
+    {
       "title": "Two more alleged ShinyHunters named while accusations fly of murder-for-hire plot against ex-Google threat hunter",
       "url": "https://www.theregister.com/security/2026/12/22/two-more-alleged-shinyhunters-named-while-accusations-fly-of-murder-for-hire-plot-against-ex-google-threat-hunter/5318089",
       "date": "2026-12-22T00:02:45Z",
@@ -1784,14 +1808,6 @@
       "source": "The Hacker News",
       "confirmed_by": 1,
       "summary": "Meta is introducing a new optional feature called Interests to its Muse artificial intelligence (AI) agent that lets it share users' interests and shopping preferences with Facebook and Instagram. \"This will help personalise your experience and show you better content, including more relevant ads and shopping recommendations,\" the social media giant said. The company has described Interests as."
-    },
-    {
-      "title": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
-      "url": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html",
-      "date": "2026-12-19T06:49:06Z",
-      "source": "The Hacker News",
-      "confirmed_by": 1,
-      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA), on Friday, added two high-severity security vulnerabilities impacting impacting Acronis Backup plugin for cPanel and WebHost Manager (WHM) to its Known Exploited Vulnerabilities (KEV) catalog, following reports of active exploitation. The pair of vulnerabilities affects the Acronis Backup plugin for cPanel and WHM for Linux."
     }
   ],
   "finance": [
@@ -1804,12 +1820,44 @@
       "summary": "Nie każde pytanie przy stole wymaga odpowiedzi. Jak nie zepsuć sobie świąt Forbes."
     },
     {
+      "title": "16,6 mld zł zaległych alimentów. Najszybciej rosną długi najmłodszych",
+      "url": "https://300gospodarka.pl/news/748154",
+      "date": "2026-12-21T22:52:46Z",
+      "source": "300Gospodarka",
+      "confirmed_by": 1,
+      "summary": "Zaległe alimenty wpisane do Krajowego Rejestru Długów sięgają już 16,61 mld zł. Jeszcze w maju 2026 r. było to 15,85 mld zł, więc w ciągu pół roku zadłużenie wzrosło o 758 mln zł."
+    },
+    {
+      "title": "Rosja straciła większość europejskich odbiorców ropy. Wciąż jednak ma na czym zarabiać",
+      "url": "https://300gospodarka.pl/news/rosja-stracila-wiekszosc-europejskich-odbiorcow-ropy-wciaz-jednak-ma-na-czym-zarabiac",
+      "date": "2026-12-21T22:38:02Z",
+      "source": "300Gospodarka",
+      "confirmed_by": 1,
+      "summary": "Węgry i Słowacja tylko w listopadzie 2026 r. zapłaciły Rosji łącznie 260 mln euro za ropę naftową – wynika z szacunków Centre for Research on Energy and Clean Air (CREA). Choć Unia Europejska znacznie ograniczyła swoją zależność od rosyjskiego surowca, Komisja Europejska nadal nie przedstawiła projektu przepisów wprowadzających całkowity zakaz jego importu."
+    },
+    {
+      "title": "Ślad węglowy wchodzi do przetargów. Polskie firmy mają podwójnie pod górę",
+      "url": "https://300gospodarka.pl/300klimat/slad-weglowy-wchodzi-do-przetargow-polskie-firmy-maja-podwojnie-pod-gore",
+      "date": "2026-12-21T21:59:10Z",
+      "source": "300Gospodarka",
+      "confirmed_by": 1,
+      "summary": "Polska miała w 2025 r. najbardziej emisyjną energię elektryczną w Unii Europejskiej. Wyprodukowanie 1 kWh wiązało się średnio z emisją 606 g CO₂, czyli trzykrotnie większą niż unijna średnia."
+    },
+    {
       "title": "- Forbes",
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1XTk53STM4OElabEc2Mmt0RXV1V1NHV2JHdnlYQTdwU05uX0c0SnNHR3psU0RxTkJfQXBxb3lMdW9TZzNybGRkQWhlZ0xXLUdTaUQ2cXhyRDBiZ2JST3psSjFSazI?oc=5",
       "date": "2026-12-21T21:16:44Z",
       "source": "Forbes Polska",
       "confirmed_by": 1,
       "summary": "Forbes."
+    },
+    {
+      "title": "Jedni pod lupą, inni nietykalni. Tak polityka może wypaczać konkurencję",
+      "url": "https://300gospodarka.pl/tylko-w-300gospodarce/jedni-pod-lupa-inni-nietykalni-tak-polityka-moze-wypaczac-konkurencje",
+      "date": "2026-12-21T20:07:48Z",
+      "source": "300Gospodarka",
+      "confirmed_by": 1,
+      "summary": "Donald Trump może bez podawania przyczyny odwoływać członków amerykańskiej Federalnej Komisji Handlu (FTC), która egzekwuje m.in. prawo konkurencji. Tak zdecydował 29 czerwca 2026 r."
     },
     {
       "title": "POLICE SA (72/2026) Projekt uchwały zgłoszonej przez akcjonariusza oraz uchwały podjęte przez Nadzwyczajne Walne Zgromadzenie spółki Grupa Azoty Zakłady Chemiczne \"Police\" S.A. w dniu 21 grudnia 2026 roku. - BiznesRadar",
@@ -1876,14 +1924,6 @@
       "summary": "NANOGROUP SA (54/2026) Powiadomienie o transakcji, o którym mowa w art. 19 ust. 1 rozporządzenia MAR BiznesRadar."
     },
     {
-      "title": "Gospodarka - Forsal.pl",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1Oa09mRWctSWNYWXBCWXVIRkgxWEp3U0ZfZ0g1WVNnNXF5aDNQcDZiem13SnRTRUJoVFI5Qnd6dVM2dE5zRkF3V01LSERreHE5MXJEMUt5Y2IxU3d4VjA3WXRSa0cwbGZBcTg4?oc=5",
-      "date": "2026-12-21T17:04:58Z",
-      "source": "Forsal.pl",
-      "confirmed_by": 1,
-      "summary": "Gospodarka Forsal.pl."
-    },
-    {
       "title": "WAN/WAN S.A. (21/2026) Zmiana warunków emisji obligacji wprowadzonych do obrotu w alternatywnym systemie obrotu, wraz z przekazaniem tekstu jednolitego zmienionych warunków emisji - BiznesRadar",
       "url": "https://news.google.com/rss/articles/CBMitgJBVV95cUxObUdLTXRGbHVPeVNKVU5YeXlIZXdCZGpIWm9TdzV2alVkNmlZWE5UeGFQZFU0VnhUWmphYmJHSlVjR19yODRJSmtLMWUyWUoxSWtlOElRUEgwSU9Eemh1U29Rb1VPb2Z0VDgyX1VKWXo2SVBYVHVZSnY2cFkyajYzaFFyaEx4blBOdWRSS3JSVGxic2V6Y1dBWnlsX1dEdHlhSmlNS1RMQlRoMzdRSVRtWEtMUlhZaDJ0a0NMOF9qbk1EX2tRdWc5UUlzQ1lNNGQ3aHZnbkh3d3Mtcnp1WFpzZmFzaXlCWHU0MzNaMjZZYTA5bFlCZkpzTEdWQ0J3ZElmWVFSUm5uQVN0MThzYnhOTklLZnExOEM3Vll0a3R1ZEF3MUJfZ2dWQWJKMmYySXY1MTBnMWl3?oc=5",
       "date": "2026-12-21T16:35:00Z",
@@ -1932,6 +1972,14 @@
       "summary": "4MASS SA (48/2026) Odwołanie Nadzwyczajnego Walnego Zgromadzenia 4MASS S.A. BiznesRadar."
     },
     {
+      "title": "Gospodarka - Forsal.pl",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE45bzF0UlpEcG5SVlllT0dkbGJaTWhIOXBTRnVtVTVmNmltZnJySHZ1ZDB4MUNWZnN4U0p2Z1RXak4yTmxBaVlIRFhkX1FKTWdjUERKTTVMaGI2TllDOTlSTHpn?oc=5",
+      "date": "2026-12-21T15:40:24Z",
+      "source": "Forsal.pl",
+      "confirmed_by": 1,
+      "summary": "Gospodarka Forsal.pl."
+    },
+    {
       "title": "Atak za atakiem. Co z pieniędzmi w banku? KNF uspokaja Polaków",
       "url": "https://www.money.pl/gielda/lawinowy-przyrost-cyberatakow-knf-klientow-bankow-czeka-duza-zmiana-7364034967525856a.html",
       "date": "2026-12-21T15:34:26Z",
@@ -1946,14 +1994,6 @@
       "source": "StockWatch.pl",
       "confirmed_by": 1,
       "summary": "Komunikat EBI Ekipa Holding SA (ekipa): Podpisanie przez emitenta z firmą audytorską umowy o badanie sprawozdań finansowych lub skonsolidowanych sprawozdań finansowych emitenta StockWatch.pl."
-    },
-    {
-      "title": "Gospodarka - Forsal.pl",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1qLThXOUh6M2lXMk13aEJLcURRa0NPUWdYSExENFBGempuSEphdGV0OVNETmJHUUlsYWl2b04xdW94RjdqTjhybFE1cGxIS2N6bUdYeFRuUU9CWVFwSHNhZHlGMXQ?oc=5",
-      "date": "2026-12-21T15:00:10Z",
-      "source": "Forsal.pl",
-      "confirmed_by": 1,
-      "summary": "Gospodarka Forsal.pl."
     },
     {
       "title": "Komunikat EBI Ruch Chorzów SA (ruchchorz): Powołanie osoby zarządzającej lub nadzorującej - StockWatch.pl",
@@ -2012,20 +2052,28 @@
       "summary": "CAVATINA HOLDING SA (33/2026) Podsumowanie emisji obligacji serii P2026C BiznesRadar."
     },
     {
-      "title": "Enter Air: umowa z Coral Travel warta ok. 747,22 mln zł - StockWatch.pl",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxORk1UTU8yS204bEMxRzI3eUdFOXAtTVRJTzVLdmtYSi14Wk90ejJrLTl2NTI5aHNQRGdyQlNMYTNrVE9CU2t0dWJ4OEdCbVpDc1dLdDUxYjB2R0pXZDZTN0x1eHoycDV5MUdkRlpuUUR2LUdYZFFUT0M3bkRWS1pMaEMtU29xdFdxYVBwSmhTTFZHOE42Mlpj?oc=5",
-      "date": "2026-12-21T13:43:27Z",
-      "source": "StockWatch.pl",
-      "confirmed_by": 1,
-      "summary": "Enter Air: umowa z Coral Travel warta ok. 747,22 mln zł StockWatch.pl."
-    },
-    {
       "title": "Gospodarka - Forsal.pl",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA1QWxYWlp6SFdzZllNdG5jZk5VZlhDMjU4SDJva0FxU3RWRzVuVVZjM1doSjQxNC0yUGpucGpqLTlfOVllZDlLdEhzc1J4ME1LZW9QZzNrdlJra2M?oc=5",
-      "date": "2026-12-21T13:31:44Z",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE54ZTNlRlUzWUxicDZTdUxZYlh5bDBvUFI0aXhHcGdfWjYtWThXNVhNaWh0VFJyb0FXdGdZRTBfdHBBSnBUWWxDemtIeTY2MS1jbm9pc2tFTDRjZ0Rp?oc=5",
+      "date": "2026-12-21T13:02:05Z",
       "source": "Forsal.pl",
       "confirmed_by": 1,
       "summary": "Gospodarka Forsal.pl."
+    },
+    {
+      "title": "Gospodarka - Forsal.pl",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1TWXRzS091QnVJR2NsZlNPemtzWm9XQmRmbWtkNzFFTUZnR0s5VGVkek5fOV91LVpHUWNacTJEX0RUN3l3M1ZBTDMzVDZJZDhFaS1YWjR2X3gtcWZRSldENGdkazhHUQ?oc=5",
+      "date": "2026-12-21T12:53:43Z",
+      "source": "Forsal.pl",
+      "confirmed_by": 1,
+      "summary": "Gospodarka Forsal.pl."
+    },
+    {
+      "title": "Matt Craig - Forbes",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBDd3YtOFN2Nmd1MUkzTzhWT2RqTGQ3VFJJdzBqZDJEMnJnOVNiV3JJTDFmb2ZBck02ZGFpTGNKeVBjUGY4eXI1SFc4enYzR0ZoQ3c?oc=5",
+      "date": "2026-12-21T12:48:01Z",
+      "source": "Forbes Polska",
+      "confirmed_by": 1,
+      "summary": "Matt Craig Forbes."
     },
     {
       "title": "WITTCHEN SA (31/2026) Treść uchwał podjętych przez Nadzwyczajne Walne Zgromadzenie Wittchen S.A. w dniu 21 grudnia 2026 r. - BiznesRadar",
@@ -2034,14 +2082,6 @@
       "source": "Biznesradar",
       "confirmed_by": 1,
       "summary": "WITTCHEN SA (31/2026) Treść uchwał podjętych przez Nadzwyczajne Walne Zgromadzenie Wittchen S.A. w dniu 21 grudnia 2026 r. BiznesRadar."
-    },
-    {
-      "title": "KOGENERACJA SA (44/2026) Harmonogram przekazywania raportów okresowych w 2027 roku - BiznesRadar",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPa3FrTmZwb3Fibl94aWYyTnpVczlMWnVOSTJwRDZ2bUR0czhHYkpQX1VBYjBUel9oUEJtMnI4ZVlfeW1SLW44a3ROWTV1YS1BX2dfX3NwdllfUk9JcXFFYzhoeWxYVGlWeDVwclExckY0eWx4SXZvOVJEZ3ZfQlRJYWFGRy1jN19OaGk2dTJpWWgtZWNTVy1RbzdPalA2MFcyUnZvOFR6ZDI0UlBmX09KdzNqNlF1djQ?oc=5",
-      "date": "2026-12-21T12:16:00Z",
-      "source": "Biznesradar",
-      "confirmed_by": 1,
-      "summary": "KOGENERACJA SA (44/2026) Harmonogram przekazywania raportów okresowych w 2027 roku BiznesRadar."
     },
     {
       "title": "Euforia na akcjach Anthropic przerasta nawet największych optymistów z Wall Street",
@@ -2066,22 +2106,6 @@
       "source": "Forbes Polska",
       "confirmed_by": 1,
       "summary": "Setki milionów powodów, dla których nie da się skancelować J.K. Rowling Forbes."
-    },
-    {
-      "title": "Barnett Newman w Warszawie. Jak minimalizm podbił świat sztuki? - Life - Forbes",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQeDRqWlpYekkyU0tBMnUwaVhUTWY1WnIycE1XN0JsNGotVVZVUzd0R3VfMGZQT3BVazFDT29nbFlTQVNodG1sdjJXNDR5Skd0UWhJV1drRUdPMnVDYTVURVo2aUFselRodnU5dnZNQ29seGFwOVlKVVlOLXFtWWpsUU9nVXpIUHEtZk5UTlRzWUZta1JHbVRVdVUzaE0?oc=5",
-      "date": "2026-12-21T11:00:00Z",
-      "source": "Forbes Polska",
-      "confirmed_by": 1,
-      "summary": "Barnett Newman w Warszawie. Jak minimalizm podbił świat sztuki? - Life Forbes."
-    },
-    {
-      "title": "Był dyrektorem, ale porzucił korpo. Teraz buduje niezwykłą szkołę - Forbes",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNRDJDVllqb3FjdlAyeW9sX0ttY21YQXhzWjNmZ2EyRVZpYkFRTGVSUU9VSFFnSk5NQTBja1c0UzdKc3Y4Qm1WZUhEcVgzMklsSmhHUE9tRFBRTkFlMWZ3RWFuRlRreE85UHdTU0RzNWZReGdYT3B2WE44V3FjSnlralJYdVU0LUVseDg1eVF3SWJfdkREdlhxZjhzQnBBXzE4?oc=5",
-      "date": "2026-12-21T08:19:39Z",
-      "source": "Forbes Polska",
-      "confirmed_by": 1,
-      "summary": "Był dyrektorem, ale porzucił korpo. Teraz buduje niezwykłą szkołę Forbes."
     },
     {
       "title": "Budynki jako magazyny CO2. Nowy impuls dla GPW",
@@ -2140,6 +2164,14 @@
       "summary": "Kurs euro - 21.12.2026. W poniedziałek za jedno euro (EUR) trzeba zapłacić 4.427 zł."
     },
     {
+      "title": "Najlepsze spółki dywidendowe na 2027 rok – ranking 30 firm z GPW i NewConnect",
+      "url": "https://inwestomat.eu/najlepsze-spolki-dywidendowe-gpw-2027/",
+      "date": "2026-12-21T06:00:00Z",
+      "source": "Inwestomat (Albert Rokicki)",
+      "confirmed_by": 1,
+      "summary": "Zbuduj portfel dywidendowy z polskich spółek. W tym roku zacznę bez zbędnego przedłużania, od razu omawiając historyczne wyniki trzech portfeli na kilku grafikach, a następnie przejdę do prezentacji tegorocznych rankingów. Zrobię to z tego samego powodu, z jakiego wydaję ten materiał niestandardowo późno, bo tuż przed Świętami, a nie w pierwszy lub drugi poniedziałek grudnia [&#8230;]."
+    },
+    {
       "title": "4 nowe spółki dywidendowe na GPW i kolejne 4, które wróciły do regularnych wypłat",
       "url": "https://strefainwestorow.pl/dywidendy/nowe-spolki-dywidendowe-2026",
       "date": "2026-12-21T05:30:00Z",
@@ -2178,22 +2210,6 @@
       "source": "Money.pl",
       "confirmed_by": 1,
       "summary": "Osobiste Konta Inwestycyjne wystartują już 2 stycznia 2027 r. Inwestorzy nie muszą jednak ani czekać, ani decydować się właśnie na OKI. Na rynku działają już fundusze, IKE i IKZE czy TFI."
-    },
-    {
-      "title": "Impuls i korekta - 20 grudnia 2026",
-      "url": "https://strefainwestorow.pl/impuls-i-korekta/impuls-i-korekta-20-grudnia-2026",
-      "date": "2026-12-20T10:58:50Z",
-      "source": "Strefa Inwestorów",
-      "confirmed_by": 1,
-      "summary": "Impuls i korekta - 20 grudnia 2026 tchoman ndz., 20.12.2026 Treść Wig rysując ABC na razie odbił się od wsparcia. Tak to powinno wyglądać. Innym pytaniem jest czy cała struktura korygująca jest już zakończona i teraz indeks znów będzie szedł do góry włącznie z wybiciem maksimów?, czy jednak przerodzi się w coś bardziej rozbudowanego?"
-    },
-    {
-      "title": "Wyższa emerytura. ZUS może przeliczyć świadczenie. Oto potrzebne dokumenty",
-      "url": "https://www.money.pl/finanse/wyzsza-emerytura-zus-moze-przeliczyc-swiadczenie-oto-potrzebne-dokumenty-7363583227636192a.html",
-      "date": "2026-12-20T07:21:05Z",
-      "source": "Money.pl",
-      "confirmed_by": 1,
-      "summary": "Seniorzy, którzy pracowali przed 1999 r., mogą sprawdzić, czy ZUS uwzględnił cały ich staż i zarobki. Odnalezione dokumenty, takie jak świadectwa pracy lub zaświadczenia o wynagrodzeniu, mogą stać się podstawą do ponownego wyliczenia emerytury."
     }
   ],
   "critical_alerts": [
@@ -2531,7 +2547,7 @@
       27661.43,
       27749.69,
       27709.26,
-      30421.74,
+      30420.27,
       27930.04,
       28234.04,
       28218.36,
@@ -2540,81 +2556,81 @@
       28294.39,
       28203.83,
       28555.17,
-      31337.5,
+      31335.98,
       28590.53,
       28538.61,
       28515.01,
       28464.47,
-      30850.6,
+      30849.11,
       28242.11,
       28493.29,
       28421.66,
       28189.4,
-      30661.51,
+      30660.03,
       28165.64,
       28207.97,
       27574.93,
       27784.38,
-      30983.1,
+      30981.6,
       28457.79,
       28810.03,
       28721.02,
       28756.22,
-      32091.42,
+      32089.87,
       28863.51,
       28775.88,
       28927.16,
       29131.49,
-      32207.74,
+      32206.18,
       28817.05,
       28699.19,
       28479.44,
       28209.41,
-      31746.95,
+      31745.42,
       28224.82,
       28283.18,
       28365.78,
       28731.45,
-      31901.62,
+      31900.08,
       28617.88,
       28533.69,
       28624.79,
       28783.13,
-      31929.92,
+      31928.37,
       28449.73,
       28313.03,
       28272.33,
-      31675.01,
+      31673.48,
       28610.74,
       28516.81,
       28689.18,
       28973.08,
-      31648.21,
+      31646.68,
       29405.7,
       29484.82,
       29623.98,
       29635.24,
-      32032.55,
+      32031.0,
       29519.82,
       29522.76,
       29455.9,
       29822.64,
-      31946.96,
+      31945.42,
       30354.09,
       30351.68,
       30482.76,
       30296.55,
-      32314.39,
+      32312.83,
       30665.59,
       30447.58,
       30132.97,
       30153.2,
-      31685.19,
+      31683.66,
       29945.78,
       29988.32,
       30052.05,
       29865.61,
-      31537.26,
+      31535.73,
       30100.92,
       30418.01,
       30609.55,
