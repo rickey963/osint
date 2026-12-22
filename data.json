@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-22T12:29:12Z",
+  "last_updated": "2026-12-22T12:38:41Z",
   "poland": [
     {
       "title": "Święczkowski nie stawił się na przesłuchanie. Adwokat o \"bezprawnych działaniach\"",
@@ -404,6 +404,14 @@
   ],
   "world_security": [
     {
+      "title": "Hydropower project threatens one of India's richest biodiversity hotspots",
+      "url": "https://www.bbc.co.uk/news/articles/cqkgr84npymno?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-22T12:25:25Z",
+      "source": "BBC News",
+      "confirmed_by": 1,
+      "summary": "A push for clean energy is raising concerns over the future of forests and communities in the Western Ghats."
+    },
+    {
       "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
       "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-22T11:42:30Z",
@@ -684,14 +692,6 @@
       "summary": "While many Africans are seeking to leave, some of those with roots on the continent are going in the other direction."
     },
     {
-      "title": "Hydropower project threatens one of India's richest biodiversity hotspots",
-      "url": "https://www.bbc.co.uk/news/articles/cqkgr84npymno?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-21T23:06:49Z",
-      "source": "BBC News",
-      "confirmed_by": 1,
-      "summary": "A push for clean energy is raising concerns over the future of forests and communities in the Western Ghats."
-    },
-    {
       "title": "Why Canada is asking citizens to keep cash on hand",
       "url": "https://www.bbc.co.uk/news/articles/cm3eejk80n51o?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-21T23:02:47Z",
@@ -800,7 +800,7 @@
     {
       "title": "Russian Attacks Bring Cold and Layoffs to Ukraine’s ‘Heart of Steel’",
       "url": "https://www.nytimes.com/2026/12/22/world/europe/ukraine-steel-kryvyi-rih.html",
-      "date": "2026-12-22T10:37:37Z",
+      "date": "2026-12-22T10:37:38Z",
       "source": "The New York Times",
       "confirmed_by": 1,
       "summary": "The hometown of President Volodymyr Zelensky is preparing for the potential loss of thousands of jobs at a steelworks that has become a target for economic warfare."
@@ -1008,6 +1008,14 @@
   ],
   "technology": [
     {
+      "title": "Nvidia, AMD, Broadcom, SK Hynix, Samsung, TSMC, ASML, and other chip stocks fall after the House passes new chip curbs; NVDA is down 40%+ from its October peak (Financial Times)",
+      "url": "https://www.techmeme.com/261222/p23#a261222p23",
+      "date": "2026-12-22T12:25:00Z",
+      "source": "Techmeme",
+      "confirmed_by": 1,
+      "summary": "Financial Times: Nvidia, AMD, Broadcom, SK Hynix, Samsung, TSMC, ASML, and other chip stocks fall after the House passes new chip curbs; NVDA is down 40%+ from its October peak &mdash; Legislation passed on Monday threatens to reignite trade tensions between Washington and Beijing."
+    },
+    {
       "title": "The EU, Japan, and China criticize the US chip export bills; Ursula von der Leyen urges the US and Europe to \"find common ground\" before the law is enforced (New York Times)",
       "url": "https://www.techmeme.com/261222/p22#a261222p22",
       "date": "2026-12-22T12:15:02Z",
@@ -1094,14 +1102,6 @@
       "source": "Techmeme",
       "confirmed_by": 1,
       "summary": "Anthropic: Anthropic says ~50% of its AI R&D work hit Automation Level 4, where humans supervise while agents execute most tasks, in November, up from under 1% in February &mdash; We're sharing an update on how AI is changing AI research at Anthropic. It builds on some of the metrics we've reported &hellip;."
-    },
-    {
-      "title": "Claude Code's creator says \"we are entering the software singularity\" where \"software becomes faster to build than to plan\", signaling \"a general singularity\" (Boris Cherny/Boris Cherny's Blog)",
-      "url": "https://www.techmeme.com/261222/p15#a261222p15",
-      "date": "2026-12-22T11:05:01Z",
-      "source": "Techmeme",
-      "confirmed_by": 1,
-      "summary": "Boris Cherny / Boris Cherny's Blog: Claude Code's creator says &ldquo;we are entering the software singularity&rdquo; where &ldquo;software becomes faster to build than to plan&rdquo;, signaling &ldquo;a general singularity&rdquo; &mdash; In 1948, the era of software began. Starting with machine code, we began to program &hellip;."
     },
     {
       "title": "mObywatel przyda się na święta. O tych funkcjach warto pamiętać przed wyjazdem",
@@ -1409,6 +1409,22 @@
     }
   ],
   "cybersecurity": [
+    {
+      "title": "Apple wraps up another iPhone zero-day just in time for Christmas",
+      "url": "https://www.theregister.com/security/2026/12/22/apple-wraps-up-another-iphone-zero-day-just-in-time-for-christmas/5318126",
+      "date": "2026-12-22T12:18:08Z",
+      "source": "The Register",
+      "confirmed_by": 1,
+      "summary": "OpenAI and Citizen Lab credited with uncovering suspected in-the-wild exploit, but no sign of a fix for publicly disclosed sandbox escape."
+    },
+    {
+      "title": "SpaceX launches Starship and catches a Super Heavy Booster",
+      "url": "https://www.theregister.com/science/2026/12/22/spacex-launches-starship-and-catches-a-super-heavy-booster/5318101",
+      "date": "2026-12-22T12:02:00Z",
+      "source": "The Register",
+      "confirmed_by": 1,
+      "summary": "Whoa, we're halfway there..."
+    },
     {
       "title": "Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities",
       "url": "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html",
@@ -1722,28 +1738,12 @@
       "summary": "Somewhere in an old database, a security bug survived for 24 years. That's a long time for something nobody wants to find. And now that it's public, people are already poking at it."
     },
     {
-      "title": "Royal College of Surgeons scrubs IT systems after cyberattack",
-      "url": "https://www.theregister.com/cyber-crime/2026/12/21/royal-college-of-surgeons-scrubs-it-systems-after-cyberattack/5317923",
-      "date": "2026-12-21T14:28:00Z",
-      "source": "The Register",
-      "confirmed_by": 1,
-      "summary": "Trainee doctors face weeks without access to training records as assessments are postponed."
-    },
-    {
       "title": "Anthropic ogranicza możliwości Claude'a",
       "url": "https://cyberdefence24.pl/cyberbezpieczenstwo/anthropic-ogranicza-mozliwosci-claudea",
       "date": "2026-12-21T14:00:00Z",
       "source": "CyberDefence24",
       "confirmed_by": 1,
       "summary": "Anthropic zapowiedział wprowadzenie nowych ograniczeń w swoich modelach sztucznej inteligencji. Firma chce utrudnić wykorzystywanie Claude’a do tworzenia kolejnych, coraz bardziej zaawansowanych systemów AI. Za decyzją – oprócz obaw o bezpieczeństwo – stoi rywalizacja technologiczna między Stanami Zjednoczonymi a Chinami."
-    },
-    {
-      "title": "ESA BepiColombo suffers sunshield attachment issues",
-      "url": "https://www.theregister.com/science/2026/12/21/esa-bepicolombo-suffers-sunshield-attachment-issues/5317887",
-      "date": "2026-12-21T13:35:00Z",
-      "source": "The Register",
-      "confirmed_by": 1,
-      "summary": "There's nothing worse than that guest who won't take the hint."
     },
     {
       "title": "Hakerzy wiedzą, gdzie mieszkają policjanci i sędziowie. Poważny wyciek danych",
@@ -1811,6 +1811,14 @@
     }
   ],
   "finance": [
+    {
+      "title": "Mirbud z umową na S11 za 453 mln zł - StockWatch.pl",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPRXBlVmpFNGR6Qk5wZnM1bF9GV0N1ekhwaUZxemx0bWt3TU9lYlNPX1NrV1RsYl9QbVVUam9nWU90c3E5YjhJMkd2X2NIRWVjZ2tyVWZnNkN6WGlCRzFVNmxZRmxVczFhbmRvNFk2SjhheXFPY0duZjBDSkEyaTQyQWEwRVFObTVodzN5MW1YVGJibkpTaGR3ZlpNMzVOVk01dGc?oc=5",
+      "date": "2026-12-22T12:22:27Z",
+      "source": "StockWatch.pl",
+      "confirmed_by": 1,
+      "summary": "Mirbud z umową na S11 za 453 mln zł StockWatch.pl."
+    },
     {
       "title": "Drożejąca energia sprzyja Polenergii? PPA ważnym filarem jej biznesu",
       "url": "https://strefainwestorow.pl/w-zielonej-strefie/oze/polenergia-ppa-w-polsce-i-europie",
@@ -1978,14 +1986,6 @@
       "source": "StockWatch.pl",
       "confirmed_by": 1,
       "summary": "PGE GiEK porozumiała się ze związkami w sprawie zakończenia sporów zbiorowych StockWatch.pl."
-    },
-    {
-      "title": "Best zamyka program obligacji za 500 mln zł. Szykuje kolejny, do 750 mln zł - StockWatch.pl",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUXMtWXFfYnBMbUYxaGhjZUNjVXFhSWRzUWZ4dXdnVl9wT0ZQUVNOa1FwU3RaV1BVMWpWSmZBOXplVUxSYUFLRVJxeUZxUXpCWGRxcThhb09VRE5xR1F3UWxqUGVJWmlheUx2ZmdUQlNjS0sxSUx6aDJsSkdBcUtxaUR1TWdXajhLSVJDMURkQkk1S0VZNmZpRQ?oc=5",
-      "date": "2026-12-22T08:05:57Z",
-      "source": "StockWatch.pl",
-      "confirmed_by": 1,
-      "summary": "Best zamyka program obligacji za 500 mln zł. Szykuje kolejny, do 750 mln zł StockWatch.pl."
     },
     {
       "title": "MONNARI TRADE SA (171/2026) Skup akcji własnych - BiznesRadar",
@@ -2168,7 +2168,7 @@
       "url": "https://news.google.com/rss/articles/CBMitgJBVV95cUxObUdLTXRGbHVPeVNKVU5YeXlIZXdCZGpIWm9TdzV2alVkNmlZWE5UeGFQZFU0VnhUWmphYmJHSlVjR19yODRJSmtLMWUyWUoxSWtlOElRUEgwSU9Eemh1U29Rb1VPb2Z0VDgyX1VKWXo2SVBYVHVZSnY2cFkyajYzaFFyaEx4blBOdWRSS3JSVGxic2V6Y1dBWnlsX1dEdHlhSmlNS1RMQlRoMzdRSVRtWEtMUlhZaDJ0a0NMOF9qbk1EX2tRdWc5UUlzQ1lNNGQ3aHZnbkh3d3Mtcnp1WFpzZmFzaXlCWHU0MzNaMjZZYTA5bFlCZkpzTEdWQ0J3ZElmWVFSUm5uQVN0MThzYnhOTklLZnExOEM3Vll0a3R1ZEF3MUJfZ2dWQWJKMmYySXY1MTBnMWl3?oc=5",
       "date": "2026-12-21T16:35:00Z",
       "source": "Biznesradar",
-      "confirmed_by": 2,
+      "confirmed_by": 1,
       "summary": "WAN/WAN S.A. (21/2026) Zmiana warunków emisji obligacji wprowadzonych do obrotu w alternatywnym systemie obrotu, wraz z przekazaniem tekstu jednolitego zmienionych warunków emisji BiznesRadar."
     },
     {
@@ -2503,7 +2503,7 @@
       27661.43,
       27749.69,
       27709.26,
-      30463.15,
+      30460.35,
       27930.04,
       28234.04,
       28218.36,
@@ -2512,81 +2512,81 @@
       28294.39,
       28203.83,
       28555.17,
-      31380.15,
+      31377.27,
       28590.53,
       28538.61,
       28515.01,
       28464.47,
-      30892.59,
+      30889.75,
       28242.11,
       28493.29,
       28421.66,
       28189.4,
-      30703.24,
+      30700.42,
       28165.64,
       28207.97,
       27574.93,
       27784.38,
-      31025.27,
+      31022.42,
       28457.79,
       28810.03,
       28721.02,
       28756.22,
-      32135.1,
+      32132.15,
       28863.51,
       28775.88,
       28927.16,
       29131.49,
-      32251.58,
+      32248.62,
       28817.05,
       28699.19,
       28479.44,
       28209.41,
-      31790.16,
+      31787.24,
       28224.82,
       28283.18,
       28365.78,
       28731.45,
-      31945.04,
+      31942.11,
       28617.88,
       28533.69,
       28624.79,
       28783.13,
-      31973.38,
+      31970.44,
       28449.73,
       28313.03,
       28272.33,
-      31718.12,
+      31715.21,
       28610.74,
       28516.81,
       28689.18,
       28973.08,
-      31691.28,
+      31688.37,
       29405.7,
       29484.82,
       29623.98,
       29635.24,
-      32076.15,
+      32073.21,
       29519.82,
       29522.76,
       29455.9,
       29822.64,
-      31990.44,
+      31987.51,
       30354.09,
       30351.68,
       30482.76,
       30296.55,
-      32358.37,
+      32355.4,
       30665.59,
       30447.58,
       30132.97,
       30153.2,
-      31728.31,
+      31725.4,
       29945.78,
       29988.32,
       30052.05,
       29865.61,
-      31580.18,
+      31577.28,
       30100.92,
       30418.01,
       30609.55,
