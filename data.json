@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-23T15:50:31Z",
+  "last_updated": "2026-12-23T15:51:15Z",
   "poland": [
     {
       "title": "Prezydent Karol Nawrocki zastosował prawo łaski. Ujawniono szczegóły decyzji",
@@ -460,6 +460,14 @@
       "summary": "Finland fighter jet shoots down drone in latest security scare Reuters."
     },
     {
+      "title": "Israeli strikes kill five people in Gaza, health ministry says - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSkNiTVB6bUF0bjRXUVp2aXluREZqR2NpQ243Mk5ZRzl4aGxxOXZyWWZIQnRDV1pnQWsxZlJRTFItRFJUSzZnSHVudE9ZTFpSSWpXb1NkdV94eTBGZEgyTWZhZmFKMG4xNVdyOUVVdU1ja3M5V3FhY0tOUi1FVTV2cFo4dm5GYVVDa09vWnUxY0tSTVdTSVR3X2l0UXh3ckczeUREZHRKVlI5YWNLdFRBeHhR?oc=5",
+      "date": "2026-12-23T14:39:51Z",
+      "source": "Reuters",
+      "confirmed_by": 1,
+      "summary": "Israeli strikes kill five people in Gaza, health ministry says Reuters."
+    },
+    {
       "title": "SNAPSHOT Wall St opens subdued after inflation data; AI worries linger - Reuters",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRkh3N2FNMUlBWm9nSTJVYlRjeUpiUGlZYm9BZ1ozVXhkMFFzRU02VFVzejBEYlBkMW40dFl4WUxvUEd4N25WVUttTGUzbE9nY0lLZkZPMFFqSWl4cVhWcVZHd1l4QW1scnNYREZJWkZmSUNocVkyeThEbUVEYmR4MEwwZVEwMGdyS2w4WTVuRTZkSmNsS1VWeVpOSWlNRWk0a3ZUMXRyRzlwVEE?oc=5",
       "date": "2026-12-23T14:34:24Z",
@@ -660,14 +668,6 @@
       "summary": "Trump to sign first farm bill since 2018 at Mar-a-Lago Reuters."
     },
     {
-      "title": "Ugandan ruling party leadership endorses Museveni's son to succeed him - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPNUZVSnVFcGhUYm92aThxbGVrV0RvNGxWeFVLeWhzbUpKQ3gtZVhZcWlzUkdYT3NtZUptdWdGdDJoU2lZZjBqbjlPRTNMNF9FWVNGdUZEYUNXRi11WlFzcnJGLXhsdkRCQ2JkaldoSm9jbmhpVGIxdEVmbFFOeDlROTNMV3JRajB1N21ZaVMtX0hxRFhmalp3VFBweWV1cm56RGtXV3ppYnpLOUlja2EyZzhyckh6QQ?oc=5",
-      "date": "2026-12-23T11:37:31Z",
-      "source": "Reuters",
-      "confirmed_by": 1,
-      "summary": "Ugandan ruling party leadership endorses Museveni's son to succeed him Reuters."
-    },
-    {
       "title": "Trump confirms deal to sell historic property near White House to his library foundation",
       "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-23T10:54:54Z",
@@ -816,7 +816,7 @@
     {
       "title": "UK Calls for Release of Jimmy Lai, the Hong Kong Pro-Democracy Media Tycoon",
       "url": "https://www.nytimes.com/2026/12/23/world/asia/jimmy-lai-hong-kong.html",
-      "date": "2026-12-23T14:35:44Z",
+      "date": "2026-12-23T14:35:45Z",
       "source": "The New York Times",
       "confirmed_by": 1,
       "summary": "News media reports have renewed attention on the condition of Mr. Lai, the 79-year-old Hong Kong media tycoon, who is serving a two-decade sentence under the city’s national security law."
@@ -2244,8 +2244,8 @@
       "lng": 34.47,
       "type": "conflict",
       "region": "Strefa Gazy / Izrael",
-      "description": "Having backed Israel’s former PM in election, Trump talked of him in past tense while hosting ‘other guy’ at Mar-a-LagoDonald Trump’s first meeting as president with an Israeli prime minister other than Benjamin Netanyahu has the potential to define the final two years of his presidency.The great loser from the two hours Gadi Eisenkot spent at Mar-a-Lago on Tuesday was potentially Netanyahu, and the destructive legacy of a foreign policy in search of security that has left wars in Lebanon, Gaza, Syria and beyond.",
-      "url": "https://www.theguardian.com/world/2026/dec/23/gadi-eisenkot-donald-trump-meeting-netanyahu-israel"
+      "description": "Israeli strikes kill five people in Gaza, health ministry says Reuters.",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSkNiTVB6bUF0bjRXUVp2aXluREZqR2NpQ243Mk5ZRzl4aGxxOXZyWWZIQnRDV1pnQWsxZlJRTFItRFJUSzZnSHVudE9ZTFpSSWpXb1NkdV94eTBGZEgyTWZhZmFKMG4xNVdyOUVVdU1ja3M5V3FhY0tOUi1FVTV2cFo4dm5GYVVDa09vWnUxY0tSTVdTSVR3X2l0UXh3ckczeUREZHRKVlI5YWNLdFRBeHhR?oc=5"
     },
     {
       "lat": 55.5,
@@ -2658,7 +2658,7 @@
       30097.98,
       30250.87,
       30444.7,
-      30423.39
+      30425.21
     ],
     "currency": "PLN"
   }
