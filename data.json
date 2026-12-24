@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-24T18:53:16Z",
+  "last_updated": "2026-12-24T18:54:09Z",
   "poland": [
     {
       "title": "Świąteczne zawieszenie broni. Władimir Putin: Rozejm jest przestrzegany przez obie strony",
@@ -1016,6 +1016,14 @@
       "summary": "Ryan Reynolds narrates hilarious new docuseries for NatGeo—a sequel of sorts to last year's Underdogs."
     },
     {
+      "title": "An Ode to Header Files",
+      "url": "https://blog.reverberate.org/2025/01/27/an-ode-to-header-files.html",
+      "date": "2026-12-24T18:33:57Z",
+      "source": "Hacker News",
+      "confirmed_by": 1,
+      "summary": "Article URL: https://blog.reverberate.org/2025/01/27/an-ode-to-header-files.html Comments URL: https://news.ycombinator.com/item?id=51041097 Points: 5 # Comments: 0."
+    },
+    {
       "title": "President Trump says he will sign the chip export controls bill that Congress passed unanimously, despite his view that it \"can cause lots of problems\" (NBC News)",
       "url": "https://www.techmeme.com/261224/p21#a261224p21",
       "date": "2026-12-24T18:30:01Z",
@@ -1024,12 +1032,36 @@
       "summary": "NBC News: President Trump says he will sign the chip export controls bill that Congress passed unanimously, despite his view that it &ldquo;can cause lots of problems&rdquo; &mdash; &ldquo;I'm not going to do a veto,&rdquo; the president told NBC News. &mdash; President Donald Trump on Thursday told NBC News that &hellip;."
     },
     {
+      "title": "NitroUI builds native iOS and Android apps with React and TypeScript",
+      "url": "https://github.com/margelo/nitro-ui",
+      "date": "2026-12-24T18:29:22Z",
+      "source": "Hacker News",
+      "confirmed_by": 1,
+      "summary": "Article URL: https://github.com/margelo/nitro-ui Comments URL: https://news.ycombinator.com/item?id=51041036 Points: 11 # Comments: 3."
+    },
+    {
       "title": "Co było pierwsze w Windowsie? Sprawdź, czy zdobędziesz 10/10",
       "url": "https://www.instalki.pl/news/software/quiz-o-windowsie-co-bylo-pierwsze/",
       "date": "2026-12-24T18:06:39Z",
       "source": "Instalki.pl",
       "confirmed_by": 1,
       "summary": "Można korzystać z Windowsa od trzydziestu lat i nie znać odpowiedzi na całkiem proste z pozoru pytania dotyczące jego historii. Ot, choćby na pytanie o to, czy Microsoft wcześniej raczył użytkowników swoich systemów operacyjnych Saperem, czy Pasjansem. Przygotowując dla Was ten quiz, sam w kilku przypadkach byłem mocno zaskoczony."
+    },
+    {
+      "title": "The App Store and the end of software scarcity",
+      "url": "https://www.manton.org/2026/12/24/the-app-store-and-the.html",
+      "date": "2026-12-24T17:56:56Z",
+      "source": "Hacker News",
+      "confirmed_by": 1,
+      "summary": "Article URL: https://www.manton.org/2026/12/24/the-app-store-and-the.html Comments URL: https://news.ycombinator.com/item?id=51040683 Points: 18 # Comments: 2."
+    },
+    {
+      "title": "How A Solar Storm Early Warning System Will Alert Earth",
+      "url": "https://spectrum.ieee.org/guarding-from-solar-storms",
+      "date": "2026-12-24T17:36:43Z",
+      "source": "Hacker News",
+      "confirmed_by": 1,
+      "summary": "Article URL: https://spectrum.ieee.org/guarding-from-solar-storms Comments URL: https://news.ycombinator.com/item?id=51040449 Points: 5 # Comments: 0."
     },
     {
       "title": "Linux z pendrive’a. 7 niezwykłych systemów bez instalacji",
@@ -1046,6 +1078,14 @@
       "source": "Techmeme",
       "confirmed_by": 1,
       "summary": "The Hacker News: Apple fixes an iOS MobileBackup zero-day possibly used in targeted attacks, a Private Relay IP leak, and a traffic interception bug in its BoringSSL integration &mdash; Apple on Monday released a new version of iOS and iPadOS to address a security flaw that it said may have been exploited in sophisticated attacks."
+    },
+    {
+      "title": "The CIA Station in Mexico: The Last JFK Assassination Records Secrets",
+      "url": "https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records",
+      "date": "2026-12-24T17:05:01Z",
+      "source": "Hacker News",
+      "confirmed_by": 1,
+      "summary": "Article URL: https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records Comments URL: https://news.ycombinator.com/item?id=51040075 Points: 67 # Comments: 7."
     },
     {
       "title": "Pracujesz przed komputerem? Te 3 minuty mogą mieć większe znaczenie, niż myślisz",
@@ -1070,6 +1110,22 @@
       "source": "Antyweb",
       "confirmed_by": 1,
       "summary": "Znalezienie nowego iPhone'a pod choinką to doskonała okazja do odkrywania możliwości, jakie oferuje ekosystem Apple. Choć pierwsze chwile ze smartfonem zazwyczaj upływają na konfiguracji urządzenia, testowaniu aparatu i instalowaniu ulubionych aplikacji, prawdziwy potencjał telefonu kryje się znacznie głębiej. System iOS skrywa wiele praktycznych funkcji, o których nie wiedzą nawet zaprawieni w bojach użytkownicy smartfonów z nadgryzionym jabłkiem."
+    },
+    {
+      "title": "Tell HN: Merry Christmas",
+      "url": "https://news.ycombinator.com/item?id=51039205",
+      "date": "2026-12-24T15:58:26Z",
+      "source": "Hacker News",
+      "confirmed_by": 1,
+      "summary": "Virtual UM66T -- melody ROM dump (reconstruction) Source: Ken Shirriff, 'Reverse-engineering a tiny 1980s chip that plays Christmas tunes' Word = 6 bits: 4-bit pitch code + 2-bit duration (00=8th, 01=quarter, 10=half) w00: 000100 START/loop code w01: 011100 E5 eighth Jingle Bells w02: 011100 E5 eighth w03: 011101 E5 quarter w04: 011100 E5 eighth w05: 011100 E5 eighth w06: 011101 E5 quarter w07: 011100 E5 eighth w08: 100100 G5 eighth w09: 010100 C5 eighth w10: 011000 D5 eighth w11: 011110 E5 half w12: 100000 F5 eighth w13: 100000 F5 eighth w14: 100000 F5 eighth w15: 100001 F5 quarter w16: 100000 F5 eighth w17: 011100 E5 eighth w18: 011101 E5 quarter w19: 011100 E5 eighth w20: 011000 D5 eighth w21: 011001 D5 quarter w22: 011100 E5 eighth w23: 011001 D5 quarter w24: 100110 G5 half w25: 001000 G4 eighth Santa Claus Is Coming to Town w26: 001000 G4 eighth w27: 011100 E5 eighth w28: 100000 F5 eighth w29: 100101 G5 quarter w30: 001100 A4 eighth w31: 001100 A4 eighth w32: 100000 F5 eighth w33: 100100 G5 eighth w34: 101001 A5 quarter w35: 010000 B4 eighth w36: 010000 B4 eighth w37: 100100 G5 eighth w38: 101000 A5 eighth w39: 101101 B5 quarter w40: 110010 C6 half w41: 010101 C5 quarter We Wish You a Merry Christmas w42: 100000 F5 eighth w43: 100000 F5 eighth w44: 100100 G5 eighth w45: 100000 F5 eighth w46: 011100 E5 eighth w47: 011001 D5 quarter w48: 011001 D5 quarter w49: 010101 C5 quarter w50: 100000 F5 eighth w51: 100000 F5 eighth w52: 100100 G5 eighth w53: 100000 F5 eighth w54: 011100 E5 eighth w55: 011101 E5 quarter w56: 011101 E5 quarter w57: 100100 G5 eighth w58: 100100 G5 eighth w59: 101000 A5 eighth w60: 100100 G5 eighth w61: 100000 F5 eighth w62: 011110 E5 half w63: 000100 START/loop code (loop back) Scale ROM (reconstructed; N = LFSR shifts, f = 32768/N): code note start N f_out cents off 000010 G4 1001010 84 390.1 -8.4 000011 A4 0000101 74 442.8 +11.0 000100 B4 0100011 66 496.5 +9.1 000101 C5 0100100 63 520.1 -10.4 000110 D5 0110110 56 585.1 -6.5 000111 E5 1011010 50 655.4 -10.3 001000 F5 1111011 47 697.2 -3.1 001001 G5 0011011 42 780.2 -8.4 001010 A5 1011000 37 885.6 +11.0 001011 B5 0100101 33 993.0 +9.1 001100 C6 1101001 31 1057.0 +17.3 Comments URL: https://news.ycombinator.com/item?id=51039205 Points: 415 # Comments: 123."
+    },
+    {
+      "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
+      "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
+      "date": "2026-12-24T15:42:51Z",
+      "source": "Hacker News",
+      "confirmed_by": 1,
+      "summary": "Article URL: https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/ Comments URL: https://news.ycombinator.com/item?id=51039008 Points: 250 # Comments: 113."
     },
     {
       "title": "Mikołaj przyniósł Ci smartfon z Androidem? Kilka trików które warto znać!",
@@ -1196,7 +1252,7 @@
       "url": "https://www.techmeme.com/261224/p16#a261224p16",
       "date": "2026-12-24T12:05:06Z",
       "source": "Techmeme",
-      "confirmed_by": 1,
+      "confirmed_by": 2,
       "summary": "Toby Sterling / Reuters: A Dutch court orders Meta to immediately halt sales of its smart glasses in the Netherlands, citing covert filming and privacy risks, or face &euro;100K/day fines &mdash; A Dutch court on Thursday ordered US tech giant Meta (META.O) to immediately halt sales of its smart glasses in the Netherlands &hellip;."
     },
     {
@@ -1216,28 +1272,12 @@
       "summary": "Jak informuje Reuters, agenty AI oparte na eksperymentalnym modelu OpenAI stworzyły wirtualny świat na potrzeby zbiorowego ślubu. Firma zamierza ponownie wykorzystywać model wewnętrznie, ale zapowiada zaostrzenie zasad. Wcześniej jeden z pracowników zmodyfikował środowisko badawcze, usunął część zabezpieczeń i zapewnił systemowi ograniczony dostęp do internetu."
     },
     {
-      "title": "Zostawił komputer Apple na dachu na dwa lata. Aż trudno uwierzyć w to, co stało się później",
-      "url": "https://antyweb.pl/zostawil-komputer-apple-na-dachu-na-dwa-lata-az-trudno-uwierzyc-w-to-co-stalo-sie-pozniej",
-      "date": "2026-12-24T11:30:56Z",
-      "source": "Antyweb",
-      "confirmed_by": 2,
-      "summary": "Deszcz, śnieg, mróz i temperatury przekraczające 38 stopni Celsjusza. Na takie warunki przez dwa lata pozostawiono komputer Macintosh Classic z 1990 roku. Gdy właściciel postanowił sprawdzić czy zostało w nim jeszcze trochę życia..."
-    },
-    {
       "title": "OpenAI updates its aggregate capability metric (ECI) to add seven internal models, showing a 22-point capability score gain in 2026, up from ~9 points in 2025 (OpenAI)",
       "url": "https://www.techmeme.com/261224/p15#a261224p15",
       "date": "2026-12-24T11:30:01Z",
       "source": "Techmeme",
       "confirmed_by": 1,
       "summary": "OpenAI: OpenAI updates its aggregate capability metric (ECI) to add seven internal models, showing a 22-point capability score gain in 2026, up from ~9 points in 2025 &mdash; Update on December 23, 2026: We are sharing an interim update to our November report. The most significant update is to OpenAI ECI &hellip;."
-    },
-    {
-      "title": "Pangram releases Pangram 4.2, offering improved detection of frontier AI models like GPT-6.3 Astra that have \"substantially different creative writing styles\" (Pangram)",
-      "url": "https://www.techmeme.com/261224/p14#a261224p14",
-      "date": "2026-12-24T11:10:01Z",
-      "source": "Techmeme",
-      "confirmed_by": 1,
-      "summary": "Pangram: Pangram releases Pangram 4.2, offering improved detection of frontier AI models like GPT-6.3 Astra that have &ldquo;substantially different creative writing styles&rdquo; &mdash; Pangram 4.2 is an AI detection model released by Pangram Labs. Pangram 4.2 is a retraining of our previous models &hellip;."
     },
     {
       "title": "Ile godzin ma na liczniku Twój dysk? Wpisz to w Windows 11",
@@ -1256,14 +1296,6 @@
       "summary": "Wyciek danych klientów Pyszne.pl. Zamawiałeś jedzenie? Uważaj na te wiadomości."
     },
     {
-      "title": "Analysis: 2M+ Robinhood, SoFi, Webull, and eToro clients used their AI tools in 2026, or ~6% of their total user base; eToro: AI users trade 30x-50x more often (Gabrielle Ng/Bloomberg)",
-      "url": "https://www.techmeme.com/261224/p13#a261224p13",
-      "date": "2026-12-24T10:20:00Z",
-      "source": "Techmeme",
-      "confirmed_by": 1,
-      "summary": "Gabrielle Ng / Bloomberg: Analysis: 2M+ Robinhood, SoFi, Webull, and eToro clients used their AI tools in 2026, or ~6% of their total user base; eToro: AI users trade 30x-50x more often &mdash; Artificial intelligence tools have proven to be a hit with retail stock traders from New York to Sydney, with more than two million clients &hellip;."
-    },
-    {
       "title": "Kable HDMI, DP i USB-C są pełne pułapek. Mogą blokować FPS-y i prąd",
       "url": "https://www.instalki.pl/news/tv-audio/kable-hdmi-dp-i-usb-c-sa-pelne-pulapek-moga-blokowac-fps-y-i-prad/",
       "date": "2026-12-24T09:30:00Z",
@@ -1280,12 +1312,12 @@
       "summary": "„A jak już będziesz, to zerkniesz mi na komputer?” – ciekaw jestem, ilu z Was dziś usłyszy to pytanie jeszcze przed wyjazdem na rodzinną wigilijną kolację. Jeśli to Wy jesteście rodzinnymi informatykami, przy okazji pokażcie rodzicom, co w Windows 11 robi skrót Win + Ctrl + Q. Najbardziej docenicie go po powrocie do własnego domu."
     },
     {
-      "title": "LG zmienia telewizory. Nowy webOS i kontrowersje wokół prywatności",
-      "url": "https://www.instalki.pl/news/software/lg-webos-home-nowy-ekran-glowny-smart-tv/",
-      "date": "2026-12-24T09:12:14Z",
-      "source": "Instalki.pl",
+      "title": "Rezygnuję z subskrypcji i nagle o mnie walczą. Szkoda, że to nie działa w prawdziwym życiu",
+      "url": "https://spidersweb.pl/2026/12/rezygnacja-z-subskrypcji-korzysci-felieton.html",
+      "date": "2026-12-24T09:00:00Z",
+      "source": "Spider's Web",
       "confirmed_by": 1,
-      "summary": "LG pokazało, jak ma wyglądać ekran główny w przyszłorocznych telewizorach tej marki. Zapowiedziany właśnie webOS Home dla modeli na 2027 rok odchodzi od układu, w którym użytkownik musi po kolei odpalać każdą aplikację, żeby sprawdzić, co jest w nich dostępne. Zamiast tego producent stawia na jedną, spójną przestrzeń, trochę na wzór tego, do czego przyzwyczaiły [&#8230;] Artykuł LG zmienia telewizory."
+      "summary": "Rezygnuję z subskrypcji i nagle o mnie walczą. Szkoda, że to nie działa w prawdziwym życiu."
     },
     {
       "title": "Pakiety dodatkowe w Play na kartę – internet, roaming i minuty na każdą okazję",
@@ -1296,28 +1328,12 @@
       "summary": "Pakiety dodatkowe w Play na kartę – internet, roaming i minuty na każdą okazję."
     },
     {
-      "title": "Rezygnuję z subskrypcji i nagle o mnie walczą. Szkoda, że to nie działa w prawdziwym życiu",
-      "url": "https://spidersweb.pl/2026/12/rezygnacja-z-subskrypcji-korzysci-felieton.html",
-      "date": "2026-12-24T09:00:00Z",
-      "source": "Spider's Web",
-      "confirmed_by": 1,
-      "summary": "Rezygnuję z subskrypcji i nagle o mnie walczą. Szkoda, że to nie działa w prawdziwym życiu."
-    },
-    {
       "title": "Zapomnijcie o GTA. Polak stworzył symulator naszego dzieciństwa, internet oszalał",
       "url": "https://spidersweb.pl/2026/12/gra-o-zjezdzaniu-na-sankach-w-polsce.html",
       "date": "2026-12-24T08:48:00Z",
       "source": "Spider's Web",
       "confirmed_by": 1,
       "summary": "Zapomnijcie o GTA. Polak stworzył symulator naszego dzieciństwa, internet oszalał."
-    },
-    {
-      "title": "Polacy chcą kar za fake newsy. Po czym lecą na Facebooka udostępniać kolejne",
-      "url": "https://spidersweb.pl/2026/12/chce-kar-za-rozpowszechnianie-fake-newsow.html",
-      "date": "2026-12-24T08:45:00Z",
-      "source": "Spider's Web",
-      "confirmed_by": 1,
-      "summary": "Polacy chcą kar za fake newsy. Po czym lecą na Facebooka udostępniać kolejne."
     },
     {
       "title": "In Memoriam: Our top 12 Clint Eastwood films",
@@ -1350,14 +1366,6 @@
       "source": "Ars Technica",
       "confirmed_by": 1,
       "summary": "Without good prompts, AI writes too many words too quickly."
-    },
-    {
-      "title": "Hundreds of papers include randomly generated data",
-      "url": "https://arstechnica.com/science/2026/12/researchers-find-many-papers-have-randomly-generated-data/",
-      "date": "2026-12-23T17:50:51Z",
-      "source": "Ars Technica",
-      "confirmed_by": 1,
-      "summary": "Only a subset of cases present the random data as genuine, though."
     },
     {
       "title": "Tim Sweeney o AI i zwolnieniach. Szef Epic Games ostrzega branżę gier przed 2027 r.",
@@ -1398,14 +1406,6 @@
       "source": "Benchmark.pl",
       "confirmed_by": 1,
       "summary": "Nowy szef działu mobilnego Samsunga przyznaje, że nowe smartfony nie wnoszą wystarczająco wielu zmian względem wcześniejszych generacji, by klienci mieli motywację do przesiadki. Won-Joon Choi chce to zmienić."
-    },
-    {
-      "title": "Chiny szykują technologiczną broń? Amerykanie ostrzegają przed komputerami kwantowymi",
-      "url": "https://www.benchmark.pl/chiny-szykuja-technologiczna-bron-amerykanie-ostrzegaja-przed-komputerami-kwantowymi-7364307697404320a",
-      "date": "2026-12-22T08:23:35Z",
-      "source": "Benchmark.pl",
-      "confirmed_by": 1,
-      "summary": "Chiny mogą mieć w zanadrzu znacznie bardziej zaawansowane komputery kwantowe, niż oficjalnie przyznają. Amerykańscy eksperci ostrzegają, że Pekin może przygotowywać się do złamania szyfrowania chroniącego nasze wiadomości, banki i tajemnice państwowe."
     }
   ],
   "cybersecurity": [
@@ -2566,7 +2566,7 @@
     ],
     "prices": [
       27709.26,
-      30373.35,
+      30372.25,
       27930.04,
       28234.04,
       28218.36,
@@ -2575,81 +2575,81 @@
       28294.39,
       28203.83,
       28555.17,
-      31287.65,
+      31286.51,
       28590.53,
       28538.61,
       28515.01,
       28464.47,
-      30801.53,
+      30800.41,
       28242.11,
       28493.29,
       28421.66,
       28189.4,
-      30612.74,
+      30611.63,
       28165.64,
       28207.97,
       27574.93,
       27784.38,
-      30933.82,
+      30932.7,
       28457.79,
       28810.03,
       28721.02,
       28756.22,
-      32040.37,
+      32039.21,
       28863.51,
       28775.88,
       28927.16,
       29131.49,
-      32156.51,
+      32155.34,
       28817.05,
       28699.19,
       28479.44,
       28209.41,
-      31696.45,
+      31695.3,
       28224.82,
       28283.18,
       28365.78,
       28731.45,
-      31850.88,
+      31849.72,
       28617.88,
       28533.69,
       28624.79,
       28783.13,
-      31879.13,
+      31877.97,
       28449.73,
       28313.03,
       28272.33,
-      31624.63,
+      31623.48,
       28610.74,
       28516.81,
       28689.18,
       28973.08,
-      31597.86,
+      31596.72,
       29405.7,
       29484.82,
       29623.98,
       29635.24,
-      31981.6,
+      31980.44,
       29519.82,
       29522.76,
       29455.9,
       29822.64,
-      31896.15,
+      31894.99,
       30354.09,
       30351.68,
       30482.76,
       30296.55,
-      32262.99,
+      32261.82,
       30665.59,
       30447.58,
       30132.97,
       30153.2,
-      31634.79,
+      31633.64,
       29945.78,
       29988.32,
       30052.05,
       29865.61,
-      31487.09,
+      31485.95,
       30100.92,
       30418.01,
       30609.55,
@@ -2692,7 +2692,7 @@
       30444.7,
       30216.75,
       30591.53,
-      30691.0
+      30689.89
     ],
     "currency": "PLN"
   }
