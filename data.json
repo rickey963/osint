@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-24T12:18:32Z",
+  "last_updated": "2026-12-24T12:28:01Z",
   "poland": [
     {
       "title": "Tragiczny wypadek w Krzczonowie. Sąd podjął decyzję o areszcie",
@@ -404,12 +404,28 @@
   ],
   "world_security": [
     {
+      "title": "Ukraine and European allies call for 48-hour truce to extend into January",
+      "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-24T12:14:10Z",
+      "source": "BBC News",
+      "confirmed_by": 1,
+      "summary": "Kyiv, along with several nations including the UK and France, propose a current ceasefire is extended for two weeks - if not longer."
+    },
+    {
       "title": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
       "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-24T12:04:53Z",
       "source": "BBC News",
       "confirmed_by": 1,
       "summary": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity."
+    },
+    {
+      "title": "US plans $45 billion in LNG sales to Europe over next 13 years, FT says - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNZDFObHpGTUt3ZmhNQ0RILUlfNWhnQ1duSzBWekNYVnBmVVZkajdUbHl6c29IS1gyeUFOZE92b1J4TlhKclBlZ0x6a3l4bWJKVHpESVB3N2lCT3lueS1pMG5mWXdSMkRQcUR0OGVWdS1nYTVVQXpFTUVDUXZHakdSZS1MRTVneTEyeThuMF9kR2h4c212TnViTzBTWENnS2lDcHBNOWE3b0dzSGtfU2NYWlhIQVoxeUNOdEE?oc=5",
+      "date": "2026-12-24T12:02:30Z",
+      "source": "Reuters",
+      "confirmed_by": 1,
+      "summary": "US plans $45 billion in LNG sales to Europe over next 13 years, FT says Reuters."
     },
     {
       "title": "Ukraine-Russia Christmas ceasefire takes effect as Kyiv calls for extended truce – Europe live",
@@ -476,28 +492,12 @@
       "summary": "Oil steadies as Trump eases Iran fears amid tanker attacks Reuters."
     },
     {
-      "title": "US stock futures edge higher as US-China trade truce lifts sentiment - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOR3ZJV0FWVFd5VzAtN3EtRV8tTllKZkNSTmF5OHFMbkp4eVc5bUJLNGhLTWlzNVh1UXNXbUZsM0R3VEd2NTZ1SlNtMlZZN0FsNi11M2JyZjJoT21sZ1F0OXJTSVJ3MDE3MFd6S09fczFXa0c3dGxVeEN0bjhhYTQ2dUItczU3a0FvTUlJckFSR09GRUFIZ3J3Q2dhRk9xU1VKZnJWRjlETENIbzBCYXZlR2JPbw?oc=5",
-      "date": "2026-12-24T11:08:04Z",
-      "source": "Reuters",
-      "confirmed_by": 1,
-      "summary": "US stock futures edge higher as US-China trade truce lifts sentiment Reuters."
-    },
-    {
       "title": "Carlsberg India shares surge on debut, boosting interest in liquor IPOs - Reuters",
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQd0t0UjFEV01rZGpIV0J4Zjg0QW0zZnpBTTA5WElvQ2I0ajNkd1M4Y19VR1hvbU5XUkFlUks3c0pNUGZjbWtQWkxKZ2JKa0U1TWNqajZkd09CUFoyXzFHV0VkcWh4QlRCamZEVW5seFNOOWFXV1dBT1owUzhaeDU1MmYwYldpMVN1WkVialYxOTJsb1FJZEZYR2lfMjZDRUdLTHhoZDA3NWN0RU5QSDI3UnJaMFU1YU5rVVFMSTE2VQ?oc=5",
       "date": "2026-12-24T10:53:39Z",
       "source": "Reuters",
       "confirmed_by": 1,
       "summary": "Carlsberg India shares surge on debut, boosting interest in liquor IPOs Reuters."
-    },
-    {
-      "title": "Ukraine and European allies call for 48-hour truce to extend into January",
-      "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-24T10:53:36Z",
-      "source": "BBC News",
-      "confirmed_by": 1,
-      "summary": "Kyiv, along with several nations including the UK and France, propose a current ceasefire is extended for two weeks - if not longer."
     },
     {
       "title": "Air India to more than double Mumbai overseas flights to counter Pakistan airspace curbs - Reuters",
@@ -514,6 +514,14 @@
       "source": "Reuters",
       "confirmed_by": 1,
       "summary": "Gold rises as dollar eases; Fed rate hike concerns linger Reuters."
+    },
+    {
+      "title": "US judge dismisses lawsuit to block Trump's presidential library in Florida - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPOHdFRW9kb3BTWnhJSlFyVmUtU3ZHVUljN0hsbU5RVm81bXI3dU1oOWdSSlJBeGgzNDhBWGNOQWM4SXNXbzlUVUhBc0syT0NhQVJmVEV4UV9CNjNSQlJKMUV4d3hMY0lUT2VSQkxkVFN2SVNvSTNYTEpZSVN4M2ZmVDEwY2hySkQxWHZXam5jbjBKcm9FZEEzMzN6WVNERUM1UzJTVms3VmJlSFRFTUJDRVBQVU9GT3RzOEZOVk5B?oc=5",
+      "date": "2026-12-24T10:24:27Z",
+      "source": "Reuters",
+      "confirmed_by": 1,
+      "summary": "US judge dismisses lawsuit to block Trump's presidential library in Florida Reuters."
     },
     {
       "title": "Zelenskyy calls for two-week Christmas ceasefire between Ukraine and Russia",
@@ -570,14 +578,6 @@
       "source": "Reuters",
       "confirmed_by": 1,
       "summary": "EXCLUSIVE: How China's Dreame went from $2 billion in state pledges to bailout Reuters."
-    },
-    {
-      "title": "EXCLUSIVE: India weighs easing pilot, fleet rules for new airlines, sources say - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQeG1idHlVVFZBYkJxeGFlanh4R0lYdTM4OUk5WFUtVW9tV0RLNWtUdDBPRVZlcl9SM19CV1NWcnpWSm41c2sxZk1tamktaGw0WTIwTzRyX192SkVQNy13Ujl5YlYtWFR4bDhtdjVvbWJaTHBIemNLcUl4V3h4MXR5QjFLVmplZ0dJWVYzSHRnUnRUbjJRQnpyWVIzUG5kYlhMTW02YVgtcGkyZmpFZHM4?oc=5",
-      "date": "2026-12-24T09:17:09Z",
-      "source": "Reuters",
-      "confirmed_by": 1,
-      "summary": "EXCLUSIVE: India weighs easing pilot, fleet rules for new airlines, sources say Reuters."
     },
     {
       "title": "Bodies of three children found in search for missing boat off Tasmania’s east coast",
@@ -1012,7 +1012,7 @@
       "url": "https://www.techmeme.com/261224/p16#a261224p16",
       "date": "2026-12-24T12:05:06Z",
       "source": "Techmeme",
-      "confirmed_by": 2,
+      "confirmed_by": 3,
       "summary": "Toby Sterling / Reuters: A Dutch court orders Meta to immediately halt sales of its smart glasses in the Netherlands, citing covert filming and privacy risks, or face &euro;100K/day fines &mdash; A Dutch court on Thursday ordered US tech giant Meta (META.O) to immediately halt sales of its smart glasses in the Netherlands &hellip;."
     },
     {
@@ -1032,12 +1032,20 @@
       "summary": "Jak informuje Reuters, agenty AI oparte na eksperymentalnym modelu OpenAI stworzyły wirtualny świat na potrzeby zbiorowego ślubu. Firma zamierza ponownie wykorzystywać model wewnętrznie, ale zapowiada zaostrzenie zasad. Wcześniej jeden z pracowników zmodyfikował środowisko badawcze, usunął część zabezpieczeń i zapewnił systemowi ograniczony dostęp do internetu."
     },
     {
+      "title": "Judge Bans Meta Glasses Effective Immediately",
+      "url": "https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct",
+      "date": "2026-12-24T11:35:41Z",
+      "source": "Hacker News",
+      "confirmed_by": 1,
+      "summary": "Article URL: https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct Comments URL: https://news.ycombinator.com/item?id=51036197 Points: 32 # Comments: 6."
+    },
+    {
       "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
       "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
       "date": "2026-12-24T11:33:09Z",
       "source": "Hacker News",
       "confirmed_by": 1,
-      "summary": "Article URL: https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda Comments URL: https://news.ycombinator.com/item?id=51036170 Points: 44 # Comments: 22."
+      "summary": "Article URL: https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda Comments URL: https://news.ycombinator.com/item?id=51036170 Points: 87 # Comments: 63."
     },
     {
       "title": "Zostawił komputer Apple na dachu na dwa lata. Aż trudno uwierzyć w to, co stało się później",
@@ -1069,7 +1077,7 @@
       "date": "2026-12-24T11:07:04Z",
       "source": "Hacker News",
       "confirmed_by": 1,
-      "summary": "Article URL: https://mackgrenfell.com/berlin-wall Comments URL: https://news.ycombinator.com/item?id=51035998 Points: 22 # Comments: 7."
+      "summary": "Article URL: https://mackgrenfell.com/berlin-wall Comments URL: https://news.ycombinator.com/item?id=51035998 Points: 29 # Comments: 15."
     },
     {
       "title": "Pamiętacie e-kartki? Tak obchodziliśmy święta, gdy internet w Polsce dopiero raczkował",
@@ -1101,7 +1109,7 @@
       "date": "2026-12-24T10:20:46Z",
       "source": "Hacker News",
       "confirmed_by": 1,
-      "summary": "Article URL: https://conductorshare.nd.edu/news/new-technology-can-diagnose-four-deadly-diseases-in-an-hour/ Comments URL: https://news.ycombinator.com/item?id=51035653 Points: 31 # Comments: 21."
+      "summary": "Article URL: https://conductorshare.nd.edu/news/new-technology-can-diagnose-four-deadly-diseases-in-an-hour/ Comments URL: https://news.ycombinator.com/item?id=51035653 Points: 35 # Comments: 25."
     },
     {
       "title": "Analysis: 2M+ Robinhood, SoFi, Webull, and eToro clients used their AI tools in 2026, or ~6% of their total user base; eToro: AI users trade 30x-50x more often (Gabrielle Ng/Bloomberg)",
@@ -1237,7 +1245,7 @@
       "date": "2026-12-24T08:12:25Z",
       "source": "Hacker News",
       "confirmed_by": 1,
-      "summary": "Article URL: https://community.smartthings.com/t/changes-to-the-smartthings-integration-for-home-assistant-what-s-happening-and-what-you-need-to-do/311942 Comments URL: https://news.ycombinator.com/item?id=51034783 Points: 84 # Comments: 24."
+      "summary": "Article URL: https://community.smartthings.com/t/changes-to-the-smartthings-integration-for-home-assistant-what-s-happening-and-what-you-need-to-do/311942 Comments URL: https://news.ycombinator.com/item?id=51034783 Points: 89 # Comments: 26."
     },
     {
       "title": "Sam Altman nie ufa przyszłości, którą tworzy. Buduje sobie schron",
@@ -1293,7 +1301,7 @@
       "date": "2026-12-24T07:18:00Z",
       "source": "Hacker News",
       "confirmed_by": 1,
-      "summary": "Article URL: https://www.science.org/content/blog-post/clinical-trial-nightmare Comments URL: https://news.ycombinator.com/item?id=51034426 Points: 50 # Comments: 10."
+      "summary": "Article URL: https://www.science.org/content/blog-post/clinical-trial-nightmare Comments URL: https://news.ycombinator.com/item?id=51034426 Points: 53 # Comments: 12."
     },
     {
       "title": "OneText (YC W23) Is Hiring an Engineering Leader (Remote or SF Bay Area)",
@@ -1302,14 +1310,6 @@
       "source": "Hacker News",
       "confirmed_by": 1,
       "summary": "Article URL: https://gist.github.com/bluepnume/2be1e766a043093833e3caed026f569c Comments URL: https://news.ycombinator.com/item?id=51034329 Points: 0 # Comments: 0."
-    },
-    {
-      "title": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
-      "url": "https://www.fermionresearch.com/research/neutrino-2/",
-      "date": "2026-12-24T06:01:58Z",
-      "source": "Hacker News",
-      "confirmed_by": 1,
-      "summary": "Article URL: https://www.fermionresearch.com/research/neutrino-2/ Comments URL: https://news.ycombinator.com/item?id=51033885 Points: 422 # Comments: 197."
     },
     {
       "title": "In Memoriam: Clint Eastwood",
@@ -2533,7 +2533,7 @@
     "prices": [
       27749.69,
       27709.26,
-      30461.82,
+      30444.17,
       27930.04,
       28234.04,
       28218.36,
@@ -2542,81 +2542,81 @@
       28294.39,
       28203.83,
       28555.17,
-      31378.78,
+      31360.6,
       28590.53,
       28538.61,
       28515.01,
       28464.47,
-      30891.24,
+      30873.35,
       28242.11,
       28493.29,
       28421.66,
       28189.4,
-      30701.9,
+      30684.12,
       28165.64,
       28207.97,
       27574.93,
       27784.38,
-      31023.92,
+      31005.94,
       28457.79,
       28810.03,
       28721.02,
       28756.22,
-      32133.7,
+      32115.08,
       28863.51,
       28775.88,
       28927.16,
       29131.49,
-      32250.17,
+      32231.49,
       28817.05,
       28699.19,
       28479.44,
       28209.41,
-      31788.78,
+      31770.36,
       28224.82,
       28283.18,
       28365.78,
       28731.45,
-      31943.65,
+      31925.14,
       28617.88,
       28533.69,
       28624.79,
       28783.13,
-      31971.99,
+      31953.46,
       28449.73,
       28313.03,
       28272.33,
-      31716.74,
+      31698.37,
       28610.74,
       28516.81,
       28689.18,
       28973.08,
-      31689.9,
+      31671.54,
       29405.7,
       29484.82,
       29623.98,
       29635.24,
-      32074.75,
+      32056.17,
       29519.82,
       29522.76,
       29455.9,
       29822.64,
-      31989.05,
+      31970.52,
       30354.09,
       30351.68,
       30482.76,
       30296.55,
-      32356.96,
+      32338.21,
       30665.59,
       30447.58,
       30132.97,
       30153.2,
-      31726.93,
+      31708.55,
       29945.78,
       29988.32,
       30052.05,
       29865.61,
-      31578.81,
+      31560.51,
       30100.92,
       30418.01,
       30609.55,
