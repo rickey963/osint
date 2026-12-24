@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-24T23:06:36Z",
+  "last_updated": "2026-12-24T23:07:15Z",
   "poland": [
     {
       "title": "Trump rozważa interwencję na Kubie. Decydujące najbliższe tygodnie",
@@ -776,7 +776,7 @@
     {
       "title": "US, China extend trade truce but Trump says he'll let controls on computer chip exports become law - AP News",
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPbW11dGdaMVZWZWx5bmdBUHFwZnFuMTE0MEpvd3B2OVVPNVh4TTdYdGdaSnpKVlNTSVQzMzhpUzYzZGtYVEo3dmxjUUhaVTZQcDNxb1JKcldJeGk3TFBObkFzUVptdjQ5Qk8zZ0JlZTJWdzZsR3BPdGt4MHRiUHFGTzNDR1ZrTS1hdmJiaTBraw?oc=5",
-      "date": "2026-12-24T19:02:00Z",
+      "date": "2026-12-24T19:02:59Z",
       "source": "Associated Press",
       "confirmed_by": 1,
       "summary": "US, China extend trade truce but Trump says he'll let controls on computer chip exports become law AP News."
@@ -1738,6 +1738,14 @@
       "summary": "Zdalne otwieranie skrytek w automatach paczkowych, generowanie kodów odbioru przesyłek i zmiany adresów dostawy mają podlegać szczególnej kontroli. Wicepremier Krzysztof Gawkowski wydał nowe rekomendacje dotyczące cyberbezpieczeństwa operatorów pocztowych i telekomunikacyjnych. Część proponowanych rozwiązań mogą odczuć również użytkownicy aplikacji mobilnych."
     },
     {
+      "title": "DNSSEC Flaw Let Attackers Trick Major DNS Resolvers Into Authenticating Forged Answers",
+      "url": "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html",
+      "date": "2026-12-23T12:56:04Z",
+      "source": "The Hacker News",
+      "confirmed_by": 1,
+      "summary": "A flaw in DNSSEC validation allowed three widely used DNS resolvers, BIND, Knot Resolver, and PowerDNS Recursor, to return forged addresses for nonexistent names and mark the answers as authenticated. An attacker needed only a DNSSEC-signed domain of their own to make a vulnerable resolver serve forged answers for nonexistent names in the parent zone above it, without intercepted traffic or."
+    },
+    {
       "title": "Chiński wywiad szuka informatorów w Brukseli. Przynętą oferty pracy",
       "url": "https://cyberdefence24.pl/armia-i-sluzby/chinski-wywiad-szuka-informatorow-w-brukseli-przyneta-oferty-pracy",
       "date": "2026-12-23T12:18:03Z",
@@ -1800,14 +1808,6 @@
       "source": "Sekurak",
       "confirmed_by": 1,
       "summary": "Jak czytamy na stronie elektronicznypodpis.pl: Krajowa Izba Rozliczeniowa S.A. (KIR) informuje, że w dniu 15 grudnia 2026 r. doszło do ataku hakerskiego, na fragment serwisu sprzedażowego KIR do obsługi wniosków o odnowienia online certyfikatów na karcie, który to atak doprowadził do naruszenia poufności danych części klientów Mogło dojść do ujawnienia..."
-    },
-    {
-      "title": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
-      "url": "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/",
-      "date": "2026-12-21T23:05:56Z",
-      "source": "Krebs on Security",
-      "confirmed_by": 1,
-      "summary": "The Department of Justice (DOJ) today unsealed an indictment against two French nationals wanted for alleged involvement with ShinyHunters, a prolific data theft and cyber extortion group. Meanwhile, the alleged leader of the cybercrime gang faced murder-for-hire charges in a Netherlands court today, where he was accused of plotting to kill one of the French suspects and a security researcher at Google."
     }
   ],
   "finance": [
@@ -1892,22 +1892,6 @@
       "summary": "USA planują sprzedać Europie w ciągu najbliższych 13 lat skroplony gaz ziemny (LNG) o wartości 45 mld dolarów, wykorzystując wchodzące w styczniu w życie unijne sankcje wobec Rosji - poinformował ambasador USA w Belgii Bill White w wywiadzie dla dziennika „Financial Times”, opublikowanym w czwartek."
     },
     {
-      "title": "USA szykują interwencję na Kubie? Marines płyną do Guantanamo",
-      "url": "https://www.bankier.pl/wiadomosc/usa-szykuja-interwencje-na-kubie-marines-plyna-do-guantanamo-9243900.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
-      "date": "2026-12-24T11:00:00Z",
-      "source": "Bankier.pl",
-      "confirmed_by": 1,
-      "summary": "Republikański senator Jerry Moran sprzeciwia się działaniom zbrojnym wobec Kuby bez zgody Kongresu. Podkreśla, że wyspa nie zagraża bezpośrednio USA. Tymczasem Amerykanie prowadzą ćwiczenia wojskowe, a napięcie w relacjach z Hawaną rośnie."
-    },
-    {
-      "title": "Kobiety w Iranie wsiądą na motocykle. Jest ograniczenie do 70 cm sześc.",
-      "url": "https://www.bankier.pl/wiadomosc/kobiety-w-iranie-wsiada-na-motocykle-jest-ograniczenie-do-70-cm-szesc-9243898.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
-      "date": "2026-12-24T11:00:00Z",
-      "source": "Bankier.pl",
-      "confirmed_by": 1,
-      "summary": "Kobiety w Iranie będą mogły jeździć na motocyklu, ale wydanie prawa jazdy na ten pojazd będzie zależało od spełnienia dwóch warunków: przestrzegania nakazu jazdy w hidżabie oraz ograniczeń dotyczących pojemności silnika - podaje stacja BBC."
-    },
-    {
       "title": "Biznes, Gospodarka, Świat - Forsal.pl",
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9EYUhTeldKM0dBS0NGVVgwazc5ZHpmZ0FHX3BvZnFlQjFMR25MQ29iM3pscmswaE1oLXRaOGdXMlNja08tbjhua2IxVjVQQUE?oc=5",
       "date": "2026-12-24T09:25:42Z",
@@ -1972,20 +1956,12 @@
       "summary": "Kurs dolara - 24.12.2026. W czwartek za jednego dolara (USD) trzeba zapłacić 4.1411 zł."
     },
     {
-      "title": "Policzyli, ile Abramsów zostało Ukrainie. Liczby mogą zaskakiwać - Forsal.pl",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZHhrWVJBSU11RGQyTy1JWUMyNjJPN1E1bDg5Y1NMQzZrSGdSaFlnRUwzWm52bXBBeVFlQWI1UzBvZzhCZzNHUjdCc0Z6bThFSHUxalFhcDhMR2pxcE1jX2gzaUlNcUlYR3JwNFRXRDk1YnVNN21rU21aV3ltN04xTkRmNWhEM3EwSlZWc19fR0RkaEs2TU9HT1hJNHlGV2RPN011eUJfM0R6QTl6T0NoTUlkWXlfVnZ0Nms2RkRMaGRQZw?oc=5",
-      "date": "2026-12-24T05:30:30Z",
-      "source": "Forsal.pl",
+      "title": "Parki handlowe biorą niemal całą nową podaż. Hipermarkety idą w przeciwną stronę",
+      "url": "https://300gospodarka.pl/news/parki-handlowe-biora-niemal-cala-nowa-podaz-hipermarkety-ida-w-przeciwna-strone",
+      "date": "2026-12-23T22:47:17Z",
+      "source": "300Gospodarka",
       "confirmed_by": 1,
-      "summary": "Policzyli, ile Abramsów zostało Ukrainie. Liczby mogą zaskakiwać Forsal.pl."
-    },
-    {
-      "title": "Czarny dzień na polskich drogach. To wtedy w święta wypadków jest najwięcej - Forsal.pl",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPdGxQZlFJU0M2QlZBZlhnM0VGYS1IVUNYVlRXS2RvTnZUUXN1RU9OVDFIR0M0YlZKOENsaG9QcndPWUJLMnVla1FkYlJkZy1RZTNsMHJMR1RnOHBxRnBpbWtSamM1RXljUUlXdF9uZW5DSThsOWZPZzZac09lUDJPVE94LXdDMFJCTlNhUGNPZXVsanRhTVA3VDBxN1ZNZk5BVHl1SzM3MFJxZENIVUUzTGYwLTNlS3g5eEdyS2ctZ2NYZnU3VTJFc0VqWHZ6ZWdGS2lOMWxsZVdHZw?oc=5",
-      "date": "2026-12-24T05:02:00Z",
-      "source": "Forsal.pl",
-      "confirmed_by": 1,
-      "summary": "Czarny dzień na polskich drogach. To wtedy w święta wypadków jest najwięcej Forsal.pl."
+      "summary": "Parki handlowe odpowiadały w 2026 r. za prawie całą nową podaż powierzchni handlowej w Polsce, a kolejne inwestycje powstawały głównie w mniejszych miejscowościach i na obrzeżach dużych miast. Jednocześnie sieci ograniczały powierzchnię tradycyjnych hipermarketów."
     },
     {
       "title": "Komunikat EBI Polkap SA (sfkpolkap): Nałożenie na emitenta kary pieniężnej lub innego środka dyscyplinującego przez Organizatora Alternatywnego Systemu lub nałożeniu sankcji administracyjnej - StockWatch.pl",
@@ -2052,6 +2028,14 @@
       "summary": "OPONEO.PL SA Raport okresowy kwartalny skonsolidowany 3/2026 QSr BiznesRadar."
     },
     {
+      "title": "8 mld zł dla polskiego atomu. Skarb Państwa dokapitalizował PEJ",
+      "url": "https://300gospodarka.pl/news/8-mld-zl-dla-polskiego-atomu-skarb-panstwa-dokapitalizowal-pej",
+      "date": "2026-12-23T16:52:33Z",
+      "source": "300Gospodarka",
+      "confirmed_by": 1,
+      "summary": "Polskie Elektrownie Jądrowe (PEJ) otrzymały 8 mld zł w obligacjach skarbowych na realizację pierwszej polskiej elektrowni jądrowej – podało Ministerstwo Energii. Środki zapewnią finansowanie dalszych prac projektowych i inżynieryjnych, a także rozwój infrastruktury na Pomorzu oraz realizację złożonych w 2026 r. zamówień na kluczowe komponenty elektrowni."
+    },
+    {
       "title": "ASTARTA HOLDING PLC (20/2026) Completion of divestment of farming asset - BiznesRadar",
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUHplY2lVN0RaSTZUclZVcTI1Yzc3U00zVEpxemhEZmZQU2hncUt1N1d1bTJINVdTRkJKZk9vVmloMVJsX05BeV85Y29LWDIxaE1vbE1hX21JUjlaSmhFY1ppajNxdVgxUjd6UFJqVUJLb0FqaDBjWXBUdFlrQjZYbDktank3ZnNuOG5ORVN1ZDZzYWUwd05iTDc1d3lsX1NGY0hhdEhiN3E?oc=5",
       "date": "2026-12-23T16:34:00Z",
@@ -2084,22 +2068,6 @@
       "summary": "CYBER_FOLKS SA (40/2026) Powiadomienie o transakcjach w trybie art. 19 MAR BiznesRadar."
     },
     {
-      "title": "Komunikat EBI BTCS SA (btcs): Informacje o walnym zgromadzeniu - informacje po odbyciu WZ (w tym ogłoszenie przerwy) - uchwały - StockWatch.pl",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOU05LTzQwQ3Rrdjl5bXA0RTRQemxnY2JkVE93V2oyckdERC1zVnNlbWY2V0NhckZ6WmV0aGRMcDh4OWdyS2hfN2FVUk1hZ05XUnpRODVjV3Ezbm5KeE9zR180MUdQWkFwZFZBY2t1OC0yUThmSm5QM2J2QV90djhDYzVKeEtnUHlTS2JJeEVJNjZUR1RDcHF5YURoODBIV2V5Y1JvSzYxV0g0ek5jLUpIaDhLMHZLM1JMUEZtaWVvaEo2ZS1xOU9iWFVCem8zZ3M?oc=5",
-      "date": "2026-12-23T16:14:46Z",
-      "source": "StockWatch.pl",
-      "confirmed_by": 1,
-      "summary": "Komunikat EBI BTCS SA (btcs): Informacje o walnym zgromadzeniu - informacje po odbyciu WZ (w tym ogłoszenie przerwy) - uchwały StockWatch.pl."
-    },
-    {
-      "title": "MANGATA HOLDING SA (30/2026) Informacja o transakcji na akcjach Mangata Holding S.A. wykonanej przez osobę blisko związaną z osobą pełniącą obowiązki zarządcze - BiznesRadar",
-      "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxNUU9YLXVYdnlVcjcyYlNqZXJWOW1zZ1ZmMXpURFpyaGhrc1lNN2paQjh0REZQcTZJWGdqdDBIMVlJUF93ZkZ4S200ZFc0N1daRkZzUmhDdnRTSkJwbGxBREpWYnNnUGRicXZOZTlCVlQ1YWs2MzJ3OFItRjBDSEFVa3pldi1HRU5qNUFSVFRhR1VTaFZrRXEwQXZmZkF4Mzd6Q1ZZU18teHNWV1F2emFqRjRjRmpVa0NaRGhzUXl1Q2owVlF1eEFYa3NvajZDTmRJZEF2TUlfMnNJVWxLdUlIVS1wZWtKUU1IMmU2SUttOFJPTU9aLTRhUmRKdkphUHRUUkxqalU0UHQ3T0ZfeWduMWtnS3k1eXpKXy0yaw?oc=5",
-      "date": "2026-12-23T15:19:00Z",
-      "source": "Biznesradar",
-      "confirmed_by": 1,
-      "summary": "MANGATA HOLDING SA (30/2026) Informacja o transakcji na akcjach Mangata Holding S.A. wykonanej przez osobę blisko związaną z osobą pełniącą obowiązki zarządcze BiznesRadar."
-    },
-    {
       "title": "OKI a podatki. Brak podatku Belki to dopiero początek",
       "url": "https://www.money.pl/finanse/michal-zulawinski/koniec-z-podatkiem-belki-takie-podatki-zaplacisz-na-oki-7364764790462880a.html",
       "date": "2026-12-23T15:17:43Z",
@@ -2108,20 +2076,12 @@
       "summary": "Osobiste Konta Inwestycyjne wprowadzają zupełnie nowe warunki rozliczania się z podatków od oszczędności i inwestycji. Brak podatku Belki to dopiero początek zmian, których szczegóły warto poznać, aby nie narazić się na wysoki podatek od wartości aktywów."
     },
     {
-      "title": "DEKPOL SA (77/2026) Zawarcie aneksu do umowy na budowę parku logistycznego w woj. małopolskim - BiznesRadar",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOYVZNd21yakNlOEV1a0dyNUk2Y2FhV2dNU1NPdHhxSndZNDFfTFc0M3ZoWDJEcDZmdGxxempLYkx0ZUNVaU5KU1RUYmNmMGNuV2VES000ODk0QnIxWFlKMnhsYjNmSHRWM1pSLXR0a2lCSWt0ODUxclRhMWNnczRLcG1xdlpHeDNMRFVWRWM4N1NXcDNPUDZtMFdueDRjUHFidmNlS3k4Yng4amp0WlRGeU4zaHNsOXRZekphbUVwb09Sa2FZ?oc=5",
-      "date": "2026-12-23T15:12:00Z",
-      "source": "Biznesradar",
+      "title": "Dwie trzecie Polaków kupi to pod choinkę. Lider prezentowej listy jeszcze umocnił pozycję",
+      "url": "https://300gospodarka.pl/news/dwie-trzecie-polakow-kupi-to-pod-choinke-lider-prezentowej-listy-jeszcze-umocnil-pozycje",
+      "date": "2026-12-23T14:20:05Z",
+      "source": "300Gospodarka",
       "confirmed_by": 1,
-      "summary": "DEKPOL SA (77/2026) Zawarcie aneksu do umowy na budowę parku logistycznego w woj. małopolskim BiznesRadar."
-    },
-    {
-      "title": "Komunikat ESPI CM INTERNATIONAL SPÓŁKA AKCYJNA (cmi): Otrzymanie zamówienia o istotnej wartości na dostawę produktów Emitenta na rynek niemiecki - StockWatch.pl",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNekY0Rm5rSklZS2E0R0xlR3Zrbk4xZWJDcEpVc3NJdUdBMktVVDI4cFdoVk85NjJBTHc0MU55aVgzRDZaWW5VYVFUaE5wR3RoMlNIcmNlTksxTDNRb1lQVkF1NUJSRXdQaUxLbUdrQ3JTV1g5R3ZOYk1BaE52TmdIaElTcHkxT0o5eGhkSnY3cXNXVHE0WGdXS3lUWUVsYzRSWEJqb0pETHVUcV9NLXVrMzA1alVibGMwTTBHN3dYVUhXcmRaTUVrQzFLbHFmYU1v?oc=5",
-      "date": "2026-12-23T14:01:08Z",
-      "source": "StockWatch.pl",
-      "confirmed_by": 1,
-      "summary": "Komunikat ESPI CM INTERNATIONAL SPÓŁKA AKCYJNA (cmi): Otrzymanie zamówienia o istotnej wartości na dostawę produktów Emitenta na rynek niemiecki StockWatch.pl."
+      "summary": "Co Polacy kupują jako prezenty na nadchodzące Boże Narodzenie? Najpopularniejsze są zabawki – ich zakup deklaruje dwóch na trzech respondentów. Podarunek dla dziecka jest dla wielu Polaków jednym z najbardziej obligatoryjnych wydatków."
     },
     {
       "title": "„Polska wciąż jest tania”. Dawid Wrona o tym, dlaczego bogaci przestają porównywać Warszawę z Hiszpanią - Forbes",
@@ -2148,6 +2108,14 @@
       "summary": "Podlasie chce produkować bezpieczeństwo. Obronność ma być nowym motorem - Inwestowanie Forbes."
     },
     {
+      "title": "Synektik z najwyższą w historii dywidendą. Zarząd zapowiada dalszy wzrost wypłat",
+      "url": "https://strefainwestorow.pl/dywidendy/synektik-dywidenda-2027",
+      "date": "2026-12-23T12:14:00Z",
+      "source": "Strefa Inwestorów",
+      "confirmed_by": 1,
+      "summary": "Synektik z najwyższą w historii dywidendą. Zarząd zapowiada dalszy wzrost wypłat Piotr Kwestarz śr., 23.12.2026 Kanał Strefa Inwestorów spółki dywidendowe Treść Zarząd Synektika zamierza przeznaczyć na dywidendę 102,3 mln zł, czyli o 12% więcej niż rok wcześniej. Jeśli akcjonariusze poprą propozycję, wypłata na akcję wzrośnie piąty raz z rzędu i będzie rekordowa."
+    },
+    {
       "title": "Można wyjść z dołka, ale lepiej w niego nie wpadać. Grecka lekcja finansów publicznych. - Opinie - Forbes",
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZlRFc3ZCWHJOVEZmQjNQYjBlWHFvZEtkU3Y3aFd4UmRVQk5Sb09tSXRzc3pzRTNqSTFOMWl4MVprR0ltMHhKYV95MGh3LUxDMWNyQWtNZE9tZDVtdGhLUDUwMnBDTUlkUkM0NTFJcDZPU0x0Y19RWGVzMW5VWThjRjNDUmhtRDFiUndGU1ExOFQ2WnF0U2xYZlYxd1JXZkcyTlNwajQ5YTN4cWNoQjNub1E4VTRvVUpMZncyb3lR?oc=5",
       "date": "2026-12-23T12:11:37Z",
@@ -2172,6 +2140,14 @@
       "summary": "Nie najszybsi, lecz najbardziej wiarygodni wygrają na rynku nieruchomości w erze AI Forbes."
     },
     {
+      "title": "Prezydent podpisał ustawę o mrożeniu cen gazu. Koszty poniesie Orlen",
+      "url": "https://strefainwestorow.pl/w-zielonej-strefie/paliwa-i-surowce/mrozenie-cen-gazu-orlen",
+      "date": "2026-12-23T10:42:33Z",
+      "source": "Strefa Inwestorów",
+      "confirmed_by": 1,
+      "summary": "Prezydent podpisał ustawę o mrożeniu cen gazu. Koszty poniesie Orlen Piotr Maciążek śr., 23.12.2026 Kanał W Zielonej Strefie notowania orlen mrożenie cen gazu orlen Treść Ustawa podpisana przez prezydenta przewiduje ustalenie maksymalnej ceny gazu dla odbiorców chronionych na poziomie 197,29 zł/MWh, a ciężar finansowania mechanizmu mrożenia cen spocznie na Orlenie.Obszar – ceny gazu w 2027 r. i ochrona odbiorców taryfowychUstawa z dnia 3 grudnia 2026 r."
+    },
+    {
       "title": "Między Trumpem a Xi. Pentagon stawia warunki. Dylemat europejskich firm",
       "url": "https://www.money.pl/gielda/miedzy-trumpem-a-xi-pentagon-stawia-warunki-dylemat-europejskich-firm-7364667773057504a.html",
       "date": "2026-12-23T10:27:53Z",
@@ -2180,36 +2156,60 @@
       "summary": "Od stycznia Stany Zjednoczone zaostrzą zasady dotyczące materiałów wykorzystywanych w kontraktach wojskowych. Europejskie firmy zbrojeniowe mogą stracić dostęp do lukratywnego rynku USA, jeśli nie wyeliminują zależności od chińskich surowców i poddostawców."
     },
     {
-      "title": "Ile kosztuje funt? Kurs funta do złotego PLN/GBP 23.12.2026",
-      "url": "https://www.money.pl/pieniadze/ile-kosztuje-funt-kurs-funta-do-zlotego-pln-gbp-23-12-2026-7364631738943904a.html",
-      "date": "2026-12-23T06:03:18Z",
-      "source": "Money.pl",
+      "title": "Lokale bez partycypacji i niższy czynsz dla emerytów. Rząd odsłania nowy etap strategii mieszkaniowej",
+      "url": "https://strefainwestorow.pl/nieruchomosci/strategia-ustawa-mieszkania-socjalne-tbs-sim",
+      "date": "2026-12-23T07:30:00Z",
+      "source": "Strefa Inwestorów",
       "confirmed_by": 1,
-      "summary": "Kurs funta szterlinga - 23.12.2026. W środę za jednego funta brytyjskiego (GBP) trzeba zapłacić 5.3073 zł."
+      "summary": "Lokale bez partycypacji i niższy czynsz dla emerytów. Rząd odsłania nowy etap strategii mieszkaniowej Wioletta Hass śr., 23.12.2026 Kanał Strefa Inwestorów mieszkania społeczne TBS SIM partycypacja najem strategia mieszkaniowa Ministerstwo Rozwoju i Technologii Treść Nawet 400 tys. mieszkań na wynajem z przystępnym czynszem w ciągu 10 lat i inwestycje warte 200 mld zł."
     },
     {
-      "title": "Ile kosztuje frank szwajcarski? Kurs franka do złotego PLN/CHF 23.12.2026",
-      "url": "https://www.money.pl/pieniadze/ile-kosztuje-frank-szwajcarski-kurs-franka-do-zlotego-pln-chf-23-12-2026-7364631664736672a.html",
-      "date": "2026-12-23T06:03:00Z",
-      "source": "Money.pl",
+      "title": "Regulacje MiCA do korekty. Co może się zmienić po konsultacji Brukseli z sektorem kryptowalut?",
+      "url": "https://strefainwestorow.pl/kryptowaluty/komisja-europejska-mica-konsultacje",
+      "date": "2026-12-23T07:00:00Z",
+      "source": "Strefa Inwestorów",
       "confirmed_by": 1,
-      "summary": "Kurs franka szwajcarskiego - 23.12.2026. W środę za jednego franka (CHF) trzeba zapłacić 4.8012 zł."
+      "summary": "Regulacje MiCA do korekty. Co może się zmienić po konsultacji Brukseli z sektorem kryptowalut? Michał Partyka śr., 23.12.2026 Kanał Strefa Inwestorów alert europejski kryptowaluty rynek kryptowalut stablecoiny DeFi tokenizacja Komisja Europejska instrumenty finansowe MICA Treść Komisja Europejska opublikowała wyniki konsultacji dotyczących przeglądu rozporządzenia MiCA."
     },
     {
-      "title": "Gorteks: polscy \"królowie staników\". Gdyby słuchali rodziny, firma mogłaby nie istnieć - Biznes - Forbes",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNX2c0eHBmb0NRRUlEeHQweXRsSjQ2TEhnejk0WW53dC1RYjBlMzk3NjQ0MnpzZXlyYkNTRF9wbmZTR1liWVZvRGVyVUF5cnBmQVozRkVEX0ZnbUxBd25fMlBvbDF0ZXNYWHM2Y1lScEdtMkZ6TWVxSzU4djQ3elVaOTVQWGhHMmRKQTFsaGFlS2hHSGExUktacDlUbzE5cVlDdmNCeWplWWl6cEtZZXNUSTVWakVnaHhQeGc?oc=5",
+      "title": "Premiery gier spółek z GPW w 2027 roku. Kto powalczy o hit, a kto stawia wszystko na jedną kartę?",
+      "url": "https://strefainwestorow.pl/gaming/gaming-gpw-premiery-gry-2027",
+      "date": "2026-12-23T06:48:48Z",
+      "source": "Strefa Inwestorów",
+      "confirmed_by": 1,
+      "summary": "Premiery gier spółek z GPW w 2027 roku. Kto powalczy o hit, a kto stawia wszystko na jedną kartę? Seb Seb śr., 23.12.2026 Kanał Strefa Inwestorów gaming GPW premiery gry 2027 CD Projekt Wiedźmin Pieśni Przeszłości CI Games Lords of the Fallen II PlayWay Car Mechanic Simulator Treść “Wiedźmin 4” najwcześniej w 2028 roku?"
+    },
+    {
+      "title": "Środa z Siłą Relatywną (SzSR): 23 grudnia 2026 r.",
+      "url": "https://strefainwestorow.pl/blog/sroda-z-sila-relatywna/sroda-z-sila-relatywna-szsr-23-grudnia-2026-r",
       "date": "2026-12-23T06:00:00Z",
-      "source": "Forbes Polska",
+      "source": "Strefa Inwestorów",
       "confirmed_by": 1,
-      "summary": "Gorteks: polscy \"królowie staników\". Gdyby słuchali rodziny, firma mogłaby nie istnieć - Biznes Forbes."
+      "summary": "Środa z Siłą Relatywną (SzSR): 23 grudnia 2026 r. Piotr Kwestarz śr., 23.12.2026 Treść Zapraszam do lektury kolejnego wpisu z cyklu Środy z Siłą Relatywną (SzSR). Środa z Siłą Relatywną (SzSR): 23 grudnia 2026 r."
     },
     {
-      "title": "„Co roku święta zmieniają się w szajbę”. Restauratorzy zdradzają kulisy Bożego Narodzenia - Forbes",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQnJQcEdNZHhJXzgtX1FRNUFGamY0Nm9uZlU3YmY0a2dsMnRxVThja3FsVmEtTG5ESHRzVjU5a2MtMDducFJkY3ZPZHNsTVZ3VEdRdUdqd1IwclQtYzlhNEhiejBFaEJIYXZZWjVyamMyR2FSUV9Tc1VNcU13UWd6bC1qTHVfa3l0bklVRFJKRHB1RGtfaUJiSmY2X2ZfenpwZ0NBajdDZ1BSR3ZOd0V5NV94eks?oc=5",
-      "date": "2026-12-22T19:07:42Z",
-      "source": "Forbes Polska",
+      "title": "Polskie mięso ma mocną pozycję w UE, ale dotychczasowa przewaga zaczyna znikać",
+      "url": "https://300gospodarka.pl/news/748164",
+      "date": "2026-12-22T22:37:39Z",
+      "source": "300Gospodarka",
       "confirmed_by": 1,
-      "summary": "„Co roku święta zmieniają się w szajbę”. Restauratorzy zdradzają kulisy Bożego Narodzenia Forbes."
+      "summary": "Polska branża mięsna odpowiada za ponad 30 proc. wartości sprzedanej produkcji żywności i ponad 20 proc. eksportu tego sektora."
+    },
+    {
+      "title": "Polityczne podziały przenoszą się do domów i miejsc pracy. Polacy rezygnują z dyskusji",
+      "url": "https://300gospodarka.pl/news/polityczne-podzialy-przenosza-sie-do-domow-i-miejsc-pracy-polacy-rezygnuja-z-dyskusji",
+      "date": "2026-12-22T22:11:44Z",
+      "source": "300Gospodarka",
+      "confirmed_by": 1,
+      "summary": "Polityka staje się tematem tabu w polskich domach i miejscach pracy. Aż 55 proc. Polaków unika rozmów o polityce ze współpracownikami, a 51 proc."
+    },
+    {
+      "title": "Kupujących przybywa szybciej niż mieszkań. Rynek deweloperski mocno odbił",
+      "url": "https://300gospodarka.pl/news/kupujacych-przybywa-szybciej-niz-mieszkan-rynek-deweloperski-mocno-odbil",
+      "date": "2026-12-22T20:19:54Z",
+      "source": "300Gospodarka",
+      "confirmed_by": 1,
+      "summary": "Deweloperzy na siedmiu największych rynkach mieszkaniowych sprzedali 44,4 tys. mieszkań, czyli o 33 proc. więcej niż rok wcześniej."
     }
   ],
   "critical_alerts": [
@@ -2292,8 +2292,8 @@
       "lng": 78.5,
       "type": "cyber",
       "region": "Indie",
-      "description": "The Department of Justice (DOJ) today unsealed an indictment against two French nationals wanted for alleged involvement with ShinyHunters, a prolific data theft and cyber extortion group.",
-      "url": "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/"
+      "description": "The card stealer that was discovered last month on dozens of U.S.",
+      "url": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html"
     },
     {
       "lat": 61.2,
@@ -2553,7 +2553,7 @@
     ],
     "prices": [
       27709.26,
-      30342.69,
+      30339.74,
       27930.04,
       28234.04,
       28218.36,
@@ -2562,81 +2562,81 @@
       28294.39,
       28203.83,
       28555.17,
-      31256.06,
+      31253.03,
       28590.53,
       28538.61,
       28515.01,
       28464.47,
-      30770.43,
+      30767.44,
       28242.11,
       28493.29,
       28421.66,
       28189.4,
-      30581.83,
+      30578.86,
       28165.64,
       28207.97,
       27574.93,
       27784.38,
-      30902.59,
+      30899.59,
       28457.79,
       28810.03,
       28721.02,
       28756.22,
-      32008.02,
+      32004.92,
       28863.51,
       28775.88,
       28927.16,
       29131.49,
-      32124.04,
+      32120.93,
       28817.05,
       28699.19,
       28479.44,
       28209.41,
-      31664.45,
+      31661.38,
       28224.82,
       28283.18,
       28365.78,
       28731.45,
-      31818.72,
+      31815.64,
       28617.88,
       28533.69,
       28624.79,
       28783.13,
-      31846.94,
+      31843.86,
       28449.73,
       28313.03,
       28272.33,
-      31592.7,
+      31589.64,
       28610.74,
       28516.81,
       28689.18,
       28973.08,
-      31565.96,
+      31562.9,
       29405.7,
       29484.82,
       29623.98,
       29635.24,
-      31949.31,
+      31946.21,
       29519.82,
       29522.76,
       29455.9,
       29822.64,
-      31863.94,
+      31860.85,
       30354.09,
       30351.68,
       30482.76,
       30296.55,
-      32230.41,
+      32227.29,
       30665.59,
       30447.58,
       30132.97,
       30153.2,
-      31602.85,
+      31599.78,
       29945.78,
       29988.32,
       30052.05,
       29865.61,
-      31455.3,
+      31452.25,
       30100.92,
       30418.01,
       30609.55,
@@ -2679,7 +2679,7 @@
       30444.7,
       30216.75,
       30591.53,
-      30660.02
+      30657.04
     ],
     "currency": "PLN"
   }
