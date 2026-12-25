@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-25T18:44:11Z",
+  "last_updated": "2026-12-25T18:44:58Z",
   "poland": [
     {
       "title": "Finlandia zestrzeliła pocisk, teraz ujawnia. Ostrzeżenie od Rosjan",
@@ -1008,28 +1008,76 @@
   ],
   "technology": [
     {
+      "title": "Merry Christmas from the Rietta Family",
+      "url": "https://rietta.com/blog/merry-christmas-2026/",
+      "date": "2026-12-25T18:35:20Z",
+      "source": "Hacker News",
+      "confirmed_by": 1,
+      "summary": "Article URL: https://rietta.com/blog/merry-christmas-2026/ Comments URL: https://news.ycombinator.com/item?id=51052393 Points: 4 # Comments: 1."
+    },
+    {
+      "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
+      "url": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
+      "date": "2026-12-25T18:32:19Z",
+      "source": "Hacker News",
+      "confirmed_by": 1,
+      "summary": "Article URL: https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/ Comments URL: https://news.ycombinator.com/item?id=51052363 Points: 6 # Comments: 0."
+    },
+    {
+      "title": "Challenging projects every programmer should try (2019)",
+      "url": "https://austinhenley.com/blog/challengingprojects.html",
+      "date": "2026-12-25T18:26:27Z",
+      "source": "Hacker News",
+      "confirmed_by": 1,
+      "summary": "Article URL: https://austinhenley.com/blog/challengingprojects.html Comments URL: https://news.ycombinator.com/item?id=51052301 Points: 7 # Comments: 0."
+    },
+    {
+      "title": "Freenet 1.0: Freenet is a decentralized replacement for the World Wide Web",
+      "url": "https://freenet.org/about/news/freenet-1-0/",
+      "date": "2026-12-25T18:01:56Z",
+      "source": "Hacker News",
+      "confirmed_by": 1,
+      "summary": "Article URL: https://freenet.org/about/news/freenet-1-0/ Comments URL: https://news.ycombinator.com/item?id=51052051 Points: 18 # Comments: 1."
+    },
+    {
+      "title": "Chronos – Can you tell when a video was recorded from the hum in the room?",
+      "url": "https://www.tomdco.com/projects/chronos",
+      "date": "2026-12-25T18:00:57Z",
+      "source": "Hacker News",
+      "confirmed_by": 1,
+      "summary": "Article URL: https://www.tomdco.com/projects/chronos Comments URL: https://news.ycombinator.com/item?id=51052040 Points: 9 # Comments: 0."
+    },
+    {
+      "title": "What Makes a Quantum Programming Language?",
+      "url": "https://abhamra.com/blog/what-makes-a-quantum-pl/",
+      "date": "2026-12-25T17:59:16Z",
+      "source": "Hacker News",
+      "confirmed_by": 1,
+      "summary": "Article URL: https://abhamra.com/blog/what-makes-a-quantum-pl/ Comments URL: https://news.ycombinator.com/item?id=51052017 Points: 5 # Comments: 0."
+    },
+    {
+      "title": "Is Your API Latin or Mandarin?",
+      "url": "https://truelathe.com/blog/is-your-API-Latin-or-Mandarin",
+      "date": "2026-12-25T17:56:10Z",
+      "source": "Hacker News",
+      "confirmed_by": 1,
+      "summary": "Article URL: https://truelathe.com/blog/is-your-API-Latin-or-Mandarin Comments URL: https://news.ycombinator.com/item?id=51051982 Points: 5 # Comments: 0."
+    },
+    {
+      "title": "Show HN: Rogue edits open-weight language models without using a refusal vector",
+      "url": "https://github.com/italianconcerto/roguelm",
+      "date": "2026-12-25T17:48:18Z",
+      "source": "Hacker News",
+      "confirmed_by": 1,
+      "summary": "Article URL: https://github.com/italianconcerto/roguelm Comments URL: https://news.ycombinator.com/item?id=51051890 Points: 4 # Comments: 0."
+    },
+    {
       "title": "China's humanoid robot industry, expected to ship 50K+ robots in 2026, is showing signs of a bubble; nearly 30 companies have closed in the past two years (Financial Times)",
       "url": "https://www.techmeme.com/261225/p11#a261225p11",
       "date": "2026-12-25T17:25:01Z",
       "source": "Techmeme",
       "confirmed_by": 1,
       "summary": "Financial Times: China's humanoid robot industry, expected to ship 50K+ robots in 2026, is showing signs of a bubble; nearly 30 companies have closed in the past two years &mdash; China's rapidly growing ranks of humanoid robots began 2026 on a high, boxing and backflipping their way into hundreds of millions &hellip;."
-    },
-    {
-      "title": "Show HN: Kiri – macOS text editor with SSH, GB files, and live Markdown preview",
-      "url": "https://github.com/ErikHellman/kiri/",
-      "date": "2026-12-25T17:15:56Z",
-      "source": "Hacker News",
-      "confirmed_by": 1,
-      "summary": "I wanted a text editor that was lightweight and could support my need for doing small edits in all my various projects. This is not a replacement for an IDE, but an editor that lets me read all sorts of files and make quick edits when necessary.I created Kiri with the help of Claude. It can open remote files over SSH, do fast search in huge log files, and it launches in half a second on my MacBook M1."
-    },
-    {
-      "title": "Show HN: Microsprite – Pixel art editor with Godot/Phaser export and MCP",
-      "url": "https://microsprite.com/",
-      "date": "2026-12-25T17:03:56Z",
-      "source": "Hacker News",
-      "confirmed_by": 1,
-      "summary": "Article URL: https://microsprite.com/ Comments URL: https://news.ycombinator.com/item?id=51051388 Points: 14 # Comments: 2."
     },
     {
       "title": "Zapomnij o nowych generacjach sprzętu do gier. W 2027 liczyć się będzie coś innego [Opinia]",
@@ -1040,52 +1088,12 @@
       "summary": "To nie był udany rok dla rynku komputerów. Braki sprzętu, ceny wystrzelone w kosmos i wyjątkowo skromna liczba prawdziwych premier – tak w skrócie można podsumować 2026 r. Jeśli liczyliście, że 2027 przyniesie odwrócenie tego trendu, mam złe wiadomości."
     },
     {
-      "title": "Show HN: Rejigged - New Designs from Technic sets you already own",
-      "url": "https://rejigged.app/",
-      "date": "2026-12-25T16:49:28Z",
-      "source": "Hacker News",
-      "confirmed_by": 1,
-      "summary": "I'm a software engineer and (naturally) a huge LEGO fan. I've 3 Technic sets from years ago that I wanted to try and revive. With the release of Opus 5.6, I thought it's a perfect challenge to get it to generate a new design for me."
-    },
-    {
-      "title": "Christmas HN Edition?",
-      "url": "https://news.ycombinator.com/item?id=51050983",
-      "date": "2026-12-25T16:21:43Z",
-      "source": "Hacker News",
-      "confirmed_by": 1,
-      "summary": "I noticed the numbers on HN are alternating red and green, is it just me? Love these Easter eggs. Wishing all much joy and love today, may you also appreciate life for the little things."
-    },
-    {
-      "title": "Claude Opus 5.6 writes a synthwave demo for threejs, C64, 286 and Atari STE",
-      "url": "https://www.szymkowiak.fr/blog/synthwave-c64-threejs_en/",
-      "date": "2026-12-25T16:13:28Z",
-      "source": "Hacker News",
-      "confirmed_by": 1,
-      "summary": "Article URL: https://www.szymkowiak.fr/blog/synthwave-c64-threejs_en/ Comments URL: https://news.ycombinator.com/item?id=51050900 Points: 7 # Comments: 4."
-    },
-    {
-      "title": "Inference Cooperative is AI under users' control",
-      "url": "https://docs.inference.coop/",
-      "date": "2026-12-25T15:49:54Z",
-      "source": "Hacker News",
-      "confirmed_by": 1,
-      "summary": "Article URL: https://docs.inference.coop/ Comments URL: https://news.ycombinator.com/item?id=51050669 Points: 106 # Comments: 32."
-    },
-    {
       "title": "Sources: Amazon is in talks to connect with OpenAI's and Meta's AI agents; execs are wary of Meta over data sharing and the prospect of it charging commissions (Rafe Rosner-Uddin/Financial Times)",
       "url": "https://www.techmeme.com/261225/p10#a261225p10",
       "date": "2026-12-25T15:35:01Z",
       "source": "Techmeme",
       "confirmed_by": 1,
       "summary": "Rafe Rosner-Uddin / Financial Times: Sources: Amazon is in talks to connect with OpenAI's and Meta's AI agents; execs are wary of Meta over data sharing and the prospect of it charging commissions &mdash; The ecommerce giant is partnering with AI agent Instinct to recommend Amazon products, and discussing tie-ins with Meta and OpenAI."
-    },
-    {
-      "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
-      "url": "https://news.ycombinator.com/item?id=51050528",
-      "date": "2026-12-25T15:34:21Z",
-      "source": "Hacker News",
-      "confirmed_by": 1,
-      "summary": "Just read through Anthropic’s privacy policyhttps://www.anthropic.com/legal/privacySection 10 says about my inputs and outputs: To improve the Services and conduct research (excluding model training)Section 2 says: ...to train and improve Anthropic AI models, unless you opt out through your account settings.Q: If I opt out, can they still use my traces to build RL environments to solve problems that are \"alike\" to mine?That would explain these subsidized $20/$200 subscriptions. Comments URL: https://news.ycombinator.com/item?id=51050528 Points: 129 # Comments: 84."
     },
     {
       "title": "Cyberatak na Kraków w Wigilię. Bilety okresowe w telefonie nie działają i nie da się ich pokazać kontrolerowi",
@@ -1198,14 +1206,6 @@
       "source": "Ars Technica",
       "confirmed_by": 1,
       "summary": "This holiday season, give the gift of repairability."
-    },
-    {
-      "title": "Pope Leo XIV warns of AI risks in his Christmas sermon, decrying \"the tendency to subjugate human life to economic interests and the pursuit of power\" (Joshua McElwee/Reuters)",
-      "url": "https://www.techmeme.com/261225/p4#a261225p4",
-      "date": "2026-12-25T10:55:01Z",
-      "source": "Techmeme",
-      "confirmed_by": 1,
-      "summary": "Joshua McElwee / Reuters: Pope Leo XIV warns of AI risks in his Christmas sermon, decrying &ldquo;the tendency to subjugate human life to economic interests and the pursuit of power&rdquo; &mdash; Pope Leo warned of the risks posed by artificial intelligence in his Christmas sermon on Friday and decried economic interests &hellip;."
     },
     {
       "title": "264 darmowe programy do Windowsa. Ta paczka ma tylko 42 MB",
