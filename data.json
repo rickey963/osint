@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-25T21:08:49Z",
+  "last_updated": "2026-12-25T21:09:33Z",
   "poland": [
     {
       "title": "Wypadek pod Toruniem. Nie żyją kobieta i dziecko. Kierowca jest w szpitalu",
@@ -1016,12 +1016,20 @@
       "summary": "Noah Smith / Noahpinion: New US chip export controls could delay Xi Jinping's strategy of world domination via techno-industrial supremacy, lowering the risk of a Taiwan invasion &mdash; You rarely see Congress pass anything unanimously. But both the House and the Senate passed a new raft of export control measures &hellip;."
     },
     {
+      "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
+      "url": "https://github.com/daedlock/hyperbox",
+      "date": "2026-12-25T20:26:59Z",
+      "source": "Hacker News",
+      "confirmed_by": 1,
+      "summary": "Article URL: https://github.com/daedlock/hyperbox Comments URL: https://news.ycombinator.com/item?id=51053511 Points: 4 # Comments: 0."
+    },
+    {
       "title": "I Built a Ruby Compiler",
       "url": "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/",
       "date": "2026-12-25T20:05:39Z",
       "source": "Hacker News",
       "confirmed_by": 1,
-      "summary": "Article URL: https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/ Comments URL: https://news.ycombinator.com/item?id=51053272 Points: 19 # Comments: 10."
+      "summary": "Article URL: https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/ Comments URL: https://news.ycombinator.com/item?id=51053272 Points: 32 # Comments: 25."
     },
     {
       "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
@@ -1029,7 +1037,15 @@
       "date": "2026-12-25T19:58:31Z",
       "source": "Hacker News",
       "confirmed_by": 1,
-      "summary": "Article URL: https://twitter.com/_sholtodouglas/status/2136543791209455758 Comments URL: https://news.ycombinator.com/item?id=51053188 Points: 52 # Comments: 23."
+      "summary": "Article URL: https://twitter.com/_sholtodouglas/status/2136543791209455758 Comments URL: https://news.ycombinator.com/item?id=51053188 Points: 68 # Comments: 46."
+    },
+    {
+      "title": "Ask HN: What fiction books have you been reading in 2026?",
+      "url": "https://news.ycombinator.com/item?id=51053147",
+      "date": "2026-12-25T19:53:20Z",
+      "source": "Hacker News",
+      "confirmed_by": 1,
+      "summary": "Other book threads lean heavily, almost exclusively, towards non-fiction. However I'm interested in fiction novels hackers are reading. Whether they be ancient classics, 19th century authors, recently published novels, serious literary works or lighthearted fun summer readings."
     },
     {
       "title": "Hy4.1 Flash",
@@ -1037,15 +1053,7 @@
       "date": "2026-12-25T19:50:33Z",
       "source": "Hacker News",
       "confirmed_by": 1,
-      "summary": "Article URL: https://github.com/Tencent-Hunyuan/Hy4.1-flash Comments URL: https://news.ycombinator.com/item?id=51053113 Points: 24 # Comments: 2."
-    },
-    {
-      "title": "Dune: The Worm Turns",
-      "url": "https://www.oreilly.com/tim/herbert/ch07.html",
-      "date": "2026-12-25T19:43:09Z",
-      "source": "Hacker News",
-      "confirmed_by": 1,
-      "summary": "Article URL: https://www.oreilly.com/tim/herbert/ch07.html Comments URL: https://news.ycombinator.com/item?id=51053047 Points: 11 # Comments: 1."
+      "summary": "Article URL: https://github.com/Tencent-Hunyuan/Hy4.1-flash Comments URL: https://news.ycombinator.com/item?id=51053113 Points: 34 # Comments: 3."
     },
     {
       "title": "Jev 1.16",
@@ -1053,7 +1061,7 @@
       "date": "2026-12-25T19:15:02Z",
       "source": "Hacker News",
       "confirmed_by": 1,
-      "summary": "Article URL: https://typesafe.ai/blog/jev-1-16 Comments URL: https://news.ycombinator.com/item?id=51052794 Points: 70 # Comments: 38."
+      "summary": "Article URL: https://typesafe.ai/blog/jev-1-16 Comments URL: https://news.ycombinator.com/item?id=51052794 Points: 83 # Comments: 43."
     },
     {
       "title": "Google finds a year-old backdoor in Linux utility Anacron that lets local attackers gain root access; it shipped in pre-release Debian and stable Ubuntu 26.10 (Lawrence Abrams/BleepingComputer)",
@@ -1064,20 +1072,12 @@
       "summary": "Lawrence Abrams / BleepingComputer: Google finds a year-old backdoor in Linux utility Anacron that lets local attackers gain root access; it shipped in pre-release Debian and stable Ubuntu 26.10 &mdash; Google security researchers discovered a backdoor planted a year ago in Debian's Anacron packages that could let threat actors &hellip;."
     },
     {
-      "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
-      "url": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
-      "date": "2026-12-25T18:32:19Z",
+      "title": "Why does England have green belts?",
+      "url": "https://worksinprogress.co/issue/why-does-england-have-green-belts/",
+      "date": "2026-12-25T18:49:05Z",
       "source": "Hacker News",
       "confirmed_by": 1,
-      "summary": "https://www.space.com/space-exploration/international-space-... Comments URL: https://news.ycombinator.com/item?id=51052363 Points: 25 # Comments: 0."
-    },
-    {
-      "title": "Challenging projects every programmer should try (2019)",
-      "url": "https://austinhenley.com/blog/challengingprojects.html",
-      "date": "2026-12-25T18:26:27Z",
-      "source": "Hacker News",
-      "confirmed_by": 1,
-      "summary": "Article URL: https://austinhenley.com/blog/challengingprojects.html Comments URL: https://news.ycombinator.com/item?id=51052301 Points: 52 # Comments: 22."
+      "summary": "Article URL: https://worksinprogress.co/issue/why-does-england-have-green-belts/ Comments URL: https://news.ycombinator.com/item?id=51052555 Points: 5 # Comments: 0."
     },
     {
       "title": "China's humanoid robot industry, expected to ship 50K+ robots in 2026, is showing signs of a bubble; nearly 30 companies have closed in the past two years (Financial Times)",
