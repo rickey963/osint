@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-25T10:41:06Z",
+  "last_updated": "2026-12-25T10:41:49Z",
   "poland": [
     {
       "title": "Nie żyje Romain Zaleski. Polsko-francuski finansista miał 93 lata",
@@ -1096,20 +1096,20 @@
       "summary": "Odinstalowanie programu w systemie Windows 11 nie zawsze oznacza usunięcie wszystkich związanych z nim plików. Pozostałości mogą zajmować miejsce na dysku, a zapisane ustawienia utrudniać ponowną instalację. Zobacz, gdzie ich szukać i jak bezpiecznie się ich pozbyć."
     },
     {
-      "title": "Wyglądają jak sneakersy sprzed dekad. W środku kryje się współczesna technologia",
-      "url": "https://spidersweb.pl/2026/12/jak-sneakersy-sprzed-dekad-wspolczesna-technologia.html",
-      "date": "2026-12-25T09:00:00Z",
-      "source": "Spider's Web",
-      "confirmed_by": 1,
-      "summary": "Wyglądają jak sneakersy sprzed dekad. W środku kryje się współczesna technologia."
-    },
-    {
       "title": "Komputer ze starego klimatyzatora. Brzmi idiotycznie, a jednak to prawda",
       "url": "https://spidersweb.pl/2026/12/komputer-gamingowy-z-klimatyzatora.html",
       "date": "2026-12-25T09:00:00Z",
       "source": "Spider's Web",
       "confirmed_by": 1,
       "summary": "Komputer ze starego klimatyzatora. Brzmi idiotycznie, a jednak to prawda."
+    },
+    {
+      "title": "Wyglądają jak sneakersy sprzed dekad. W środku kryje się współczesna technologia",
+      "url": "https://spidersweb.pl/2026/12/jak-sneakersy-sprzed-dekad-wspolczesna-technologia.html",
+      "date": "2026-12-25T09:00:00Z",
+      "source": "Spider's Web",
+      "confirmed_by": 1,
+      "summary": "Wyglądają jak sneakersy sprzed dekad. W środku kryje się współczesna technologia."
     },
     {
       "title": "Apple z poważnym ostrzeżeniem dla właścicieli najnowszych iPhone'ów",
@@ -1418,6 +1418,22 @@
       "summary": "Sztuczna inteligencja może zmniejszyć koszty operacyjne przedsiębiorstw energetycznych nawet o jedną czwartą, ograniczyć liczbę przerw w dostawach prądu i przyspieszyć usuwanie awarii. Takie możliwości wskazuje najnowsza analiza EY. Eksperci przestrzegają jednak, że wdrażanie AI w infrastrukturze krytycznej bez odpowiednich zabezpieczeń może stworzyć nowe możliwości działania cyberprzestępcom."
     },
     {
+      "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
+      "url": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
+      "date": "2026-12-25T10:01:01Z",
+      "source": "The Hacker News",
+      "confirmed_by": 1,
+      "summary": "Cybersecurity researchers have identified a new generation of a backdoor called BLINDINGCAN that has been put to use by the North Korea-linked Lazarus Group (aka Hidden Cobra), targeting a machine in Japan in November 2026. \"It keeps the command set and response formats of earlier builds, but its code is rewritten from scratch and now uses X25519 key agreement, ChaCha20 encryption, LZMA."
+    },
+    {
+      "title": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
+      "url": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
+      "date": "2026-12-25T09:15:38Z",
+      "source": "The Hacker News",
+      "confirmed_by": 1,
+      "summary": "An nginx server that rejected a client's certificate accepted the same client's next request, because the failed first attempt had changed which certificate authorities the server trusted. The result, disclosed this week by security researcher Abhinav Agarwal, is one of three ways he found to get past client certificate authentication in wolfSSL, a TLS library that servers and embedded devices."
+    },
+    {
       "title": "BOFH: O Christmas tree, O Christmas tree, how lethal are your branches",
       "url": "https://www.theregister.com/bofh/2026/12/25/bofh-o-christmas-tree-o-christmas-tree-how-lethal-are-your-branches/5316958",
       "date": "2026-12-25T08:31:00Z",
@@ -1722,22 +1738,6 @@
       "summary": "Pyszne.pl poinformowało swoich klientów o incydencie bezpieczeństwa w firmie Stuart Polska, który skutkował skopiowaniem niektórych informacji dotyczących dostaw. Zagrożone są m.in. adresy dostaw czy adresy e-mail."
     },
     {
-      "title": "New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords",
-      "url": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html",
-      "date": "2026-12-23T16:50:51Z",
-      "source": "The Hacker News",
-      "confirmed_by": 1,
-      "summary": "Cybersecurity researchers have disclosed details of a large WhatsApp account-theft operation targeting small and medium businesses in the Asia-Pacific region, particularly in Southeast Asia. \"Via a single corrupted agent, a single or small group of threat actors are taking over corporate WhatsApp accounts, sending fake invoices to customers and stealing further email, cloud and bank account."
-    },
-    {
-      "title": "Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords",
-      "url": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html",
-      "date": "2026-12-23T16:09:00Z",
-      "source": "The Hacker News",
-      "confirmed_by": 1,
-      "summary": "A critical flaw in MongoDB Ops Manager lets an attacker without a login set the password of another local user account, including the Global Owner, the management console's most privileged account. MongoDB disclosed the flaw, tracked as CVE-2026-155101, yesterday and says it affects installations that let new users register themselves, a setting the company calls the default. Ops Manager is."
-    },
-    {
       "title": "Hackuj z nami systemy i pomagaj firmom z incydentami [oferta pracy w Sekuraku/Securitum]",
       "url": "https://sekurak.pl/hackuj-z-nami-systemy-i-pomagaj-firmom-z-incydentami-oferta-pracy-w-sekuraku-securitum/",
       "date": "2026-12-23T14:57:46Z",
@@ -2036,6 +2036,14 @@
       "summary": "Komunikat ESPI ABS INVESTMENT ALTERNATYWNA SPÓŁKA INWESTYCYJNA SPÓŁKA AKCYJNA (absinvest): Zawiadomienie w trybie art. 69 ustawy o ofercie StockWatch.pl."
     },
     {
+      "title": "Komunikat EBI Ice Code Games SA (icecode): Informacje o walnym zgromadzeniu - zwołanie WZ z projektami uchwał, zmiany w porządku obrad WZ - StockWatch.pl",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOVGtwbW1iQ3NNaWtEWHpnb0I3V3RPOFFZZ1VLSzA2LUdxWVpLeHN6S2ZoMGVfWDl1cjVXaVBseVFvbXdwT25JbktfOWRaSTZWRTRnMlk2VlowYnFicG1QdVdmcWNreXNNX0dUYlhaX1RQYjRUSzhfTjlpeHJHM1h0RVZWaE8zWGo5VEhfcHhPTEpFOGVMN09Jc2RqdlZSUGdsbXFyRUFhV3BONEdBbFdTamE5RHFRd0JzOWNMemNuS0JyWmJEUWQ5YlJXcnd1VjVSdGxR?oc=5",
+      "date": "2026-12-23T19:20:07Z",
+      "source": "StockWatch.pl",
+      "confirmed_by": 1,
+      "summary": "Komunikat EBI Ice Code Games SA (icecode): Informacje o walnym zgromadzeniu - zwołanie WZ z projektami uchwał, zmiany w porządku obrad WZ StockWatch.pl."
+    },
+    {
       "title": "Komunikat EBI Dr. Finance SA (drfinance): Powołanie osoby zarządzającej lub nadzorującej - StockWatch.pl",
       "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQRTBMVU1LQURtR0NjNm5IMlFwZzg0cm1fQUtRSW9uMzhEVU80R0N2WURteE1nakVOek5JcHdra04tdUtoaEZUV2liS0Z3aElsNnF1YS05Q0JvRlhaN3BYaFdQM1VyYTFzZkxWcldFYXNnaXBVS2VTZUVoM0RvNUVEemllTS1rbUo1VVBrRDhJTmNvU05CVExNbUtLemRReTRfSkNJdlo1aG1NQURlWWZaM2dzbFVHYmN6NmVReGFaZDJFdE5LMVRYN0ZORUFnYms1Q2NXd2RNcmk?oc=5",
       "date": "2026-12-23T18:38:40Z",
@@ -2058,14 +2066,6 @@
       "source": "StockWatch.pl",
       "confirmed_by": 1,
       "summary": "Komunikat EBI P4 Sp. z o.o./P4 Spółka z ograniczoną odpowiedzialnością (p4-sp-z-oop4-spolka-z-ograniczona-odpowiedzia): Umorzenie obligacji emitenta StockWatch.pl."
-    },
-    {
-      "title": "Komunikat EBI Ekipa Holding SA (ekipa): Odwołanie lub rezygnacja osoby zarządzającej lub nadzorującej - StockWatch.pl",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOWWs5cUhyS1RkeFZQeDJ2R2ZRLVF3LUJQRzR3SjRJbm02RDdURU1VdEE0SmV4YUdGSHVyVFNZS0kyanNIeEQ0Nm55S0NsWU90WVlYNWp1dTkxb2JFbkNfOUUzc1kzdV9ac3g0VDVVUS0zTDNNRHIwbVltelcyTlIzTWpzcWJidE1UV2ZxRmlfaFllLTB0SVA4cEtRYXpSdmRJWlVwRDRibW9uWnJ0TUxJd2ExM21tWEJ6c1JWTUpQY3hhVVRaRlM5TDZRUWowYjVaRkE?oc=5",
-      "date": "2026-12-23T18:12:23Z",
-      "source": "StockWatch.pl",
-      "confirmed_by": 1,
-      "summary": "Komunikat EBI Ekipa Holding SA (ekipa): Odwołanie lub rezygnacja osoby zarządzającej lub nadzorującej StockWatch.pl."
     },
     {
       "title": "OPONEO.PL SA Raport okresowy kwartalny skonsolidowany 3/2026 QSr - BiznesRadar",
