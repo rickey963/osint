@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-25T05:44:10Z",
+  "last_updated": "2026-12-25T05:44:58Z",
   "poland": [
     {
       "title": "Były prezydent Niemiec: Nie grozi nam przyjście nowego Hitlera",
@@ -8,6 +8,14 @@
       "source": "Gazeta Wyborcza",
       "confirmed_by": 1,
       "summary": "- Dojście do władzy skrajnie prawicowej partii AfD w Saksonii-Anhalcie to nie katastrofa ani początek końca Niemiec, lecz wyzwanie dla rządu i społeczeństwa - uważa były prezydent RFN Joachim Gauck. Jego zdaniem krajowi nie grozi polaryzacja tak silna jak w USA czy Polsce."
+    },
+    {
+      "title": "Donald Trump zadeklarował ws. pocisków do Ukrainy. \"Pilnie ich potrzebują\"",
+      "url": "https://www.polsatnews.pl/wiadomosc/2026-12-25/donald-trump-zadeklarowal-ws-dostaw-do-ukrainy-pilnie-ich-potrzebuja/",
+      "date": "2026-12-25T05:26:00Z",
+      "source": "Polsat News",
+      "confirmed_by": 1,
+      "summary": "USA pomogą Ukrainie zdobyć pociski do systemów obrony powietrznej Patriot - wynika z deklaracji Donalda Trumpa. Słowa te padły w czasie trwającego trzydniowego zawieszenia broni między Moskwą a Kijowem. Rozejm poprzedziły zmasowane ataki Rosjan, zginęło w nich co najmniej 13 ukraińskich cywili."
     },
     {
       "title": "Wyniki Lotto na 24 grudnia 2026. Rekordowa kumulacja w Lotto",
@@ -184,14 +192,6 @@
       "source": "Polsat News",
       "confirmed_by": 1,
       "summary": "Rosja podejmie wszelkie niezbędne środki, w tym militarne, w przypadku ataku na nienaruszalność obwodu kaliningradzkiego (obwodu królewieckiego - red.) - oświadczyła rzeczniczka rosyjskiego resortu dyplomacji Marija Zacharowa. Jak podała agencja RIA Nowosti, jej słowa były odpowiedzią na litewskie plany ograniczenia tranzytu."
-    },
-    {
-      "title": "Zamieszanie ws. ciężarówki pod TK. Pojawiły się sprzeczne wersje",
-      "url": "https://www.polsatnews.pl/wiadomosc/2026-12-24/zamieszanie-ws-ciezarowki-pod-tk-pojawily-sie-sprzeczne-wersje/",
-      "date": "2026-12-24T15:30:00Z",
-      "source": "Polsat News",
-      "confirmed_by": 1,
-      "summary": "Zamieszanie ws. zakupu ciężarówki z kontenerem dla protestujących pod Trybunałem Konstytucyjnym. Prezes stacji Tomasz Sakiewicz zapewnił, że kontenery socjalne, zostały wcześniej w pełni opłacone."
     },
     {
       "title": "Lubuskie Las Vegas znowu rozbłysło! Najbardziej oświetlona wieś w Polsce, Oglądaj na PAP - serwis wideo - PAP - serwis wideo",
@@ -1016,6 +1016,14 @@
       "summary": "New York Times: How Supermicro, one of Nvidia's oldest and largest customers, became one of its biggest liabilities, accused by the US of facilitating China chip smuggling &mdash; For three decades, Nvidia and Super Micro rose side by side in Silicon Valley. &mdash; Jensen Huang founded Nvidia in April 1993."
     },
     {
+      "title": "Windows 3.1 source code from OS/2 leaked",
+      "url": "https://archive.org/details/ibm-os2-v2.x-windows-3.1-source-code",
+      "date": "2026-12-25T04:43:34Z",
+      "source": "Hacker News",
+      "confirmed_by": 1,
+      "summary": "Article URL: https://archive.org/details/ibm-os2-v2.x-windows-3.1-source-code Comments URL: https://news.ycombinator.com/item?id=51046210 Points: 10 # Comments: 1."
+    },
+    {
       "title": "Sources: SoftBank has paused its plans to list SB Energy; executives are exploring backup plans in case SB Energy's $500B Ohio data center falls behind schedule (Bloomberg)",
       "url": "https://www.techmeme.com/261224/p27#a261224p27",
       "date": "2026-12-25T03:50:00Z",
@@ -1029,7 +1037,7 @@
       "date": "2026-12-25T03:09:24Z",
       "source": "Hacker News",
       "confirmed_by": 1,
-      "summary": "Article URL: https://github.com/Ionavel/WPSplinter-askey Comments URL: https://news.ycombinator.com/item?id=51045685 Points: 6 # Comments: 0."
+      "summary": "Article URL: https://github.com/Ionavel/WPSplinter-askey Comments URL: https://news.ycombinator.com/item?id=51045685 Points: 9 # Comments: 0."
     },
     {
       "title": "What's New in Ruby 4.1",
@@ -1037,7 +1045,7 @@
       "date": "2026-12-25T02:58:54Z",
       "source": "Hacker News",
       "confirmed_by": 1,
-      "summary": "Article URL: https://nithinbekal.com/posts/ruby-4-1/ Comments URL: https://news.ycombinator.com/item?id=51045612 Points: 68 # Comments: 9."
+      "summary": "Article URL: https://nithinbekal.com/posts/ruby-4-1/ Comments URL: https://news.ycombinator.com/item?id=51045612 Points: 73 # Comments: 11."
     },
     {
       "title": "Zerotier Data Security Incident",
@@ -1045,7 +1053,7 @@
       "date": "2026-12-25T02:49:27Z",
       "source": "Hacker News",
       "confirmed_by": 1,
-      "summary": "Article URL: https://status.zerotier.com/posts/details/PEAUZTB Comments URL: https://news.ycombinator.com/item?id=51045551 Points: 46 # Comments: 25."
+      "summary": "Article URL: https://status.zerotier.com/posts/details/PEAUZTB Comments URL: https://news.ycombinator.com/item?id=51045551 Points: 54 # Comments: 24."
     },
     {
       "title": "Filing: Meta staff discussed how AI answers could hurt sites used for training; one said \"we're benefitting from their content without sharing the benefits($$)\" (Dominic Preston/The Verge)",
@@ -1061,7 +1069,7 @@
       "date": "2026-12-25T01:04:56Z",
       "source": "Hacker News",
       "confirmed_by": 1,
-      "summary": "Article URL: https://blog.ericgoldman.org/archives/2026/12/metas-legal-exposure-for-spammy-ads-isnt-going-away-quickly.htm Comments URL: https://news.ycombinator.com/item?id=51044928 Points: 41 # Comments: 5."
+      "summary": "Article URL: https://blog.ericgoldman.org/archives/2026/12/metas-legal-exposure-for-spammy-ads-isnt-going-away-quickly.htm Comments URL: https://news.ycombinator.com/item?id=51044928 Points: 41 # Comments: 6."
     },
     {
       "title": "METR's Ajeya Cotra, reflecting on writing its Anthropic alignment assessment report, says the AI industry is producing risk faster than it can be assessed (Ajeya Cotra/@ajeya_cotra)",
@@ -1077,7 +1085,7 @@
       "date": "2026-12-24T21:58:46Z",
       "source": "Hacker News",
       "confirmed_by": 1,
-      "summary": "Article URL: https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit/ Comments URL: https://news.ycombinator.com/item?id=51043296 Points: 244 # Comments: 70."
+      "summary": "Article URL: https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit/ Comments URL: https://news.ycombinator.com/item?id=51043296 Points: 251 # Comments: 70."
     },
     {
       "title": "A full 0-click AirDrop chain from a TLS bug",
@@ -1085,15 +1093,7 @@
       "date": "2026-12-24T21:42:31Z",
       "source": "Hacker News",
       "confirmed_by": 1,
-      "summary": "Article URL: https://calif.io/research/airdrop Comments URL: https://news.ycombinator.com/item?id=51043148 Points: 221 # Comments: 69."
-    },
-    {
-      "title": "Roc is sans-io",
-      "url": "https://arjunbajaj.com/roc-is-sans-io/",
-      "date": "2026-12-24T20:40:16Z",
-      "source": "Hacker News",
-      "confirmed_by": 1,
-      "summary": "Article URL: https://arjunbajaj.com/roc-is-sans-io/ Comments URL: https://news.ycombinator.com/item?id=51042528 Points: 115 # Comments: 16."
+      "summary": "Article URL: https://calif.io/research/airdrop Comments URL: https://news.ycombinator.com/item?id=51043148 Points: 228 # Comments: 69."
     },
     {
       "title": "SOCRadar: hackers used AI agents, mostly via open-source tool ARTEX, to attack or probe 51 US government organizations and break into three defense suppliers (Greg Otto/CyberScoop)",
@@ -1320,20 +1320,20 @@
       "summary": "„A jak już będziesz, to zerkniesz mi na komputer?” – ciekaw jestem, ilu z Was dziś usłyszy to pytanie jeszcze przed wyjazdem na rodzinną wigilijną kolację. Jeśli to Wy jesteście rodzinnymi informatykami, przy okazji pokażcie rodzicom, co w Windows 11 robi skrót Win + Ctrl + Q. Najbardziej docenicie go po powrocie do własnego domu."
     },
     {
-      "title": "Pakiety dodatkowe w Play na kartę – internet, roaming i minuty na każdą okazję",
-      "url": "https://spidersweb.pl/2026/12/pakiety-dodatkowe-w-play-na-karte.html",
-      "date": "2026-12-24T09:00:00Z",
-      "source": "Spider's Web",
-      "confirmed_by": 1,
-      "summary": "Pakiety dodatkowe w Play na kartę – internet, roaming i minuty na każdą okazję."
-    },
-    {
       "title": "Rezygnuję z subskrypcji i nagle o mnie walczą. Szkoda, że to nie działa w prawdziwym życiu",
       "url": "https://spidersweb.pl/2026/12/rezygnacja-z-subskrypcji-korzysci-felieton.html",
       "date": "2026-12-24T09:00:00Z",
       "source": "Spider's Web",
       "confirmed_by": 1,
       "summary": "Rezygnuję z subskrypcji i nagle o mnie walczą. Szkoda, że to nie działa w prawdziwym życiu."
+    },
+    {
+      "title": "Pakiety dodatkowe w Play na kartę – internet, roaming i minuty na każdą okazję",
+      "url": "https://spidersweb.pl/2026/12/pakiety-dodatkowe-w-play-na-karte.html",
+      "date": "2026-12-24T09:00:00Z",
+      "source": "Spider's Web",
+      "confirmed_by": 1,
+      "summary": "Pakiety dodatkowe w Play na kartę – internet, roaming i minuty na każdą okazję."
     },
     {
       "title": "Zapomnijcie o GTA. Polak stworzył symulator naszego dzieciństwa, internet oszalał",
@@ -1884,22 +1884,6 @@
       "summary": "Pilny apel do milionów Polaków. Chodzi o rachunki za prąd. Sprawa jest bardzo poważna Forsal.pl."
     },
     {
-      "title": "Gospodarka - Forsal.pl",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9HNGhXWVhkQzRnUGR4OXVLWnZDMTVVWVY4aFBWVXBtYW00WVU4RF9TYWFtdGVPRW9hZFZiMnV1UzZiWWJDc016Nm1VZ2hpUQ?oc=5",
-      "date": "2026-12-25T02:21:41Z",
-      "source": "Forsal.pl",
-      "confirmed_by": 1,
-      "summary": "Gospodarka Forsal.pl."
-    },
-    {
-      "title": "Gospodarka - Forsal.pl",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBrRWxIcnloSEpUMEdvOUpodUVNQnM5eHQtbHB4SHozNUIyb1R6b1RrZGs3LTF5U093UGNvUU13dDVHb192b3ZvdHlheFh6LTZlZkk3S01xLWljNlJXM3c?oc=5",
-      "date": "2026-12-24T23:14:48Z",
-      "source": "Forsal.pl",
-      "confirmed_by": 1,
-      "summary": "Gospodarka Forsal.pl."
-    },
-    {
       "title": "Polscy restauratorzy podbijają Nowy Jork pierogami. Jeden dodatek zaskakuje gości - Forbes",
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWnV0Qmh0ZFQwZFZ6cnd3Q0hON2YwQzdMZ1cza0hITXhqRE9KZFFkbkFsUk9DRTl3XzhfR1VTVmNTTklVUDl6bTZPTHFhdmE5b3hrWjZXYVNhakV6N29yRFdGZjFtaXgtaUE1eFZNX21yMVFFS28tZGY3T0k3Z0g2ZmUxVHIzTDJWeDU5WmN0djRNZjdNU2dwaUZKdWJGd3NGZ2hGcGx6NFRJT2V3Uk5ORWFpc1VubkZf?oc=5",
       "date": "2026-12-24T22:47:38Z",
@@ -1924,6 +1908,14 @@
       "summary": "QUERCUS TFI SA (44/2026) Otrzymanie zawiadomienia na podstawie art. 69 ustawy o ofercie publicznej BiznesRadar."
     },
     {
+      "title": "UNICREDIT SPA (92/2026) The Board of Directors approves the Board Profile for the 2027-2029 renewal - BiznesRadar",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNS3UwYkNkZ285TzZDSGE5Wm53RE9QSmdSUm15MHJNSGJ0azhUa1FwNktUVi1rQmMzcGVOdzdFRzNwQ0tYSXdUNU9oMjBDSU51R19sM3lyQXg3YjY0RXU2akR5TDgwSjBtR3U3eTBsLW9KNFdJXzlqc3pTaW1ldXNVTWhBSzRFdUNLeVhLbzlBNXBuQ3MyUkR4clZIaDNJYVo2dHVYUW1oc1lZNElWbjBOZGNCOERrRWF3empjaVg0azRSeTBkRWF3Sy1HTEwtdw?oc=5",
+      "date": "2026-12-24T12:21:00Z",
+      "source": "Biznesradar",
+      "confirmed_by": 1,
+      "summary": "UNICREDIT SPA (92/2026) The Board of Directors approves the Board Profile for the 2027-2029 renewal BiznesRadar."
+    },
+    {
       "title": "10 lat temu co 200., dziś już co 14. dziecko w Polsce rodzi cudzoziemka - Forsal.pl",
       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOTTF6T2ZSQ2NERFdveDFyWDg5ZU1nOEZQY2RSeGl4OXZWWkF5d2pBaXlSR3k3QTJqUThBVXZ4bE01SndGdGY4UGNUNHpSVHBSSU1Ra2JSQmR2NlJ2cVVNeTg2M1l4UFQ4YWtobnVDYkFZZklFV1MtMGFWMUlpZ1I3V2NJZmk4dkktNFY5dUhPY0VvZWlIRjQ3YTFtSTNvcDJuU3NPNy1xcE9EY0xJSzJONkEzazB4T2VzaFVlSnZ1YnhpYjU5ZW9ndlJEdw?oc=5",
       "date": "2026-12-24T11:21:52Z",
@@ -1938,6 +1930,14 @@
       "source": "Forsal.pl",
       "confirmed_by": 1,
       "summary": "Polskie myśliwce zostaną przekazane Ukrainie. Kijów poinformował kiedy i jakie maszyny trafią do służby Forsal.pl."
+    },
+    {
+      "title": "Biznes, Gospodarka, Świat - Forsal.pl",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9EYUhTeldKM0dBS0NGVVgwazc5ZHpmZ0FHX3BvZnFlQjFMR25MQ29iM3pscmswaE1oLXRaOGdXMlNja08tbjhua2IxVjVQQUE?oc=5",
+      "date": "2026-12-24T09:25:42Z",
+      "source": "Forsal.pl",
+      "confirmed_by": 1,
+      "summary": "Biznes, Gospodarka, Świat Forsal.pl."
     },
     {
       "title": "Polskie radary na ukraińskich dronach. Nowy sposób na obronę przed Rosją - Forsal.pl",
@@ -1986,6 +1986,22 @@
       "source": "Money.pl",
       "confirmed_by": 1,
       "summary": "Kurs dolara - 24.12.2026. W czwartek za jednego dolara (USD) trzeba zapłacić 4.1411 zł."
+    },
+    {
+      "title": "Notowania RBIFL7SILVE14 RAIFFEISEN BANK INTERNATIONAL - BiznesRadar",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBlWmRBR1ZXWnJpbTQ3dU5qZFJ3QnduenNmRHhOcE0xYUd4YmlydzBTb3BWZE9qS2k1OGJzaWlVYnlQODRiUHRaVm5QNk1ZWkpFcWFleWN4dy1VdGFlSFJV?oc=5",
+      "date": "2026-12-24T01:33:31Z",
+      "source": "Biznesradar",
+      "confirmed_by": 1,
+      "summary": "Notowania RBIFL7SILVE14 RAIFFEISEN BANK INTERNATIONAL BiznesRadar."
+    },
+    {
+      "title": "Parki handlowe biorą niemal całą nową podaż. Hipermarkety idą w przeciwną stronę",
+      "url": "https://300gospodarka.pl/news/parki-handlowe-biora-niemal-cala-nowa-podaz-hipermarkety-ida-w-przeciwna-strone",
+      "date": "2026-12-23T22:47:17Z",
+      "source": "300Gospodarka",
+      "confirmed_by": 1,
+      "summary": "Parki handlowe odpowiadały w 2026 r. za prawie całą nową podaż powierzchni handlowej w Polsce, a kolejne inwestycje powstawały głównie w mniejszych miejscowościach i na obrzeżach dużych miast. Jednocześnie sieci ograniczały powierzchnię tradycyjnych hipermarketów."
     },
     {
       "title": "Komunikat EBI Polkap SA (sfkpolkap): Nałożenie na emitenta kary pieniężnej lub innego środka dyscyplinującego przez Organizatora Alternatywnego Systemu lub nałożeniu sankcji administracyjnej - StockWatch.pl",
@@ -2052,6 +2068,14 @@
       "summary": "OPONEO.PL SA Raport okresowy kwartalny skonsolidowany 3/2026 QSr BiznesRadar."
     },
     {
+      "title": "8 mld zł dla polskiego atomu. Skarb Państwa dokapitalizował PEJ",
+      "url": "https://300gospodarka.pl/news/8-mld-zl-dla-polskiego-atomu-skarb-panstwa-dokapitalizowal-pej",
+      "date": "2026-12-23T16:52:33Z",
+      "source": "300Gospodarka",
+      "confirmed_by": 1,
+      "summary": "Polskie Elektrownie Jądrowe (PEJ) otrzymały 8 mld zł w obligacjach skarbowych na realizację pierwszej polskiej elektrowni jądrowej – podało Ministerstwo Energii. Środki zapewnią finansowanie dalszych prac projektowych i inżynieryjnych, a także rozwój infrastruktury na Pomorzu oraz realizację złożonych w 2026 r. zamówień na kluczowe komponenty elektrowni."
+    },
+    {
       "title": "ASTARTA HOLDING PLC (20/2026) Completion of divestment of farming asset - BiznesRadar",
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUHplY2lVN0RaSTZUclZVcTI1Yzc3U00zVEpxemhEZmZQU2hncUt1N1d1bTJINVdTRkJKZk9vVmloMVJsX05BeV85Y29LWDIxaE1vbE1hX21JUjlaSmhFY1ppajNxdVgxUjd6UFJqVUJLb0FqaDBjWXBUdFlrQjZYbDktank3ZnNuOG5ORVN1ZDZzYWUwd05iTDc1d3lsX1NGY0hhdEhiN3E?oc=5",
       "date": "2026-12-23T16:34:00Z",
@@ -2060,44 +2084,20 @@
       "summary": "ASTARTA HOLDING PLC (20/2026) Completion of divestment of farming asset BiznesRadar."
     },
     {
-      "title": "Komunikat EBI Pyramid Games SA (pyramid): Podpisanie przez emitenta z firmą audytorską umowy o badanie sprawozdań finansowych lub skonsolidowanych sprawozdań finansowych emitenta - StockWatch.pl",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQZ0NzYlYzblNZMFhkTllnNFJYN0xsMm5qdThRVTFJQXBEM1FmdmJEeGp5T1IyVldqdlNoM3dNTGs0dFNTVjJFaF93YmVtM2hlRXNrVFEtR0F2Z3FtS191SnE3MV8ycWVRaUJOUU5BSG82Z0FXRlBsSmx4Z1NTVE1MY2g2dXUyeGpxWnRfVUdocWJoNGNHdnBicnVXVERlRGJzdkYwMXpJUzBZYXROVlB6VjNDRjBOMHVQZVhOWmpneHJaQk9UOVhHdVRYVWZSWWlBMkFLOQ?oc=5",
-      "date": "2026-12-23T16:28:13Z",
-      "source": "StockWatch.pl",
-      "confirmed_by": 1,
-      "summary": "Komunikat EBI Pyramid Games SA (pyramid): Podpisanie przez emitenta z firmą audytorską umowy o badanie sprawozdań finansowych lub skonsolidowanych sprawozdań finansowych emitenta StockWatch.pl."
-    },
-    {
-      "title": "BANCO SANTANDER S.A. (95/2026) Exemption document in connection with the Banco Santander share issuance - BiznesRadar",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQa3hBbE5fSjhPY1RRTHlFcnJqRFlJSkZRYmN2a19faXdYNUE1Q0xBSHgyRlhqR0RhMGxZYURrUTQwS3RDRmtMNmtNWXlxMXpTMXk5UHUyX1A3YV85SkpPNjd6YWQyY0F6VGtyaDlKcVdxQVEtbDZ6MHlUbTgxNVByZ0JaZDVBSnFFeFRvZVgxUWRfRE1WNkxRaEFKVk1TSk40N0V1azNwal9XME02ZWhHSGFNZjQ2MEhTT3hqSXN6SEhwWmtaN1VIWF95OUNDblFDZGc?oc=5",
-      "date": "2026-12-23T16:27:00Z",
-      "source": "Biznesradar",
-      "confirmed_by": 1,
-      "summary": "BANCO SANTANDER S.A. (95/2026) Exemption document in connection with the Banco Santander share issuance BiznesRadar."
-    },
-    {
-      "title": "Raporty finansowe: Bilans PHOENIX SYSTEMS (PHX) - BiznesRadar",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA2eHdBQjR4aXQ1QjIxcVg1VTVGZFlzOTRzZm1BMmZVYm1GWGtwZVpkRm9ZNnM2V2tHN21qZFJMYjg0T1hCMzhaOXVyR2tSZXIzRW5jQjNoMkpKTThtODBabWQ1OHVaQQ?oc=5",
-      "date": "2026-12-23T15:59:43Z",
-      "source": "Biznesradar",
-      "confirmed_by": 1,
-      "summary": "Raporty finansowe: Bilans PHOENIX SYSTEMS (PHX) BiznesRadar."
-    },
-    {
-      "title": "Operacje BIOMAXIMA (BMX) - BiznesRadar",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1NUHZmU09yZWlqTWpyM214NTNId0J2UGNBYTJYRkw1MGZKT0ZDQlduTm5WTV9EZF9DcXhzZ3BFZy1IaDEwMU9aUEpRTU50UG16enJWY2FvZEdUOUk?oc=5",
-      "date": "2026-12-23T15:59:38Z",
-      "source": "Biznesradar",
-      "confirmed_by": 1,
-      "summary": "Operacje BIOMAXIMA (BMX) BiznesRadar."
-    },
-    {
       "title": "OKI a podatki. Brak podatku Belki to dopiero początek",
       "url": "https://www.money.pl/finanse/michal-zulawinski/koniec-z-podatkiem-belki-takie-podatki-zaplacisz-na-oki-7364764790462880a.html",
       "date": "2026-12-23T15:17:43Z",
       "source": "Money.pl",
       "confirmed_by": 1,
       "summary": "Osobiste Konta Inwestycyjne wprowadzają zupełnie nowe warunki rozliczania się z podatków od oszczędności i inwestycji. Brak podatku Belki to dopiero początek zmian, których szczegóły warto poznać, aby nie narazić się na wysoki podatek od wartości aktywów."
+    },
+    {
+      "title": "Dwie trzecie Polaków kupi to pod choinkę. Lider prezentowej listy jeszcze umocnił pozycję",
+      "url": "https://300gospodarka.pl/news/dwie-trzecie-polakow-kupi-to-pod-choinke-lider-prezentowej-listy-jeszcze-umocnil-pozycje",
+      "date": "2026-12-23T14:20:05Z",
+      "source": "300Gospodarka",
+      "confirmed_by": 1,
+      "summary": "Co Polacy kupują jako prezenty na nadchodzące Boże Narodzenie? Najpopularniejsze są zabawki – ich zakup deklaruje dwóch na trzech respondentów. Podarunek dla dziecka jest dla wielu Polaków jednym z najbardziej obligatoryjnych wydatków."
     },
     {
       "title": "„Polska wciąż jest tania”. Dawid Wrona o tym, dlaczego bogaci przestają porównywać Warszawę z Hiszpanią - Forbes",
@@ -2140,14 +2140,6 @@
       "summary": "Media - Forbes - wiadomości gospodarcze i finansowe Forbes."
     },
     {
-      "title": "Nie najszybsi, lecz najbardziej wiarygodni wygrają na rynku nieruchomości w erze AI - Forbes",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxONkU5UnBrc1dzOElxX1VqTkRFZE9ubURYenNNLW1uLUJjSmhpa2RFM1VkaGl2SU9paEV5ekU2eWQxQ0psUGVGU19JbTlJYXRjVkV6R3NYTGV1M3FFalZib2pEWEVsS181MlZvejU4ZTlsLS12NkFEb2xaZzhfd0wzVWxILWM2eGdUcDNnMm5MY3Z1QjYycnNNTkpZY2F2SC1FUjdvSzc0bFJqZzlyTTBGdXRpQ2ZMQ3M?oc=5",
-      "date": "2026-12-23T11:46:01Z",
-      "source": "Forbes Polska",
-      "confirmed_by": 1,
-      "summary": "Nie najszybsi, lecz najbardziej wiarygodni wygrają na rynku nieruchomości w erze AI Forbes."
-    },
-    {
       "title": "Prezydent podpisał ustawę o mrożeniu cen gazu. Koszty poniesie Orlen",
       "url": "https://strefainwestorow.pl/w-zielonej-strefie/paliwa-i-surowce/mrozenie-cen-gazu-orlen",
       "date": "2026-12-23T10:42:33Z",
@@ -2188,14 +2180,6 @@
       "summary": "Premiery gier spółek z GPW w 2027 roku. Kto powalczy o hit, a kto stawia wszystko na jedną kartę? Seb Seb śr., 23.12.2026 Kanał Strefa Inwestorów gaming GPW premiery gry 2027 CD Projekt Wiedźmin Pieśni Przeszłości CI Games Lords of the Fallen II PlayWay Car Mechanic Simulator Treść “Wiedźmin 4” najwcześniej w 2028 roku?"
     },
     {
-      "title": "Ile kosztuje funt? Kurs funta do złotego PLN/GBP 23.12.2026",
-      "url": "https://www.money.pl/pieniadze/ile-kosztuje-funt-kurs-funta-do-zlotego-pln-gbp-23-12-2026-7364631738943904a.html",
-      "date": "2026-12-23T06:03:18Z",
-      "source": "Money.pl",
-      "confirmed_by": 1,
-      "summary": "Kurs funta szterlinga - 23.12.2026. W środę za jednego funta brytyjskiego (GBP) trzeba zapłacić 5.3073 zł."
-    },
-    {
       "title": "Środa z Siłą Relatywną (SzSR): 23 grudnia 2026 r.",
       "url": "https://strefainwestorow.pl/blog/sroda-z-sila-relatywna/sroda-z-sila-relatywna-szsr-23-grudnia-2026-r",
       "date": "2026-12-23T06:00:00Z",
@@ -2204,12 +2188,28 @@
       "summary": "Środa z Siłą Relatywną (SzSR): 23 grudnia 2026 r. Piotr Kwestarz śr., 23.12.2026 Treść Zapraszam do lektury kolejnego wpisu z cyklu Środy z Siłą Relatywną (SzSR). Środa z Siłą Relatywną (SzSR): 23 grudnia 2026 r."
     },
     {
-      "title": "Drożejąca energia sprzyja Polenergii? PPA ważnym filarem jej biznesu",
-      "url": "https://strefainwestorow.pl/w-zielonej-strefie/oze/polenergia-ppa-w-polsce-i-europie",
-      "date": "2026-12-22T11:38:38Z",
-      "source": "Strefa Inwestorów",
+      "title": "Polskie mięso ma mocną pozycję w UE, ale dotychczasowa przewaga zaczyna znikać",
+      "url": "https://300gospodarka.pl/news/748164",
+      "date": "2026-12-22T22:37:39Z",
+      "source": "300Gospodarka",
       "confirmed_by": 1,
-      "summary": "Drożejąca energia sprzyja Polenergii? PPA ważnym filarem jej biznesu Piotr Maciążek wt., 22.12.2026 Kanał W Zielonej Strefie polenergia żabka polenergia kronospan polenergia kontrakty ppa notowania polenergia Treść Wzrost cen prądu i niepewność na rynku energetycznym zwiększają atrakcyjność wieloletnich kontraktów PPA. Dla przedsiębiorstw są one sposobem na zabezpieczenie kosztów, a dla Polenergii narzędziem budowania przewidywalnych przychodów."
+      "summary": "Polska branża mięsna odpowiada za ponad 30 proc. wartości sprzedanej produkcji żywności i ponad 20 proc. eksportu tego sektora."
+    },
+    {
+      "title": "Polityczne podziały przenoszą się do domów i miejsc pracy. Polacy rezygnują z dyskusji",
+      "url": "https://300gospodarka.pl/news/polityczne-podzialy-przenosza-sie-do-domow-i-miejsc-pracy-polacy-rezygnuja-z-dyskusji",
+      "date": "2026-12-22T22:11:44Z",
+      "source": "300Gospodarka",
+      "confirmed_by": 1,
+      "summary": "Polityka staje się tematem tabu w polskich domach i miejscach pracy. Aż 55 proc. Polaków unika rozmów o polityce ze współpracownikami, a 51 proc."
+    },
+    {
+      "title": "Kupujących przybywa szybciej niż mieszkań. Rynek deweloperski mocno odbił",
+      "url": "https://300gospodarka.pl/news/kupujacych-przybywa-szybciej-niz-mieszkan-rynek-deweloperski-mocno-odbil",
+      "date": "2026-12-22T20:19:54Z",
+      "source": "300Gospodarka",
+      "confirmed_by": 1,
+      "summary": "Deweloperzy na siedmiu największych rynkach mieszkaniowych sprzedali 44,4 tys. mieszkań, czyli o 33 proc. więcej niż rok wcześniej."
     }
   ],
   "critical_alerts": [
@@ -2228,8 +2228,8 @@
       "lng": 31.18,
       "type": "conflict",
       "region": "Ukraina",
-      "description": "Rosyjski przywódca Władimir Putin oświadczył w czwartek, że rozejm z Ukrainą jest przestrzegany przez obie strony - podała agencja Reutera.",
-      "url": "https://www.polsatnews.pl/wiadomosc/2026-12-24/rozejm-i-putin/"
+      "description": "USA pomogą Ukrainie zdobyć pociski do systemów obrony powietrznej Patriot - wynika z deklaracji Donalda Trumpa.",
+      "url": "https://www.polsatnews.pl/wiadomosc/2026-12-25/donald-trump-zadeklarowal-ws-dostaw-do-ukrainy-pilnie-ich-potrzebuja/"
     },
     {
       "lat": 32.43,
@@ -2376,7 +2376,19 @@
       "url": "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html"
     }
   ],
-  "instability": [],
+  "instability": [
+    {
+      "name": "Ukraina",
+      "score": 100,
+      "reasons": [
+        {
+          "title": "Donald Trump zadeklarował ws. pocisków do Ukrainy. \"Pilnie ich potrzebują\"",
+          "url": "https://www.polsatnews.pl/wiadomosc/2026-12-25/donald-trump-zadeklarowal-ws-dostaw-do-ukrainy-pilnie-ich-potrzebuja/",
+          "source": "Polsat News"
+        }
+      ]
+    }
+  ],
   "investment_picks": [
     {
       "sector": "Sektor energetyczny/surowcowy",
