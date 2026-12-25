@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-25T05:11:14Z",
+  "last_updated": "2026-12-25T05:12:04Z",
   "poland": [
     {
       "title": "To dlatego warto mieć \"czerwoną teczkę\". Nie tylko testament jest ważny",
@@ -1024,12 +1024,20 @@
       "summary": "Bloomberg: Sources: SoftBank has paused its plans to list SB Energy; executives are exploring backup plans in case SB Energy's $500B Ohio data center falls behind schedule &mdash; Stalled SB Energy listing complicates bankrolling of Ohio data center project. &mdash; SoftBank Group Corp. founder Masayoshi Son &hellip;."
     },
     {
+      "title": "Broadcom WPS RCE Exploit to the Askey RTF3505VW (Movistar)",
+      "url": "https://github.com/Ionavel/WPSplinter-askey",
+      "date": "2026-12-25T03:09:24Z",
+      "source": "Hacker News",
+      "confirmed_by": 1,
+      "summary": "Article URL: https://github.com/Ionavel/WPSplinter-askey Comments URL: https://news.ycombinator.com/item?id=51045685 Points: 3 # Comments: 0."
+    },
+    {
       "title": "What's New in Ruby 4.1",
       "url": "https://nithinbekal.com/posts/ruby-4-1/",
       "date": "2026-12-25T02:58:54Z",
       "source": "Hacker News",
       "confirmed_by": 1,
-      "summary": "Article URL: https://nithinbekal.com/posts/ruby-4-1/ Comments URL: https://news.ycombinator.com/item?id=51045612 Points: 57 # Comments: 7."
+      "summary": "Article URL: https://nithinbekal.com/posts/ruby-4-1/ Comments URL: https://news.ycombinator.com/item?id=51045612 Points: 63 # Comments: 9."
     },
     {
       "title": "Zerotier Data Security Incident",
@@ -1037,7 +1045,7 @@
       "date": "2026-12-25T02:49:27Z",
       "source": "Hacker News",
       "confirmed_by": 1,
-      "summary": "Article URL: https://status.zerotier.com/posts/details/PEAUZTB Comments URL: https://news.ycombinator.com/item?id=51045551 Points: 40 # Comments: 25."
+      "summary": "Article URL: https://status.zerotier.com/posts/details/PEAUZTB Comments URL: https://news.ycombinator.com/item?id=51045551 Points: 45 # Comments: 25."
     },
     {
       "title": "Filing: Meta staff discussed how AI answers could hurt sites used for training; one said \"we're benefitting from their content without sharing the benefits($$)\" (Dominic Preston/The Verge)",
@@ -1053,7 +1061,7 @@
       "date": "2026-12-25T01:04:56Z",
       "source": "Hacker News",
       "confirmed_by": 1,
-      "summary": "Article URL: https://blog.ericgoldman.org/archives/2026/12/metas-legal-exposure-for-spammy-ads-isnt-going-away-quickly.htm Comments URL: https://news.ycombinator.com/item?id=51044928 Points: 34 # Comments: 4."
+      "summary": "Article URL: https://blog.ericgoldman.org/archives/2026/12/metas-legal-exposure-for-spammy-ads-isnt-going-away-quickly.htm Comments URL: https://news.ycombinator.com/item?id=51044928 Points: 39 # Comments: 5."
     },
     {
       "title": "METR's Ajeya Cotra, reflecting on writing its Anthropic alignment assessment report, says the AI industry is producing risk faster than it can be assessed (Ajeya Cotra/@ajeya_cotra)",
@@ -1069,7 +1077,7 @@
       "date": "2026-12-24T21:58:46Z",
       "source": "Hacker News",
       "confirmed_by": 1,
-      "summary": "Article URL: https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit/ Comments URL: https://news.ycombinator.com/item?id=51043296 Points: 226 # Comments: 68."
+      "summary": "Article URL: https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit/ Comments URL: https://news.ycombinator.com/item?id=51043296 Points: 236 # Comments: 70."
     },
     {
       "title": "A full 0-click AirDrop chain from a TLS bug",
@@ -1077,7 +1085,7 @@
       "date": "2026-12-24T21:42:31Z",
       "source": "Hacker News",
       "confirmed_by": 1,
-      "summary": "Article URL: https://calif.io/research/airdrop Comments URL: https://news.ycombinator.com/item?id=51043148 Points: 208 # Comments: 67."
+      "summary": "Article URL: https://calif.io/research/airdrop Comments URL: https://news.ycombinator.com/item?id=51043148 Points: 211 # Comments: 69."
     },
     {
       "title": "Roc is sans-io",
@@ -1085,7 +1093,7 @@
       "date": "2026-12-24T20:40:16Z",
       "source": "Hacker News",
       "confirmed_by": 1,
-      "summary": "Article URL: https://arjunbajaj.com/roc-is-sans-io/ Comments URL: https://news.ycombinator.com/item?id=51042528 Points: 113 # Comments: 15."
+      "summary": "Article URL: https://arjunbajaj.com/roc-is-sans-io/ Comments URL: https://news.ycombinator.com/item?id=51042528 Points: 114 # Comments: 16."
     },
     {
       "title": "SOCRadar: hackers used AI agents, mostly via open-source tool ARTEX, to attack or probe 51 US government organizations and break into three defense suppliers (Greg Otto/CyberScoop)",
@@ -1102,14 +1110,6 @@
       "source": "Techmeme",
       "confirmed_by": 1,
       "summary": "Benjamin Oreskes / New York Times: Gov. Kathy Hochul signs a law that restricts the development of large data centers in New York, creating some of the most stringent data center rules in the US &mdash; The law is one of the strictest in the country regulating the construction of data centers needed to power the rapid growth of artificial intelligence technology."
-    },
-    {
-      "title": "Backdoor in upstream anacron since Dec 2025",
-      "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
-      "date": "2026-12-24T19:48:05Z",
-      "source": "Hacker News",
-      "confirmed_by": 1,
-      "summary": "Article URL: https://www.openwall.com/lists/oss-security/2026/12/24/12 Comments URL: https://news.ycombinator.com/item?id=51041924 Points: 415 # Comments: 112."
     },
     {
       "title": "The Pentagon releases a cyber strategy that aims to embed private contractors more deeply into its cyberattack operations via \"Cyber Effects as a Service\" (Dustin Volz/New York Times)",
@@ -1320,20 +1320,20 @@
       "summary": "„A jak już będziesz, to zerkniesz mi na komputer?” – ciekaw jestem, ilu z Was dziś usłyszy to pytanie jeszcze przed wyjazdem na rodzinną wigilijną kolację. Jeśli to Wy jesteście rodzinnymi informatykami, przy okazji pokażcie rodzicom, co w Windows 11 robi skrót Win + Ctrl + Q. Najbardziej docenicie go po powrocie do własnego domu."
     },
     {
-      "title": "Rezygnuję z subskrypcji i nagle o mnie walczą. Szkoda, że to nie działa w prawdziwym życiu",
-      "url": "https://spidersweb.pl/2026/12/rezygnacja-z-subskrypcji-korzysci-felieton.html",
-      "date": "2026-12-24T09:00:00Z",
-      "source": "Spider's Web",
-      "confirmed_by": 1,
-      "summary": "Rezygnuję z subskrypcji i nagle o mnie walczą. Szkoda, że to nie działa w prawdziwym życiu."
-    },
-    {
       "title": "Pakiety dodatkowe w Play na kartę – internet, roaming i minuty na każdą okazję",
       "url": "https://spidersweb.pl/2026/12/pakiety-dodatkowe-w-play-na-karte.html",
       "date": "2026-12-24T09:00:00Z",
       "source": "Spider's Web",
       "confirmed_by": 1,
       "summary": "Pakiety dodatkowe w Play na kartę – internet, roaming i minuty na każdą okazję."
+    },
+    {
+      "title": "Rezygnuję z subskrypcji i nagle o mnie walczą. Szkoda, że to nie działa w prawdziwym życiu",
+      "url": "https://spidersweb.pl/2026/12/rezygnacja-z-subskrypcji-korzysci-felieton.html",
+      "date": "2026-12-24T09:00:00Z",
+      "source": "Spider's Web",
+      "confirmed_by": 1,
+      "summary": "Rezygnuję z subskrypcji i nagle o mnie walczą. Szkoda, że to nie działa w prawdziwym życiu."
     },
     {
       "title": "Zapomnijcie o GTA. Polak stworzył symulator naszego dzieciństwa, internet oszalał",
