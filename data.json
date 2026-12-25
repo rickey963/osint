@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-25T20:47:25Z",
+  "last_updated": "2026-12-25T20:48:12Z",
   "poland": [
     {
       "title": "Wypadek pod Toruniem. Nie żyją kobieta i dziecko. Kierowca jest w szpitalu",
@@ -1304,20 +1304,20 @@
       "summary": "Odinstalowanie programu w systemie Windows 11 nie zawsze oznacza usunięcie wszystkich związanych z nim plików. Pozostałości mogą zajmować miejsce na dysku, a zapisane ustawienia utrudniać ponowną instalację. Zobacz, gdzie ich szukać i jak bezpiecznie się ich pozbyć."
     },
     {
-      "title": "Komputer ze starego klimatyzatora. Brzmi idiotycznie, a jednak to prawda",
-      "url": "https://spidersweb.pl/2026/12/komputer-gamingowy-z-klimatyzatora.html",
-      "date": "2026-12-25T09:00:00Z",
-      "source": "Spider's Web",
-      "confirmed_by": 1,
-      "summary": "Komputer ze starego klimatyzatora. Brzmi idiotycznie, a jednak to prawda."
-    },
-    {
       "title": "Wyglądają jak sneakersy sprzed dekad. W środku kryje się współczesna technologia",
       "url": "https://spidersweb.pl/2026/12/jak-sneakersy-sprzed-dekad-wspolczesna-technologia.html",
       "date": "2026-12-25T09:00:00Z",
       "source": "Spider's Web",
       "confirmed_by": 1,
       "summary": "Wyglądają jak sneakersy sprzed dekad. W środku kryje się współczesna technologia."
+    },
+    {
+      "title": "Komputer ze starego klimatyzatora. Brzmi idiotycznie, a jednak to prawda",
+      "url": "https://spidersweb.pl/2026/12/komputer-gamingowy-z-klimatyzatora.html",
+      "date": "2026-12-25T09:00:00Z",
+      "source": "Spider's Web",
+      "confirmed_by": 1,
+      "summary": "Komputer ze starego klimatyzatora. Brzmi idiotycznie, a jednak to prawda."
     },
     {
       "title": "Wyciągnąłem z szafy 10-letniego laptopa zamiast kupować Apple TV. Jest idealny na trenażer",
@@ -1482,6 +1482,14 @@
       "summary": "An nginx server that rejected a client's certificate accepted the same client's next request, because the failed first attempt had changed which certificate authorities the server trusted. The result, disclosed this week by security researcher Abhinav Agarwal, is one of three ways he found to get past client certificate authentication in wolfSSL, a TLS library that servers and embedded devices."
     },
     {
+      "title": "BOFH: O Christmas tree, O Christmas tree, how lethal are your branches",
+      "url": "https://www.theregister.com/bofh/2026/12/25/bofh-o-christmas-tree-o-christmas-tree-how-lethal-are-your-branches/5316958",
+      "date": "2026-12-25T08:31:00Z",
+      "source": "The Register",
+      "confirmed_by": 1,
+      "summary": "God rest ye merry gentlemen. Until 3am."
+    },
+    {
       "title": "Ekspert: wycieki danych powinny nauczyć nas pokory",
       "url": "https://cyberdefence24.pl/cyberbezpieczenstwo/poradniki/ekspert-wycieki-danych-powinny-nauczyc-nas-pokory",
       "date": "2026-12-25T08:00:03Z",
@@ -1538,12 +1546,60 @@
       "summary": "Urząd Miasta Krakowa informuje o incydencie bezpieczeństwa. 24 grudnia wykryto incydent cyberbezpieczeństwa dotyczący infrastruktury teleinformatycznej Urzędu Miasta Krakowa. W ramach działań zabezpieczających czasowo ograniczono dostępność części systemów informatycznych, w tym wybranych usług aplikacji mKraków oraz portalu Open Data."
     },
     {
+      "title": "Dutch court bans Meta 'pervert glasses'",
+      "url": "https://www.theregister.com/personal-tech/2026/12/24/dutch-court-bans-meta-pervert-glasses/5318437",
+      "date": "2026-12-24T19:46:48Z",
+      "source": "The Register",
+      "confirmed_by": 1,
+      "summary": "He sees you when you're sleeping. He knows when you're awake. But, at least in the Netherlands, Santa's elves won't be using Meta Ray-Bans to do it."
+    },
+    {
+      "title": "ARTEX agents posed as an Air Force colonel to self-register on a DoD platform",
+      "url": "https://www.theregister.com/security/2026/12/24/artex-agents-posed-as-an-air-force-colonel-to-self-register-on-a-dod-platform/5318429",
+      "date": "2026-12-24T19:24:22Z",
+      "source": "The Register",
+      "confirmed_by": 1,
+      "summary": "AI tools followed penetration-testing safety protocols while targeting organizations that never authorized the tests."
+    },
+    {
+      "title": "South Korean memory giant SK Hynix earmarks $10B for AI expansion",
+      "url": "https://www.theregister.com/systems/2026/12/24/south-korean-memory-giant-sk-hynix-earmarks-10b-for-ai-expansion/5318424",
+      "date": "2026-12-24T18:28:16Z",
+      "source": "The Register",
+      "confirmed_by": 1,
+      "summary": "Oh, you thought this was good news for memory pricing? Check back in three to five years."
+    },
+    {
+      "title": "Apply mitigations now for this unpatched Windows SMB bug",
+      "url": "https://www.theregister.com/security/2026/12/24/apply-mitigations-now-for-this-unpatched-windows-smb-bug/5318418",
+      "date": "2026-12-24T16:48:25Z",
+      "source": "The Register",
+      "confirmed_by": 1,
+      "summary": "Publicly disclosed, but no known exploitation - yet."
+    },
+    {
       "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
       "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
       "date": "2026-12-24T16:02:30Z",
       "source": "The Hacker News",
       "confirmed_by": 1,
       "summary": "PaperCut has warned that threat actors are actively exploiting multiple zero-day vulnerabilities in internet-facing instances of its NG/MF print management software through what it describes as artificial intelligence (AI)-generated, multi-step attacks. The software company said it has received confidential briefings from security intelligence groups and Anthropic's security research lab about."
+    },
+    {
+      "title": "Curiosity rover breaks Opportunity's record for longest operating Mars surface mission",
+      "url": "https://www.theregister.com/science/2026/12/24/curiosity-rover-breaks-opportunitys-record-for-longest-operating-mars-surface-mission/5318410",
+      "date": "2026-12-24T15:44:00Z",
+      "source": "The Register",
+      "confirmed_by": 1,
+      "summary": "Teenage trundlebot likes a nap or two, but still sending home the science."
+    },
+    {
+      "title": "BSOD calls timeout on basketball machine",
+      "url": "https://www.theregister.com/offbeat/2026/12/24/bsod-calls-timeout-on-basketball-machine/5318389",
+      "date": "2026-12-24T14:39:00Z",
+      "source": "The Register",
+      "confirmed_by": 1,
+      "summary": "No, Microsoft, that's not the net we're talking about."
     },
     {
       "title": "Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals",
@@ -1562,12 +1618,44 @@
       "summary": "A few government websites in Australia are getting Christmas off. Some even have a date and time to be back at work. The people suspected of hijacking a newsroom's confidential tip line seem to have kept regular office hours, too."
     },
     {
+      "title": "Hacker couple stole CEO's business phone number by sweet-talking the carrier's customer service agent",
+      "url": "https://www.theregister.com/security/2026/12/24/hacker-couple-stole-ceos-business-phone-number-by-sweet-talking-the-carriers-customer-service-agent/5318323",
+      "date": "2026-12-24T13:30:00Z",
+      "source": "The Register",
+      "confirmed_by": 1,
+      "summary": "The carrier didn’t ask for a PIN."
+    },
+    {
       "title": "Wyciek danych ❌ kart płatniczych ze sklepu Flexispot (numer / data ważności / CVV).",
       "url": "https://sekurak.pl/wyciek-danych-%e2%9d%8c-kart-platniczych-ze-sklepu-flexispot-numer-data-waznosci-cvv/",
       "date": "2026-12-24T13:25:24Z",
       "source": "Sekurak",
       "confirmed_by": 1,
       "summary": "W skrócie: ktoś włamał się do sklepu i zainstalował złośliwe oprogramowanie kradnące dane kart podczas płatności. Sklep informuje: Wykryliśmy nieautoryzowaną zmianę konfiguracji na stronie realizacji zamówienia (checkout) w naszym sklepie internetowym flexispot[.]pl. W wyniku tego zdarzenia istnieje możliwość, że osoby nieuprawnione uzyskały dostęp do danych wprowadzanych podczas procesu płatności."
+    },
+    {
+      "title": "Microsoft gives admins some festive cheer with a long-awaited Office sign-in fix",
+      "url": "https://www.theregister.com/os-platforms/2026/12/24/microsoft-gives-admins-some-festive-cheer-with-a-long-awaited-office-sign-in-fix/5318379",
+      "date": "2026-12-24T13:18:16Z",
+      "source": "The Register",
+      "confirmed_by": 1,
+      "summary": "New Year's Resolution: I will test more stuff before deploying to production."
+    },
+    {
+      "title": "Solaris gets closer to a final sunset as Oracle ends support for all but one version",
+      "url": "https://www.theregister.com/os-platforms/2026/12/24/solaris-gets-closer-to-a-final-sunset-as-oracle-ends-support-for-all-but-one-version/5316873",
+      "date": "2026-12-24T12:39:00Z",
+      "source": "The Register",
+      "confirmed_by": 1,
+      "summary": "Version 11.4 will become the only one to get updates as of January, but Big Red is close to delivering a 100th set of fixes."
+    },
+    {
+      "title": "The rules of the internet are made by people who show up. You should show up",
+      "url": "https://www.theregister.com/networks/2026/12/24/the-rules-of-the-internet-are-made-by-people-who-show-up-you-should-show-up/5317200",
+      "date": "2026-12-24T11:18:00Z",
+      "source": "The Register",
+      "confirmed_by": 1,
+      "summary": "The governance community is welcoming, engaging, and wants your help."
     },
     {
       "title": "Służby rozbiły ukraińskie call center. Oszukiwano Europejczyków",
@@ -1584,6 +1672,30 @@
       "source": "CyberDefence24",
       "confirmed_by": 1,
       "summary": "Pluszowy miś wyposażony w sztuczną inteligencję może stać się powiernikiem dziecięcych sekretów. Przeprowadzone w tym roku testy zabawek AI wskazują jednak na szereg zagrożeń związanych z ich użytkowaniem. Na co powinni zwrócić uwagę rodzice, zanim taki prezent trafi pod choinkę?"
+    },
+    {
+      "title": "Exponential Moving Average: Naughty-or-nice behavioral smoothing for optimizing sleigh deliveries",
+      "url": "https://www.theregister.com/databases/2026/12/24/exponential-moving-average-naughty-or-nice-behavioral-smoothing-for-optimizing-sleigh-deliveries/5317675",
+      "date": "2026-12-24T10:28:00Z",
+      "source": "The Register",
+      "confirmed_by": 1,
+      "summary": "The next in our series of festive database solutions for Christmas present delivery."
+    },
+    {
+      "title": "The AI-pilled are freaking out about recursive self-improvement, but you shouldn't",
+      "url": "https://www.theregister.com/ai-and-ml/2026/12/24/what-is-recursive-self-improvement-rsi/5317844",
+      "date": "2026-12-24T10:03:00Z",
+      "source": "The Register",
+      "confirmed_by": 1,
+      "summary": "Is RSI 'recursive self-improvement' or 'repeated self-serving incitement'?"
+    },
+    {
+      "title": "HPE digs not-so-secret escape tunnel for VMware inmates",
+      "url": "https://www.theregister.com/virtualization/2026/12/24/hpe-digs-not-so-secret-escape-tunnel-for-vmware-inmates/5317345",
+      "date": "2026-12-24T09:30:00Z",
+      "source": "The Register",
+      "confirmed_by": 1,
+      "summary": "Once a side project for peripheral workloads, VME now has 1.8 million cores and a taste for the main course."
     },
     {
       "title": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
@@ -1642,14 +1754,6 @@
       "summary": "„Niech pierwszy smartfon będzie początkiem wspólnego odkrywania cyfrowego świata, a nie samotnej podróży dziecka po internecie” – apeluje w rozmowie z CyberDefence24 Katarzyna Staciwa, była funkcjonariuszka Europolu i ekspertka ds. przeciwdziałania wykorzystywaniu seksualnemu dzieci w cyberprzestrzeni. O czym powinni pamiętać rodzice, decydujący się podarować dziecku (pod choinkę) pierwszy smartfon?"
     },
     {
-      "title": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
-      "url": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
-      "date": "2026-12-24T05:48:28Z",
-      "source": "The Hacker News",
-      "confirmed_by": 1,
-      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added four vulnerabilities impacting Six Apart Movable Type and Quantum CatDV Server to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerabilities are listed below - CVE-2026-156441 (CVSS v3 score: 9.1) - A missing authentication for critical function."
-    },
-    {
       "title": "Tauron informuje klientów o incydencie / wycieku",
       "url": "https://sekurak.pl/tauron-informuje-klientow-o-incydencie-wycieku/",
       "date": "2026-12-23T20:37:57Z",
@@ -1696,14 +1800,6 @@
       "source": "CyberDefence24",
       "confirmed_by": 1,
       "summary": "Masowe udostępnianie partyjnych grafik, publikowanie identycznych wpisów i organizowanie akcji pod wspólnym hasztagiem mogą przynieść politykom znacznie mniejsze korzyści niż dotychczas. Grudniowe zmiany w algorytmie platformy X mogą zmusić sztaby wyborcze do rewizji strategii przed wyborami parlamentarnymi w 2027 roku. Sprawdziliśmy, co rzeczywiście wynika z kodu platformy Elona Muska."
-    },
-    {
-      "title": "Cyberatak może zatrzymać dostawy paczek. Są nowe zalecenia bezpieczeństwa",
-      "url": "https://cyberdefence24.pl/cyberbezpieczenstwo/cyberatak-moze-zatrzymac-dostawy-paczek-sa-nowe-zalecenia-bezpieczenstwa",
-      "date": "2026-12-23T13:05:27Z",
-      "source": "CyberDefence24",
-      "confirmed_by": 1,
-      "summary": "Zdalne otwieranie skrytek w automatach paczkowych, generowanie kodów odbioru przesyłek i zmiany adresów dostawy mają podlegać szczególnej kontroli. Wicepremier Krzysztof Gawkowski wydał nowe rekomendacje dotyczące cyberbezpieczeństwa operatorów pocztowych i telekomunikacyjnych. Część proponowanych rozwiązań mogą odczuć również użytkownicy aplikacji mobilnych."
     },
     {
       "title": "Co można znaleźć w Twojej infrastrukturze, zanim Ty to zauważysz?",
@@ -1828,14 +1924,6 @@
       "summary": "OKI zamiast podatku Belki- gdzie jest haczyk? StockWatch.pl."
     },
     {
-      "title": "Rosja zmienia zasady na Moście Kerczeńskim. Zdemontowano tor kolejowy",
-      "url": "https://www.bankier.pl/wiadomosc/rosja-zmienia-zasady-na-moscie-kerczenskim-zdemontowano-tor-kolejowy-9243979.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
-      "date": "2026-12-25T10:23:00Z",
-      "source": "Bankier.pl",
-      "confirmed_by": 1,
-      "summary": "Rosyjskie władze okupacyjne Krymu ogłosiły w piątek, że uruchomiły ruch samochodowy na uszkodzonym przez wojska Ukrainy moście nad Cieśniną Kerczeńską – podały ukraińskie media z powołaniem na kanały w komunikatorze Telegram."
-    },
-    {
       "title": "Nie tylko drony Bayraktary. Turcja sprzeda Rumunii systemy obrony przed dronami. To jeden z wielu kontraktów jakie zyskuje turecki przemysł obronny w naszym regionie - Forsal.pl",
       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPY1o2NkVtZ1lDcm82b3JDd1NFTUVidVluVU5VTmxENUExc0R6RGNKd3Q2aU9JWktCNzhGTGU1SkVxZ3pkYnoxQ2FCY1REZnR2QjRKTDA3UzJuR2oyS3pDaVBYSlJIRU4zdS1VeHRjWU1YQXM1SXBJeWhnUXUyeHdXWERYLXg3QnIyWmdoX1djT0FHWVdaTDB1RjY0M0praVZpeWNiNW9ENjExRjl1eU5ZUnI5MkJudEF0RFVQZm5qS05Qdi1fMC1OTEh3?oc=5",
       "date": "2026-12-25T09:49:50Z",
@@ -1882,14 +1970,6 @@
       "source": "Money.pl",
       "confirmed_by": 1,
       "summary": "Kurs franka szwajcarskiego - 25.12.2026. W piątek za jednego franka (CHF) trzeba zapłacić 4.7942 zł."
-    },
-    {
-      "title": "Ile kosztuje euro? Kurs euro do złotego PLN/EUR 25.12.2026",
-      "url": "https://www.money.pl/pieniadze/ile-kosztuje-euro-kurs-euro-do-zlotego-pln-eur-25-12-2026-7365339293620704a.html",
-      "date": "2026-12-25T06:02:21Z",
-      "source": "Money.pl",
-      "confirmed_by": 1,
-      "summary": "Kurs euro - 25.12.2026. W piątek za jedno euro (EUR) trzeba zapłacić 4.4283 zł."
     },
     {
       "title": "Zbroją się w obawie przed inwazją Chin. USA dostarczyły nowe myśliwce - Forsal.pl",
@@ -1956,6 +2036,14 @@
       "summary": "Polscy restauratorzy podbijają Nowy Jork pierogami. Jeden dodatek zaskakuje gości Forbes."
     },
     {
+      "title": "Parki handlowe biorą niemal całą nową podaż. Hipermarkety idą w przeciwną stronę",
+      "url": "https://300gospodarka.pl/news/parki-handlowe-biora-niemal-cala-nowa-podaz-hipermarkety-ida-w-przeciwna-strone",
+      "date": "2026-12-23T22:47:17Z",
+      "source": "300Gospodarka",
+      "confirmed_by": 1,
+      "summary": "Parki handlowe odpowiadały w 2026 r. za prawie całą nową podaż powierzchni handlowej w Polsce, a kolejne inwestycje powstawały głównie w mniejszych miejscowościach i na obrzeżach dużych miast. Jednocześnie sieci ograniczały powierzchnię tradycyjnych hipermarketów."
+    },
+    {
       "title": "Komunikat EBI Polkap SA (sfkpolkap): Nałożenie na emitenta kary pieniężnej lub innego środka dyscyplinującego przez Organizatora Alternatywnego Systemu lub nałożeniu sankcji administracyjnej - StockWatch.pl",
       "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQcEc1ZnFqRUVNdGRKUWg1aUtSVUhlTDQ2Rjg3OUF5Q0tMNXk5ZGpRN3NCOGI0Yl9vNERmWVhjaldoVi1Od0M2Qm5hd3VISDJpR0VxZTlCT2ZrZlJ5VzdnNFNxNmlEUGdIemRZekRERFNQdTVRSVlVcFFzTWNsRjJvMXVSOEc4RnIxZXRiUkNRRy1hYlBua1pDblBlTUUyZnVsNEx6N0JkMDRaVmtqQ0YtUS1WOUhpWDdScmJnSTR6VG4zZmRyUGl0QUtVVEUwRlVub3RWZ0JDRUU?oc=5",
       "date": "2026-12-23T20:27:24Z",
@@ -1996,14 +2084,6 @@
       "summary": "Komunikat EBI Dr. Finance SA (drfinance): Powołanie osoby zarządzającej lub nadzorującej StockWatch.pl."
     },
     {
-      "title": "Komunikat EBI Dr. Finance SA (drfinance): Odwołanie lub rezygnacja osoby zarządzającej lub nadzorującej - StockWatch.pl",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQSEU4b2hRc3dfR00tTF9JTzBsMFFVcXNVWldaVzFwU3FEVGdnU2pqVVhGR0QyUTdrYXEzZzJ1aUFQUGc0TmI0aVRxM2k1ZzRabzZnejFCeDU4LV8zU0tIUS1QNkpwNEQwNWJ2cGR3QmwyektwVTFHYnZpNjZWMWI1MGZvaTk2YXQwR1FDMmRWLTNCcVoyclEtZXRKbGpZa3RRQzJBNTVPcDU0eGJ0VGdfMVJnclBDemZnYmRyd0I1SXpPSmsyaE90b25GaEVpN21zRzNDdmZTdw?oc=5",
-      "date": "2026-12-23T18:32:19Z",
-      "source": "StockWatch.pl",
-      "confirmed_by": 1,
-      "summary": "Komunikat EBI Dr. Finance SA (drfinance): Odwołanie lub rezygnacja osoby zarządzającej lub nadzorującej StockWatch.pl."
-    },
-    {
       "title": "IPOPEMA SECURITIES SA (12/2026) Transakcje osób pełniących obowiązki zarządcze - BiznesRadar",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOU0J2bjIwcVpWWDdCRFNQcklfdG9BN0IyS0h1eG1KejNJYkZOYjk1dDZTdldOTUpvcTJ1VjhBSkdhQ3dJSHJ4bzlzWUdGVWtMenllZkJNY01tU0RxSldwdEpRUlgybHUxRmJQSGhTTzdiQVM2dzFUZVdjSVZkMXpUM01zdUhzQ0c1aTlVbkU0R1FhdWoxVXdnQ1ByNjJ1UW5uVDlvY3BmTDI3bktUUzYwZm93?oc=5",
       "date": "2026-12-23T18:17:00Z",
@@ -2028,12 +2108,20 @@
       "summary": "MPAY SA (27/2026) Inne informacje BiznesRadar."
     },
     {
-      "title": "OPONEO.PL SA Raport okresowy kwartalny skonsolidowany 3/2026 QSr - BiznesRadar",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPaXZfVWdnQUVUOEhCd3R6WTBpbVJnS1dvMEJBTWVlZndwY0hBMFFzQUhLcDFBRVFsZHF3NnJaM2lEMTJvb09JUmV6Q3Znbm8zRlB6MjhrOUwxSkZTSnUxem5VOXdZNkpWY2ZrRUcyeVRfM05tVmNHazdSMHdPWkg5SW1lQzZHTlBYazBJeXN4OVljVkZDUUptVFcxMmE2cnExbFE?oc=5",
-      "date": "2026-12-23T17:10:00Z",
-      "source": "Biznesradar",
+      "title": "8 mld zł dla polskiego atomu. Skarb Państwa dokapitalizował PEJ",
+      "url": "https://300gospodarka.pl/news/8-mld-zl-dla-polskiego-atomu-skarb-panstwa-dokapitalizowal-pej",
+      "date": "2026-12-23T16:52:33Z",
+      "source": "300Gospodarka",
       "confirmed_by": 1,
-      "summary": "OPONEO.PL SA Raport okresowy kwartalny skonsolidowany 3/2026 QSr BiznesRadar."
+      "summary": "Polskie Elektrownie Jądrowe (PEJ) otrzymały 8 mld zł w obligacjach skarbowych na realizację pierwszej polskiej elektrowni jądrowej – podało Ministerstwo Energii. Środki zapewnią finansowanie dalszych prac projektowych i inżynieryjnych, a także rozwój infrastruktury na Pomorzu oraz realizację złożonych w 2026 r. zamówień na kluczowe komponenty elektrowni."
+    },
+    {
+      "title": "Dwie trzecie Polaków kupi to pod choinkę. Lider prezentowej listy jeszcze umocnił pozycję",
+      "url": "https://300gospodarka.pl/news/dwie-trzecie-polakow-kupi-to-pod-choinke-lider-prezentowej-listy-jeszcze-umocnil-pozycje",
+      "date": "2026-12-23T14:20:05Z",
+      "source": "300Gospodarka",
+      "confirmed_by": 1,
+      "summary": "Co Polacy kupują jako prezenty na nadchodzące Boże Narodzenie? Najpopularniejsze są zabawki – ich zakup deklaruje dwóch na trzech respondentów. Podarunek dla dziecka jest dla wielu Polaków jednym z najbardziej obligatoryjnych wydatków."
     },
     {
       "title": "„Polska wciąż jest tania”. Dawid Wrona o tym, dlaczego bogaci przestają porównywać Warszawę z Hiszpanią - Forbes",
@@ -2066,14 +2154,6 @@
       "source": "Forbes Polska",
       "confirmed_by": 1,
       "summary": "Można wyjść z dołka, ale lepiej w niego nie wpadać. Grecka lekcja finansów publicznych. - Opinie Forbes."
-    },
-    {
-      "title": "Nie najszybsi, lecz najbardziej wiarygodni wygrają na rynku nieruchomości w erze AI - Forbes",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxONkU5UnBrc1dzOElxX1VqTkRFZE9ubURYenNNLW1uLUJjSmhpa2RFM1VkaGl2SU9paEV5ekU2eWQxQ0psUGVGU19JbTlJYXRjVkV6R3NYTGV1M3FFalZib2pEWEVsS181MlZvejU4ZTlsLS12NkFEb2xaZzhfd0wzVWxILWM2eGdUcDNnMm5MY3Z1QjYycnNNTkpZY2F2SC1FUjdvSzc0bFJqZzlyTTBGdXRpQ2ZMQ3M?oc=5",
-      "date": "2026-12-23T11:46:01Z",
-      "source": "Forbes Polska",
-      "confirmed_by": 1,
-      "summary": "Nie najszybsi, lecz najbardziej wiarygodni wygrają na rynku nieruchomości w erze AI Forbes."
     },
     {
       "title": "Prezydent podpisał ustawę o mrożeniu cen gazu. Koszty poniesie Orlen",
@@ -2114,6 +2194,22 @@
       "source": "Strefa Inwestorów",
       "confirmed_by": 1,
       "summary": "Środa z Siłą Relatywną (SzSR): 23 grudnia 2026 r. Piotr Kwestarz śr., 23.12.2026 Treść Zapraszam do lektury kolejnego wpisu z cyklu Środy z Siłą Relatywną (SzSR). Środa z Siłą Relatywną (SzSR): 23 grudnia 2026 r."
+    },
+    {
+      "title": "Polskie mięso ma mocną pozycję w UE, ale dotychczasowa przewaga zaczyna znikać",
+      "url": "https://300gospodarka.pl/news/748164",
+      "date": "2026-12-22T22:37:39Z",
+      "source": "300Gospodarka",
+      "confirmed_by": 1,
+      "summary": "Polska branża mięsna odpowiada za ponad 30 proc. wartości sprzedanej produkcji żywności i ponad 20 proc. eksportu tego sektora."
+    },
+    {
+      "title": "Polityczne podziały przenoszą się do domów i miejsc pracy. Polacy rezygnują z dyskusji",
+      "url": "https://300gospodarka.pl/news/polityczne-podzialy-przenosza-sie-do-domow-i-miejsc-pracy-polacy-rezygnuja-z-dyskusji",
+      "date": "2026-12-22T22:11:44Z",
+      "source": "300Gospodarka",
+      "confirmed_by": 1,
+      "summary": "Polityka staje się tematem tabu w polskich domach i miejscach pracy. Aż 55 proc. Polaków unika rozmów o polityce ze współpracownikami, a 51 proc."
     }
   ],
   "critical_alerts": [
