@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-25T20:53:53Z",
+  "last_updated": "2026-12-25T20:54:39Z",
   "poland": [
     {
       "title": "Wypadek pod Toruniem. Nie żyją kobieta i dziecko. Kierowca jest w szpitalu",
@@ -1013,7 +1013,7 @@
       "date": "2026-12-25T20:05:39Z",
       "source": "Hacker News",
       "confirmed_by": 1,
-      "summary": "Article URL: https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/ Comments URL: https://news.ycombinator.com/item?id=51053272 Points: 11 # Comments: 5."
+      "summary": "Article URL: https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/ Comments URL: https://news.ycombinator.com/item?id=51053272 Points: 19 # Comments: 10."
     },
     {
       "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
@@ -1021,7 +1021,7 @@
       "date": "2026-12-25T19:58:31Z",
       "source": "Hacker News",
       "confirmed_by": 1,
-      "summary": "Article URL: https://twitter.com/_sholtodouglas/status/2136543791209455758 Comments URL: https://news.ycombinator.com/item?id=51053188 Points: 35 # Comments: 13."
+      "summary": "Article URL: https://twitter.com/_sholtodouglas/status/2136543791209455758 Comments URL: https://news.ycombinator.com/item?id=51053188 Points: 52 # Comments: 23."
     },
     {
       "title": "Hy4.1 Flash",
@@ -1029,15 +1029,23 @@
       "date": "2026-12-25T19:50:33Z",
       "source": "Hacker News",
       "confirmed_by": 1,
-      "summary": "Article URL: https://github.com/Tencent-Hunyuan/Hy4.1-flash Comments URL: https://news.ycombinator.com/item?id=51053113 Points: 9 # Comments: 1."
+      "summary": "Article URL: https://github.com/Tencent-Hunyuan/Hy4.1-flash Comments URL: https://news.ycombinator.com/item?id=51053113 Points: 24 # Comments: 2."
     },
     {
-      "title": "Jev 1.16 Released",
+      "title": "Dune: The Worm Turns",
+      "url": "https://www.oreilly.com/tim/herbert/ch07.html",
+      "date": "2026-12-25T19:43:09Z",
+      "source": "Hacker News",
+      "confirmed_by": 1,
+      "summary": "Article URL: https://www.oreilly.com/tim/herbert/ch07.html Comments URL: https://news.ycombinator.com/item?id=51053047 Points: 11 # Comments: 1."
+    },
+    {
+      "title": "Jev 1.16",
       "url": "https://typesafe.ai/blog/jev-1-16",
       "date": "2026-12-25T19:15:02Z",
       "source": "Hacker News",
       "confirmed_by": 1,
-      "summary": "Article URL: https://typesafe.ai/blog/jev-1-16 Comments URL: https://news.ycombinator.com/item?id=51052794 Points: 68 # Comments: 29."
+      "summary": "Article URL: https://typesafe.ai/blog/jev-1-16 Comments URL: https://news.ycombinator.com/item?id=51052794 Points: 70 # Comments: 38."
     },
     {
       "title": "Google finds a year-old backdoor in Linux utility Anacron that lets local attackers gain root access; it shipped in pre-release Debian and stable Ubuntu 26.10 (Lawrence Abrams/BleepingComputer)",
@@ -1053,7 +1061,7 @@
       "date": "2026-12-25T18:32:19Z",
       "source": "Hacker News",
       "confirmed_by": 1,
-      "summary": "Article URL: https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/ Comments URL: https://news.ycombinator.com/item?id=51052363 Points: 24 # Comments: 0."
+      "summary": "https://www.space.com/space-exploration/international-space-... Comments URL: https://news.ycombinator.com/item?id=51052363 Points: 25 # Comments: 0."
     },
     {
       "title": "Challenging projects every programmer should try (2019)",
@@ -1061,7 +1069,7 @@
       "date": "2026-12-25T18:26:27Z",
       "source": "Hacker News",
       "confirmed_by": 1,
-      "summary": "Article URL: https://austinhenley.com/blog/challengingprojects.html Comments URL: https://news.ycombinator.com/item?id=51052301 Points: 52 # Comments: 18."
+      "summary": "Article URL: https://austinhenley.com/blog/challengingprojects.html Comments URL: https://news.ycombinator.com/item?id=51052301 Points: 52 # Comments: 22."
     },
     {
       "title": "LiveWhere: What is it like to live there?",
@@ -1069,15 +1077,7 @@
       "date": "2026-12-25T18:06:58Z",
       "source": "Hacker News",
       "confirmed_by": 1,
-      "summary": "Article URL: https://livewhere.ilias.in/ Comments URL: https://news.ycombinator.com/item?id=51052117 Points: 11 # Comments: 4."
-    },
-    {
-      "title": "Freenet 1.0",
-      "url": "https://freenet.org/about/news/freenet-1-0/",
-      "date": "2026-12-25T18:01:56Z",
-      "source": "Hacker News",
-      "confirmed_by": 1,
-      "summary": "Article URL: https://freenet.org/about/news/freenet-1-0/ Comments URL: https://news.ycombinator.com/item?id=51052051 Points: 252 # Comments: 74."
+      "summary": "Article URL: https://livewhere.ilias.in/ Comments URL: https://news.ycombinator.com/item?id=51052117 Points: 14 # Comments: 7."
     },
     {
       "title": "China's humanoid robot industry, expected to ship 50K+ robots in 2026, is showing signs of a bubble; nearly 30 companies have closed in the past two years (Financial Times)",
@@ -1304,20 +1304,20 @@
       "summary": "Odinstalowanie programu w systemie Windows 11 nie zawsze oznacza usunięcie wszystkich związanych z nim plików. Pozostałości mogą zajmować miejsce na dysku, a zapisane ustawienia utrudniać ponowną instalację. Zobacz, gdzie ich szukać i jak bezpiecznie się ich pozbyć."
     },
     {
-      "title": "Wyglądają jak sneakersy sprzed dekad. W środku kryje się współczesna technologia",
-      "url": "https://spidersweb.pl/2026/12/jak-sneakersy-sprzed-dekad-wspolczesna-technologia.html",
-      "date": "2026-12-25T09:00:00Z",
-      "source": "Spider's Web",
-      "confirmed_by": 1,
-      "summary": "Wyglądają jak sneakersy sprzed dekad. W środku kryje się współczesna technologia."
-    },
-    {
       "title": "Komputer ze starego klimatyzatora. Brzmi idiotycznie, a jednak to prawda",
       "url": "https://spidersweb.pl/2026/12/komputer-gamingowy-z-klimatyzatora.html",
       "date": "2026-12-25T09:00:00Z",
       "source": "Spider's Web",
       "confirmed_by": 1,
       "summary": "Komputer ze starego klimatyzatora. Brzmi idiotycznie, a jednak to prawda."
+    },
+    {
+      "title": "Wyglądają jak sneakersy sprzed dekad. W środku kryje się współczesna technologia",
+      "url": "https://spidersweb.pl/2026/12/jak-sneakersy-sprzed-dekad-wspolczesna-technologia.html",
+      "date": "2026-12-25T09:00:00Z",
+      "source": "Spider's Web",
+      "confirmed_by": 1,
+      "summary": "Wyglądają jak sneakersy sprzed dekad. W środku kryje się współczesna technologia."
     },
     {
       "title": "Wyciągnąłem z szafy 10-letniego laptopa zamiast kupować Apple TV. Jest idealny na trenażer",
@@ -1924,14 +1924,6 @@
       "summary": "OKI zamiast podatku Belki- gdzie jest haczyk? StockWatch.pl."
     },
     {
-      "title": "Rosja zmienia zasady na Moście Kerczeńskim. Zdemontowano tor kolejowy",
-      "url": "https://www.bankier.pl/wiadomosc/rosja-zmienia-zasady-na-moscie-kerczenskim-zdemontowano-tor-kolejowy-9243979.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
-      "date": "2026-12-25T10:23:00Z",
-      "source": "Bankier.pl",
-      "confirmed_by": 1,
-      "summary": "Rosyjskie władze okupacyjne Krymu ogłosiły w piątek, że uruchomiły ruch samochodowy na uszkodzonym przez wojska Ukrainy moście nad Cieśniną Kerczeńską – podały ukraińskie media z powołaniem na kanały w komunikatorze Telegram."
-    },
-    {
       "title": "Nie tylko drony Bayraktary. Turcja sprzeda Rumunii systemy obrony przed dronami. To jeden z wielu kontraktów jakie zyskuje turecki przemysł obronny w naszym regionie - Forsal.pl",
       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPY1o2NkVtZ1lDcm82b3JDd1NFTUVidVluVU5VTmxENUExc0R6RGNKd3Q2aU9JWktCNzhGTGU1SkVxZ3pkYnoxQ2FCY1REZnR2QjRKTDA3UzJuR2oyS3pDaVBYSlJIRU4zdS1VeHRjWU1YQXM1SXBJeWhnUXUyeHdXWERYLXg3QnIyWmdoX1djT0FHWVdaTDB1RjY0M0praVZpeWNiNW9ENjExRjl1eU5ZUnI5MkJudEF0RFVQZm5qS05Qdi1fMC1OTEh3?oc=5",
       "date": "2026-12-25T09:49:50Z",
@@ -1978,14 +1970,6 @@
       "source": "Money.pl",
       "confirmed_by": 1,
       "summary": "Kurs franka szwajcarskiego - 25.12.2026. W piątek za jednego franka (CHF) trzeba zapłacić 4.7942 zł."
-    },
-    {
-      "title": "Ile kosztuje euro? Kurs euro do złotego PLN/EUR 25.12.2026",
-      "url": "https://www.money.pl/pieniadze/ile-kosztuje-euro-kurs-euro-do-zlotego-pln-eur-25-12-2026-7365339293620704a.html",
-      "date": "2026-12-25T06:02:21Z",
-      "source": "Money.pl",
-      "confirmed_by": 1,
-      "summary": "Kurs euro - 25.12.2026. W piątek za jedno euro (EUR) trzeba zapłacić 4.4283 zł."
     },
     {
       "title": "Zbroją się w obawie przed inwazją Chin. USA dostarczyły nowe myśliwce - Forsal.pl",
@@ -2052,6 +2036,14 @@
       "summary": "Polscy restauratorzy podbijają Nowy Jork pierogami. Jeden dodatek zaskakuje gości Forbes."
     },
     {
+      "title": "Parki handlowe biorą niemal całą nową podaż. Hipermarkety idą w przeciwną stronę",
+      "url": "https://300gospodarka.pl/news/parki-handlowe-biora-niemal-cala-nowa-podaz-hipermarkety-ida-w-przeciwna-strone",
+      "date": "2026-12-23T22:47:17Z",
+      "source": "300Gospodarka",
+      "confirmed_by": 1,
+      "summary": "Parki handlowe odpowiadały w 2026 r. za prawie całą nową podaż powierzchni handlowej w Polsce, a kolejne inwestycje powstawały głównie w mniejszych miejscowościach i na obrzeżach dużych miast. Jednocześnie sieci ograniczały powierzchnię tradycyjnych hipermarketów."
+    },
+    {
       "title": "Komunikat EBI Polkap SA (sfkpolkap): Nałożenie na emitenta kary pieniężnej lub innego środka dyscyplinującego przez Organizatora Alternatywnego Systemu lub nałożeniu sankcji administracyjnej - StockWatch.pl",
       "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQcEc1ZnFqRUVNdGRKUWg1aUtSVUhlTDQ2Rjg3OUF5Q0tMNXk5ZGpRN3NCOGI0Yl9vNERmWVhjaldoVi1Od0M2Qm5hd3VISDJpR0VxZTlCT2ZrZlJ5VzdnNFNxNmlEUGdIemRZekRERFNQdTVRSVlVcFFzTWNsRjJvMXVSOEc4RnIxZXRiUkNRRy1hYlBua1pDblBlTUUyZnVsNEx6N0JkMDRaVmtqQ0YtUS1WOUhpWDdScmJnSTR6VG4zZmRyUGl0QUtVVEUwRlVub3RWZ0JDRUU?oc=5",
       "date": "2026-12-23T20:27:24Z",
@@ -2092,14 +2084,6 @@
       "summary": "Komunikat EBI Dr. Finance SA (drfinance): Powołanie osoby zarządzającej lub nadzorującej StockWatch.pl."
     },
     {
-      "title": "Komunikat EBI Dr. Finance SA (drfinance): Odwołanie lub rezygnacja osoby zarządzającej lub nadzorującej - StockWatch.pl",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQSEU4b2hRc3dfR00tTF9JTzBsMFFVcXNVWldaVzFwU3FEVGdnU2pqVVhGR0QyUTdrYXEzZzJ1aUFQUGc0TmI0aVRxM2k1ZzRabzZnejFCeDU4LV8zU0tIUS1QNkpwNEQwNWJ2cGR3QmwyektwVTFHYnZpNjZWMWI1MGZvaTk2YXQwR1FDMmRWLTNCcVoyclEtZXRKbGpZa3RRQzJBNTVPcDU0eGJ0VGdfMVJnclBDemZnYmRyd0I1SXpPSmsyaE90b25GaEVpN21zRzNDdmZTdw?oc=5",
-      "date": "2026-12-23T18:32:19Z",
-      "source": "StockWatch.pl",
-      "confirmed_by": 1,
-      "summary": "Komunikat EBI Dr. Finance SA (drfinance): Odwołanie lub rezygnacja osoby zarządzającej lub nadzorującej StockWatch.pl."
-    },
-    {
       "title": "IPOPEMA SECURITIES SA (12/2026) Transakcje osób pełniących obowiązki zarządcze - BiznesRadar",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOU0J2bjIwcVpWWDdCRFNQcklfdG9BN0IyS0h1eG1KejNJYkZOYjk1dDZTdldOTUpvcTJ1VjhBSkdhQ3dJSHJ4bzlzWUdGVWtMenllZkJNY01tU0RxSldwdEpRUlgybHUxRmJQSGhTTzdiQVM2dzFUZVdjSVZkMXpUM01zdUhzQ0c1aTlVbkU0R1FhdWoxVXdnQ1ByNjJ1UW5uVDlvY3BmTDI3bktUUzYwZm93?oc=5",
       "date": "2026-12-23T18:17:00Z",
@@ -2124,12 +2108,20 @@
       "summary": "MPAY SA (27/2026) Inne informacje BiznesRadar."
     },
     {
-      "title": "OPONEO.PL SA Raport okresowy kwartalny skonsolidowany 3/2026 QSr - BiznesRadar",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPaXZfVWdnQUVUOEhCd3R6WTBpbVJnS1dvMEJBTWVlZndwY0hBMFFzQUhLcDFBRVFsZHF3NnJaM2lEMTJvb09JUmV6Q3Znbm8zRlB6MjhrOUwxSkZTSnUxem5VOXdZNkpWY2ZrRUcyeVRfM05tVmNHazdSMHdPWkg5SW1lQzZHTlBYazBJeXN4OVljVkZDUUptVFcxMmE2cnExbFE?oc=5",
-      "date": "2026-12-23T17:10:00Z",
-      "source": "Biznesradar",
+      "title": "8 mld zł dla polskiego atomu. Skarb Państwa dokapitalizował PEJ",
+      "url": "https://300gospodarka.pl/news/8-mld-zl-dla-polskiego-atomu-skarb-panstwa-dokapitalizowal-pej",
+      "date": "2026-12-23T16:52:33Z",
+      "source": "300Gospodarka",
       "confirmed_by": 1,
-      "summary": "OPONEO.PL SA Raport okresowy kwartalny skonsolidowany 3/2026 QSr BiznesRadar."
+      "summary": "Polskie Elektrownie Jądrowe (PEJ) otrzymały 8 mld zł w obligacjach skarbowych na realizację pierwszej polskiej elektrowni jądrowej – podało Ministerstwo Energii. Środki zapewnią finansowanie dalszych prac projektowych i inżynieryjnych, a także rozwój infrastruktury na Pomorzu oraz realizację złożonych w 2026 r. zamówień na kluczowe komponenty elektrowni."
+    },
+    {
+      "title": "Dwie trzecie Polaków kupi to pod choinkę. Lider prezentowej listy jeszcze umocnił pozycję",
+      "url": "https://300gospodarka.pl/news/dwie-trzecie-polakow-kupi-to-pod-choinke-lider-prezentowej-listy-jeszcze-umocnil-pozycje",
+      "date": "2026-12-23T14:20:05Z",
+      "source": "300Gospodarka",
+      "confirmed_by": 1,
+      "summary": "Co Polacy kupują jako prezenty na nadchodzące Boże Narodzenie? Najpopularniejsze są zabawki – ich zakup deklaruje dwóch na trzech respondentów. Podarunek dla dziecka jest dla wielu Polaków jednym z najbardziej obligatoryjnych wydatków."
     },
     {
       "title": "„Polska wciąż jest tania”. Dawid Wrona o tym, dlaczego bogaci przestają porównywać Warszawę z Hiszpanią - Forbes",
@@ -2162,14 +2154,6 @@
       "source": "Forbes Polska",
       "confirmed_by": 1,
       "summary": "Można wyjść z dołka, ale lepiej w niego nie wpadać. Grecka lekcja finansów publicznych. - Opinie Forbes."
-    },
-    {
-      "title": "Nie najszybsi, lecz najbardziej wiarygodni wygrają na rynku nieruchomości w erze AI - Forbes",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxONkU5UnBrc1dzOElxX1VqTkRFZE9ubURYenNNLW1uLUJjSmhpa2RFM1VkaGl2SU9paEV5ekU2eWQxQ0psUGVGU19JbTlJYXRjVkV6R3NYTGV1M3FFalZib2pEWEVsS181MlZvejU4ZTlsLS12NkFEb2xaZzhfd0wzVWxILWM2eGdUcDNnMm5MY3Z1QjYycnNNTkpZY2F2SC1FUjdvSzc0bFJqZzlyTTBGdXRpQ2ZMQ3M?oc=5",
-      "date": "2026-12-23T11:46:01Z",
-      "source": "Forbes Polska",
-      "confirmed_by": 1,
-      "summary": "Nie najszybsi, lecz najbardziej wiarygodni wygrają na rynku nieruchomości w erze AI Forbes."
     },
     {
       "title": "Prezydent podpisał ustawę o mrożeniu cen gazu. Koszty poniesie Orlen",
@@ -2210,6 +2194,22 @@
       "source": "Strefa Inwestorów",
       "confirmed_by": 1,
       "summary": "Środa z Siłą Relatywną (SzSR): 23 grudnia 2026 r. Piotr Kwestarz śr., 23.12.2026 Treść Zapraszam do lektury kolejnego wpisu z cyklu Środy z Siłą Relatywną (SzSR). Środa z Siłą Relatywną (SzSR): 23 grudnia 2026 r."
+    },
+    {
+      "title": "Polskie mięso ma mocną pozycję w UE, ale dotychczasowa przewaga zaczyna znikać",
+      "url": "https://300gospodarka.pl/news/748164",
+      "date": "2026-12-22T22:37:39Z",
+      "source": "300Gospodarka",
+      "confirmed_by": 1,
+      "summary": "Polska branża mięsna odpowiada za ponad 30 proc. wartości sprzedanej produkcji żywności i ponad 20 proc. eksportu tego sektora."
+    },
+    {
+      "title": "Polityczne podziały przenoszą się do domów i miejsc pracy. Polacy rezygnują z dyskusji",
+      "url": "https://300gospodarka.pl/news/polityczne-podzialy-przenosza-sie-do-domow-i-miejsc-pracy-polacy-rezygnuja-z-dyskusji",
+      "date": "2026-12-22T22:11:44Z",
+      "source": "300Gospodarka",
+      "confirmed_by": 1,
+      "summary": "Polityka staje się tematem tabu w polskich domach i miejscach pracy. Aż 55 proc. Polaków unika rozmów o polityce ze współpracownikami, a 51 proc."
     }
   ],
   "critical_alerts": [
