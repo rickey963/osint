@@ -1,6 +1,14 @@
 {
-  "last_updated": "2026-12-26T13:12:13Z",
+  "last_updated": "2026-12-26T13:12:59Z",
   "poland": [
+    {
+      "title": "Polacy zapytani o wyjście z Unii Europejskiej. Najnowszy sondaż",
+      "url": "https://www.polsatnews.pl/wiadomosc/2026-12-26/polacy-zapytani-o-wyjscie-z-unii-europejskiej-najnowszy-sondaz/",
+      "date": "2026-12-26T13:10:00Z",
+      "source": "Polsat News",
+      "confirmed_by": 1,
+      "summary": "Ponad 74 proc. Polaków zagłosowałoby za pozostaniem w Unii Europejskiej, gdyby w najbliższą niedzielę odbyło się referendum w tej sprawie - wynika z najnowszego sondażu United Surveys by IBRiS dla Wirtualnej Polski. Co piąty ankietowany opowiedziałby się za opuszczeniem wspólnoty."
+    },
     {
       "title": "Szef MON: Rosyjski Ił-20 przechwycony nad Bałtykiem. Poderwano myśliwce",
       "url": "https://wiadomosci.gazeta.pl/polska/7,198072,33194427,szef-mon-rosyjski-il-20-przechwycony-nad-baltykiem-poderwano.html?utm_source=RSS&utm_medium=RSS&utm_campaign=10199882",
@@ -208,14 +216,6 @@
       "source": "Polsat News",
       "confirmed_by": 1,
       "summary": "Święta minęły, a pod choinką znalazł się podarek, który nie trafił w gust? Możliwość zwrotu zależy przede wszystkim od tego, gdzie go kupiono. Przepisy chronią kupujących tylko w części przypadków, a i wtedy obowiązują terminy oraz wyjątki."
-    },
-    {
-      "title": "Msza święta ze Świątyni Opatrzności Bożej. Transmisja na żywo",
-      "url": "https://www.polsatnews.pl/wiadomosc/2026-12-26/msza-swieta-ze-swiatyni-opatrznosci-bozej-transmisja-na-zywo/",
-      "date": "2026-12-26T07:21:00Z",
-      "source": "Polsat News",
-      "confirmed_by": 1,
-      "summary": "Zapraszamy na transmisję mszy świętej w drugi dzień Bożego Narodzenia na polsatnews.pl i w Polsat News. Nabożeństwo odprawione zostanie w warszawskiej Świątyni Opatrzności Bożej. Początek o godz."
     },
     {
       "title": "Koniec 48-godzinnego świątecznego zawieszeni broni. Rosjanie zaatakowali Kijów. Co najmniej 11 osób rannych",
@@ -766,20 +766,20 @@
   ],
   "world_politics": [
     {
-      "title": "Russia Hammers Kyiv After Christmas Cease-Fire Ends",
-      "url": "https://www.nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html",
-      "date": "2026-12-26T13:11:01Z",
-      "source": "The New York Times",
-      "confirmed_by": 1,
-      "summary": "The truce, negotiated by the Trump administration, was the first of three planned for the holiday season."
-    },
-    {
       "title": "Thousands Set to Heed Netanyahu’s Call for New Antigovernment Rally in Israel",
       "url": "https://www.nytimes.com/2026/12/26/world/middleeast/israel-protests-netanyahu-eisenkot.html",
       "date": "2026-12-26T11:49:48Z",
       "source": "The New York Times",
       "confirmed_by": 1,
       "summary": "Right-wing supporters of Benjamin Netanyahu, the former prime minister, were expected to protest in Tel Aviv on Saturday. Previous rallies have devolved into violence and anti-Arab attacks."
+    },
+    {
+      "title": "Russia Hammers Kyiv After Christmas Cease-Fire Ends",
+      "url": "https://www.nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html",
+      "date": "2026-12-26T11:36:11Z",
+      "source": "The New York Times",
+      "confirmed_by": 1,
+      "summary": "The truce, negotiated by the Trump administration, was the first of three planned for the holiday season."
     },
     {
       "title": "Good Advice",
