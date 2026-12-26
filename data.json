@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-26T00:52:01Z",
+  "last_updated": "2026-12-26T00:57:02Z",
   "poland": [
     {
       "title": "Dramatyczny wypadek w Krzczonowie. Prokurator ujawnia nowe szczegóły",
@@ -886,6 +886,14 @@
       "summary": "On Saturday night, the Rev. Guilherme Guimarães Peixoto is often moving the dance floor. On Sunday morning, he’s in the pulpit."
     },
     {
+      "title": "Trump says he will sign a bill curbing China’s access to advanced US computing chips - AP News",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPek9vODFCTnNNb2FWZndmMFdiVGVpUm53R084UmxVenREaXNLZlQ3TDF4ODlIOVVhck5UNU95c2dRWUdNcmNNYTZLclU2aGxKSEtCVmhwczJoSDVjUENpekRwLXY3SWtRenRmbUcxSVpOWDRoSnFhQjJiYTFzVEFhdlY3ZnkzVzNnUVpXMUxKdWxOUnVyRUtTVnhQVHVIZw?oc=5",
+      "date": "2026-12-25T08:08:00Z",
+      "source": "Associated Press",
+      "confirmed_by": 1,
+      "summary": "Trump says he will sign a bill curbing China’s access to advanced US computing chips AP News."
+    },
+    {
       "title": "Japan Will Pay 50 Percent More for U.S. Troop Presence",
       "url": "https://www.nytimes.com/2026/12/25/world/asia/japan-us-american-military-troops.html",
       "date": "2026-12-25T06:48:42Z",
@@ -996,17 +1004,17 @@
       "source": "Associated Press",
       "confirmed_by": 1,
       "summary": "Attacks hit Gaza and Saudi Arabia, Beirut's Christmas tree is replaced, and other Mideast news AP News."
-    },
-    {
-      "title": "Workers embrace ‘loud working’ to boost visibility as job security fears rise - AP News",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNVE1RTXkwb0RQTlRObFlGaVduUEM2Z2VuZ204U0s3aFJMb3ZoanRZZWhGOUtrb2F3Qm4wZVVUYUZnVnZaX1NyVnVYVGJUaklKWU9odU41Qm1kZi1mLVlVY0NaNlI2VUhsaTUxdEYtVlFKRWtkdC0wTjRUTVdwb3NObTJyc2ZOTFVYNkI3ekczUVdlZ0xwd09YUFVyZGVyQzdEdWNDTExJN3dpRXRuMmpKQg?oc=5",
-      "date": "2026-12-24T12:00:00Z",
-      "source": "Associated Press",
-      "confirmed_by": 1,
-      "summary": "Workers embrace ‘loud working’ to boost visibility as job security fears rise AP News."
     }
   ],
   "technology": [
+    {
+      "title": "Evil Attractor States in LLMs",
+      "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
+      "date": "2026-12-25T23:17:07Z",
+      "source": "Hacker News",
+      "confirmed_by": 1,
+      "summary": "Article URL: https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms Comments URL: https://news.ycombinator.com/item?id=51054983 Points: 4 # Comments: 1."
+    },
     {
       "title": "A researcher says Opus silently removed protein sequences from mutation SFT data while developing a protein reasoning model, apparently over biosafety concerns (Fang Wu/@wufang40615703)",
       "url": "https://www.techmeme.com/261225/p14#a261225p14",
@@ -1021,7 +1029,7 @@
       "date": "2026-12-25T22:34:07Z",
       "source": "Hacker News",
       "confirmed_by": 2,
-      "summary": "Article URL: https://spectrum.ieee.org/ieee-150-years-telephone Comments URL: https://news.ycombinator.com/item?id=51054657 Points: 35 # Comments: 6."
+      "summary": "Article URL: https://spectrum.ieee.org/ieee-150-years-telephone Comments URL: https://news.ycombinator.com/item?id=51054657 Points: 39 # Comments: 7."
     },
     {
       "title": "End of an Era",
@@ -1029,15 +1037,7 @@
       "date": "2026-12-25T21:29:57Z",
       "source": "Hacker News",
       "confirmed_by": 1,
-      "summary": "Article URL: https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era Comments URL: https://news.ycombinator.com/item?id=51054158 Points: 110 # Comments: 79."
-    },
-    {
-      "title": "Show HN: Zr – Ruby compiler written in Ruby",
-      "url": "https://github.com/ryanseys/zr",
-      "date": "2026-12-25T21:17:37Z",
-      "source": "Hacker News",
-      "confirmed_by": 1,
-      "summary": "In typical Ruby Christmas spirit, I’m sharing a Ruby compiler I built (with AI) that compiles Ruby to native binaries generating arm64 assembly code directly from Ruby code. You can create Mach-O binaries directly from Ruby without any C compiler necessary. Zr is self-hosting so the zr binary can compile itself from Ruby source to the same bytes."
+      "summary": "Article URL: https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era Comments URL: https://news.ycombinator.com/item?id=51054158 Points: 120 # Comments: 94."
     },
     {
       "title": "New US chip export controls could delay Xi Jinping's strategy of world domination via techno-industrial supremacy, lowering the risk of a Taiwan invasion (Noah Smith/Noahpinion)",
@@ -1053,7 +1053,7 @@
       "date": "2026-12-25T20:44:57Z",
       "source": "Hacker News",
       "confirmed_by": 1,
-      "summary": "Article URL: https://heartofthelake.art/ Comments URL: https://news.ycombinator.com/item?id=51053701 Points: 33 # Comments: 30."
+      "summary": "Article URL: https://heartofthelake.art/ Comments URL: https://news.ycombinator.com/item?id=51053701 Points: 34 # Comments: 32."
     },
     {
       "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
@@ -1061,7 +1061,7 @@
       "date": "2026-12-25T20:26:59Z",
       "source": "Hacker News",
       "confirmed_by": 1,
-      "summary": "Article URL: https://github.com/daedlock/hyperbox Comments URL: https://news.ycombinator.com/item?id=51053511 Points: 96 # Comments: 40."
+      "summary": "Article URL: https://github.com/daedlock/hyperbox Comments URL: https://news.ycombinator.com/item?id=51053511 Points: 100 # Comments: 46."
     },
     {
       "title": "I Built a Ruby Compiler",
@@ -1069,7 +1069,7 @@
       "date": "2026-12-25T20:05:39Z",
       "source": "Hacker News",
       "confirmed_by": 1,
-      "summary": "Article URL: https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/ Comments URL: https://news.ycombinator.com/item?id=51053272 Points: 80 # Comments: 51."
+      "summary": "Article URL: https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/ Comments URL: https://news.ycombinator.com/item?id=51053272 Points: 83 # Comments: 52."
     },
     {
       "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
@@ -1077,7 +1077,15 @@
       "date": "2026-12-25T19:58:31Z",
       "source": "Hacker News",
       "confirmed_by": 1,
-      "summary": "Article URL: https://twitter.com/_sholtodouglas/status/2136543791209455758 Comments URL: https://news.ycombinator.com/item?id=51053188 Points: 170 # Comments: 107."
+      "summary": "Article URL: https://twitter.com/_sholtodouglas/status/2136543791209455758 Comments URL: https://news.ycombinator.com/item?id=51053188 Points: 178 # Comments: 112."
+    },
+    {
+      "title": "Ask HN: What fiction books have you been reading in 2026?",
+      "url": "https://news.ycombinator.com/item?id=51053147",
+      "date": "2026-12-25T19:53:20Z",
+      "source": "Hacker News",
+      "confirmed_by": 1,
+      "summary": "Other book threads lean heavily, almost exclusively, towards non-fiction. However I'm interested in fiction novels hackers are reading. Whether they be ancient classics, 19th century authors, recently published novels, serious literary works or lighthearted fun summer readings."
     },
     {
       "title": "Google finds a year-old backdoor in Linux utility Anacron that lets local attackers gain root access; it shipped in pre-release Debian and stable Ubuntu 26.10 (Lawrence Abrams/BleepingComputer)",
@@ -1166,14 +1174,6 @@
       "source": "Techmeme",
       "confirmed_by": 1,
       "summary": "The Information: Sources: the Frontier Model Forum is coordinating AI firms' compliance with Trump's voluntary safety accord, retaining outside counsel to formalize its work &mdash; Months after the White House abandoned an effort to create a self-regulatory organization for the AI industry to develop safety standards &hellip;."
-    },
-    {
-      "title": "AI recording device maker Plaud raised a $73M Series A from investors including Vertex and Carbide at a $1B valuation; it has 3M users and 8K business customers (Aaron Mok/Inc)",
-      "url": "https://www.techmeme.com/261225/p6#a261225p6",
-      "date": "2026-12-25T11:50:00Z",
-      "source": "Techmeme",
-      "confirmed_by": 1,
-      "summary": "Aaron Mok / Inc: AI recording device maker Plaud raised a $73M Series A from investors including Vertex and Carbide at a $1B valuation; it has 3M users and 8K business customers &mdash; Exclusive: Plaud has raised a $73 million series A. Can its hardware-first approach compete with apps like Granola?"
     },
     {
       "title": "Ethernet po kablu koncentrycznym. Opcja sieciowa o której warto wiedzieć",
@@ -1304,20 +1304,20 @@
       "summary": "Odinstalowanie programu w systemie Windows 11 nie zawsze oznacza usunięcie wszystkich związanych z nim plików. Pozostałości mogą zajmować miejsce na dysku, a zapisane ustawienia utrudniać ponowną instalację. Zobacz, gdzie ich szukać i jak bezpiecznie się ich pozbyć."
     },
     {
-      "title": "Komputer ze starego klimatyzatora. Brzmi idiotycznie, a jednak to prawda",
-      "url": "https://spidersweb.pl/2026/12/komputer-gamingowy-z-klimatyzatora.html",
-      "date": "2026-12-25T09:00:00Z",
-      "source": "Spider's Web",
-      "confirmed_by": 1,
-      "summary": "Komputer ze starego klimatyzatora. Brzmi idiotycznie, a jednak to prawda."
-    },
-    {
       "title": "Wyglądają jak sneakersy sprzed dekad. W środku kryje się współczesna technologia",
       "url": "https://spidersweb.pl/2026/12/jak-sneakersy-sprzed-dekad-wspolczesna-technologia.html",
       "date": "2026-12-25T09:00:00Z",
       "source": "Spider's Web",
       "confirmed_by": 1,
       "summary": "Wyglądają jak sneakersy sprzed dekad. W środku kryje się współczesna technologia."
+    },
+    {
+      "title": "Komputer ze starego klimatyzatora. Brzmi idiotycznie, a jednak to prawda",
+      "url": "https://spidersweb.pl/2026/12/komputer-gamingowy-z-klimatyzatora.html",
+      "date": "2026-12-25T09:00:00Z",
+      "source": "Spider's Web",
+      "confirmed_by": 1,
+      "summary": "Komputer ze starego klimatyzatora. Brzmi idiotycznie, a jednak to prawda."
     },
     {
       "title": "Wyciągnąłem z szafy 10-letniego laptopa zamiast kupować Apple TV. Jest idealny na trenażer",
@@ -1972,6 +1972,14 @@
       "summary": "Nie tylko drony Bayraktary. Turcja sprzeda Rumunii systemy obrony przed dronami. To jeden z wielu kontraktów jakie zyskuje turecki przemysł obronny w naszym regionie Forsal.pl."
     },
     {
+      "title": "Banki i komunikatory zmieniają zabezpieczenia. Wymusiły to nowe odkrycia AI",
+      "url": "https://www.bankier.pl/wiadomosc/banki-i-komunikatory-zmieniaja-zabezpieczenia-wymusily-to-nowe-odkrycia-ai-9243969.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+      "date": "2026-12-25T09:00:00Z",
+      "source": "Bankier.pl",
+      "confirmed_by": 1,
+      "summary": "Globalnie banki, przechodzą na mechanizmy kryptografii postkwantowej; technologia już istnieje, potrzebna jest tylko wola organizacji na ich wdrożenie - uważa ekspert EY Andrzej Kaczmarczyk. Spodziewa się, że w Polsce przyspieszenie w tej kwestii nastąpi w połowie 2027 r."
+    },
+    {
       "title": "Rynek nieruchomości w 2027 roku. Klientów nie brakuje, ale budowa mieszkań drożeje - Forsal.pl",
       "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNT181YjNHckc5WmhuamdkQ0FnSzZvV09qbG9rNkV5aTdFSXhNN0JYcW1LRFI4LUFIX2Q2Zm1BcVdhT1czM0RWRFkwQnRidG1UNk5qN3c2MHNZX0V0Si1YazNyS29hbUpQMWd3UzNMWkFhZkx2Rk5MQ2VwZkNmNkpxSXBBYTMxamdjbVJJYjN2cUZDM0thTEtUQ0dUX1BRVzl6djhfcXhSVzZ3cjV6SWszVl9vZkZHZnpUdXlrZlVyOGRZZ3JFRjZnelZybmdETXZvd3N2Wmw2anVhNER6TXRvZA?oc=5",
       "date": "2026-12-25T08:00:00Z",
@@ -2012,6 +2020,14 @@
       "summary": "Kurs franka szwajcarskiego - 25.12.2026. W piątek za jednego franka (CHF) trzeba zapłacić 4.7942 zł."
     },
     {
+      "title": "Ile kosztuje euro? Kurs euro do złotego PLN/EUR 25.12.2026",
+      "url": "https://www.money.pl/pieniadze/ile-kosztuje-euro-kurs-euro-do-zlotego-pln-eur-25-12-2026-7365339293620704a.html",
+      "date": "2026-12-25T06:02:21Z",
+      "source": "Money.pl",
+      "confirmed_by": 1,
+      "summary": "Kurs euro - 25.12.2026. W piątek za jedno euro (EUR) trzeba zapłacić 4.4283 zł."
+    },
+    {
       "title": "Zbroją się w obawie przed inwazją Chin. USA dostarczyły nowe myśliwce - Forsal.pl",
       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNVUxMdmhRb2RWRDFuOTAyYUpSVDZVR2Q3ckx4Z3dHbjJsbHNDTUdmaWFsQzJPUnVNU3VwejR1QXpDY0ZyaHlJNGtIdW1naGw0Nm5tdHFOTDRPb29weFd0d3gybDZkX0xYRk1XeHh0MXc2Qk53TFI3aDg1cW1CTGROZ3NzNGNpcnJBeFRrWVpaX0hqMVdpbm1qLTJoSWEzVF80NVYtNGRHR0ZfOEEzMExfYnBOSHp4ZTdOSkYwX29pM0lva3RUbUw1a01n?oc=5",
       "date": "2026-12-25T05:35:30Z",
@@ -2026,6 +2042,14 @@
       "source": "Forsal.pl",
       "confirmed_by": 1,
       "summary": "Na terenie całej Polski obowiązuje drugi stopień alarmowy. Co to oznacza? Forsal.pl."
+    },
+    {
+      "title": "Gospodarka - Forsal.pl",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9uNk85bnQzWV92V3N0cGpLeWtlVGlBWjNLYWowTmtUVHNUMFU5UmpKdlo3ZjV1cloyWEl4SG5Ob3lmMlRwUjZIWDY3ai1qeEIxeHoyVm9XampIaVIwdHFhMw?oc=5",
+      "date": "2026-12-25T04:42:39Z",
+      "source": "Forsal.pl",
+      "confirmed_by": 1,
+      "summary": "Gospodarka Forsal.pl."
     },
     {
       "title": "„Desperacko skalowałam firmę”. Ola Budzyńska w pierwszym wywiadzie od upadku „imperium Pani Swojego Czasu” - Forbes",
@@ -2050,6 +2074,14 @@
       "source": "Forbes Polska",
       "confirmed_by": 1,
       "summary": "Polscy restauratorzy podbijają Nowy Jork pierogami. Jeden dodatek zaskakuje gości Forbes."
+    },
+    {
+      "title": "Parki handlowe biorą niemal całą nową podaż. Hipermarkety idą w przeciwną stronę",
+      "url": "https://300gospodarka.pl/news/parki-handlowe-biora-niemal-cala-nowa-podaz-hipermarkety-ida-w-przeciwna-strone",
+      "date": "2026-12-23T22:47:17Z",
+      "source": "300Gospodarka",
+      "confirmed_by": 1,
+      "summary": "Parki handlowe odpowiadały w 2026 r. za prawie całą nową podaż powierzchni handlowej w Polsce, a kolejne inwestycje powstawały głównie w mniejszych miejscowościach i na obrzeżach dużych miast. Jednocześnie sieci ograniczały powierzchnię tradycyjnych hipermarketów."
     },
     {
       "title": "Komunikat EBI Polkap SA (sfkpolkap): Nałożenie na emitenta kary pieniężnej lub innego środka dyscyplinującego przez Organizatora Alternatywnego Systemu lub nałożeniu sankcji administracyjnej - StockWatch.pl",
@@ -2108,12 +2140,12 @@
       "summary": "MPAY SA (27/2026) Inne informacje BiznesRadar."
     },
     {
-      "title": "OPONEO.PL SA Raport okresowy kwartalny skonsolidowany 3/2026 QSr - BiznesRadar",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPaXZfVWdnQUVUOEhCd3R6WTBpbVJnS1dvMEJBTWVlZndwY0hBMFFzQUhLcDFBRVFsZHF3NnJaM2lEMTJvb09JUmV6Q3Znbm8zRlB6MjhrOUwxSkZTSnUxem5VOXdZNkpWY2ZrRUcyeVRfM05tVmNHazdSMHdPWkg5SW1lQzZHTlBYazBJeXN4OVljVkZDUUptVFcxMmE2cnExbFE?oc=5",
-      "date": "2026-12-23T17:10:00Z",
-      "source": "Biznesradar",
+      "title": "8 mld zł dla polskiego atomu. Skarb Państwa dokapitalizował PEJ",
+      "url": "https://300gospodarka.pl/news/8-mld-zl-dla-polskiego-atomu-skarb-panstwa-dokapitalizowal-pej",
+      "date": "2026-12-23T16:52:33Z",
+      "source": "300Gospodarka",
       "confirmed_by": 1,
-      "summary": "OPONEO.PL SA Raport okresowy kwartalny skonsolidowany 3/2026 QSr BiznesRadar."
+      "summary": "Polskie Elektrownie Jądrowe (PEJ) otrzymały 8 mld zł w obligacjach skarbowych na realizację pierwszej polskiej elektrowni jądrowej – podało Ministerstwo Energii. Środki zapewnią finansowanie dalszych prac projektowych i inżynieryjnych, a także rozwój infrastruktury na Pomorzu oraz realizację złożonych w 2026 r. zamówień na kluczowe komponenty elektrowni."
     },
     {
       "title": "ASTARTA HOLDING PLC (20/2026) Completion of divestment of farming asset - BiznesRadar",
@@ -2140,20 +2172,28 @@
       "summary": "Notowania CRQ (CRQUANTUM) BiznesRadar."
     },
     {
+      "title": "Notowania KTY (KETY) - BiznesRadar",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB1Y1RKUFJpX2lGTjNKTWtVVHpiWTlOOWtNYUo2c2NZdjBZb00yei1GdXBBTDU0aldoY3d6RVY2Y1ZIOUdOV3B0enQ4MVRFWnhlb0VZ?oc=5",
+      "date": "2026-12-23T16:02:13Z",
+      "source": "Biznesradar",
+      "confirmed_by": 1,
+      "summary": "Notowania KTY (KETY) BiznesRadar."
+    },
+    {
+      "title": "Dwie trzecie Polaków kupi to pod choinkę. Lider prezentowej listy jeszcze umocnił pozycję",
+      "url": "https://300gospodarka.pl/news/dwie-trzecie-polakow-kupi-to-pod-choinke-lider-prezentowej-listy-jeszcze-umocnil-pozycje",
+      "date": "2026-12-23T14:20:05Z",
+      "source": "300Gospodarka",
+      "confirmed_by": 1,
+      "summary": "Co Polacy kupują jako prezenty na nadchodzące Boże Narodzenie? Najpopularniejsze są zabawki – ich zakup deklaruje dwóch na trzech respondentów. Podarunek dla dziecka jest dla wielu Polaków jednym z najbardziej obligatoryjnych wydatków."
+    },
+    {
       "title": "„Polska wciąż jest tania”. Dawid Wrona o tym, dlaczego bogaci przestają porównywać Warszawę z Hiszpanią - Forbes",
       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNZl9DR3BhNkduQjdINXdPZ1JfTDhGYnl2ZWlxeFRrNU5oMURsMnlFU01zajJGT2VXWEVsdDhfMkNiNWZSSl9YTkJhNTRWT0JEVjRGMW1FSV8ybmphM1hDUm5Ed0ExcW1JaldlVFlETHA2YXpPSGo2MFdaVnhaeXl5TF9nVlhuaWRJa09MVWN2OXMzcVNBS1hoOGlMemthMzZJZWdIdGZkNFRIVVlkWEtfX1pQOVRvUG1vLUk4eFNoRDFBSEpDMGc?oc=5",
       "date": "2026-12-23T14:00:00Z",
       "source": "Forbes Polska",
       "confirmed_by": 1,
       "summary": "„Polska wciąż jest tania”. Dawid Wrona o tym, dlaczego bogaci przestają porównywać Warszawę z Hiszpanią Forbes."
-    },
-    {
-      "title": "Synektik z najwyższą w historii dywidendą. Zarząd zapowiada dalszy wzrost wypłat",
-      "url": "https://strefainwestorow.pl/dywidendy/synektik-dywidenda-2027",
-      "date": "2026-12-23T12:14:00Z",
-      "source": "Strefa Inwestorów",
-      "confirmed_by": 1,
-      "summary": "Synektik z najwyższą w historii dywidendą. Zarząd zapowiada dalszy wzrost wypłat Piotr Kwestarz śr., 23.12.2026 Kanał Strefa Inwestorów spółki dywidendowe Treść Zarząd Synektika zamierza przeznaczyć na dywidendę 102,3 mln zł, czyli o 12% więcej niż rok wcześniej. Jeśli akcjonariusze poprą propozycję, wypłata na akcję wzrośnie piąty raz z rzędu i będzie rekordowa."
     },
     {
       "title": "Podlasie chce produkować bezpieczeństwo. Obronność ma być nowym motorem - Inwestowanie - Forbes",
@@ -2170,46 +2210,6 @@
       "source": "Forbes Polska",
       "confirmed_by": 1,
       "summary": "Można wyjść z dołka, ale lepiej w niego nie wpadać. Grecka lekcja finansów publicznych. - Opinie Forbes."
-    },
-    {
-      "title": "Prezydent podpisał ustawę o mrożeniu cen gazu. Koszty poniesie Orlen",
-      "url": "https://strefainwestorow.pl/w-zielonej-strefie/paliwa-i-surowce/mrozenie-cen-gazu-orlen",
-      "date": "2026-12-23T10:42:33Z",
-      "source": "Strefa Inwestorów",
-      "confirmed_by": 1,
-      "summary": "Prezydent podpisał ustawę o mrożeniu cen gazu. Koszty poniesie Orlen Piotr Maciążek śr., 23.12.2026 Kanał W Zielonej Strefie notowania orlen mrożenie cen gazu orlen Treść Ustawa podpisana przez prezydenta przewiduje ustalenie maksymalnej ceny gazu dla odbiorców chronionych na poziomie 197,29 zł/MWh, a ciężar finansowania mechanizmu mrożenia cen spocznie na Orlenie.Obszar – ceny gazu w 2027 r. i ochrona odbiorców taryfowychUstawa z dnia 3 grudnia 2026 r."
-    },
-    {
-      "title": "Lokale bez partycypacji i niższy czynsz dla emerytów. Rząd odsłania nowy etap strategii mieszkaniowej",
-      "url": "https://strefainwestorow.pl/nieruchomosci/strategia-ustawa-mieszkania-socjalne-tbs-sim",
-      "date": "2026-12-23T07:30:00Z",
-      "source": "Strefa Inwestorów",
-      "confirmed_by": 1,
-      "summary": "Lokale bez partycypacji i niższy czynsz dla emerytów. Rząd odsłania nowy etap strategii mieszkaniowej Wioletta Hass śr., 23.12.2026 Kanał Strefa Inwestorów mieszkania społeczne TBS SIM partycypacja najem strategia mieszkaniowa Ministerstwo Rozwoju i Technologii Treść Nawet 400 tys. mieszkań na wynajem z przystępnym czynszem w ciągu 10 lat i inwestycje warte 200 mld zł."
-    },
-    {
-      "title": "Regulacje MiCA do korekty. Co może się zmienić po konsultacji Brukseli z sektorem kryptowalut?",
-      "url": "https://strefainwestorow.pl/kryptowaluty/komisja-europejska-mica-konsultacje",
-      "date": "2026-12-23T07:00:00Z",
-      "source": "Strefa Inwestorów",
-      "confirmed_by": 1,
-      "summary": "Regulacje MiCA do korekty. Co może się zmienić po konsultacji Brukseli z sektorem kryptowalut? Michał Partyka śr., 23.12.2026 Kanał Strefa Inwestorów alert europejski kryptowaluty rynek kryptowalut stablecoiny DeFi tokenizacja Komisja Europejska instrumenty finansowe MICA Treść Komisja Europejska opublikowała wyniki konsultacji dotyczących przeglądu rozporządzenia MiCA."
-    },
-    {
-      "title": "Premiery gier spółek z GPW w 2027 roku. Kto powalczy o hit, a kto stawia wszystko na jedną kartę?",
-      "url": "https://strefainwestorow.pl/gaming/gaming-gpw-premiery-gry-2027",
-      "date": "2026-12-23T06:48:48Z",
-      "source": "Strefa Inwestorów",
-      "confirmed_by": 1,
-      "summary": "Premiery gier spółek z GPW w 2027 roku. Kto powalczy o hit, a kto stawia wszystko na jedną kartę? Seb Seb śr., 23.12.2026 Kanał Strefa Inwestorów gaming GPW premiery gry 2027 CD Projekt Wiedźmin Pieśni Przeszłości CI Games Lords of the Fallen II PlayWay Car Mechanic Simulator Treść “Wiedźmin 4” najwcześniej w 2028 roku?"
-    },
-    {
-      "title": "Środa z Siłą Relatywną (SzSR): 23 grudnia 2026 r.",
-      "url": "https://strefainwestorow.pl/blog/sroda-z-sila-relatywna/sroda-z-sila-relatywna-szsr-23-grudnia-2026-r",
-      "date": "2026-12-23T06:00:00Z",
-      "source": "Strefa Inwestorów",
-      "confirmed_by": 1,
-      "summary": "Środa z Siłą Relatywną (SzSR): 23 grudnia 2026 r. Piotr Kwestarz śr., 23.12.2026 Treść Zapraszam do lektury kolejnego wpisu z cyklu Środy z Siłą Relatywną (SzSR). Środa z Siłą Relatywną (SzSR): 23 grudnia 2026 r."
     }
   ],
   "critical_alerts": [
