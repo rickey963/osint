@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-26T02:21:39Z",
+  "last_updated": "2026-12-26T02:22:30Z",
   "poland": [
     {
       "title": "- Polska Agencja Prasowa SA",
@@ -1024,12 +1024,20 @@
       "summary": "Why is Tesla allowed to install this Grok Bot stuff into my car during car software upgrades? They make it opt out also, with dark patterns to find out how to fully opt out. This should be illegal."
     },
     {
+      "title": "Thin NbP wires outperform copper in computer chips – ASM International",
+      "url": "https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/",
+      "date": "2026-12-26T00:39:14Z",
+      "source": "Hacker News",
+      "confirmed_by": 1,
+      "summary": "Article URL: https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/ Comments URL: https://news.ycombinator.com/item?id=51055742 Points: 5 # Comments: 0."
+    },
+    {
       "title": "Dolphin Progress Release 2612",
       "url": "https://dolphin-emu.org/blog/2026/12/25/dolphin-progress-report-release-2612/",
       "date": "2026-12-26T00:37:41Z",
       "source": "Hacker News",
       "confirmed_by": 1,
-      "summary": "Article URL: https://dolphin-emu.org/blog/2026/12/25/dolphin-progress-report-release-2612/ Comments URL: https://news.ycombinator.com/item?id=51055724 Points: 15 # Comments: 3."
+      "summary": "Article URL: https://dolphin-emu.org/blog/2026/12/25/dolphin-progress-report-release-2612/ Comments URL: https://news.ycombinator.com/item?id=51055724 Points: 32 # Comments: 5."
     },
     {
       "title": "Bash is the only tool a coding agent needs",
@@ -1037,7 +1045,7 @@
       "date": "2026-12-26T00:25:10Z",
       "source": "Hacker News",
       "confirmed_by": 1,
-      "summary": "Article URL: https://ytimesy.com/blog/bash-only Comments URL: https://news.ycombinator.com/item?id=51055600 Points: 51 # Comments: 36."
+      "summary": "Article URL: https://ytimesy.com/blog/bash-only Comments URL: https://news.ycombinator.com/item?id=51055600 Points: 61 # Comments: 49."
     },
     {
       "title": "Hardening Neural Networks for Space",
@@ -1053,7 +1061,7 @@
       "date": "2026-12-25T23:17:07Z",
       "source": "Hacker News",
       "confirmed_by": 1,
-      "summary": "Article URL: https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms Comments URL: https://news.ycombinator.com/item?id=51054983 Points: 58 # Comments: 18."
+      "summary": "Article URL: https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms Comments URL: https://news.ycombinator.com/item?id=51054983 Points: 67 # Comments: 26."
     },
     {
       "title": "A researcher says Opus silently removed protein sequences from mutation SFT data while developing a protein reasoning model, apparently over biosafety concerns (Fang Wu/@wufang40615703)",
@@ -1069,7 +1077,7 @@
       "date": "2026-12-25T22:34:07Z",
       "source": "Hacker News",
       "confirmed_by": 2,
-      "summary": "Article URL: https://spectrum.ieee.org/ieee-150-years-telephone Comments URL: https://news.ycombinator.com/item?id=51054657 Points: 51 # Comments: 13."
+      "summary": "Article URL: https://spectrum.ieee.org/ieee-150-years-telephone Comments URL: https://news.ycombinator.com/item?id=51054657 Points: 52 # Comments: 13."
     },
     {
       "title": "New US chip export controls could delay Xi Jinping's strategy of world domination via techno-industrial supremacy, lowering the risk of a Taiwan invasion (Noah Smith/Noahpinion)",
@@ -1078,14 +1086,6 @@
       "source": "Techmeme",
       "confirmed_by": 1,
       "summary": "Noah Smith / Noahpinion: New US chip export controls could delay Xi Jinping's strategy of world domination via techno-industrial supremacy, lowering the risk of a Taiwan invasion &mdash; You rarely see Congress pass anything unanimously. But both the House and the Senate passed a new raft of export control measures &hellip;."
-    },
-    {
-      "title": "Recreation of the EIM-1 wedding alignment incident",
-      "url": "https://heartofthelake.art/",
-      "date": "2026-12-25T20:44:57Z",
-      "source": "Hacker News",
-      "confirmed_by": 1,
-      "summary": "Article URL: https://heartofthelake.art/ Comments URL: https://news.ycombinator.com/item?id=51053701 Points: 44 # Comments: 39."
     },
     {
       "title": "Google finds a year-old backdoor in Linux utility Anacron that lets local attackers gain root access; it shipped in pre-release Debian and stable Ubuntu 26.10 (Lawrence Abrams/BleepingComputer)",
