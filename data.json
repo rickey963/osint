@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-26T11:10:23Z",
+  "last_updated": "2026-12-26T11:15:37Z",
   "poland": [
     {
       "title": "Didżej, nauczycielka, przewodnik. Członkowie rodzin królewskich marzyli o zwyczajnych zawodach",
@@ -114,7 +114,7 @@
       "summary": "Pasażerowie statku wycieczkowego zauważyli u wybrzeży Kuby amerykański okręt wojenny - donosi agencja Reutera. Na rządzonej przez komunistyczne władze wyspie narastają obawy przed możliwym amerykańskim atakiem militarnym."
     },
     {
-      "title": "Tragediczny wypadek na A1. Nie żyje 35-latka i jej ośmioletni syn",
+      "title": "Tragiczny wypadek na A1. Nie żyje 35-latka i jej ośmioletni syn",
       "url": "https://www.polsatnews.pl/wiadomosc/2026-12-26/tragediczny-wypadek-na-a1-nie-zyje-35-latka-i-jej-osmioletni-syn/",
       "date": "2026-12-26T08:05:00Z",
       "source": "Polsat News",
@@ -1442,14 +1442,6 @@
       "summary": "Italian payments group Nexi has disclosed that it detected unauthorized access to its systems, allowing the attackers to harvest sensitive payment transaction data from a \"limited number\" of customers. The incident, which it detected on December 10, 2026, allowed unknown attackers to steal certain payment transaction data, including card details. In a small number of cases, the breach also led."
     },
     {
-      "title": "If you must vibe code, here are some projects we'd like to see",
-      "url": "https://www.theregister.com/ai-and-ml/2026/12/26/an-amiga-workbench-like-desktop-for-linux-would-be-great-fun-and-other-cool-llm-ideas/5308528",
-      "date": "2026-12-26T08:32:00Z",
-      "source": "The Register",
-      "confirmed_by": 1,
-      "summary": "Put the bots to work reviving neglected software and tackling the unglamorous graft programmers leave behind."
-    },
-    {
       "title": "Ekspert: nie ma i nie będzie stuprocentowo bezpiecznych systemów",
       "url": "https://cyberdefence24.pl/cyberbezpieczenstwo/ekspert-nie-ma-i-nie-bedzie-stuprocentowo-bezpiecznych-systemow",
       "date": "2026-12-26T08:00:03Z",
@@ -1554,14 +1546,6 @@
       "summary": "An nginx server that rejected a client's certificate accepted the same client's next request, because the failed first attempt had changed which certificate authorities the server trusted. The result, disclosed this week by security researcher Abhinav Agarwal, is one of three ways he found to get past client certificate authentication in wolfSSL, a TLS library that servers and embedded devices."
     },
     {
-      "title": "BOFH: O Christmas tree, O Christmas tree, how lethal are your branches",
-      "url": "https://www.theregister.com/bofh/2026/12/25/bofh-o-christmas-tree-o-christmas-tree-how-lethal-are-your-branches/5316958",
-      "date": "2026-12-25T08:31:00Z",
-      "source": "The Register",
-      "confirmed_by": 1,
-      "summary": "God rest ye merry gentlemen. Until 3am."
-    },
-    {
       "title": "Ekspert: wycieki danych powinny nauczyć nas pokory",
       "url": "https://cyberdefence24.pl/cyberbezpieczenstwo/poradniki/ekspert-wycieki-danych-powinny-nauczyc-nas-pokory",
       "date": "2026-12-25T08:00:03Z",
@@ -1618,60 +1602,12 @@
       "summary": "Urząd Miasta Krakowa informuje o incydencie bezpieczeństwa. 24 grudnia wykryto incydent cyberbezpieczeństwa dotyczący infrastruktury teleinformatycznej Urzędu Miasta Krakowa. W ramach działań zabezpieczających czasowo ograniczono dostępność części systemów informatycznych, w tym wybranych usług aplikacji mKraków oraz portalu Open Data."
     },
     {
-      "title": "Dutch court bans Meta 'pervert glasses'",
-      "url": "https://www.theregister.com/personal-tech/2026/12/24/dutch-court-bans-meta-pervert-glasses/5318437",
-      "date": "2026-12-24T19:46:48Z",
-      "source": "The Register",
-      "confirmed_by": 1,
-      "summary": "He sees you when you're sleeping. He knows when you're awake. But, at least in the Netherlands, Santa's elves won't be using Meta Ray-Bans to do it."
-    },
-    {
-      "title": "ARTEX agents posed as an Air Force colonel to self-register on a DoD platform",
-      "url": "https://www.theregister.com/security/2026/12/24/artex-agents-posed-as-an-air-force-colonel-to-self-register-on-a-dod-platform/5318429",
-      "date": "2026-12-24T19:24:22Z",
-      "source": "The Register",
-      "confirmed_by": 1,
-      "summary": "AI tools followed penetration-testing safety protocols while targeting organizations that never authorized the tests."
-    },
-    {
-      "title": "South Korean memory giant SK Hynix earmarks $10B for AI expansion",
-      "url": "https://www.theregister.com/systems/2026/12/24/south-korean-memory-giant-sk-hynix-earmarks-10b-for-ai-expansion/5318424",
-      "date": "2026-12-24T18:28:16Z",
-      "source": "The Register",
-      "confirmed_by": 1,
-      "summary": "Oh, you thought this was good news for memory pricing? Check back in three to five years."
-    },
-    {
-      "title": "Apply mitigations now for this unpatched Windows SMB bug",
-      "url": "https://www.theregister.com/security/2026/12/24/apply-mitigations-now-for-this-unpatched-windows-smb-bug/5318418",
-      "date": "2026-12-24T16:48:25Z",
-      "source": "The Register",
-      "confirmed_by": 1,
-      "summary": "Publicly disclosed, but no known exploitation - yet."
-    },
-    {
       "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
       "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
       "date": "2026-12-24T16:02:30Z",
       "source": "The Hacker News",
       "confirmed_by": 1,
       "summary": "PaperCut has warned that threat actors are actively exploiting multiple zero-day vulnerabilities in internet-facing instances of its NG/MF print management software through what it describes as artificial intelligence (AI)-generated, multi-step attacks. The software company said it has received confidential briefings from security intelligence groups and Anthropic's security research lab about."
-    },
-    {
-      "title": "Curiosity rover breaks Opportunity's record for longest operating Mars surface mission",
-      "url": "https://www.theregister.com/science/2026/12/24/curiosity-rover-breaks-opportunitys-record-for-longest-operating-mars-surface-mission/5318410",
-      "date": "2026-12-24T15:44:00Z",
-      "source": "The Register",
-      "confirmed_by": 1,
-      "summary": "Teenage trundlebot likes a nap or two, but still sending home the science."
-    },
-    {
-      "title": "BSOD calls timeout on basketball machine",
-      "url": "https://www.theregister.com/offbeat/2026/12/24/bsod-calls-timeout-on-basketball-machine/5318389",
-      "date": "2026-12-24T14:39:00Z",
-      "source": "The Register",
-      "confirmed_by": 1,
-      "summary": "No, Microsoft, that's not the net we're talking about."
     },
     {
       "title": "Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals",
@@ -1690,44 +1626,12 @@
       "summary": "A few government websites in Australia are getting Christmas off. Some even have a date and time to be back at work. The people suspected of hijacking a newsroom's confidential tip line seem to have kept regular office hours, too."
     },
     {
-      "title": "Hacker couple stole CEO's business phone number by sweet-talking the carrier's customer service agent",
-      "url": "https://www.theregister.com/security/2026/12/24/hacker-couple-stole-ceos-business-phone-number-by-sweet-talking-the-carriers-customer-service-agent/5318323",
-      "date": "2026-12-24T13:30:00Z",
-      "source": "The Register",
-      "confirmed_by": 1,
-      "summary": "The carrier didn’t ask for a PIN."
-    },
-    {
       "title": "Wyciek danych ❌ kart płatniczych ze sklepu Flexispot (numer / data ważności / CVV).",
       "url": "https://sekurak.pl/wyciek-danych-%e2%9d%8c-kart-platniczych-ze-sklepu-flexispot-numer-data-waznosci-cvv/",
       "date": "2026-12-24T13:25:24Z",
       "source": "Sekurak",
       "confirmed_by": 1,
       "summary": "W skrócie: ktoś włamał się do sklepu i zainstalował złośliwe oprogramowanie kradnące dane kart podczas płatności. Sklep informuje: Wykryliśmy nieautoryzowaną zmianę konfiguracji na stronie realizacji zamówienia (checkout) w naszym sklepie internetowym flexispot[.]pl. W wyniku tego zdarzenia istnieje możliwość, że osoby nieuprawnione uzyskały dostęp do danych wprowadzanych podczas procesu płatności."
-    },
-    {
-      "title": "Microsoft gives admins some festive cheer with a long-awaited Office sign-in fix",
-      "url": "https://www.theregister.com/os-platforms/2026/12/24/microsoft-gives-admins-some-festive-cheer-with-a-long-awaited-office-sign-in-fix/5318379",
-      "date": "2026-12-24T13:18:16Z",
-      "source": "The Register",
-      "confirmed_by": 1,
-      "summary": "New Year's Resolution: I will test more stuff before deploying to production."
-    },
-    {
-      "title": "Solaris gets closer to a final sunset as Oracle ends support for all but one version",
-      "url": "https://www.theregister.com/os-platforms/2026/12/24/solaris-gets-closer-to-a-final-sunset-as-oracle-ends-support-for-all-but-one-version/5316873",
-      "date": "2026-12-24T12:39:00Z",
-      "source": "The Register",
-      "confirmed_by": 1,
-      "summary": "Version 11.4 will become the only one to get updates as of January, but Big Red is close to delivering a 100th set of fixes."
-    },
-    {
-      "title": "The rules of the internet are made by people who show up. You should show up",
-      "url": "https://www.theregister.com/networks/2026/12/24/the-rules-of-the-internet-are-made-by-people-who-show-up-you-should-show-up/5317200",
-      "date": "2026-12-24T11:18:00Z",
-      "source": "The Register",
-      "confirmed_by": 1,
-      "summary": "The governance community is welcoming, engaging, and wants your help."
     },
     {
       "title": "Służby rozbiły ukraińskie call center. Oszukiwano Europejczyków",
@@ -1746,12 +1650,12 @@
       "summary": "Pluszowy miś wyposażony w sztuczną inteligencję może stać się powiernikiem dziecięcych sekretów. Przeprowadzone w tym roku testy zabawek AI wskazują jednak na szereg zagrożeń związanych z ich użytkowaniem. Na co powinni zwrócić uwagę rodzice, zanim taki prezent trafi pod choinkę?"
     },
     {
-      "title": "Exponential Moving Average: Naughty-or-nice behavioral smoothing for optimizing sleigh deliveries",
-      "url": "https://www.theregister.com/databases/2026/12/24/exponential-moving-average-naughty-or-nice-behavioral-smoothing-for-optimizing-sleigh-deliveries/5317675",
-      "date": "2026-12-24T10:28:00Z",
-      "source": "The Register",
+      "title": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
+      "url": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
+      "date": "2026-12-24T09:24:19Z",
+      "source": "The Hacker News",
       "confirmed_by": 1,
-      "summary": "The next in our series of festive database solutions for Christmas present delivery."
+      "summary": "Cybersecurity researchers have disclosed details of a coordinated campaign that's abusing Hugging Face repositories to devise various ways to target artificial intelligence (AI) model infrastructure. According to JFrog, the campaign involves more than 40 systematically named repositories featuring malicious pickle payloads, crafted model files, malformed SafeTensors objects, and probes for."
     },
     {
       "title": "Smartfon przy wigilijnym stole. Jak technologia wpływa na nasze relacje?",
@@ -1802,6 +1706,14 @@
       "summary": "Firma wysłała do klientów taką informację: (&#8230;) Piszemy, aby poinformować Cię, że firma Stuart Polska Sp. z o.o., która realizowała dla nas dostawy zamówień, powiadomiła nas o incydencie bezpieczeństwa, który dotyczył zamówień składanych za pośrednictwem naszej platformy. W dniu 7 grudnia 2026 r."
     },
     {
+      "title": "Wyciek danych klientów Pyszne.pl. Mógł objąć adresy dostaw",
+      "url": "https://cyberdefence24.pl/cyberbezpieczenstwo/wycieki-danych/wyciek-danych-klientow-pysznepl-mogl-objac-adresy-dostaw",
+      "date": "2026-12-23T17:33:10Z",
+      "source": "CyberDefence24",
+      "confirmed_by": 1,
+      "summary": "Pyszne.pl poinformowało swoich klientów o incydencie bezpieczeństwa w firmie Stuart Polska, który skutkował skopiowaniem niektórych informacji dotyczących dostaw. Zagrożone są m.in. adresy dostaw czy adresy e-mail."
+    },
+    {
       "title": "Hackuj z nami systemy i pomagaj firmom z incydentami [oferta pracy w Sekuraku/Securitum]",
       "url": "https://sekurak.pl/hackuj-z-nami-systemy-i-pomagaj-firmom-z-incydentami-oferta-pracy-w-sekuraku-securitum/",
       "date": "2026-12-23T14:57:46Z",
@@ -1811,6 +1723,30 @@
     }
   ],
   "finance": [
+    {
+      "title": "Menedżerowie na granicy wytrzymałości. Spada zaufanie, rośnie wypalenie",
+      "url": "https://www.bankier.pl/wiadomosc/menedzerowie-na-granicy-wytrzymalosci-spada-zaufanie-rosnie-wypalenie-9244030.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+      "date": "2026-12-26T11:00:00Z",
+      "source": "Bankier.pl",
+      "confirmed_by": 1,
+      "summary": "70 proc. liderów biznesu twierdzi, że ich główną strategią konkurencyjną w ciągu najbliższych trzech lat będzie szybkość i elastyczność, czyli sprawne dostosowywanie się do zmieniających się potrzeb klientów lub rynku oraz wykorzystywanie ich potencjału - wynika z raportu Deloitte’a „Global Human Capital Trends 2026”. Zarządzanie utrudnia jednak rosnąca nieprzewidywalność budująca napięcie i presję, które mogą się przekładać na większe ryzyko wypalenia zawodowego liderów."
+    },
+    {
+      "title": "Cień cieśniny Ormuz nad 2027 rokiem. Tak zakłócenia żeglugi napędzają inflację i koszty długu",
+      "url": "https://www.bankier.pl/wiadomosc/cien-ciesniny-ormuz-nad-2027-rokiem-tak-zaklocenia-zeglugi-napedzaja-inflacje-i-koszty-dlugu-9244029.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+      "date": "2026-12-26T11:00:00Z",
+      "source": "Bankier.pl",
+      "confirmed_by": 1,
+      "summary": "Zakłócenia w transporcie morskim przez cieśninę Ormuz mogą negatywnie wpływać na światową gospodarkę także w 2027 r., prowadząc do wzrostu kosztów importu, inflacji i finansowania dłużnego, szczególnie w krajach rozwijających się – wynika z analizy UNCTAD."
+    },
+    {
+      "title": "Spór o miliardy z Pfizerem. Na kluczowy wyrok ws. PAŻP poczekamy do 2027 roku",
+      "url": "https://www.bankier.pl/wiadomosc/spor-o-miliardy-z-pfizerem-na-kluczowy-wyrok-ws-pazp-poczekamy-do-2027-roku-9244035.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+      "date": "2026-12-26T11:00:00Z",
+      "source": "Bankier.pl",
+      "confirmed_by": 1,
+      "summary": "Sąd w Belgii wyda 8 stycznia 2027 roku wyrok w sprawie odblokowania kont Polskiej Agencji Żeglugi Powietrznej (PAŻP) zajętych na rzecz koncernu farmaceutycznego Pfizer - poinformowała PAŻP."
+    },
     {
       "title": "Oddychają zanieczyszczonym powietrzem. Ich organizmy starzeją się szybciej - Forsal.pl",
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOX2ZQWS0zb2tfaXV6VUViRVdJWHlFcER4UjgzaFVKUHJlRXdaMGw4b2FsX19fT0FxYUF1QndDd0haNEwyclNhRVUyUDNUM1RZdlJjNHZMZkZMM2FvTjVsNDU5cW9scWJGcjd0LVRYR1dHeU1Mb3BIaDFrZlF3STZqWkNnVlhOUGdSc1FGdm5vVmRjR1RiN2ZuYS13Mnh3LXN1ZWc1RUVB?oc=5",
@@ -1882,22 +1818,6 @@
       "source": "Bankier.pl",
       "confirmed_by": 1,
       "summary": "W szczycie produkcji hiszpańskiej oliwy z oliwek jej ceny w skupie spadły znacznie poniżej progu rentowności – alarmują hiszpańscy rolnicy. Hiszpania to największy wytwórca oliwy z oliwek na świecie; stąd pochodzi ok. 40 proc."
-    },
-    {
-      "title": "W Parlamencie Europejskim zadomowiły się... kuny. Władze chcą je wyłapać",
-      "url": "https://www.bankier.pl/wiadomosc/w-parlamencie-europejskim-zadomowily-sie-kuny-wladze-chca-je-wylapac-9244034.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
-      "date": "2026-12-26T09:00:00Z",
-      "source": "Bankier.pl",
-      "confirmed_by": 1,
-      "summary": "W garażu Parlamentu Europejskiego w Strasburgu pojawili się niepożądani lokatorzy – kuny, które uznały, że parking PE to całkiem dobre miejsce do zamieszkania. Władze instytucji nie podzielają jednak ich entuzjazmu i zastawiły pułapki. – Być może to jeden z elementów polityki klimatycznej UE – żartuje europoseł Bogdan Rzońca (PiS)."
-    },
-    {
-      "title": "Litwa odcina Rosjan i Białorusinów od nieruchomości wokół baz wojskowych",
-      "url": "https://www.bankier.pl/wiadomosc/litwa-odcina-rosjan-i-bialorusinow-od-nieruchomosci-wokol-baz-wojskowych-9244027.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
-      "date": "2026-12-26T09:00:00Z",
-      "source": "Bankier.pl",
-      "confirmed_by": 1,
-      "summary": "Sejm Litwy uchwalił nowelizację ustawy, zakazującą obywatelom Rosji i Białorusi nabywania nieruchomości w pobliżu obiektów strategicznych i wojskowych. Nowelizacja wejdzie w życie 1 stycznia 2027 r. Musi ją jeszcze podpisać prezydent."
     },
     {
       "title": "Kto zapłaci za przywileje emerytalne? Rachunek może być większy, niż się wydaje [OPINIA]",
@@ -2004,6 +1924,14 @@
       "summary": "Powinniśmy w końcu przekierować energię z wymyślania kolejnych łat do łat systemu – na całkowite przemodelowanie tego, jak powinno wyglądać i skąd powinno się brać zabezpieczenie emerytów – pisze w opinii dla money.pl Piotr Soroczyński, główny ekonomista Krajowej Izby Gospodarczej. Uważa m.in., że presja na podnoszenie wieku emerytalnego może być dla systemu krytycznie niebezpieczna."
     },
     {
+      "title": "Wojna handlowa USA z Chinami trwa mimo przedłużenia rozejmu do lipca. Amerykanie wciągają swoich sojuszników z Europy i Azji do konfliktu o technologie i chipy - Forsal.pl",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxObUg4SjVaVjJXRmpkZ0dhZ0xoVEg1eUNad2xKOGhtZXZvUk8wTVY1aDZidG5zT1VrcUhtT1lTanRhRXZOOGh1NUoxUHBLMkl4X0Z0V1BlOXJtTkRtc1FuWDlBMHlyWkJNQms5RDllNl9IMmRDWllKWkIyOVQ0XzBHd1N1R2tOY2VOZDJoRmtfeXE0dkM4a0pqbWZSbEVKQWx1UnNUeElrcjRzdTlvNHdnU0VYZEhDZw?oc=5",
+      "date": "2026-12-25T17:30:26Z",
+      "source": "Forsal.pl",
+      "confirmed_by": 1,
+      "summary": "Wojna handlowa USA z Chinami trwa mimo przedłużenia rozejmu do lipca. Amerykanie wciągają swoich sojuszników z Europy i Azji do konfliktu o technologie i chipy Forsal.pl."
+    },
+    {
       "title": "Ankieta (praca licencjacka) - decyzje inwestycyjne a błędy poznawcze na GPW - StockWatch.pl",
       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNZk1qV3lpUTBRMGpZZzJyeVJURXc0Rk1Lb05DSWFBalBsa0hVUjVIcVpnT1FKNi1EMkc2MEhTci00bTNMMVg2YUVoSlU3VHJDajg3akViaTJHRzNvYWQ2bmFDbVhlNGhWRURsWkxhemRoZWJhTU1waTZ2ZGM5OWtyQmFJVEFpMHVzZURhd29VcEk3LWJtd0Q1RjhJMi1zWkNpX1gtODlmQmE1d1RDUFZDYnlCUFJBdllNandkZGxEd2Q2OTNqRkVOTFNuTQ?oc=5",
       "date": "2026-12-25T13:30:56Z",
@@ -2108,14 +2036,6 @@
       "summary": "Polscy restauratorzy podbijają Nowy Jork pierogami. Jeden dodatek zaskakuje gości Forbes."
     },
     {
-      "title": "Parki handlowe biorą niemal całą nową podaż. Hipermarkety idą w przeciwną stronę",
-      "url": "https://300gospodarka.pl/news/parki-handlowe-biora-niemal-cala-nowa-podaz-hipermarkety-ida-w-przeciwna-strone",
-      "date": "2026-12-23T22:47:17Z",
-      "source": "300Gospodarka",
-      "confirmed_by": 1,
-      "summary": "Parki handlowe odpowiadały w 2026 r. za prawie całą nową podaż powierzchni handlowej w Polsce, a kolejne inwestycje powstawały głównie w mniejszych miejscowościach i na obrzeżach dużych miast. Jednocześnie sieci ograniczały powierzchnię tradycyjnych hipermarketów."
-    },
-    {
       "title": "Komunikat EBI Polkap SA (sfkpolkap): Nałożenie na emitenta kary pieniężnej lub innego środka dyscyplinującego przez Organizatora Alternatywnego Systemu lub nałożeniu sankcji administracyjnej - StockWatch.pl",
       "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQcEc1ZnFqRUVNdGRKUWg1aUtSVUhlTDQ2Rjg3OUF5Q0tMNXk5ZGpRN3NCOGI0Yl9vNERmWVhjaldoVi1Od0M2Qm5hd3VISDJpR0VxZTlCT2ZrZlJ5VzdnNFNxNmlEUGdIemRZekRERFNQdTVRSVlVcFFzTWNsRjJvMXVSOEc4RnIxZXRiUkNRRy1hYlBua1pDblBlTUUyZnVsNEx6N0JkMDRaVmtqQ0YtUS1WOUhpWDdScmJnSTR6VG4zZmRyUGl0QUtVVEUwRlVub3RWZ0JDRUU?oc=5",
       "date": "2026-12-23T20:27:24Z",
@@ -2130,14 +2050,6 @@
       "source": "StockWatch.pl",
       "confirmed_by": 1,
       "summary": "Komunikat ESPI ABS INVESTMENT ALTERNATYWNA SPÓŁKA INWESTYCYJNA SPÓŁKA AKCYJNA (absinvest): Zawiadomienie w trybie art. 69 ustawy o ofercie StockWatch.pl."
-    },
-    {
-      "title": "8 mld zł dla polskiego atomu. Skarb Państwa dokapitalizował PEJ",
-      "url": "https://300gospodarka.pl/news/8-mld-zl-dla-polskiego-atomu-skarb-panstwa-dokapitalizowal-pej",
-      "date": "2026-12-23T16:52:33Z",
-      "source": "300Gospodarka",
-      "confirmed_by": 1,
-      "summary": "Polskie Elektrownie Jądrowe (PEJ) otrzymały 8 mld zł w obligacjach skarbowych na realizację pierwszej polskiej elektrowni jądrowej – podało Ministerstwo Energii. Środki zapewnią finansowanie dalszych prac projektowych i inżynieryjnych, a także rozwój infrastruktury na Pomorzu oraz realizację złożonych w 2026 r. zamówień na kluczowe komponenty elektrowni."
     },
     {
       "title": "Notowania CDR (CDPROJEKT) - BiznesRadar",
@@ -2188,12 +2100,12 @@
       "summary": "Notowania CRQ (CRQUANTUM) BiznesRadar."
     },
     {
-      "title": "Dwie trzecie Polaków kupi to pod choinkę. Lider prezentowej listy jeszcze umocnił pozycję",
-      "url": "https://300gospodarka.pl/news/dwie-trzecie-polakow-kupi-to-pod-choinke-lider-prezentowej-listy-jeszcze-umocnil-pozycje",
-      "date": "2026-12-23T14:20:05Z",
-      "source": "300Gospodarka",
+      "title": "Raporty finansowe: Rachunek zysków i strat SNT (SYNEKTIK) - BiznesRadar",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPWmFlVkVEZEp6WV9YQXJhWFc0eWd1bnlSODRVUHV1WUFJYjBxRGR3b0NIX0NlNFJlaTdETWZUZXpvUDNVbGRjMDlrbXlXUHBBRWxXUzlfNWlyZ2RweWYwUnpXY2g2a2NzUE91WFFYWWR0X0ZBQlIzRFE3NERUNzNUOElZWQ?oc=5",
+      "date": "2026-12-23T16:02:27Z",
+      "source": "Biznesradar",
       "confirmed_by": 1,
-      "summary": "Co Polacy kupują jako prezenty na nadchodzące Boże Narodzenie? Najpopularniejsze są zabawki – ich zakup deklaruje dwóch na trzech respondentów. Podarunek dla dziecka jest dla wielu Polaków jednym z najbardziej obligatoryjnych wydatków."
+      "summary": "Raporty finansowe: Rachunek zysków i strat SNT (SYNEKTIK) BiznesRadar."
     },
     {
       "title": "„Polska wciąż jest tania”. Dawid Wrona o tym, dlaczego bogaci przestają porównywać Warszawę z Hiszpanią - Forbes",
@@ -2204,12 +2116,12 @@
       "summary": "„Polska wciąż jest tania”. Dawid Wrona o tym, dlaczego bogaci przestają porównywać Warszawę z Hiszpanią Forbes."
     },
     {
-      "title": "Synektik z najwyższą w historii dywidendą. Zarząd zapowiada dalszy wzrost wypłat",
-      "url": "https://strefainwestorow.pl/dywidendy/synektik-dywidenda-2027",
+      "title": "Podlasie chce produkować bezpieczeństwo. Obronność ma być nowym motorem - Inwestowanie - Forbes",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQOWJKN1QycUJVbnVvTTJsVU9SZTh4NVZoVFh0Y3FSb3JPVU83a3dpenM1YjExVWprdWRfWm50WHNvdHpjeGc3eTJZZlIwSVItZTM1ZFl3UmZ5N1VrS3RsVUotVk4yQ0UzVEc0T3ZUU1g3SVRieHBOc1JvdzVPdzB1R25mN2YyRGNxV0swaVVkVHYydnZDMFZPdW9hV1BQZFRyUlNsNXJVekVFYUE2eDBVcUp3VQ?oc=5",
       "date": "2026-12-23T12:14:00Z",
-      "source": "Strefa Inwestorów",
+      "source": "Forbes Polska",
       "confirmed_by": 1,
-      "summary": "Synektik z najwyższą w historii dywidendą. Zarząd zapowiada dalszy wzrost wypłat Piotr Kwestarz śr., 23.12.2026 Kanał Strefa Inwestorów spółki dywidendowe Treść Zarząd Synektika zamierza przeznaczyć na dywidendę 102,3 mln zł, czyli o 12% więcej niż rok wcześniej. Jeśli akcjonariusze poprą propozycję, wypłata na akcję wzrośnie piąty raz z rzędu i będzie rekordowa."
+      "summary": "Podlasie chce produkować bezpieczeństwo. Obronność ma być nowym motorem - Inwestowanie Forbes."
     }
   ],
   "critical_alerts": [
@@ -2257,8 +2169,8 @@
       "lng": 19.5,
       "type": "cyber",
       "region": "Polska",
-      "description": "Firma wysłała do klientów taką informację: (&#8230;) Piszemy, aby poinformować Cię, że firma Stuart Polska Sp.",
-      "url": "https://sekurak.pl/pyszne-pl-informuje-o-incydencie-bezpieczenstwa-wycieku/"
+      "description": "Pyszne.pl poinformowało swoich klientów o incydencie bezpieczeństwa w firmie Stuart Polska, który skutkował skopiowaniem niektórych informacji dotyczących dostaw.",
+      "url": "https://cyberdefence24.pl/cyberbezpieczenstwo/wycieki-danych/wyciek-danych-klientow-pysznepl-mogl-objac-adresy-dostaw"
     },
     {
       "lat": 21.5,
@@ -2358,6 +2270,10 @@
     {
       "sector": "Sektor obronny",
       "instrument": "np. ETF iShares Global Aerospace & Defense (ITA)"
+    },
+    {
+      "sector": "Złoto i obligacje skarbowe",
+      "instrument": "np. ETF na złoto (GLD) lub obligacje skarbowe"
     }
   ],
   "sp500_trend": {
