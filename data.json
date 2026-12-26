@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-26T00:04:34Z",
+  "last_updated": "2026-12-26T00:05:22Z",
   "poland": [
     {
       "title": "Dramatyczny wypadek w Krzczonowie. Prokurator ujawnia nowe szczegóły",
@@ -990,20 +990,20 @@
       "summary": "Workers embrace ‘loud working’ to boost visibility as job security fears rise AP News."
     },
     {
+      "title": "Luka Doncic leaves Lakers’ loss with quad contusion - AP News",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPdEx5NFpjU3pCQ3RWM3lGQy1oMFltdVktVEdIcFk5MmE0S1hrSUtjWjB2ZEhweWFGTEd3TU54SU50Y1dLNDNLN0I5YmI2TzF6bTlmYTNzTVR6dEhTMUFzMHZBRFR1dHRGLVFaMXg1enMwNlhheXViY0JrV2lDTEZKQVlRcHFaR3htaVluSkFB?oc=5",
+      "date": "2026-12-24T06:48:00Z",
+      "source": "Associated Press",
+      "confirmed_by": 1,
+      "summary": "Luka Doncic leaves Lakers’ loss with quad contusion AP News."
+    },
+    {
       "title": "A 5-year farm bill to expand ethanol in gasoline and delay SNAP changes becomes law - AP News",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQYWJBd2l2QW4xUnFFbGg5R0l4UHdHRW04QUdRRVU5UzV4Rzh3TkwzRGNSZ0tkemNTbkVXVFhMZ2Ftbm12WmdDVXVhZTd3SkFoUXhGMkw1LWdGUzZSb3AwY1hLRC1WQU9sSGIxSTRQS1h2VjE0eEJ6WTE5a05YLV9tbWRvS09jYU5qZTJEcW9yOG9IRXNWTUF2eTNRdHVOdGVsV2c?oc=5",
       "date": "2026-12-23T23:51:00Z",
       "source": "Associated Press",
       "confirmed_by": 1,
       "summary": "A 5-year farm bill to expand ethanol in gasoline and delay SNAP changes becomes law AP News."
-    },
-    {
-      "title": "AP Interview: California's Newsom says Los Angeles wildfires changed his approach to Trump - AP News",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPS1BZU1JVZVNPSE12MmNMVkh5UXNaeTVMRDdYNzhVWHVjMVppTjJPamk0M25HRjRjVk84SldmS295cldXY3VQYVRteldwTlRRX2JScHU0Q1EyaTFuUnBBeEZfVjFhaGs0ZThYYnBsNy12V1VwVldSeWtJem5wYmF0YlZxMHdwS0YzY056V1MxaW1WU3lQWnFEZnFhZ3lYYlNxX095VWRVUnBWVXdSWW5ySUFBZTFZd2dK?oc=5",
-      "date": "2026-12-23T22:24:00Z",
-      "source": "Associated Press",
-      "confirmed_by": 1,
-      "summary": "AP Interview: California's Newsom says Los Angeles wildfires changed his approach to Trump AP News."
     }
   ],
   "technology": [
@@ -1021,7 +1021,7 @@
       "date": "2026-12-25T22:34:07Z",
       "source": "Hacker News",
       "confirmed_by": 2,
-      "summary": "Article URL: https://spectrum.ieee.org/ieee-150-years-telephone Comments URL: https://news.ycombinator.com/item?id=51054657 Points: 22 # Comments: 3."
+      "summary": "Article URL: https://spectrum.ieee.org/ieee-150-years-telephone Comments URL: https://news.ycombinator.com/item?id=51054657 Points: 25 # Comments: 4."
     },
     {
       "title": "End of an Era",
@@ -1029,7 +1029,15 @@
       "date": "2026-12-25T21:29:57Z",
       "source": "Hacker News",
       "confirmed_by": 1,
-      "summary": "Article URL: https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era Comments URL: https://news.ycombinator.com/item?id=51054158 Points: 50 # Comments: 16."
+      "summary": "Article URL: https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era Comments URL: https://news.ycombinator.com/item?id=51054158 Points: 72 # Comments: 35."
+    },
+    {
+      "title": "Show HN: Zr – Ruby compiler written in Ruby",
+      "url": "https://github.com/ryanseys/zr",
+      "date": "2026-12-25T21:17:37Z",
+      "source": "Hacker News",
+      "confirmed_by": 1,
+      "summary": "In typical Ruby Christmas spirit, I’m sharing a Ruby compiler I built (with AI) that compiles Ruby to native binaries generating arm64 assembly code directly from Ruby code. You can create Mach-O binaries directly from Ruby without any C compiler necessary. Zr is self-hosting so the zr binary can compile itself from Ruby source to the same bytes."
     },
     {
       "title": "/visualize (open-source skill to visualize anything)",
@@ -1053,7 +1061,7 @@
       "date": "2026-12-25T20:44:57Z",
       "source": "Hacker News",
       "confirmed_by": 1,
-      "summary": "Article URL: https://heartofthelake.art/ Comments URL: https://news.ycombinator.com/item?id=51053701 Points: 29 # Comments: 26."
+      "summary": "Article URL: https://heartofthelake.art/ Comments URL: https://news.ycombinator.com/item?id=51053701 Points: 31 # Comments: 27."
     },
     {
       "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
@@ -1061,7 +1069,7 @@
       "date": "2026-12-25T20:26:59Z",
       "source": "Hacker News",
       "confirmed_by": 1,
-      "summary": "Article URL: https://github.com/daedlock/hyperbox Comments URL: https://news.ycombinator.com/item?id=51053511 Points: 86 # Comments: 31."
+      "summary": "Article URL: https://github.com/daedlock/hyperbox Comments URL: https://news.ycombinator.com/item?id=51053511 Points: 88 # Comments: 33."
     },
     {
       "title": "I Built a Ruby Compiler",
@@ -1069,15 +1077,7 @@
       "date": "2026-12-25T20:05:39Z",
       "source": "Hacker News",
       "confirmed_by": 1,
-      "summary": "Article URL: https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/ Comments URL: https://news.ycombinator.com/item?id=51053272 Points: 72 # Comments: 51."
-    },
-    {
-      "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
-      "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
-      "date": "2026-12-25T19:58:31Z",
-      "source": "Hacker News",
-      "confirmed_by": 1,
-      "summary": "Article URL: https://twitter.com/_sholtodouglas/status/2136543791209455758 Comments URL: https://news.ycombinator.com/item?id=51053188 Points: 143 # Comments: 90."
+      "summary": "Article URL: https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/ Comments URL: https://news.ycombinator.com/item?id=51053272 Points: 75 # Comments: 50."
     },
     {
       "title": "Google finds a year-old backdoor in Linux utility Anacron that lets local attackers gain root access; it shipped in pre-release Debian and stable Ubuntu 26.10 (Lawrence Abrams/BleepingComputer)",
@@ -1832,7 +1832,7 @@
       "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQWlkwelAtWlBuTXowcEYtMTAtbUN3OEdfLVgta2VuZFVRbzdnd2pETUxSMk01b1pYN0ZvT0lUSkF4aGFFT2RieXpXdUNlazBOelRuck5sUFFuQ0NDaU9xTkprVndSVjRRZGdUamVoWUZCRnZZTWZOS053UGNFT2ZCV2NmSWhmNjVJVGdoMFZBWHloWTctOU8yWHk4aWo4eDVsTnotNlQ3QTRkdXh5REQ5X0MzTGVqZWxSX3drZDBTcjNwOGtzVHBTM01lTExBSE9SZ0NVNUVlOA?oc=5",
       "date": "2026-12-25T20:20:41Z",
       "source": "StockWatch.pl",
-      "confirmed_by": 2,
+      "confirmed_by": 1,
       "summary": "Komunikat EBI Iron Wolf Studio SA (ironwolf): Powołanie osoby zarządzającej lub nadzorującej StockWatch.pl."
     },
     {
@@ -2100,6 +2100,14 @@
       "summary": "IPOPEMA SECURITIES SA (12/2026) Transakcje osób pełniących obowiązki zarządcze BiznesRadar."
     },
     {
+      "title": "GK IMMOBILE SA (25/2026) Ujawnienie opóźnionej informacji poufnej - BiznesRadar",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPemphWTl5aUpmXzNnRHllSFNSaHFvbHpNSXYzYkhWZS1Kei03U1p4MUpscGJBTXpPcURFXzhuTjFrejd4M1g3UndNQWJjdkVMUE9LekwwR2s1LWtsZmZpVlZuUnBVdWNoSmhoX0ZSM19DYVlrcDNHRGFmTXBaYkVDN1ZEQklwcTBCQlJBR1JxQ00ycE15aHo0YkJpSXVyRFdy?oc=5",
+      "date": "2026-12-23T17:20:00Z",
+      "source": "Biznesradar",
+      "confirmed_by": 1,
+      "summary": "GK IMMOBILE SA (25/2026) Ujawnienie opóźnionej informacji poufnej BiznesRadar."
+    },
+    {
       "title": "MPAY SA (27/2026) Inne informacje - BiznesRadar",
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1QaFJyTjlVZHFKNFI5Z2ZZUG11cjFITHFLSHdKUWVNMkttaDdUYTVkRWFiT2dBRFBoTU5MTGNuOWNJZ2FURVhrWnBRVEgxZkYzcVpNc1RqdHZ3REwyWTYyWDBZbnE3U1RIVkQ5T0Z3bU5IcmdyQVE?oc=5",
       "date": "2026-12-23T17:14:00Z",
@@ -2130,14 +2138,6 @@
       "source": "Biznesradar",
       "confirmed_by": 1,
       "summary": "ASTARTA HOLDING PLC (20/2026) Completion of divestment of farming asset BiznesRadar."
-    },
-    {
-      "title": "Notowania RBW (RAINBOW) - BiznesRadar",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1IMVY2M1lFLTVsRnFoY1QtME9RWXJVWGc0NG42NklHTGRLeGJNQm05SktIWTdFWTFMYlVqUlhQRmhWZVlRSjFaNFJOU1paV255eGRTdGs4LUN5ZV9LNDhF?oc=5",
-      "date": "2026-12-23T16:03:55Z",
-      "source": "Biznesradar",
-      "confirmed_by": 1,
-      "summary": "Notowania RBW (RAINBOW) BiznesRadar."
     },
     {
       "title": "Dwie trzecie Polaków kupi to pod choinkę. Lider prezentowej listy jeszcze umocnił pozycję",
