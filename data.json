@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-27T07:04:08Z",
+  "last_updated": "2026-12-27T07:09:14Z",
   "poland": [
     {
       "title": "Dron w Miętkich-Kolonii. Prokuratura przekazała nowe informacje",
@@ -1450,14 +1450,6 @@
       "summary": "Italian payments group Nexi has disclosed that it detected unauthorized access to its systems, allowing the attackers to harvest sensitive payment transaction data from a \"limited number\" of customers. The incident, which it detected on December 10, 2026, allowed unknown attackers to steal certain payment transaction data, including card details. In a small number of cases, the breach also led."
     },
     {
-      "title": "If you must vibe code, here are some projects we'd like to see",
-      "url": "https://www.theregister.com/ai-and-ml/2026/12/26/an-amiga-workbench-like-desktop-for-linux-would-be-great-fun-and-other-cool-llm-ideas/5308528",
-      "date": "2026-12-26T08:32:00Z",
-      "source": "The Register",
-      "confirmed_by": 1,
-      "summary": "Put the bots to work reviving neglected software and tackling the unglamorous graft programmers leave behind."
-    },
-    {
       "title": "Ekspert: nie ma i nie będzie stuprocentowo bezpiecznych systemów",
       "url": "https://cyberdefence24.pl/cyberbezpieczenstwo/ekspert-nie-ma-i-nie-bedzie-stuprocentowo-bezpiecznych-systemow",
       "date": "2026-12-26T08:00:03Z",
@@ -1562,14 +1554,6 @@
       "summary": "An nginx server that rejected a client's certificate accepted the same client's next request, because the failed first attempt had changed which certificate authorities the server trusted. The result, disclosed this week by security researcher Abhinav Agarwal, is one of three ways he found to get past client certificate authentication in wolfSSL, a TLS library that servers and embedded devices."
     },
     {
-      "title": "BOFH: O Christmas tree, O Christmas tree, how lethal are your branches",
-      "url": "https://www.theregister.com/bofh/2026/12/25/bofh-o-christmas-tree-o-christmas-tree-how-lethal-are-your-branches/5316958",
-      "date": "2026-12-25T08:31:00Z",
-      "source": "The Register",
-      "confirmed_by": 1,
-      "summary": "God rest ye merry gentlemen. Until 3am."
-    },
-    {
       "title": "Ekspert: wycieki danych powinny nauczyć nas pokory",
       "url": "https://cyberdefence24.pl/cyberbezpieczenstwo/poradniki/ekspert-wycieki-danych-powinny-nauczyc-nas-pokory",
       "date": "2026-12-25T08:00:03Z",
@@ -1626,60 +1610,12 @@
       "summary": "Urząd Miasta Krakowa informuje o incydencie bezpieczeństwa. 24 grudnia wykryto incydent cyberbezpieczeństwa dotyczący infrastruktury teleinformatycznej Urzędu Miasta Krakowa. W ramach działań zabezpieczających czasowo ograniczono dostępność części systemów informatycznych, w tym wybranych usług aplikacji mKraków oraz portalu Open Data."
     },
     {
-      "title": "Dutch court bans Meta 'pervert glasses'",
-      "url": "https://www.theregister.com/personal-tech/2026/12/24/dutch-court-bans-meta-pervert-glasses/5318437",
-      "date": "2026-12-24T19:46:48Z",
-      "source": "The Register",
-      "confirmed_by": 1,
-      "summary": "He sees you when you're sleeping. He knows when you're awake. But, at least in the Netherlands, Santa's elves won't be using Meta Ray-Bans to do it."
-    },
-    {
-      "title": "ARTEX agents posed as an Air Force colonel to self-register on a DoD platform",
-      "url": "https://www.theregister.com/security/2026/12/24/artex-agents-posed-as-an-air-force-colonel-to-self-register-on-a-dod-platform/5318429",
-      "date": "2026-12-24T19:24:22Z",
-      "source": "The Register",
-      "confirmed_by": 1,
-      "summary": "AI tools followed penetration-testing safety protocols while targeting organizations that never authorized the tests."
-    },
-    {
-      "title": "South Korean memory giant SK Hynix earmarks $10B for AI expansion",
-      "url": "https://www.theregister.com/systems/2026/12/24/south-korean-memory-giant-sk-hynix-earmarks-10b-for-ai-expansion/5318424",
-      "date": "2026-12-24T18:28:16Z",
-      "source": "The Register",
-      "confirmed_by": 1,
-      "summary": "Oh, you thought this was good news for memory pricing? Check back in three to five years."
-    },
-    {
-      "title": "Apply mitigations now for this unpatched Windows SMB bug",
-      "url": "https://www.theregister.com/security/2026/12/24/apply-mitigations-now-for-this-unpatched-windows-smb-bug/5318418",
-      "date": "2026-12-24T16:48:25Z",
-      "source": "The Register",
-      "confirmed_by": 1,
-      "summary": "Publicly disclosed, but no known exploitation - yet."
-    },
-    {
       "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
       "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
       "date": "2026-12-24T16:02:30Z",
       "source": "The Hacker News",
       "confirmed_by": 1,
       "summary": "PaperCut has warned that threat actors are actively exploiting multiple zero-day vulnerabilities in internet-facing instances of its NG/MF print management software through what it describes as artificial intelligence (AI)-generated, multi-step attacks. The software company said it has received confidential briefings from security intelligence groups and Anthropic's security research lab about."
-    },
-    {
-      "title": "Curiosity rover breaks Opportunity's record for longest operating Mars surface mission",
-      "url": "https://www.theregister.com/science/2026/12/24/curiosity-rover-breaks-opportunitys-record-for-longest-operating-mars-surface-mission/5318410",
-      "date": "2026-12-24T15:44:00Z",
-      "source": "The Register",
-      "confirmed_by": 1,
-      "summary": "Teenage trundlebot likes a nap or two, but still sending home the science."
-    },
-    {
-      "title": "BSOD calls timeout on basketball machine",
-      "url": "https://www.theregister.com/offbeat/2026/12/24/bsod-calls-timeout-on-basketball-machine/5318389",
-      "date": "2026-12-24T14:39:00Z",
-      "source": "The Register",
-      "confirmed_by": 1,
-      "summary": "No, Microsoft, that's not the net we're talking about."
     },
     {
       "title": "Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals",
@@ -1698,44 +1634,12 @@
       "summary": "A few government websites in Australia are getting Christmas off. Some even have a date and time to be back at work. The people suspected of hijacking a newsroom's confidential tip line seem to have kept regular office hours, too."
     },
     {
-      "title": "Hacker couple stole CEO's business phone number by sweet-talking the carrier's customer service agent",
-      "url": "https://www.theregister.com/security/2026/12/24/hacker-couple-stole-ceos-business-phone-number-by-sweet-talking-the-carriers-customer-service-agent/5318323",
-      "date": "2026-12-24T13:30:00Z",
-      "source": "The Register",
-      "confirmed_by": 1,
-      "summary": "The carrier didn’t ask for a PIN."
-    },
-    {
       "title": "Wyciek danych ❌ kart płatniczych ze sklepu Flexispot (numer / data ważności / CVV).",
       "url": "https://sekurak.pl/wyciek-danych-%e2%9d%8c-kart-platniczych-ze-sklepu-flexispot-numer-data-waznosci-cvv/",
       "date": "2026-12-24T13:25:24Z",
       "source": "Sekurak",
       "confirmed_by": 1,
       "summary": "W skrócie: ktoś włamał się do sklepu i zainstalował złośliwe oprogramowanie kradnące dane kart podczas płatności. Sklep informuje: Wykryliśmy nieautoryzowaną zmianę konfiguracji na stronie realizacji zamówienia (checkout) w naszym sklepie internetowym flexispot[.]pl. W wyniku tego zdarzenia istnieje możliwość, że osoby nieuprawnione uzyskały dostęp do danych wprowadzanych podczas procesu płatności."
-    },
-    {
-      "title": "Microsoft gives admins some festive cheer with a long-awaited Office sign-in fix",
-      "url": "https://www.theregister.com/os-platforms/2026/12/24/microsoft-gives-admins-some-festive-cheer-with-a-long-awaited-office-sign-in-fix/5318379",
-      "date": "2026-12-24T13:18:16Z",
-      "source": "The Register",
-      "confirmed_by": 1,
-      "summary": "New Year's Resolution: I will test more stuff before deploying to production."
-    },
-    {
-      "title": "Solaris gets closer to a final sunset as Oracle ends support for all but one version",
-      "url": "https://www.theregister.com/os-platforms/2026/12/24/solaris-gets-closer-to-a-final-sunset-as-oracle-ends-support-for-all-but-one-version/5316873",
-      "date": "2026-12-24T12:39:00Z",
-      "source": "The Register",
-      "confirmed_by": 1,
-      "summary": "Version 11.4 will become the only one to get updates as of January, but Big Red is close to delivering a 100th set of fixes."
-    },
-    {
-      "title": "The rules of the internet are made by people who show up. You should show up",
-      "url": "https://www.theregister.com/networks/2026/12/24/the-rules-of-the-internet-are-made-by-people-who-show-up-you-should-show-up/5317200",
-      "date": "2026-12-24T11:18:00Z",
-      "source": "The Register",
-      "confirmed_by": 1,
-      "summary": "The governance community is welcoming, engaging, and wants your help."
     },
     {
       "title": "Służby rozbiły ukraińskie call center. Oszukiwano Europejczyków",
@@ -1752,30 +1656,6 @@
       "source": "CyberDefence24",
       "confirmed_by": 1,
       "summary": "Pluszowy miś wyposażony w sztuczną inteligencję może stać się powiernikiem dziecięcych sekretów. Przeprowadzone w tym roku testy zabawek AI wskazują jednak na szereg zagrożeń związanych z ich użytkowaniem. Na co powinni zwrócić uwagę rodzice, zanim taki prezent trafi pod choinkę?"
-    },
-    {
-      "title": "Exponential Moving Average: Naughty-or-nice behavioral smoothing for optimizing sleigh deliveries",
-      "url": "https://www.theregister.com/databases/2026/12/24/exponential-moving-average-naughty-or-nice-behavioral-smoothing-for-optimizing-sleigh-deliveries/5317675",
-      "date": "2026-12-24T10:28:00Z",
-      "source": "The Register",
-      "confirmed_by": 1,
-      "summary": "The next in our series of festive database solutions for Christmas present delivery."
-    },
-    {
-      "title": "The AI-pilled are freaking out about recursive self-improvement, but you shouldn't",
-      "url": "https://www.theregister.com/ai-and-ml/2026/12/24/what-is-recursive-self-improvement-rsi/5317844",
-      "date": "2026-12-24T10:03:00Z",
-      "source": "The Register",
-      "confirmed_by": 1,
-      "summary": "Is RSI 'recursive self-improvement' or 'repeated self-serving incitement'?"
-    },
-    {
-      "title": "HPE digs not-so-secret escape tunnel for VMware inmates",
-      "url": "https://www.theregister.com/virtualization/2026/12/24/hpe-digs-not-so-secret-escape-tunnel-for-vmware-inmates/5317345",
-      "date": "2026-12-24T09:30:00Z",
-      "source": "The Register",
-      "confirmed_by": 1,
-      "summary": "Once a side project for peripheral workloads, VME now has 1.8 million cores and a taste for the main course."
     },
     {
       "title": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
@@ -1804,6 +1684,30 @@
   ],
   "finance": [
     {
+      "title": "„Najpełniejsze dane w historii”. OpenAI ujawnia wreszcie koszty pracy AI",
+      "url": "https://www.bankier.pl/wiadomosc/najpelniejsze-dane-w-historii-openai-ujawnia-wreszcie-koszty-pracy-ai-9244075.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+      "date": "2026-12-27T07:00:00Z",
+      "source": "Bankier.pl",
+      "confirmed_by": 1,
+      "summary": "Udzielenie odpowiedzi na jedno pytanie zadane sztucznej inteligencji wymaga średnio tyle energii elektrycznej, ile zużywa telewizor podczas dwóch minut pracy, oraz około 12 ml wody – poinformowała agencja AFP, przytaczając pierwszy szczegółowy raport na ten temat amerykańskiej firmy OpenAI, twórcy ChatGPT."
+    },
+    {
+      "title": "Tajskie curry i owsianka na 25 lat. Szwecja gromadzi żywność na wypadek wojny",
+      "url": "https://www.bankier.pl/wiadomosc/tajskie-curry-i-owsianka-na-25-lat-szwecja-gromadzi-zywnosc-na-wypadek-wojny-9244076.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+      "date": "2026-12-27T07:00:00Z",
+      "source": "Bankier.pl",
+      "confirmed_by": 1,
+      "summary": "Władze Szwecji zakupiły gotowe posiłki w formie żywności liofilizowanej na wypadek kryzysu lub wojny dla ludności na północy kraju. Regiony te mają kluczowe znaczenie dla obronności Szwecji i NATO."
+    },
+    {
+      "title": "Izby wytrzeźwień znikają z kolejnych miast. 155 zgonów w policyjnych celach",
+      "url": "https://www.bankier.pl/wiadomosc/izby-wytrzezwien-znikaja-z-kolejnych-miast-155-zgonow-w-policyjnych-celach-9244077.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+      "date": "2026-12-27T07:00:00Z",
+      "source": "Bankier.pl",
+      "confirmed_by": 1,
+      "summary": "W Polsce działa tylko 27 izb wytrzeźwień, z tego powodu osoby nietrzeźwe trafiają do policyjnych pomieszczeń dla zatrzymanych. Rzecznik Praw Obywatelskich Sylwia Gregorczyk-Abram zwróciła się do Ministerstwa Zdrowia o podjęcie działań chroniących życie i zdrowie tych osób."
+    },
+    {
       "title": "Tajemniczy miliarder. Sprzedaje miliony sztuk pieczywa",
       "url": "https://www.money.pl/biznes-klasa/tajemniczy-miliarder-sprzedaje-miliony-sztuk-pieczywa-7365082374699488v.html",
       "date": "2026-12-27T05:29:31Z",
@@ -1820,20 +1724,20 @@
       "summary": "Od lipca 2025 r. do czerwca 2026 r. Wielką Brytanię na co najmniej rok opuściło ok."
     },
     {
-      "title": "Rząd Grenlandii bał się porwania premiera przez USA. Ma przygotowany tajny plan",
-      "url": "https://www.bankier.pl/wiadomosc/rzad-grenlandii-bal-sie-porwania-premiera-przez-usa-ma-przygotowany-tajny-plan-9244071.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
-      "date": "2026-12-27T05:00:00Z",
-      "source": "Bankier.pl",
-      "confirmed_by": 1,
-      "summary": "Rząd Grenlandii w styczniu 2026 r. po pojmaniu przez wojska USA przywódcy Wenezueli przygotowywał się na wypadek porwania grenlandzkiego premiera Jensa-Fredrika Nielsena – ujawniły władze wyspy w duńskich mediach."
-    },
-    {
       "title": "Rząd wzywa do trzymania gotówki w domu. Wywiad ostrzega",
       "url": "https://www.bankier.pl/wiadomosc/rzad-wzywa-do-trzymania-gotowki-w-domu-wywiad-ostrzega-9244072.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
       "date": "2026-12-27T05:00:00Z",
       "source": "Bankier.pl",
       "confirmed_by": 1,
       "summary": "To Iran mógł być zleceniodawcą ataków na synagogi w Toronto - poinformował w środę Dan Rogers, dyrektor kanadyjskiego wywiadu Canadian Security Intelligence Service (CSIS). Ostrzegł też przed rosyjską wojną hybrydową i naciskami Chin."
+    },
+    {
+      "title": "Rząd Grenlandii bał się porwania premiera przez USA. Ma przygotowany tajny plan",
+      "url": "https://www.bankier.pl/wiadomosc/rzad-grenlandii-bal-sie-porwania-premiera-przez-usa-ma-przygotowany-tajny-plan-9244071.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+      "date": "2026-12-27T05:00:00Z",
+      "source": "Bankier.pl",
+      "confirmed_by": 1,
+      "summary": "Rząd Grenlandii w styczniu 2026 r. po pojmaniu przez wojska USA przywódcy Wenezueli przygotowywał się na wypadek porwania grenlandzkiego premiera Jensa-Fredrika Nielsena – ujawniły władze wyspy w duńskich mediach."
     },
     {
       "title": "Niedziela handlowa 27.12.2026: sklepy otwarte 27 grudnia czy obowiązuje zakaz handlu. Czy dzisiaj jest niedziela handlowa? - Forsal.pl",
@@ -1868,36 +1772,12 @@
       "summary": "Izraelska armia poinformowała, że celem jej sobotniego ataku w okolicach Bejrutu był szef sztabu wojskowego skrzydła Hezbollahu Bilal Abu Isa, który prawdopodobnie zginął. Reuters podał, że był to izraelski atak przeprowadzony najbliżej stolicy Libanu od zawarcia w czerwcu porozumienia o zawieszeniu broni."
     },
     {
-      "title": "Trump mówi o zwrocie ziem, Ajzenkot odpowiada: Nie ma mowy o odwrocie z Syrii",
-      "url": "https://www.bankier.pl/wiadomosc/trump-mowi-o-zwrocie-ziem-ajzenkot-odpowiada-nie-ma-mowy-o-odwrocie-z-syrii-9244085.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
-      "date": "2026-12-26T22:00:00Z",
-      "source": "Bankier.pl",
-      "confirmed_by": 1,
-      "summary": "Premier Izraela Gadi Ajzenkot zaprzeczył w sobotę doniesieniom o planowanym wycofaniu izraelskich wojsk z zajętych terenów Syrii. Zapewnił, że rząd wzmocni wsparcie dla syryjskich Druzów i oskarżył przeciwników politycznych o rozpowszechnianie kłamstw w celu podsycania niepokojów społecznych."
-    },
-    {
-      "title": "Ostrzeżenie z Petersburga to próba zatuszowania? Finlandia bada incydent z pociskiem",
-      "url": "https://www.bankier.pl/wiadomosc/ostrzezenie-z-petersburga-to-proba-zatuszowania-finlandia-bada-incydent-z-pociskiem-9244088.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
-      "date": "2026-12-26T19:23:00Z",
-      "source": "Bankier.pl",
-      "confirmed_by": 1,
-      "summary": "Fiński minister obrony Antti Hakkanen oświadczył, że są sygnały, iż pocisk manewrujący mógł wlecieć w przestrzeń powietrzną Finlandii 23 grudnia w wyniku rosyjskiej prowokacji. Zdaniem szefa resortu Rosja ewidentnie wystawia na próbę zarówno Finlandię, jak i Europę."
-    },
-    {
       "title": "Około 20 mln osób. Polska poza Polską. Miliony ludzi i gmina, w której polski jest urzędowy - Forsal.pl",
       "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQdzBZVjVTT1BiV2NKM2JwYm9kOEhHa01JVU9VNWdfdXpmNFMtajBMaTVTSWhMZEUwV2VHNTAtc1FlODJMTF83ODdfZWFkUnNhREZRTUlQTTI2a2tOSjVSRDhCT2tLeEg3S25GOUx6T3hyTC1qcnpzcmpHOHdfdWtaMG1EMzV4b3JTdENaU3NqbjRZbVBaZ0luX1ZXSUhJbTRrOF9fczZRLXcySUtldTdTbWYyTGE3X3l3eHRQODB6dEh3V1hDVjhpcWhNcGZBRlhYdlhGWkFUZTZxREI4QmtuZGJvV1JsRlFR?oc=5",
       "date": "2026-12-26T19:16:40Z",
       "source": "Forsal.pl",
       "confirmed_by": 1,
       "summary": "Około 20 mln osób. Polska poza Polską. Miliony ludzi i gmina, w której polski jest urzędowy Forsal.pl."
-    },
-    {
-      "title": "Plaga brutalnych włamań. Zleceniodawcy polują na portfele kryptowalutowe",
-      "url": "https://www.bankier.pl/wiadomosc/plaga-brutalnych-wlaman-zleceniodawcy-poluja-na-portfele-kryptowalutowe-9244069.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
-      "date": "2026-12-26T19:00:00Z",
-      "source": "Bankier.pl",
-      "confirmed_by": 1,
-      "summary": "W Szwecji od jesieni doszło do co najmniej 20 napadów i włamań do domów w celu uzyskania dostępu do kryptowalut – poinformowała szwedzka policja. Zatrzymano 30 osób."
     },
     {
       "title": "Mapa Polski zmieni się 1 stycznia 2027. Przybędzie aż 12 nowych miast w jedną noc. Rząd już zdecydował - Forsal.pl",
@@ -1978,14 +1858,6 @@
       "source": "Money.pl",
       "confirmed_by": 1,
       "summary": "Ceny miedzi spadły w grudniu do najniższego poziomu od roku. Jak wynika z analizy ekspertów cytowanych przez CNBC, presję na rynek wywierają silniejszy dolar, słabszy popyt w Chinach oraz ostrożniejsze prognozy dotyczące rozwoju sztucznej inteligencji. W dłuższej perspektywie problemem może być jednak niewystarczająca podaż."
-    },
-    {
-      "title": "Analiza techniczna OW20M274525 GPW - ORGANIZATOR OBROTU - BiznesRadar",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE51QjVFcTlEelUwU1R0MldaNlRwbkpPR0l4RnBleXlyaVhqSU1xT0wtX2VPTkRmajIwSXdkRDhpblNHbWJhQ0JRZzkyYkN4dnVYVnR3M1VIOWM4aFM2bWgtYmMwRW02STEzVVdWdzhhdDh2VmxkdUE?oc=5",
-      "date": "2026-12-26T12:34:54Z",
-      "source": "Biznesradar",
-      "confirmed_by": 1,
-      "summary": "Analiza techniczna OW20M274525 GPW - ORGANIZATOR OBROTU BiznesRadar."
     },
     {
       "title": "Tu najbardziej widać problem Niemiec. Wskazali jeden sektor gospodarki",
@@ -2132,20 +2004,20 @@
       "summary": "Wiadomości CHF/PLN 1:1 - frank/złoty (CHFPLN) BiznesRadar."
     },
     {
-      "title": "Notowania CHF/PLN 1:1 - frank/złoty (CHFPLN) - BiznesRadar",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1yZ2FMZmRwVDU4d0lnZEFwZXdfZ2pFazRtRzJWMWJEcXRhVG5JdHFKU2M4Y1Y3cEVzZVFJNTVoVmk3SzQ1VTMzbmY0N1V4VlNmNjIwVkhn?oc=5",
-      "date": "2026-12-24T18:59:55Z",
-      "source": "Biznesradar",
-      "confirmed_by": 1,
-      "summary": "Notowania CHF/PLN 1:1 - frank/złoty (CHFPLN) BiznesRadar."
-    },
-    {
-      "title": "Analiza techniczna Arm Holdings plc (ARM.US) - BiznesRadar",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5IQVdzdjhrTnVIb3dOeWhtZVR5TWJZNVdmazFRMHkxa180U2dkQUNUUmlvcHhXcUhISlpNdFV4eHVZN01zclV0SWppU2FtVjY5eGtrV1VleGlwUmtjM04tU2hkS3pRNURMcGw5X25Gaw?oc=5",
+      "title": "Formacje analizy technicznej ServiceNow, Inc. (NOW.US) - BiznesRadar",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9RaTY2dU1NcVFKcVV0LUdPaVplZk11TFFhd2hZdUhVRy01N3RyZ0lzeTNtT3lnNGl3TjM0SFJVdGxQYUFpQnpsZTJfOHk2dWo0MUQ1LU9vSVA0WVA2UjFMZmNremo0WVpHQ3lLeGU5VVk?oc=5",
       "date": "2026-12-24T18:00:00Z",
       "source": "Biznesradar",
       "confirmed_by": 1,
-      "summary": "Analiza techniczna Arm Holdings plc (ARM.US) BiznesRadar."
+      "summary": "Formacje analizy technicznej ServiceNow, Inc. (NOW.US) BiznesRadar."
+    },
+    {
+      "title": "Notowania Cisco Systems, Inc. (CSCO.US) - BiznesRadar",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9US2RLdUdRRS1IQllnbG5LdnFrR1F4SW5RTVVTRGJlbnh2ZTRNanhZSU02ZVJxX0dRNzdILTN4V0tySTFvTFdjb21lQ2Ewb0JHNmFaanJtTQ?oc=5",
+      "date": "2026-12-24T18:00:00Z",
+      "source": "Biznesradar",
+      "confirmed_by": 1,
+      "summary": "Notowania Cisco Systems, Inc. (CSCO.US) BiznesRadar."
     },
     {
       "title": "Komunikat ESPI QUERCUS TOWARZYSTWO FUNDUSZY INWESTYCYJNYCH SPÓŁKA AKCYJNA (quercus): Otrzymanie zawiadomienia na podstawie art. 69 ustawy o ofercie publicznej - StockWatch.pl",
@@ -2182,6 +2054,14 @@
     {
       "title": "- StockWatch.pl",
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE92X0hKdG8yYW1fYUJhcENwcm45TmU3X1JLTmdzeHRWYkZXTzlLNjh2WUtqLWgzMmNKS21aU19MckY5dzVCVkVMMi1jclNsU1ZVaWlBUGduTThUSlptM2E0X2hwRDJuYmlCekJKZFNBUQ?oc=5",
+      "date": "2026-12-24T09:36:54Z",
+      "source": "StockWatch.pl",
+      "confirmed_by": 1,
+      "summary": "StockWatch.pl."
+    },
+    {
+      "title": "- StockWatch.pl",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBKS1lCdGsyYzRGZ2x1MHlkT055US1RZHd5WmFiVGRkMkVyUExWeTBMbk1EamNuTVlLVFNnX184STVkdXQtUkpZUVVteTBmcnV1YW1aVGgxZU1CUHZGTHJUVmJQc3VHR2syWTU3bEpzZw?oc=5",
       "date": "2026-12-24T09:36:54Z",
       "source": "StockWatch.pl",
       "confirmed_by": 1,
