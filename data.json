@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-27T22:54:39Z",
+  "last_updated": "2026-12-27T22:59:48Z",
   "poland": [
     {
       "title": "Waszyngton chce przełamać impas w negocjacjach z Iranem. Padła propozycja",
@@ -1410,28 +1410,12 @@
   ],
   "cybersecurity": [
     {
-      "title": "Former Microsoft tester recalls the bugs that kept Windows printing on hold",
-      "url": "https://www.theregister.com/software/2026/12/27/former-microsoft-tester-recalls-the-bugs-that-kept-windows-printing-on-hold/5309834",
-      "date": "2026-12-27T14:28:00Z",
-      "source": "The Register",
-      "confirmed_by": 1,
-      "summary": "Alan Morris on overflowing printer labs, disappearing test teams, and waiting nearly 50 days for something to go wrong."
-    },
-    {
       "title": "Utrudnienia po ataku hakerskim w Krakowie. Urząd Miasta apeluje do mieszkańców",
       "url": "https://cyberdefence24.pl/cyberbezpieczenstwo/cyberataki/utrudnienia-po-ataku-hakerskim-w-krakowie-urzad-miasta-apeluje-do-mieszkancow",
       "date": "2026-12-27T14:07:20Z",
       "source": "CyberDefence24",
       "confirmed_by": 1,
       "summary": "Urząd Miasta Krakowa apeluje o ograniczenie załatwiania spraw urzędowych od 28 grudnia br. Ma związek z odłączeniem infrastruktury od Internetu po ataku hakerskim, jaki miał miejsce z 23 na 24 grudnia."
-    },
-    {
-      "title": "Supercomputing gets trendy as the AI kids confront the same problems HPC boffins have been solving for decades",
-      "url": "https://www.theregister.com/hpc/2026/12/27/supercomputing-gets-trendy-as-the-ai-kids-confront-the-same-problems-hpc-boffins-have-been-solving-for-decades/5313276",
-      "date": "2026-12-27T11:41:00Z",
-      "source": "The Register",
-      "confirmed_by": 1,
-      "summary": "Cluster around ceepie-geepie wizards and hear our tales of rack-breaking efforts to make the grid cry."
     },
     {
       "title": "Zhakowali Rosjanom choinkę. Ukraińskie drzewko w centrum Petersburga",
@@ -1512,14 +1496,6 @@
       "source": "The Hacker News",
       "confirmed_by": 1,
       "summary": "Italian payments group Nexi has disclosed that it detected unauthorized access to its systems, allowing the attackers to harvest sensitive payment transaction data from a \"limited number\" of customers. The incident, which it detected on December 10, 2026, allowed unknown attackers to steal certain payment transaction data, including card details. In a small number of cases, the breach also led."
-    },
-    {
-      "title": "If you must vibe code, here are some projects we'd like to see",
-      "url": "https://www.theregister.com/ai-and-ml/2026/12/26/an-amiga-workbench-like-desktop-for-linux-would-be-great-fun-and-other-cool-llm-ideas/5308528",
-      "date": "2026-12-26T08:32:00Z",
-      "source": "The Register",
-      "confirmed_by": 1,
-      "summary": "Put the bots to work reviving neglected software and tackling the unglamorous graft programmers leave behind."
     },
     {
       "title": "Ekspert: nie ma i nie będzie stuprocentowo bezpiecznych systemów",
@@ -1624,14 +1600,6 @@
       "source": "The Hacker News",
       "confirmed_by": 1,
       "summary": "An nginx server that rejected a client's certificate accepted the same client's next request, because the failed first attempt had changed which certificate authorities the server trusted. The result, disclosed this week by security researcher Abhinav Agarwal, is one of three ways he found to get past client certificate authentication in wolfSSL, a TLS library that servers and embedded devices."
-    },
-    {
-      "title": "BOFH: O Christmas tree, O Christmas tree, how lethal are your branches",
-      "url": "https://www.theregister.com/bofh/2026/12/25/bofh-o-christmas-tree-o-christmas-tree-how-lethal-are-your-branches/5316958",
-      "date": "2026-12-25T08:31:00Z",
-      "source": "The Register",
-      "confirmed_by": 1,
-      "summary": "God rest ye merry gentlemen. Until 3am."
     },
     {
       "title": "Ekspert: wycieki danych powinny nauczyć nas pokory",
@@ -2044,12 +2012,12 @@
       "summary": "Notowania Bitcoin BTC/USD 1:1 (BTCUSD.BST) BiznesRadar."
     },
     {
-      "title": "Analiza techniczna Ethereum ETH/EUR 1:1 (ETHEUR.BTB) - BiznesRadar",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9iWUlNVU83dXRTUXJtLVc2TWZZblFYd0dGZTMySGg3TU9wZC1SbHJ1UGlENXFmMktWN0EwbnNqRTFjQ21MNS16ZXQyLVgxQjlHRzg5VmhDUEl6Tk5oX29oMUdzenF2UU9rZUNrQUNTZ2dpVmhL?oc=5",
+      "title": "Notowania historyczne Bitcoin BTC/EUR 1:1 (BTCEUR.BST) - BiznesRadar",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5Gb2NvWlRtaG9haFZESnVXemM2V2MyTEZoWEE3REp5cVZvYm9GLTdDbEZkMENybVRFRzN4OExpNHpPMm1ENG9fS3R1cEY5ODJDNklJcEdNb2c0Z0ZXbDBRMXlrUUNLR1NUNXVF?oc=5",
       "date": "2026-12-25T22:59:46Z",
       "source": "Biznesradar",
       "confirmed_by": 1,
-      "summary": "Analiza techniczna Ethereum ETH/EUR 1:1 (ETHEUR.BTB) BiznesRadar."
+      "summary": "Notowania historyczne Bitcoin BTC/EUR 1:1 (BTCEUR.BST) BiznesRadar."
     },
     {
       "title": "Komunikat EBI Iron Wolf Studio SA (ironwolf): Powołanie osoby zarządzającej lub nadzorującej - StockWatch.pl",
