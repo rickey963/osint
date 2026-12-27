@@ -1,6 +1,14 @@
 {
-  "last_updated": "2026-12-27T18:07:10Z",
+  "last_updated": "2026-12-27T18:12:22Z",
   "poland": [
+    {
+      "title": "Stawiszyński o współczesnym społeczeństwie. \"Diagnoza staje się usprawiedliwieniem\"",
+      "url": "https://www.polsatnews.pl/wiadomosc/2026-12-27/stawiszynski-o-wspolczesnym-spoleczenstwie-diagnoza-staje-sie-usprawiedliwieniem/",
+      "date": "2026-12-27T18:03:00Z",
+      "source": "Polsat News",
+      "confirmed_by": 1,
+      "summary": "- Dzisiaj moim zdaniem często diagnoza staje się po prostu usprawiedliwieniem na bezradność - powiedział w programie Najważniejsze pytania filozof Tomasz Stawiszyński. Jego zdaniem współczesna kultura pozostawia coraz mniej przestrzeni na przeżywanie cierpienia, straty czy żałoby. Odniósł się również do debaty wokół ustawy regulującej psychoterapię w Polsce."
+    },
     {
       "title": "Mieszkańcy Grenlandii \"oczami i uszami wojska\". Powstanie nowa jednostka specjalna",
       "url": "https://www.polsatnews.pl/wiadomosc/2026-12-27/mieszkancy-grenlandii-oczami-i-uszami-wojska-powstanie-nowa-jednostka-specjalna/",
@@ -192,14 +200,6 @@
       "source": "Gazeta Wyborcza",
       "confirmed_by": 1,
       "summary": "- Policja znalazła w trzech garażach w Toruniu pociski i amunicję, pochodzącą prawdopodobnie z okresu drugiej wojny światowej - poinformowała podkom. Dominika Bocian z toruńskiej policji."
-    },
-    {
-      "title": "Akcja służb w Elektrowni Jaworzno. Zabezpieczono podejrzany pakunek",
-      "url": "https://www.polsatnews.pl/wiadomosc/2026-12-27/akcja-sluzb-w-elektrowni-jaworzno-zabezpieczono-podejrzany-pakunek/",
-      "date": "2026-12-27T13:31:00Z",
-      "source": "Polsat News",
-      "confirmed_by": 1,
-      "summary": "Od rana na terenie Elektrowni Jaworzno prowadzona jest akcja służb. - Otrzymaliśmy zgłoszenie dotyczące podejrzanego pakunku, przypominał skrzynkę - przekazała polsatnews.pl mł. asp."
     },
     {
       "title": "Ukraina: po atakach Rosji 4 osoby nie żyją, uszkodzona infrastruktura energetyczna - Polska Agencja Prasowa SA",
@@ -404,6 +404,14 @@
   ],
   "world_security": [
     {
+      "title": "Trump seeks to ban remittances from US to Somalia - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxORy04X1FzeGQ2cGNlNllDM195ejBrbHZPV09rd0FyckFFOHI3WG44Nl9wVldaeGt5UWpIaGVlY25DNkM1VnBPcHJmNGZOLVlEaXZTS0U5RjlZT3Z6VHpNRXViSi01bGhPSVZsOUpRempjcTJOaXVlMlo0NGhuYWhQdWxCejQ3TUt3dy1CWENtS2pmZXI2QzR1MThsd084ejh6YTkw?oc=5",
+      "date": "2026-12-27T17:55:02Z",
+      "source": "Reuters",
+      "confirmed_by": 1,
+      "summary": "Trump seeks to ban remittances from US to Somalia Reuters."
+    },
+    {
       "title": "Funeral held for Hezbollah commander killed in Israeli strike",
       "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-27T17:51:10Z",
@@ -578,14 +586,6 @@
       "source": "Reuters",
       "confirmed_by": 1,
       "summary": "China completes US trade barrier probes, holds back findings Reuters."
-    },
-    {
-      "title": "Four killed in Nepal helicopter crash - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNVW1Vc1VaN09BMG9MVXpaZDBSTk1sR0hpeUJKcWtqRnZ6MG1VNXhUYzdIazQ3SG05aWdiRGxVOGhnYVE2OVFIQ2EzUktNU1Fub1Rla040S1RzaEhSREJWWFc2TGV1RVhJSjBreGYxUkVMVkVnRUtrTklXNGpzRHNjUENVMFIzRVVBUlRqeU9PT25fVzA?oc=5",
-      "date": "2026-12-27T13:12:57Z",
-      "source": "Reuters",
-      "confirmed_by": 1,
-      "summary": "Four killed in Nepal helicopter crash Reuters."
     },
     {
       "title": "Burnham vows to speed up efforts to hand frozen Russian assets to Kyiv",
@@ -1410,12 +1410,28 @@
   ],
   "cybersecurity": [
     {
+      "title": "Former Microsoft tester recalls the bugs that kept Windows printing on hold",
+      "url": "https://www.theregister.com/software/2026/12/27/former-microsoft-tester-recalls-the-bugs-that-kept-windows-printing-on-hold/5309834",
+      "date": "2026-12-27T14:28:00Z",
+      "source": "The Register",
+      "confirmed_by": 1,
+      "summary": "Alan Morris on overflowing printer labs, disappearing test teams, and waiting nearly 50 days for something to go wrong."
+    },
+    {
       "title": "Utrudnienia po ataku hakerskim w Krakowie. Urząd Miasta apeluje do mieszkańców",
       "url": "https://cyberdefence24.pl/cyberbezpieczenstwo/cyberataki/utrudnienia-po-ataku-hakerskim-w-krakowie-urzad-miasta-apeluje-do-mieszkancow",
       "date": "2026-12-27T14:07:20Z",
       "source": "CyberDefence24",
       "confirmed_by": 1,
       "summary": "Urząd Miasta Krakowa apeluje o ograniczenie załatwiania spraw urzędowych od 28 grudnia br. Ma związek z odłączeniem infrastruktury od Internetu po ataku hakerskim, jaki miał miejsce z 23 na 24 grudnia."
+    },
+    {
+      "title": "Supercomputing gets trendy as the AI kids confront the same problems HPC boffins have been solving for decades",
+      "url": "https://www.theregister.com/hpc/2026/12/27/supercomputing-gets-trendy-as-the-ai-kids-confront-the-same-problems-hpc-boffins-have-been-solving-for-decades/5313276",
+      "date": "2026-12-27T11:41:00Z",
+      "source": "The Register",
+      "confirmed_by": 1,
+      "summary": "Cluster around ceepie-geepie wizards and hear our tales of rack-breaking efforts to make the grid cry."
     },
     {
       "title": "Zhakowali Rosjanom choinkę. Ukraińskie drzewko w centrum Petersburga",
@@ -1496,6 +1512,14 @@
       "source": "The Hacker News",
       "confirmed_by": 1,
       "summary": "Italian payments group Nexi has disclosed that it detected unauthorized access to its systems, allowing the attackers to harvest sensitive payment transaction data from a \"limited number\" of customers. The incident, which it detected on December 10, 2026, allowed unknown attackers to steal certain payment transaction data, including card details. In a small number of cases, the breach also led."
+    },
+    {
+      "title": "If you must vibe code, here are some projects we'd like to see",
+      "url": "https://www.theregister.com/ai-and-ml/2026/12/26/an-amiga-workbench-like-desktop-for-linux-would-be-great-fun-and-other-cool-llm-ideas/5308528",
+      "date": "2026-12-26T08:32:00Z",
+      "source": "The Register",
+      "confirmed_by": 1,
+      "summary": "Put the bots to work reviving neglected software and tackling the unglamorous graft programmers leave behind."
     },
     {
       "title": "Ekspert: nie ma i nie będzie stuprocentowo bezpiecznych systemów",
@@ -1602,6 +1626,14 @@
       "summary": "An nginx server that rejected a client's certificate accepted the same client's next request, because the failed first attempt had changed which certificate authorities the server trusted. The result, disclosed this week by security researcher Abhinav Agarwal, is one of three ways he found to get past client certificate authentication in wolfSSL, a TLS library that servers and embedded devices."
     },
     {
+      "title": "BOFH: O Christmas tree, O Christmas tree, how lethal are your branches",
+      "url": "https://www.theregister.com/bofh/2026/12/25/bofh-o-christmas-tree-o-christmas-tree-how-lethal-are-your-branches/5316958",
+      "date": "2026-12-25T08:31:00Z",
+      "source": "The Register",
+      "confirmed_by": 1,
+      "summary": "God rest ye merry gentlemen. Until 3am."
+    },
+    {
       "title": "Ekspert: wycieki danych powinny nauczyć nas pokory",
       "url": "https://cyberdefence24.pl/cyberbezpieczenstwo/poradniki/ekspert-wycieki-danych-powinny-nauczyc-nas-pokory",
       "date": "2026-12-25T08:00:03Z",
@@ -1656,6 +1688,30 @@
       "source": "Sekurak",
       "confirmed_by": 1,
       "summary": "Urząd Miasta Krakowa informuje o incydencie bezpieczeństwa. 24 grudnia wykryto incydent cyberbezpieczeństwa dotyczący infrastruktury teleinformatycznej Urzędu Miasta Krakowa. W ramach działań zabezpieczających czasowo ograniczono dostępność części systemów informatycznych, w tym wybranych usług aplikacji mKraków oraz portalu Open Data."
+    },
+    {
+      "title": "Dutch court bans Meta 'pervert glasses'",
+      "url": "https://www.theregister.com/personal-tech/2026/12/24/dutch-court-bans-meta-pervert-glasses/5318437",
+      "date": "2026-12-24T19:46:48Z",
+      "source": "The Register",
+      "confirmed_by": 1,
+      "summary": "He sees you when you're sleeping. He knows when you're awake. But, at least in the Netherlands, Santa's elves won't be using Meta Ray-Bans to do it."
+    },
+    {
+      "title": "ARTEX agents posed as an Air Force colonel to self-register on a DoD platform",
+      "url": "https://www.theregister.com/security/2026/12/24/artex-agents-posed-as-an-air-force-colonel-to-self-register-on-a-dod-platform/5318429",
+      "date": "2026-12-24T19:24:22Z",
+      "source": "The Register",
+      "confirmed_by": 1,
+      "summary": "AI tools followed penetration-testing safety protocols while targeting organizations that never authorized the tests."
+    },
+    {
+      "title": "South Korean memory giant SK Hynix earmarks $10B for AI expansion",
+      "url": "https://www.theregister.com/systems/2026/12/24/south-korean-memory-giant-sk-hynix-earmarks-10b-for-ai-expansion/5318424",
+      "date": "2026-12-24T18:28:16Z",
+      "source": "The Register",
+      "confirmed_by": 1,
+      "summary": "Oh, you thought this was good news for memory pricing? Check back in three to five years."
     }
   ],
   "finance": [
@@ -2206,6 +2262,14 @@
       "region": "Polska",
       "description": "Kanonizacja Aleksandra Suworowa została przyjęta przez Polski Autokefaliczny Kościół Prawosławny z ubolewaniem - napisano w komunikacie wydanym przez Kancelarię Prawosławnego Metropolity Warszawskiego i całej Polski.",
       "url": "https://www.polsatnews.pl/wiadomosc/2026-12-27/rosja-wyswiecila-rzeznika-pragi-jest-reakcja-polskiej-cerkwi/"
+    },
+    {
+      "lat": 5.15,
+      "lng": 46.2,
+      "type": "conflict",
+      "region": "Somalia",
+      "description": "Trump seeks to ban remittances from US to Somalia Reuters.",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxORy04X1FzeGQ2cGNlNllDM195ejBrbHZPV09rd0FyckFFOHI3WG44Nl9wVldaeGt5UWpIaGVlY25DNkM1VnBPcHJmNGZOLVlEaXZTS0U5RjlZT3Z6VHpNRXViSi01bGhPSVZsOUpRempjcTJOaXVlMlo0NGhuYWhQdWxCejQ3TUt3dy1CWENtS2pmZXI2QzR1MThsd084ejh6YTkw?oc=5"
     }
   ],
   "instability": [
