@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-28T04:44:07Z",
+  "last_updated": "2026-12-28T04:49:13Z",
   "poland": [
     {
       "title": "\"SE\" o \"ostrym starciu\" na posiedzeniu rządu. W tle baza USA. Sikorski komentuje",
@@ -902,14 +902,6 @@
       "summary": "Fox hunts are a contentious post-Christmas tradition in Britain AP News."
     },
     {
-      "title": "Dane Eisenmenger throws for 3 TDs, Illinois beats North Carolina 35-14 in Duke's Mayo Bowl - AP News",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPcTBYS0ltUzRxb25IWXBtWFVoYU5sZWZqSzIwajVwMFF3eVZZM0pmY3ZyODRUZmpGSTBvTllseW9PMHlkX1dGendRcTNzOEo0SFkwX1Q0YkVqS3NZQllpdXJFMGxYa05sV0w4NnFtdm9uZlZMWXNLNVQzUmJVY0d5NFRwbjl0cTNwNXMwMzRlbXhWUXM?oc=5",
-      "date": "2026-12-27T16:29:10Z",
-      "source": "Associated Press",
-      "confirmed_by": 1,
-      "summary": "Dane Eisenmenger throws for 3 TDs, Illinois beats North Carolina 35-14 in Duke's Mayo Bowl AP News."
-    },
-    {
       "title": "A helicopter crash on a Nepal mountain kills all 4 aboard - AP News",
       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQMGxZbW5NVXhzdVdoQjZqdXdMZE53cV8yVGlGcW9QdWhyb1FEY0hpODFsMEtSOWlpbjRJRG5TekFoQm5jVEZDWkxkajFvSm1udjIwRy1XOHg2ZU85N0N5UkwxRmdGLTlNZWxqQmpwTUEwd3M0QmZIV2lnM0k1RHMtYUEtMW9MeThmelE?oc=5",
       "date": "2026-12-27T16:29:10Z",
@@ -972,6 +964,14 @@
       "source": "The New York Times",
       "confirmed_by": 1,
       "summary": "The city’s hardware market celebrates grit and self-made fortunes. It is also where parts for Russia’s war machine can change hands."
+    },
+    {
+      "title": "Dane Eisenmenger throws for 3 TDs, Illinois beats North Carolina 35-14 in Duke's Mayo Bowl - AP News",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPcTBYS0ltUzRxb25IWXBtWFVoYU5sZWZqSzIwajVwMFF3eVZZM0pmY3ZyODRUZmpGSTBvTllseW9PMHlkX1dGendRcTNzOEo0SFkwX1Q0YkVqS3NZQllpdXJFMGxYa05sV0w4NnFtdm9uZlZMWXNLNVQzUmJVY0d5NFRwbjl0cTNwNXMwMzRlbXhWUXM?oc=5",
+      "date": "2026-12-27T01:02:00Z",
+      "source": "Associated Press",
+      "confirmed_by": 1,
+      "summary": "Dane Eisenmenger throws for 3 TDs, Illinois beats North Carolina 35-14 in Duke's Mayo Bowl AP News."
     },
     {
       "title": "Kwanzaa marks 60 years as Detroit and other cities plan public celebrations - AP News",
@@ -1418,28 +1418,12 @@
       "summary": "Opening a specially crafted text file in a vulnerable version of terminal Vim can run operating system commands with the privileges of the person who opened it, the Vim project warned yesterday. The editor's strict modeline setting, which limits what a file is allowed to change, does not prevent it. Patch 9.2.1608 fixes the flaw."
     },
     {
-      "title": "Former Microsoft tester recalls the bugs that kept Windows printing on hold",
-      "url": "https://www.theregister.com/software/2026/12/27/former-microsoft-tester-recalls-the-bugs-that-kept-windows-printing-on-hold/5309834",
-      "date": "2026-12-27T14:28:00Z",
-      "source": "The Register",
-      "confirmed_by": 1,
-      "summary": "Alan Morris on overflowing printer labs, disappearing test teams, and waiting nearly 50 days for something to go wrong."
-    },
-    {
       "title": "Utrudnienia po ataku hakerskim w Krakowie. Urząd Miasta apeluje do mieszkańców",
       "url": "https://cyberdefence24.pl/cyberbezpieczenstwo/cyberataki/utrudnienia-po-ataku-hakerskim-w-krakowie-urzad-miasta-apeluje-do-mieszkancow",
       "date": "2026-12-27T14:07:20Z",
       "source": "CyberDefence24",
       "confirmed_by": 1,
       "summary": "Urząd Miasta Krakowa apeluje o ograniczenie załatwiania spraw urzędowych od 28 grudnia br. Ma związek z odłączeniem infrastruktury od Internetu po ataku hakerskim, jaki miał miejsce z 23 na 24 grudnia."
-    },
-    {
-      "title": "Supercomputing gets trendy as the AI kids confront the same problems HPC boffins have been solving for decades",
-      "url": "https://www.theregister.com/hpc/2026/12/27/supercomputing-gets-trendy-as-the-ai-kids-confront-the-same-problems-hpc-boffins-have-been-solving-for-decades/5313276",
-      "date": "2026-12-27T11:41:00Z",
-      "source": "The Register",
-      "confirmed_by": 1,
-      "summary": "Cluster around ceepie-geepie wizards and hear our tales of rack-breaking efforts to make the grid cry."
     },
     {
       "title": "Zhakowali Rosjanom choinkę. Ukraińskie drzewko w centrum Petersburga",
@@ -1520,14 +1504,6 @@
       "source": "The Hacker News",
       "confirmed_by": 1,
       "summary": "Italian payments group Nexi has disclosed that it detected unauthorized access to its systems, allowing the attackers to harvest sensitive payment transaction data from a \"limited number\" of customers. The incident, which it detected on December 10, 2026, allowed unknown attackers to steal certain payment transaction data, including card details. In a small number of cases, the breach also led."
-    },
-    {
-      "title": "If you must vibe code, here are some projects we'd like to see",
-      "url": "https://www.theregister.com/ai-and-ml/2026/12/26/an-amiga-workbench-like-desktop-for-linux-would-be-great-fun-and-other-cool-llm-ideas/5308528",
-      "date": "2026-12-26T08:32:00Z",
-      "source": "The Register",
-      "confirmed_by": 1,
-      "summary": "Put the bots to work reviving neglected software and tackling the unglamorous graft programmers leave behind."
     },
     {
       "title": "Ekspert: nie ma i nie będzie stuprocentowo bezpiecznych systemów",
@@ -1632,14 +1608,6 @@
       "source": "The Hacker News",
       "confirmed_by": 1,
       "summary": "An nginx server that rejected a client's certificate accepted the same client's next request, because the failed first attempt had changed which certificate authorities the server trusted. The result, disclosed this week by security researcher Abhinav Agarwal, is one of three ways he found to get past client certificate authentication in wolfSSL, a TLS library that servers and embedded devices."
-    },
-    {
-      "title": "BOFH: O Christmas tree, O Christmas tree, how lethal are your branches",
-      "url": "https://www.theregister.com/bofh/2026/12/25/bofh-o-christmas-tree-o-christmas-tree-how-lethal-are-your-branches/5316958",
-      "date": "2026-12-25T08:31:00Z",
-      "source": "The Register",
-      "confirmed_by": 1,
-      "summary": "God rest ye merry gentlemen. Until 3am."
     },
     {
       "title": "Ekspert: wycieki danych powinny nauczyć nas pokory",
@@ -1796,28 +1764,12 @@
       "summary": "Macie kominek w domu? Od 1 stycznia 2027 roku może się okazać, że jest nielegalny. Kary to nawet 5 tysięcy złotych."
     },
     {
-      "title": "Strategia inwestycyjna na 2027: akcje, obligacje, a może złoto? - Sebastian Buczek | Procent Składany",
-      "url": "https://strefainwestorow.pl/podcast/procent-skladany/sebastian-buczek-strategia-inwestycyjna-2027",
-      "date": "2026-12-27T17:07:07Z",
-      "source": "Strefa Inwestorów",
-      "confirmed_by": 1,
-      "summary": "Strategia inwestycyjna na 2027: akcje, obligacje, a może złoto? - Sebastian Buczek | Procent Składany Paweł Biedrzycki ndz., 27.12.2026 Kanał Strefa Inwestorów Kanał Strefa Inwestorów Podcast Podcast Procent Składany Treść Rok temu Sebastian Buczek ostrzegał przed bańką na złocie i srebrze i miał rację. Pomylił się co do obligacji, a siły GPW nie docenił, podobnie jak prawie cały rynek."
-    },
-    {
       "title": "Polacy polecą na nową grecką wyspę. LOT rozbudowuje siatkę połączeń",
       "url": "https://www.bankier.pl/wiadomosc/polacy-poleca-na-nowa-grecka-wyspe-lot-rozbudowuje-siatke-polaczen-9244111.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
       "date": "2026-12-27T17:00:00Z",
       "source": "Bankier.pl",
       "confirmed_by": 1,
       "summary": "Polskie Linie Lotnicze LOT uruchomią latem przyszłego roku bezpośrednie rejsy między Warszawą a Korfu - poinformowała spółka. Loty będą realizowane od 7 lipca do 26 września 2027 r.; będzie to piąty, grecki kierunek przewoźnika obok Aten, Salonik, Prewezy i Heraklionu."
-    },
-    {
-      "title": "Podsumowanie tygodnia - mWIG40 najwyżej w historii",
-      "url": "https://strefainwestorow.pl/blog/podsumowanie-sesji/podsumowanie-tygodnia-mwig40-najwyzej-w-historii",
-      "date": "2026-12-27T16:34:34Z",
-      "source": "Strefa Inwestorów",
-      "confirmed_by": 1,
-      "summary": "Podsumowanie tygodnia - mWIG40 najwyżej w historii Paweł Biedrzycki ndz., 27.12.2026 Nasdaq DAX WIG swig80 mwig40 wigbanki wiggames USDPLN Wstęp do wpisu Podsumowanie tygodnia 21 - 25 grudnia 2026: #Nasdaq, #DAX, WIG, mWIG40, #sWIG80, #WIGBanki, #WIGGames, #USDPLN, spółki portfelowe, spółki godne uwagi, nowa spółka na celowniku Podsumowanie tygodnia - mWIG40 najwyżej w historii Paweł Biedrzycki."
     },
     {
       "title": "Do specjalisty w 14 dni z tą kartą. Od 1 stycznia 2027 ważna zmiana dla pacjentów - Forsal.pl",
@@ -1858,6 +1810,14 @@
       "source": "Bankier.pl",
       "confirmed_by": 1,
       "summary": "Szwedzki producent sprzętu gospodarstwa domowego Electrolux Group poinformował w niedzielę, że około 18 tys. klientów mogło zostać poszkodowanych na skutek cyberataku, podczas którego mogło dojść do kradzieży danych kart kredytowych pięciu australijskich sklepów online tej firmy."
+    },
+    {
+      "title": "ISS przed emeryturą. Astronauci walczą z awarią chłodzenia",
+      "url": "https://www.bankier.pl/wiadomosc/iss-przed-emerytura-astronauci-walcza-z-awaria-chlodzenia-9244120.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+      "date": "2026-12-27T16:00:00Z",
+      "source": "Bankier.pl",
+      "confirmed_by": 1,
+      "summary": "Dwóch astronautów z Międzynarodowej Stacji Kosmicznej (ISS) wyszło w niedzielę w przestrzeń kosmiczną, by kontynuować naprawę systemu chłodzenia laboratorium naukowego na orbicie – poinformowała amerykańska agencja kosmiczna NASA."
     },
     {
       "title": "Okiem indeksu: trzy wiedźmy i nadzwyczajna korekta indeksów. Roboty \"po pachy\" - BiznesRadar",
@@ -1932,14 +1892,6 @@
       "summary": "Osobiste Konta Inwestycyjne to bodziec, by przestać tylko myśleć o oszczędzaniu i zacząć działać – ocenił w \"Debacie Teraz WP\" główny ekonomista Pracodawców RP Kamil Sobolewski. Ekspert wskazał, jak najrozsądniej zacząć z OKI i przed czym należy się zabezpieczyć."
     },
     {
-      "title": "W poszukiwaniu sygnałów - 27 grudnia 2026 - MWIG40 na nowych rekordach",
-      "url": "https://strefainwestorow.pl/blog/w-poszukiwaniu-sygnalow/w-poszukiwaniu-sygnalow-27-grudnia-2026-mwig40-na-nowych-rekordach",
-      "date": "2026-12-27T10:51:30Z",
-      "source": "Strefa Inwestorów",
-      "confirmed_by": 1,
-      "summary": "W poszukiwaniu sygnałów - 27 grudnia 2026 - MWIG40 na nowych rekordach Ewa ndz., 27.12.2026 Wstęp Indeksy GPW, #DAX, Indeksy USA, #Ropa, #Miedź, #Usdpln, #Eurpln, Spółki wcześniej sygnalizowane, Obserwowane wykresy, Kącik życzeń W poszukiwaniu sygnałów - 27 grudnia 2026 - MWIG40 na nowych rekordach Ewa."
-    },
-    {
       "title": "Zagraniczne e-sklepy z nowymi obowiązkami od 1 stycznia. Szansa dla polskich sprzedawców i wyzwanie dla tych sprzedających w Europie - Forsal.pl",
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQbU52YV9fUE1QRzhkVDVrRkg3R2E3REVtYnJ2WVU5WE9zYzJEZV9uX1M2YURQT2d1Ui1aVHA0NEhrNlZlTHRaRFlKeXRicllqRkU5WHBpOFN2QkFYUWdKcnVacHMtZG1HallMUHdiQVlmWFlSLVA3Z1Y1bW1wX0xkZDF3NUJUVnBTTXAtclFEYjMxYnl6ekFaMUhvcFlBdDBud25xdTBtd0lhaGQ2U3ZNRzNZM3I2OGpV?oc=5",
       "date": "2026-12-27T10:37:41Z",
@@ -2012,6 +1964,14 @@
       "summary": "Analiza techniczna OW20M274525 GPW - ORGANIZATOR OBROTU BiznesRadar."
     },
     {
+      "title": "Tu najbardziej widać problem Niemiec. Wskazali jeden sektor gospodarki",
+      "url": "https://www.money.pl/mobility/niemcy-najwieksze-firmy-zarabiaja-wiecej-jeden-sektor-wyraznie-ma-problem-7365784695146976a.html",
+      "date": "2026-12-26T12:27:22Z",
+      "source": "Money.pl",
+      "confirmed_by": 1,
+      "summary": "Przychody 100 największych niemieckich spółek giełdowych wzrosły w pierwszych trzech kwartałach 2026 r. o 3 proc., do ok. 1,57 bln euro."
+    },
+    {
       "title": "Tesla - Forbes - wiadomości gospodarcze i finansowe - Forbes",
       "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1lUFhFbkR3a2EtSkxmV0lJOXFka3VBMDhkdWpjTlNtcWdYN1pOUlVsQXV0MkRVN2RoVjVrQktFVTNqX1kyVGZyRnhncUZ5aXRo?oc=5",
       "date": "2026-12-26T11:37:12Z",
@@ -2058,6 +2018,14 @@
       "source": "Biznesradar",
       "confirmed_by": 1,
       "summary": "Notowania Bitcoin BTC/USD 1:1 (BTCUSD.BST) BiznesRadar."
+    },
+    {
+      "title": "Analiza techniczna Ethereum ETH/EUR 1:1 (ETHEUR.BTB) - BiznesRadar",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9iWUlNVU83dXRTUXJtLVc2TWZZblFYd0dGZTMySGg3TU9wZC1SbHJ1UGlENXFmMktWN0EwbnNqRTFjQ21MNS16ZXQyLVgxQjlHRzg5VmhDUEl6Tk5oX29oMUdzenF2UU9rZUNrQUNTZ2dpVmhL?oc=5",
+      "date": "2026-12-25T22:59:46Z",
+      "source": "Biznesradar",
+      "confirmed_by": 1,
+      "summary": "Analiza techniczna Ethereum ETH/EUR 1:1 (ETHEUR.BTB) BiznesRadar."
     },
     {
       "title": "Komunikat EBI Iron Wolf Studio SA (ironwolf): Powołanie osoby zarządzającej lub nadzorującej - StockWatch.pl",
@@ -2409,8 +2377,8 @@
       "2026-12-24"
     ],
     "prices": [
-      30459.64,
-      30445.27,
+      30460.75,
+      30446.38,
       27930.04,
       28234.04,
       28218.36,
@@ -2419,81 +2387,81 @@
       28294.39,
       28203.83,
       28555.17,
-      31361.73,
+      31362.87,
       28590.53,
       28538.61,
       28515.01,
       28464.47,
-      30874.46,
+      30875.58,
       28242.11,
       28493.29,
       28421.66,
       28189.4,
-      30685.23,
+      30686.34,
       28165.64,
       28207.97,
       27574.93,
       27784.38,
-      31007.07,
+      31008.19,
       28457.79,
       28810.03,
       28721.02,
       28756.22,
-      32116.24,
+      32117.41,
       28863.51,
       28775.88,
       28927.16,
       29131.49,
-      32232.65,
+      32233.82,
       28817.05,
       28699.19,
       28479.44,
       28209.41,
-      31771.51,
+      31772.66,
       28224.82,
       28283.18,
       28365.78,
       28731.45,
-      31926.3,
+      31927.46,
       28617.88,
       28533.69,
       28624.79,
       28783.13,
-      31954.62,
+      31955.78,
       28449.73,
       28313.03,
       28272.33,
-      31699.51,
+      31700.66,
       28610.74,
       28516.81,
       28689.18,
       28973.08,
-      31672.69,
+      31673.84,
       29405.7,
       29484.82,
       29623.98,
       29635.24,
-      32057.33,
+      32058.49,
       29519.82,
       29522.76,
       29455.9,
       29822.64,
-      31971.67,
+      31972.83,
       30354.09,
       30351.68,
       30482.76,
       30296.55,
-      32339.38,
+      32340.56,
       30665.59,
       30447.58,
       30132.97,
       30153.2,
-      31709.7,
+      31710.85,
       29945.78,
       29988.32,
       30052.05,
       29865.61,
-      31561.65,
+      31562.8,
       30100.92,
       30418.01,
       30609.55,
