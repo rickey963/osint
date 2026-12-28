@@ -1,6 +1,14 @@
 {
-  "last_updated": "2026-12-28T07:09:38Z",
+  "last_updated": "2026-12-28T07:14:52Z",
   "poland": [
+    {
+      "title": "Grenlandia tworzy specjalną jednostkę. W jej skład wejdą myśliwi i rybacy",
+      "url": "https://wiadomosci.gazeta.pl/swiat/7,198075,33195247,grenlandia-tworzy-specjalna-jednostke-w-jej-sklad-wejda-mysliwi.html?utm_source=RSS&utm_medium=RSS&utm_campaign=10199882",
+      "date": "2026-12-28T07:05:00Z",
+      "source": "Gazeta Wyborcza",
+      "confirmed_by": 1,
+      "summary": "Zadaniem Greenlandic Rangers (Grenlandzkich Strażaników) będzie patrolowanie wschodniego wybrzeża Grenlandii. \"Miejscowa ludność dysponuje największą wiedzą na temat możliwości przemieszczania i przetrwania w warunkach arktycznych\" - powiedział minister obrony Danii Jappe Bruus."
+    },
     {
       "title": "Wybory prezydenckie w Serbii rozstrzygnięte. \"Każdy, kto dziś oddał głos, pragnie lepszej i piękniejszej Serbii\"",
       "url": "https://wiadomosci.gazeta.pl/swiat/7,198075,33195252,wybory-prezydenckie-w-serbii-rozstrzygniete-kazdy-kto-dzis.html?utm_source=RSS&utm_medium=RSS&utm_campaign=10199882",
@@ -352,17 +360,17 @@
       "source": "Gazeta Wyborcza",
       "confirmed_by": 1,
       "summary": "- Policja znalazła w trzech garażach w Toruniu pociski i amunicję, pochodzącą prawdopodobnie z okresu drugiej wojny światowej - poinformowała podkom. Dominika Bocian z toruńskiej policji."
-    },
-    {
-      "title": "Czterolatka chodziła sama po centrum Warszawy. Zareagowała na pytania po angielsku",
-      "url": "https://wiadomosci.gazeta.pl/polska/7,198073,33194816,czterolatka-chodzila-sama-po-centrum-warszawy-zareagowala-na.html?utm_source=RSS&utm_medium=RSS&utm_campaign=10199882",
-      "date": "2026-12-27T12:24:00Z",
-      "source": "Gazeta Wyborcza",
-      "confirmed_by": 1,
-      "summary": "W drugi dzień świąt Bożego Narodzenia warszawscy policjanci pomogli zagubionej czterolatce odnaleźć rodziców. Dziecko błądziło po Trakcie Królewskim."
     }
   ],
   "world_security": [
+    {
+      "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+      "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-28T07:07:03Z",
+      "source": "BBC News",
+      "confirmed_by": 1,
+      "summary": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature."
+    },
     {
       "title": "Monday briefing: ‘It doesn’t feel like a ceasefire’ – the reality of daily life in Gaza",
       "url": "https://www.theguardian.com/world/2026/dec/28/monday-briefing-it-doesnt-feel-like-a-ceasefire-the-reality-of-daily-life-in-gaza",
@@ -394,14 +402,6 @@
       "source": "The Guardian",
       "confirmed_by": 1,
       "summary": "Spinning has evolved from gangland pursuit to family-friendly official motorsport and international attentionTyres screeched as souped-up cars careened around the gravel arena, sending up clouds of smoke that covered spectators in a coat of fine black dust. At one point, driver and passenger jumped out of a moving vehicle, hyping up the crowd as the car pivoted around them, before diving back into the open doors.Spinning is a uniquely South African form of drifting that has evolved from a gangland pursuit into a wildly popular, family-friendly official motorsport. As it starts to attract top sponsors and international attention, its stars want to take the sport to even bigger heights."
-    },
-    {
-      "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
-      "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-28T04:52:41Z",
-      "source": "BBC News",
-      "confirmed_by": 1,
-      "summary": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature."
     },
     {
       "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
@@ -1186,28 +1186,12 @@
       "summary": "Opening a specially crafted text file in a vulnerable version of terminal Vim can run operating system commands with the privileges of the person who opened it, the Vim project warned yesterday. The editor's strict modeline setting, which limits what a file is allowed to change, does not prevent it. Patch 9.2.1608 fixes the flaw."
     },
     {
-      "title": "Former Microsoft tester recalls the bugs that kept Windows printing on hold",
-      "url": "https://www.theregister.com/software/2026/12/27/former-microsoft-tester-recalls-the-bugs-that-kept-windows-printing-on-hold/5309834",
-      "date": "2026-12-27T14:28:00Z",
-      "source": "The Register",
-      "confirmed_by": 1,
-      "summary": "Alan Morris on overflowing printer labs, disappearing test teams, and waiting nearly 50 days for something to go wrong."
-    },
-    {
       "title": "Utrudnienia po ataku hakerskim w Krakowie. Urząd Miasta apeluje do mieszkańców",
       "url": "https://cyberdefence24.pl/cyberbezpieczenstwo/cyberataki/utrudnienia-po-ataku-hakerskim-w-krakowie-urzad-miasta-apeluje-do-mieszkancow",
       "date": "2026-12-27T14:07:20Z",
       "source": "CyberDefence24",
       "confirmed_by": 1,
       "summary": "Urząd Miasta Krakowa apeluje o ograniczenie załatwiania spraw urzędowych od 28 grudnia br. Ma związek z odłączeniem infrastruktury od Internetu po ataku hakerskim, jaki miał miejsce z 23 na 24 grudnia."
-    },
-    {
-      "title": "Supercomputing gets trendy as the AI kids confront the same problems HPC boffins have been solving for decades",
-      "url": "https://www.theregister.com/hpc/2026/12/27/supercomputing-gets-trendy-as-the-ai-kids-confront-the-same-problems-hpc-boffins-have-been-solving-for-decades/5313276",
-      "date": "2026-12-27T11:41:00Z",
-      "source": "The Register",
-      "confirmed_by": 1,
-      "summary": "Cluster around ceepie-geepie wizards and hear our tales of rack-breaking efforts to make the grid cry."
     },
     {
       "title": "Zhakowali Rosjanom choinkę. Ukraińskie drzewko w centrum Petersburga",
@@ -1288,14 +1272,6 @@
       "source": "The Hacker News",
       "confirmed_by": 1,
       "summary": "Italian payments group Nexi has disclosed that it detected unauthorized access to its systems, allowing the attackers to harvest sensitive payment transaction data from a \"limited number\" of customers. The incident, which it detected on December 10, 2026, allowed unknown attackers to steal certain payment transaction data, including card details. In a small number of cases, the breach also led."
-    },
-    {
-      "title": "If you must vibe code, here are some projects we'd like to see",
-      "url": "https://www.theregister.com/ai-and-ml/2026/12/26/an-amiga-workbench-like-desktop-for-linux-would-be-great-fun-and-other-cool-llm-ideas/5308528",
-      "date": "2026-12-26T08:32:00Z",
-      "source": "The Register",
-      "confirmed_by": 1,
-      "summary": "Put the bots to work reviving neglected software and tackling the unglamorous graft programmers leave behind."
     },
     {
       "title": "Ekspert: nie ma i nie będzie stuprocentowo bezpiecznych systemów",
@@ -1400,17 +1376,17 @@
       "source": "The Hacker News",
       "confirmed_by": 1,
       "summary": "An nginx server that rejected a client's certificate accepted the same client's next request, because the failed first attempt had changed which certificate authorities the server trusted. The result, disclosed this week by security researcher Abhinav Agarwal, is one of three ways he found to get past client certificate authentication in wolfSSL, a TLS library that servers and embedded devices."
-    },
-    {
-      "title": "BOFH: O Christmas tree, O Christmas tree, how lethal are your branches",
-      "url": "https://www.theregister.com/bofh/2026/12/25/bofh-o-christmas-tree-o-christmas-tree-how-lethal-are-your-branches/5316958",
-      "date": "2026-12-25T08:31:00Z",
-      "source": "The Register",
-      "confirmed_by": 1,
-      "summary": "God rest ye merry gentlemen. Until 3am."
     }
   ],
   "finance": [
+    {
+      "title": "Co stało się z pracownikami po podwyżce płacy minimalnej? MF policzyło skutki",
+      "url": "https://www.bankier.pl/wiadomosc/co-stalo-sie-z-pracownikami-po-podwyzce-placy-minimalnej-mf-policzylo-skutki-9244146.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+      "date": "2026-12-28T06:36:00Z",
+      "source": "Bankier.pl",
+      "confirmed_by": 1,
+      "summary": "W 2025 r. wynagrodzenie minimalne otrzymywało przeciętnie miesięcznie 1,49 mln osób, czyli 13,7 proc. pracowników zatrudnionych na umowę o pracę – wynika z opracowania Ministerstwa Finansów „Monitor wynagrodzenia minimalnego 2025”."
+    },
     {
       "title": "Inspirował się Hitlerem, zabił 19 osób. Japonia straciła sprawcę masakry",
       "url": "https://www.bankier.pl/wiadomosc/inspirowal-sie-hitlerem-zabil-19-osob-japonia-stracila-sprawce-masakry-9244144.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
@@ -1562,14 +1538,6 @@
       "source": "Bankier.pl",
       "confirmed_by": 1,
       "summary": "Republikańska Komisja Wyborcza (RIK) Serbii ogłosiła w nocy z niedzieli na poniedziałek, po podliczeniu głosów z ponad 50 proc. lokali wyborczych, że kandydat Listy Studenckiej Radomir Saiczić uzyskał 82,75 proc. głosów w wyborach prezydenckich."
-    },
-    {
-      "title": "Vance zaproponował Iranowi bezpośrednie rozmowy na WhatsAppie. Teheran milczy",
-      "url": "https://www.bankier.pl/wiadomosc/vance-zaproponowal-iranowi-bezposrednie-rozmowy-na-whatsappie-teheran-milczy-9244131.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
-      "date": "2026-12-28T05:30:00Z",
-      "source": "Bankier.pl",
-      "confirmed_by": 1,
-      "summary": "Wiceprezydent Stanów Zjednoczonych J.D. Vance zaproponował w tym miesiącu władzom Iranu bezpośrednie rozmowy, by spróbować przełamać dyplomatyczny impas i uniknąć wznowienia walk – powiedział agencji Reutera przedstawiciel władz irańskich."
     },
     {
       "title": "Zarabiaj na ochronie przed atakami AI. Spółki z sektora cyberbezpieczeństwo z największym potencjałem do wzrostu",
@@ -2020,8 +1988,8 @@
       "2026-12-24"
     ],
     "prices": [
-      30445.81,
-      30431.45,
+      30454.42,
+      30440.05,
       27930.04,
       28234.04,
       28218.36,
@@ -2030,81 +1998,81 @@
       28294.39,
       28203.83,
       28555.17,
-      31347.5,
+      31356.36,
       28590.53,
       28538.61,
       28515.01,
       28464.47,
-      30860.44,
+      30869.17,
       28242.11,
       28493.29,
       28421.66,
       28189.4,
-      30671.29,
+      30679.96,
       28165.64,
       28207.97,
       27574.93,
       27784.38,
-      30992.99,
+      31001.75,
       28457.79,
       28810.03,
       28721.02,
       28756.22,
-      32101.66,
+      32110.73,
       28863.51,
       28775.88,
       28927.16,
       29131.49,
-      32218.02,
+      32227.13,
       28817.05,
       28699.19,
       28479.44,
       28209.41,
-      31757.08,
+      31766.06,
       28224.82,
       28283.18,
       28365.78,
       28731.45,
-      31911.8,
+      31920.82,
       28617.88,
       28533.69,
       28624.79,
       28783.13,
-      31940.11,
+      31949.14,
       28449.73,
       28313.03,
       28272.33,
-      31685.12,
+      31694.08,
       28610.74,
       28516.81,
       28689.18,
       28973.08,
-      31658.31,
+      31667.25,
       29405.7,
       29484.82,
       29623.98,
       29635.24,
-      32042.77,
+      32051.83,
       29519.82,
       29522.76,
       29455.9,
       29822.64,
-      31957.16,
+      31966.19,
       30354.09,
       30351.68,
       30482.76,
       30296.55,
-      32324.7,
+      32333.84,
       30665.59,
       30447.58,
       30132.97,
       30153.2,
-      31695.3,
+      31704.26,
       29945.78,
       29988.32,
       30052.05,
       29865.61,
-      31547.32,
+      31556.24,
       30100.92,
       30418.01,
       30609.55,
