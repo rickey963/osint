@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-29T19:22:45Z",
+  "last_updated": "2026-12-29T19:23:30Z",
   "poland": [
     {
       "title": "Tragedia w Zamościu. Klient sklepu odnalazł nieżyjącą kobietę",
@@ -1008,6 +1008,22 @@
   ],
   "technology": [
     {
+      "title": "SBCL 2.7.0 Released",
+      "url": "https://sbcl.org/news.html#2.7.0",
+      "date": "2026-12-29T19:14:39Z",
+      "source": "Hacker News",
+      "confirmed_by": 1,
+      "summary": "Article URL: https://sbcl.org/news.html#2.7.0 Comments URL: https://news.ycombinator.com/item?id=51108402 Points: 6 # Comments: 0."
+    },
+    {
+      "title": "Ask HN: What is the end game of AI?",
+      "url": "https://news.ycombinator.com/item?id=51108165",
+      "date": "2026-12-29T18:59:30Z",
+      "source": "Hacker News",
+      "confirmed_by": 1,
+      "summary": "It seems that as AI models get better, they can do more and more work without human intervention. Right now AI models are used as question-answering assistants as well as task-doers, but eventually the tasks which they do will envelop the whole scope of entire jobs.Will eventually all work be done by AI? I can't imagine most humans would feel safe in a world where they are completely useless."
+    },
+    {
       "title": "Experts call the Google hack the first publicly known code theft from a leading AI company; it was disclosed days after Mistral announced a \"security incident\" (Reuters)",
       "url": "https://www.techmeme.com/261229/p15#a261229p15",
       "date": "2026-12-29T18:55:01Z",
@@ -1016,12 +1032,28 @@
       "summary": "Reuters: Experts call the Google hack the first publicly known code theft from a leading AI company; it was disclosed days after Mistral announced a &ldquo;security incident&rdquo; &mdash; A hacker stole software code from two of Google's widely available AI models, Gemini 4 Hydrogen and Gemini 4 Carbon &hellip;."
     },
     {
+      "title": "Discovery of radio emission from the exoplanet β Pictoris b",
+      "url": "https://arxiv.org/abs/2609.16720",
+      "date": "2026-12-29T18:48:53Z",
+      "source": "Hacker News",
+      "confirmed_by": 1,
+      "summary": "Article URL: https://arxiv.org/abs/2609.16720 Comments URL: https://news.ycombinator.com/item?id=51108037 Points: 4 # Comments: 0."
+    },
+    {
+      "title": "The great de-skilling of tech workers",
+      "url": "https://johncodes.com/archive/2026/12-29-im-angry/",
+      "date": "2026-12-29T18:35:58Z",
+      "source": "Hacker News",
+      "confirmed_by": 1,
+      "summary": "Article URL: https://johncodes.com/archive/2026/12-29-im-angry/ Comments URL: https://news.ycombinator.com/item?id=51107861 Points: 20 # Comments: 7."
+    },
+    {
       "title": "Anthropic: The Terrible, Horrible, No Good, Bad Company",
       "url": "https://osano.ai/words/anthropic-is-evil",
       "date": "2026-12-29T18:35:08Z",
       "source": "Hacker News",
       "confirmed_by": 1,
-      "summary": "Article URL: https://osano.ai/words/anthropic-is-evil Comments URL: https://news.ycombinator.com/item?id=51107845 Points: 57 # Comments: 24."
+      "summary": "Article URL: https://osano.ai/words/anthropic-is-evil Comments URL: https://news.ycombinator.com/item?id=51107845 Points: 93 # Comments: 43."
     },
     {
       "title": "Eggs survive 13-meter drop thanks to sponge soaked in hydrogel",
@@ -1077,7 +1109,7 @@
       "date": "2026-12-29T17:38:47Z",
       "source": "Hacker News",
       "confirmed_by": 1,
-      "summary": "Article URL: https://github.com/kpdyer/dualcoll Comments URL: https://news.ycombinator.com/item?id=51107070 Points: 39 # Comments: 9."
+      "summary": "Article URL: https://github.com/kpdyer/dualcoll Comments URL: https://news.ycombinator.com/item?id=51107070 Points: 49 # Comments: 9."
     },
     {
       "title": "Pamięć w iPhonie znika bez powodu? Winne mogą być Twoje AirPods Pro 3",
@@ -1109,7 +1141,7 @@
       "date": "2026-12-29T16:56:17Z",
       "source": "Hacker News",
       "confirmed_by": 1,
-      "summary": "Article URL: https://380kv.eu/ Comments URL: https://news.ycombinator.com/item?id=51106419 Points: 221 # Comments: 60."
+      "summary": "Article URL: https://380kv.eu/ Comments URL: https://news.ycombinator.com/item?id=51106419 Points: 251 # Comments: 71."
     },
     {
       "title": "Claude Desktop's Umber Finch is the second undisclosed tracker Anthropic pulled after a backlash in 2026; in July, it removed a tool to identify users in China (Axios)",
@@ -1125,7 +1157,7 @@
       "date": "2026-12-29T16:49:53Z",
       "source": "Hacker News",
       "confirmed_by": 1,
-      "summary": "Article URL: https://www.neowin.net/news/tsmcs-reported-2027-price-hike-could-make-your-next-pc-or-phone-cost-more/ Comments URL: https://news.ycombinator.com/item?id=51106320 Points: 52 # Comments: 5."
+      "summary": "Article URL: https://www.neowin.net/news/tsmcs-reported-2027-price-hike-could-make-your-next-pc-or-phone-cost-more/ Comments URL: https://news.ycombinator.com/item?id=51106320 Points: 54 # Comments: 9."
     },
     {
       "title": "PS5 Pro z Windowsem 11 przegoniła GeForce'a. Sony raczej nie będzie zachwycone",
@@ -1136,14 +1168,6 @@
       "summary": "PS5 Pro z Windowsem 11 przegoniła GeForce'a. Sony raczej nie będzie zachwycone."
     },
     {
-      "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
-      "url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
-      "date": "2026-12-29T16:35:56Z",
-      "source": "Hacker News",
-      "confirmed_by": 1,
-      "summary": "Article URL: https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/ Comments URL: https://news.ycombinator.com/item?id=51106096 Points: 17 # Comments: 0."
-    },
-    {
       "title": "Sony is notifying PlayStation users of a privacy policy change, in effect since September 29, that lets it use personal info to train AI, with no clear opt-out (Jess Weatherbed/The Verge)",
       "url": "https://www.techmeme.com/261229/p12#a261229p12",
       "date": "2026-12-29T16:35:01Z",
@@ -1152,28 +1176,12 @@
       "summary": "Jess Weatherbed / The Verge: Sony is notifying PlayStation users of a privacy policy change, in effect since September 29, that lets it use personal info to train AI, with no clear opt-out &mdash; The policy update took effect in September and doesn't give gamers a clear way to opt out."
     },
     {
-      "title": "Building language models from scratch [video]",
-      "url": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
-      "date": "2026-12-29T16:30:26Z",
-      "source": "Hacker News",
-      "confirmed_by": 1,
-      "summary": "Article URL: https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch Comments URL: https://news.ycombinator.com/item?id=51106023 Points: 117 # Comments: 13."
-    },
-    {
       "title": "Anthropic says Claude Desktop's fingerprinting module Umber Finch ran December 15 to 27, and the data collected, like device IDs and VPN use, is being deleted (Amar Ćemanović/CyberInsider)",
       "url": "https://www.techmeme.com/261229/p11#a261229p11",
       "date": "2026-12-29T16:25:01Z",
       "source": "Techmeme",
       "confirmed_by": 1,
       "summary": "Amar &Cacuteemanovi&cacute / CyberInsider: Anthropic says Claude Desktop's fingerprinting module Umber Finch ran December 15 to 27, and the data collected, like device IDs and VPN use, is being deleted &mdash; Anthropic has released an update for Claude Desktop that removes a controversial device fingerprinting mechanism and says it is deleting &hellip;."
-    },
-    {
-      "title": "F/OSS Comics #18: The Birth of 386BSD",
-      "url": "https://fosscomics.com/posts/18.%20The%20Birth%20of%20386BSD/",
-      "date": "2026-12-29T16:15:51Z",
-      "source": "Hacker News",
-      "confirmed_by": 1,
-      "summary": "Article URL: https://fosscomics.com/posts/18.%20The%20Birth%20of%20386BSD/ Comments URL: https://news.ycombinator.com/item?id=51105800 Points: 41 # Comments: 2."
     },
     {
       "title": "Google says its cloud-testing environment breach happened over Christmas and there is no sign of model tampering or unauthorized access to user or training data (Jeff Stone/Bloomberg)",
@@ -1230,14 +1238,6 @@
       "source": "Instalki.pl",
       "confirmed_by": 1,
       "summary": "Dacia Logan MCV z LPG przejechała ponad milion kilometrów bez remontu silnika. Dlaczego na liczniku widnieje zaledwie 29 804 km? Artykuł Ta Dacia ma na liczniku 29 tysięcy kilometrów."
-    },
-    {
-      "title": "The House Energy and Commerce Committee says Dario Amodei, Sundar Pichai, Mark Zuckerberg, Sam Altman, and Elon Musk agreed to testify on AI safety on Feb. 9 (Cecilia Kang/New York Times)",
-      "url": "https://www.techmeme.com/261229/p8#a261229p8",
-      "date": "2026-12-29T15:15:01Z",
-      "source": "Techmeme",
-      "confirmed_by": 1,
-      "summary": "Cecilia Kang / New York Times: The House Energy and Commerce Committee says Dario Amodei, Sundar Pichai, Mark Zuckerberg, Sam Altman, and Elon Musk agreed to testify on AI safety on Feb. 9 &mdash; In the first major hearing before the new Democratic-led House, lawmakers are set to grill tech executives in February as anxiety mounts over their technology."
     },
     {
       "title": "Masz telefon z Androidem? Zmień kilka ukrytych ustawień, które Google domyślnie wyłącza",
@@ -1892,6 +1892,14 @@
       "summary": "Ukraina zaproponowała NATO pięć kroków mających na celu dostosowanie armii państw Sojuszu do współczesnych zagrożeń i stworzenie nowoczesnego systemu obrony - poinformował we wtorek dowódca Sił Systemów Bezzałogowych (SBS) Ukrainy major Robert „Madiar” Browdi."
     },
     {
+      "title": "gospodarka - Forsal.pl",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBnYVBDaGtwMlYxT1pYaGR5U01nUjFMV0VRTWRpbC1IUmJtR1RHSWN0SjRFZlBLNmh4M3RYdk1tbFo4M1ZuUUJXeThNM0dOUWEzVl80NkRNODRDelAyLThUUEM1YU1XQ3gxMFE?oc=5",
+      "date": "2026-12-29T15:59:00Z",
+      "source": "Forsal.pl",
+      "confirmed_by": 1,
+      "summary": "gospodarka Forsal.pl."
+    },
+    {
       "title": "To już prawdziwy exodus. Z Londynu na stałe wyjechało 1,8 mln osób - Forsal.pl",
       "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQMDgxRVI5VnNvM1NrZmliS2VCbDFiUkR2VVZnMEI3MmZkSTZhNmhuamlBcC1LbW40MUFjWjYxMFJ2QUdNRnlPRjFIWnBxOVpTYW1tc1VfZTJQOTB0dWFEMVEtVnFydGxSVDl6SkJrTGFIVXpIZnhkdUFDN0ptNk9ua0VKVDc5eTJybHNzS0VoNFFSdFVFdFd1TDJIZlRDS1VRTVZLbmpTaTVKWlBHU2RTeWxYdTlJM1I1NDBBeTZlR1J1LXJ2d05mYjdkblhZZVpJaDN0WWpoY1dURFRxQmxBNXpFcGJMbFdQ?oc=5",
       "date": "2026-12-29T15:56:00Z",
@@ -1914,14 +1922,6 @@
       "source": "Biznesradar",
       "confirmed_by": 1,
       "summary": "ZORTRAX SA (46/2026) Podpisanie przez emitenta z firmą audytorską umowy o badanie sprawozdań finansowych lub skonsolidowanych sprawozdań finansowych emitenta BiznesRadar."
-    },
-    {
-      "title": "Biznes, Gospodarka, Świat - Forsal.pl",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBmOXVUTlNjd3BNNTRGNG1faVBSbC1KNTBIZ1VyYWJ0d0l3dGhZS19qMUdNYU1mb2tpMW1VNEdpNXBFQW51VWtMUmM2NXg?oc=5",
-      "date": "2026-12-29T15:32:46Z",
-      "source": "Forsal.pl",
-      "confirmed_by": 1,
-      "summary": "Biznes, Gospodarka, Świat Forsal.pl."
     },
     {
       "title": "BETA ETF (259/2026) Raport bieżący nr 1 / 2026 - BiznesRadar",
@@ -1964,12 +1964,12 @@
       "summary": "Komunikat ESPI SZAR SPÓŁKA AKCYJNA (szar): Wykaz akcjonariuszy posiadających co najmniej 5%ogólnej liczby głosów na NWZA SZAR SA dnia 29.12.2026r StockWatch.pl."
     },
     {
-      "title": "Komunikat ESPI QUBICGAMES SPÓŁKA AKCYJNA (qubicgms): Powiadomienie o transakcjach na akcjach Spółki w trybie art. 19 ust. 1 Rozporządzenia MAR - StockWatch.pl",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNc3RVeVZrT2xweEtvVmNCbjJDdVNicUZ0R3ZKM1FEVUhFNVNtX25mX1ZIOXNDc1pvTUlfWDR4RVVQM0p1a21KT3RnNE5mRHEyTUpDcTBDMy1QS3pZbzBaZjMzZWVMWXI1QXJlVUpYcXdvQ1o2a3FPaXBCV2VtRGFXNDE3d28tNWIwOFdUSXh4VFg4NWFDTmtXMG9JbzhxUllOb1FyRm5hZk9DVjRleW9yNXdwak9RclNMZllReFZsM054MUItNkpvV3NDNWlnMGNWSEpWMEd1OEQ?oc=5",
-      "date": "2026-12-29T14:18:45Z",
+      "title": "Komunikat EBI Eurotel SA (eurotel): Informacja dotycząca incydentalnego naruszenia Dobrych Praktyk 2021 - StockWatch.pl",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPWjZVdUtZNmpXenBTQVRUX054NkY2dnJTcnB6eDJOMEdIT3JRakVYWldSWFk4X0UwRXJyRXVGY3BucjFIZ3ROR2F6eFlFTE5leXhJMjJxNXlDcHdhUWdUX3BDOUlTWWZlSnBEWGdOQzBBM0RxWjNTTHBBNHJGNjFRc2ZIRjdLSGdPeFZzd0RDN3VvU3o1eFQ4ZVByQjdoU3gxS21XNUJaMndfOFY4T0xydU9Vci1CczNTdUYxeU1iM3NTSENVeUI0dE5IcVlmcjR0dVhLZE13?oc=5",
+      "date": "2026-12-29T14:27:49Z",
       "source": "StockWatch.pl",
-      "confirmed_by": 3,
-      "summary": "Komunikat ESPI QUBICGAMES SPÓŁKA AKCYJNA (qubicgms): Powiadomienie o transakcjach na akcjach Spółki w trybie art. 19 ust. 1 Rozporządzenia MAR StockWatch.pl."
+      "confirmed_by": 1,
+      "summary": "Komunikat EBI Eurotel SA (eurotel): Informacja dotycząca incydentalnego naruszenia Dobrych Praktyk 2021 StockWatch.pl."
     },
     {
       "title": "PUŁAWY SA (54/2026) Rejestracja zmian Statutu Grupy Azoty Zakłady Azotowe \"Puławy\" S.A. - BiznesRadar",
@@ -2540,81 +2540,81 @@
       28294.39,
       28203.83,
       28555.17,
-      31587.86,
+      31587.11,
       28590.53,
       28538.61,
       28515.01,
       28464.47,
-      31097.07,
+      31096.33,
       28242.11,
       28493.29,
       28421.66,
       28189.4,
-      30906.47,
+      30905.73,
       28165.64,
       28207.97,
       27574.93,
       27784.38,
-      31230.63,
+      31229.89,
       28457.79,
       28810.03,
       28721.02,
       28756.22,
-      32347.81,
+      32347.03,
       28863.51,
       28775.88,
       28927.16,
       29131.49,
-      32465.06,
+      32464.28,
       28817.05,
       28699.19,
       28479.44,
       28209.41,
-      32000.59,
+      31999.82,
       28224.82,
       28283.18,
       28365.78,
       28731.45,
-      32156.49,
+      32155.73,
       28617.88,
       28533.69,
       28624.79,
       28783.13,
-      32185.02,
+      32184.25,
       28449.73,
       28313.03,
       28272.33,
-      31928.07,
+      31927.31,
       28610.74,
       28516.81,
       28689.18,
       28973.08,
-      31901.05,
+      31900.29,
       29405.7,
       29484.82,
       29623.98,
       29635.24,
-      32288.47,
+      32287.7,
       29519.82,
       29522.76,
       29455.9,
       29822.64,
-      32202.2,
+      32201.43,
       30354.09,
       30351.68,
       30482.76,
       30296.55,
-      32572.56,
+      32571.78,
       30665.59,
       30447.58,
       30132.97,
       30153.2,
-      31938.33,
+      31937.57,
       29945.78,
       29988.32,
       30052.05,
       29865.61,
-      31789.22,
+      31788.46,
       30100.92,
       30418.01,
       30609.55,
@@ -2659,7 +2659,7 @@
       30591.53,
       30822.01,
       30625.8,
-      30788.97
+      30788.69
     ],
     "currency": "PLN"
   }
