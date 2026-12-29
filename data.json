@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-29T17:12:29Z",
+  "last_updated": "2026-12-29T17:17:44Z",
   "poland": [
     {
       "title": "\"Moje wielkie wysiłki\". Trump wieści sukces, dziękuje Putinowi, Łukaszence i Zełenskiemu",
@@ -1466,14 +1466,6 @@
       "summary": "Użytkownik WildVariable01 poinformował na X o odkryciu w aplikacji Claude Desktop modułu kontroli/telemetrii o nazwie Umber Finch. Podczas testów w systemie operacyjnym Windows, moduł ten wykonał 153 zapytania i wygenerował raport zawierający 136 pól dotyczących konfiguracji urządzenia użytkownika. Gromadzone były podstawowe informacje, takie jak wersja klienta Claude i kanał instalacji,..."
     },
     {
-      "title": "HPE boss says there's no AI bubble, just a possible shortage of bottomless money",
-      "url": "https://www.theregister.com/ai-and-ml/2026/12/29/hpe-boss-says-theres-no-ai-bubble-just-a-possible-shortage-of-bottomless-money/5317461",
-      "date": "2026-12-29T14:47:00Z",
-      "source": "The Register",
-      "confirmed_by": 1,
-      "summary": "CEO Antonio Neri sees strong demand through 2030, provided someone keeps paying for it."
-    },
-    {
       "title": "Ludzie pozwoliliby AI na zarządzanie pieniędzmi. Brytyjski regulator apeluje o ostrożność",
       "url": "https://cyberdefence24.pl/biznes-i-finanse/ludzie-pozwoliliby-ai-na-zarzadzanie-pieniedzmi-brytyjski-regulator-apeluje-o-ostroznosc",
       "date": "2026-12-29T13:58:01Z",
@@ -1514,14 +1506,6 @@
       "summary": "Livewire, a full-stack framework for Laravel, has released patches for a critical security flaw that, if successfully exploited, could result in remote code execution. The vulnerability, which does not have a CVE identifier, is tracked by the GitHub Security Advisories (GHSA) identifier GHSA-cj62-77f8-5j8p. It has been described as a shortcoming arising from the use of unvalidated external."
     },
     {
-      "title": "How I vibe-coded local replacements to several important work apps to save hundreds of dollars a year",
-      "url": "https://www.theregister.com/ai-and-ml/2026/12/29/how-i-vibe-coded-local-replacements-to-several-important-work-apps-to-save-hundreds-of-dollars-a-year/5316195",
-      "date": "2026-12-29T12:24:00Z",
-      "source": "The Register",
-      "confirmed_by": 1,
-      "summary": "Don't think SaaSpocalypse. Think Excel macros, on steroids, for every conceivable workflow."
-    },
-    {
       "title": "A Defensive Framework to Mitigate Agentic Attacks",
       "url": "https://thehackernews.com/2026/12/a-defensive-framework-to-mitigate.html",
       "date": "2026-12-29T12:15:11Z",
@@ -1560,14 +1544,6 @@
       "source": "CyberDefence24",
       "confirmed_by": 1,
       "summary": "Federacja Walonia-Bruksela zmaga się z incydentem cyberbezpieczeństwa, który zakłócił funkcjonowanie administracji publicznej. Władze powołały sztab kryzysowy, a specjaliści pracują nad ustaleniem przyczyn zdarzenia i zabezpieczeniem infrastruktury informatycznej."
-    },
-    {
-      "title": "Efficiency, economics, and physics: 3 reasons for the mini-boom in HPC cooling systems",
-      "url": "https://www.theregister.com/hpc/2026/12/29/efficiency-economics-and-physics-3-reasons-for-the-mini-boom-in-hpc-cooling-systems/5312472",
-      "date": "2026-12-29T09:28:00Z",
-      "source": "The Register",
-      "confirmed_by": 1,
-      "summary": "Supply chains and vendors need plentiful standards and flexible access to several technologies."
     },
     {
       "title": "Oszuści podszywają się pod PGE. Obiecują zwrot pieniędzy",
@@ -1674,30 +1650,6 @@
       "summary": "Attackers are exploiting a flaw in SOGo, the webmail and calendar service that the open-source mail server suite mailcow turns on by default, the project warned yesterday after receiving reports of attacks. The bug lets anyone read files inside the SOGo container without signing in, and it says the information in those files can give access to every mailbox on the server. The only release with."
     },
     {
-      "title": "AWS has a new way to hike prices, and GPUs may just be the beginning",
-      "url": "https://www.theregister.com/columnists/2026/12/29/aws-has-a-new-way-to-hike-prices-and-gpus-may-just-be-the-beginning/5318535",
-      "date": "2026-12-29T01:28:51Z",
-      "source": "The Register",
-      "confirmed_by": 1,
-      "summary": "How many ineligible services fit on the head of a pin?"
-    },
-    {
-      "title": "Anthropic under fire for hoovering up metadata on Claude users",
-      "url": "https://www.theregister.com/security/2026/12/28/anthropic-under-fire-for-hoovering-up-metadata-on-claude-users/5318502",
-      "date": "2026-12-28T22:03:09Z",
-      "source": "The Register",
-      "confirmed_by": 1,
-      "summary": "The Claudefather is watching."
-    },
-    {
-      "title": "Starlink praised for quick patch of RCE vuln in Dishy terminal",
-      "url": "https://www.theregister.com/security/2026/12/28/starlink-praised-for-quick-patch-of-rce-vuln-in-dishy-terminal/5318495",
-      "date": "2026-12-28T20:40:38Z",
-      "source": "The Register",
-      "confirmed_by": 1,
-      "summary": "Researchers gained full control of the device without needing physical access."
-    },
-    {
       "title": "Zaszyfrowano dane pracowników i kontrahentów Instytutu Łączności [SPROSTOWANIE]",
       "url": "https://cyberdefence24.pl/cyberbezpieczenstwo/wycieki-danych/zaszyfrowano-dane-instytut-lacznosci",
       "date": "2026-12-28T18:53:45Z",
@@ -1714,22 +1666,6 @@
       "summary": "Wszyscy mają teraz mało czasu, więc w maksymalnym skrócie. Takie spotkanie zorganizujemy w Warszawie, w styczniu 2027, wejście bezpłatne. Po wstępnym ogłoszeniu tematu na naszych kanałach społecznościowych, zgłosiło się blisko 150 osób."
     },
     {
-      "title": "Hollywood-style cyberattacks became a reality in 2026, thanks to AI",
-      "url": "https://www.theregister.com/security/2026/12/28/hollywood-style-cyberattacks-became-a-reality-in-2026-thanks-to-ai/5318335",
-      "date": "2026-12-28T14:01:00Z",
-      "source": "The Register",
-      "confirmed_by": 1,
-      "summary": "'Patching becomes an overnight emergency,' former FBI cyber official tells El Reg."
-    },
-    {
-      "title": "Airbus files 10-year flight plan to herd 100+ SAP systems into the cloud",
-      "url": "https://www.theregister.com/databases/2026/12/28/airbus-files-10-year-flight-plan-to-herd-100-sap-systems-into-the-cloud/5315361",
-      "date": "2026-12-28T11:42:00Z",
-      "source": "The Register",
-      "confirmed_by": 1,
-      "summary": "Planemaker aims to land at around 30 apps on S/4 HANA, and HR gets to board early."
-    },
-    {
       "title": "Znaleziono backdoor w Anacronie w repozytorium Debiana",
       "url": "https://sekurak.pl/znaleziono-backdoor-w-anacronie-w-repozytorium-debiana/",
       "date": "2026-12-28T09:00:03Z",
@@ -1738,36 +1674,12 @@
       "summary": "Pierwotnie o problemie informowaliśmy tu. 24 grudnia na liście oss-security pojawiła się dość dramatycznie brzmiąca informacja o wykryciu backdoora w pakiecie Anacron w repozytorium Debiana. Informację o tym znalezisku opublikował Charlie Schaezlein w imieniu badaczy z zespołu Google Security."
     },
     {
-      "title": "What evil lurks in the hearts of LLMs? AI forensics is on the case",
-      "url": "https://www.theregister.com/columnists/2026/12/28/what-evil-lurks-in-the-hearts-of-llms-ai-forensics-is-on-the-case/5316953",
-      "date": "2026-12-28T08:24:00Z",
-      "source": "The Register",
-      "confirmed_by": 1,
-      "summary": "Researchers are learning to trace models' inner workings. Can we please call it something better than mechanistic interpretability?"
-    },
-    {
       "title": "Chyba największy cyberatak na Kraków ever. “Większość elektronicznych usług magistratu pozostaje niedostępna”",
       "url": "https://sekurak.pl/chyba-najwiekszy-cyberatak-na-krakow-ever-wiekszosc-elektronicznych-uslug-magistratu-pozostaje-niedostepna/",
       "date": "2026-12-28T08:15:17Z",
       "source": "Sekurak",
       "confirmed_by": 1,
       "summary": "Do ataku doszło 23-24 grudnia. Wygląda na to, że tylko część systemów została dotknięta, ale prewencyjnie: &#8220;w celu ograniczenia skutków ataku, Urząd Miasta Krakowa odłączył swoją infrastrukturę od Internetu&#8221; To oznacza niedostępność wielu systemów, a dokładniej: W związku z prowadzonymi działaniami mieszkańcy muszą liczyć się z istotnymi ograniczeniami w dostępie... Artykuł Chyba największy cyberatak na Kraków ever."
-    },
-    {
-      "title": "Former Microsoft tester recalls the bugs that kept Windows printing on hold",
-      "url": "https://www.theregister.com/software/2026/12/27/former-microsoft-tester-recalls-the-bugs-that-kept-windows-printing-on-hold/5309834",
-      "date": "2026-12-27T14:28:00Z",
-      "source": "The Register",
-      "confirmed_by": 1,
-      "summary": "Alan Morris on overflowing printer labs, disappearing test teams, and waiting nearly 50 days for something to go wrong."
-    },
-    {
-      "title": "Supercomputing gets trendy as the AI kids confront the same problems HPC boffins have been solving for decades",
-      "url": "https://www.theregister.com/hpc/2026/12/27/supercomputing-gets-trendy-as-the-ai-kids-confront-the-same-problems-hpc-boffins-have-been-solving-for-decades/5313276",
-      "date": "2026-12-27T11:41:00Z",
-      "source": "The Register",
-      "confirmed_by": 1,
-      "summary": "Cluster around ceepie-geepie wizards and hear our tales of rack-breaking efforts to make the grid cry."
     }
   ],
   "finance": [
@@ -1852,12 +1764,12 @@
       "summary": "Po ataku na Hawanę rynki nie reagują, choć dalsza eskalacja z udziałem Rosji lub Chin byłaby naprawdę niebezpieczna. Kuba jest dziś za mała i brakuje jej protektora, którym kiedyś był ZSRR, by to, co się tam dzieje, miało znaczenie dla globalnej gospodarki. Nie znaczy to, że nie ma znaczenia dla układu sił na świecie – pisze dla money.pl Piotr Arak, główny ekonomista VeloBanku."
     },
     {
-      "title": "Biznes, Gospodarka, Świat - Forsal.pl",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBmOXVUTlNjd3BNNTRGNG1faVBSbC1KNTBIZ1VyYWJ0d0l3dGhZS19qMUdNYU1mb2tpMW1VNEdpNXBFQW51VWtMUmM2NXg?oc=5",
-      "date": "2026-12-29T15:32:46Z",
-      "source": "Forsal.pl",
+      "title": "Koniec z udawaniem hotelu, by budować mieszkania. Jest decyzja rządu",
+      "url": "https://www.bankier.pl/wiadomosc/aparthotel-nie-stanie-sie-zwyklym-blokiem-rzad-zamyka-luke-prawna-9244450.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+      "date": "2026-12-29T15:00:00Z",
+      "source": "Bankier.pl",
       "confirmed_by": 1,
-      "summary": "Biznes, Gospodarka, Świat Forsal.pl."
+      "summary": "Nieruchomości zaprojektowane jako budynki zamieszkania zbiorowego, m.in. tzw. aparthotele, nie będą mogły być dzielone na samodzielne mieszkania - wynika z przyjętego we wtorek przez rząd projektu nowelizacji ustawy o własności lokali, przygotowanego przez resort rozwoju i technologii."
     },
     {
       "title": "PUŁAWY SA (54/2026) Rejestracja zmian Statutu Grupy Azoty Zakłady Azotowe \"Puławy\" S.A. - BiznesRadar",
@@ -1866,14 +1778,6 @@
       "source": "Biznesradar",
       "confirmed_by": 1,
       "summary": "PUŁAWY SA (54/2026) Rejestracja zmian Statutu Grupy Azoty Zakłady Azotowe \"Puławy\" S.A. BiznesRadar."
-    },
-    {
-      "title": "Nie wydali telefonów na czas. Właściciel RTV Euro AGD dostał 10 mln zł kary",
-      "url": "https://300gospodarka.pl/news/nie-wydali-telefonow-na-czas-wlasciciel-rtv-euro-agd-dostal-10-mln-zl-kary",
-      "date": "2026-12-29T13:35:49Z",
-      "source": "300Gospodarka",
-      "confirmed_by": 1,
-      "summary": "Urząd Ochrony Konkurencji i Konsumentów (UOKiK) nałożył 10 mln zł kary na spółkę Euro-net, która posiada sieć sklepów RTV Euro AGD. Przedsiębiorca utrudniał przeszukanie UOKiK, które odbyło się w związku z podejrzeniem niedozwolonego ustalania cen produktów marki Electrolux i AEG, co mogło zakłócić zebranie dowodów w toczącym się postępowaniu. Firma zwlekała z wydaniem telefonów „Przeszukujący, wchodząc do biura w asyście policji, pouczyli przedstawicieli przedsiębiorcy o ich prawach i obowiązkach w toku przeszukania."
     },
     {
       "title": "Sylwestra 2026 można świętować 24 razy. Poland przywita pierwszy Nowy Rok - Forsal.pl",
@@ -1940,6 +1844,14 @@
       "summary": "Komunikat ESPI SCANWAY SPÓŁKA AKCYJNA (scanway): Zawarcie aneksu do umowy z Pixxel na dostarczenie wysokorozdzielczych teleskopów optycznych do konstelacji satelitarnej w zakresie zmiany sposobu rozliczania kontraktu StockWatch.pl."
     },
     {
+      "title": "DIGITANET [DIG] - StockWatch.pl",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1WTXJkdS00NUVXbzNYcmxUeGx3NzZ5azJCX3prZ1AxLS1TSExQNW8tN1NMM1QtSmJiZTI5SEpvNnF2YTR2ZHk5bHpnT1ViWXhQWmlaYmpYVjJ6TEx5Mnl6MmZmODR2d2ZXa1dN?oc=5",
+      "date": "2026-12-29T11:11:34Z",
+      "source": "StockWatch.pl",
+      "confirmed_by": 1,
+      "summary": "DIGITANET [DIG] StockWatch.pl."
+    },
+    {
       "title": "Komunikat EBI Carlson Investments SE (carlson): Informacje o walnym zgromadzeniu - zwołanie WZ z projektami uchwał, zmiany w porządku obrad WZ - StockWatch.pl",
       "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPZTR4ZnVOOHJDaGtxWVZVMkJ6ak5EampxbEtBajYwc21CVE9hUHNzSGJuOWl2ZlM1MVR5LWdsd3NTdy14eXVXbjVZN3I4SkJ1SkRrblpUOEktNTB2ak5XbkRjOTVybVJJSk1Uam1rQW5QUmQydXM5LTc5cHMxNjl1WFJjTUZQcy1VTkhpUXRfV3FzOXZMak9Ub0d5SjY2aVpzNHBKQklKenZnZVdLMVk4dUhNeVEyMXNpcDVqWUtWbXNaLWljNldiTmFHckV5V3RSSVdn?oc=5",
       "date": "2026-12-29T11:07:01Z",
@@ -1954,14 +1866,6 @@
       "source": "StockWatch.pl",
       "confirmed_by": 1,
       "summary": "Komunikat ESPI T-BULL SPÓŁKA AKCYJNA (tbull): Powiadomienia dotyczące transakcjach na akcjach art. 19 MAR korekta raportu nr 5/2026 StockWatch.pl."
-    },
-    {
-      "title": "DIGITANET [DIG] - StockWatch.pl",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA1THVhRmZfdkh3OTNENzlnNkVKVlJuWG5NYjNTMkR2U1B3OEpySGg3RUhCRDgyX0JxdmJhWUNmWEtaRnJFRlJLNldYZ0xOM3h2MEtfanFVWGRJeDZnZW9jY0FzVzZHelpFeTRBdU4tRDhLMlY2bWln?oc=5",
-      "date": "2026-12-29T10:58:00Z",
-      "source": "StockWatch.pl",
-      "confirmed_by": 1,
-      "summary": "DIGITANET [DIG] StockWatch.pl."
     },
     {
       "title": "W poszukiwaniu sygnałów -29 grudnia 2026 - Końcowe sesje bieżącego roku na indeksach zagranicznych",
@@ -1988,20 +1892,28 @@
       "summary": "Ekspert: Możemy odwrócić starzenie. Tak możesz wykorzystać przelom w medycynie Forbes."
     },
     {
-      "title": "BEST (7/2026) Zawarcie przez Emitenta umowy uzupełniającej do umowy kredytowej - BiznesRadar",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNSnl5TTc1TnRYZlkzdFp0TWttbVo4VVEydVI3Q25aUTdIX1d2amljb0hIWENYaGUwdHZXRXV4azN1ejRic0ZvSjJtOUQ3NU9tZkpSTjBVelJfM0IwT2NkbDZvamE3MDcyN2ZHcm9MWHNZU1BtdDVERkxkTE1sdWVoSWR6Rk8yRTd2QlEzUTlvY09FZkZHdlRHMEllM05HVkpxeDJ2Q3BZQ2E2eDRDSVpUWnRR?oc=5",
-      "date": "2026-12-29T10:22:00Z",
-      "source": "Biznesradar",
-      "confirmed_by": 1,
-      "summary": "BEST (7/2026) Zawarcie przez Emitenta umowy uzupełniającej do umowy kredytowej BiznesRadar."
-    },
-    {
       "title": "Komunikat ESPI URTESTE SPÓŁKA AKCYJNA (urteste): Przyznanie ochrony patentowej przez Meksykański Instytut Własności Przemysłowej na wynalazek w projekcie PANURI - StockWatch.pl",
       "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPbnRBLUx3VkxPcTlVcERyRkV3eDdCZldHcUdtbzRCRWRXTWQzRXdWdzc4MDhjZjRMM2tlMkRPNl9qWkZpbzJ5ZTNvenFHbHpKVHFfMHRFWXoxbmtjU0xNVGp4d3VpQlJ2UzVRTXd0M0VDVnp5VDJLVUdkLUdpNGJ2d3JBWjk2ZGpyblAwOWRNeVc0YXNhRElPalU4MzB6b2pGbFRFdnFoY050dkgwTm0tcG5kNEdILUtHckJIVUpUS0V1dUttZFg4akJuYW9xX3Jva0RfclNSZw?oc=5",
       "date": "2026-12-29T09:48:08Z",
       "source": "StockWatch.pl",
-      "confirmed_by": 2,
+      "confirmed_by": 1,
       "summary": "Komunikat ESPI URTESTE SPÓŁKA AKCYJNA (urteste): Przyznanie ochrony patentowej przez Meksykański Instytut Własności Przemysłowej na wynalazek w projekcie PANURI StockWatch.pl."
+    },
+    {
+      "title": "Gorzka niespodzianka dla tych, którzy nie oszczędzają w PPK. Od marca pensje w dół - Forsal.pl",
+      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPZ2h0b0RhTW9lRmJWM3lveHBTOXhkRnFKRWtac3Roc3dqby1WWlNzV2NqZ1FUQktBN3JaZ2x0Yzg3dkM5VXBvQ1RTLThhSVBRYUV5Mm1Ya1FxRkZTS29qS0NSaTNmNHlrbS1MalowZ2EzcF8yUWdZN2NqWFFPTTh5TWlGTU5rWWs1SldRb2NqRzJNNHNtdDFZV0FnRUR1TjZZTFBCbHU4M3BhT3pjempaT1g1VXBRWklqWEFHSmJaWUdsWjBMNzdaOXFKaXVsVXFMdDVyd3ZjRllJbW14bzJCZWVrWFlLY1RURFBTREVxVk1uZVA2Mmc?oc=5",
+      "date": "2026-12-29T09:42:00Z",
+      "source": "Forsal.pl",
+      "confirmed_by": 1,
+      "summary": "Gorzka niespodzianka dla tych, którzy nie oszczędzają w PPK. Od marca pensje w dół Forsal.pl."
+    },
+    {
+      "title": "Komunikat EBI NOVDOM/NOVDOM Spółka z ograniczoną odpowiedzialnością (novdomnovdom-spolka-z-ograniczona-odpowiedzia): Powołanie osoby zarządzającej lub nadzorującej - StockWatch.pl",
+      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNaTA3ZDFWVEJzZXlWV25OWVF6QTRkemx3bXRseHB5d1RxNnNEdU9JRTN2M1N4aDRWVDRDZzU0NG9pVHI1dkZTamhoRW5xd2dldE1wclFwVUdvTlI4MVd3ZG5Fb21rTFo2Tml0TXAwWlZQWFVUdFd6VWJKLTFwNF82SWgxaUF1ZDI4aGxLVnIxRmNpNTBlTUN6TnVhTzNtWS0wQXk4c1A4WFMxNUdLMklCdGJSay1wb3pEbDFxVC1tMzBqcFhOdmtGWHFORW1lZFdDQ3Q5cFhCQ2RCRGk2SDF6ZWt5a0dkMlpVZ1Z1MFBDYVFJMktZMXBCRTVpaTNqNkRaWjRkTDBZYnQ?oc=5",
+      "date": "2026-12-29T09:03:06Z",
+      "source": "StockWatch.pl",
+      "confirmed_by": 1,
+      "summary": "Komunikat EBI NOVDOM/NOVDOM Spółka z ograniczoną odpowiedzialnością (novdomnovdom-spolka-z-ograniczona-odpowiedzia): Powołanie osoby zarządzającej lub nadzorującej StockWatch.pl."
     },
     {
       "title": "Był brexit, będzie \"breturn\"? Polacy: Wielka Brytania nie jest już atrakcyjna - Forbes",
@@ -2010,14 +1922,6 @@
       "source": "Forbes Polska",
       "confirmed_by": 1,
       "summary": "Był brexit, będzie \"breturn\"? Polacy: Wielka Brytania nie jest już atrakcyjna Forbes."
-    },
-    {
-      "title": "Notowania PEO01PERP-K PEKAO - BiznesRadar",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE03clc5TUc2dF85R2ZYOVNDSDBMdTFIWmJjMXhOcnNhY1JnV0sxYXkzTjlKRUkyLUZOQ1JJd2E1OUhSOFlkTEV6OE96bW13eEswY2tmbEFFVlRsbnBh?oc=5",
-      "date": "2026-12-29T08:27:25Z",
-      "source": "Biznesradar",
-      "confirmed_by": 1,
-      "summary": "Notowania PEO01PERP-K PEKAO BiznesRadar."
     },
     {
       "title": "MEDINICE SA (46/2026) Drugie zawiadomienie o zamiarze połączenia - BiznesRadar",
@@ -2108,12 +2012,12 @@
       "summary": "Indeks MSCI China może zakończyć 2026 r. spadkiem o ponad 20 proc., największym od czterech lat. Jak pisze \"Financial Times\", chińskim giełdom zaszkodziły pesymizm wobec krajowej gospodarki i gwałtowna przecena spółek technologicznych."
     },
     {
-      "title": "Cztery dni urlopu sumują się na dziesięć dni odpoczynku. Pierwsza okazja na dłuższy weekend pojawi się już w styczniu",
-      "url": "https://300gospodarka.pl/news/cztery-dni-urlopu-sumuja-sie-na-dziesiec-dni-odpoczynku-pierwsza-okazja-na-dluzszy-weekend-pojawi-sie-juz-w-styczniu",
-      "date": "2026-12-28T22:39:12Z",
-      "source": "300Gospodarka",
+      "title": "Dziura na 300 mld zł. \"Nie chciałbym być w skórze rządzących\" [OPINIA]",
+      "url": "https://www.money.pl/gospodarka/osiagnelismy-historyczny-sukces-a-teraz-zaczynaja-sie-schody-opinia-7364477746051552a.html",
+      "date": "2026-12-29T04:41:10Z",
+      "source": "Money.pl",
       "confirmed_by": 1,
-      "summary": "W 2027 r. pracownicy zatrudnieni na pełny etat i pracujący od poniedziałku do piątku będą mogli odpoczywać nawet przez 140 dni, jeśli wykorzystają wszystkie 26 dni przysługującego im urlopu wypoczynkowego. Kalendarz będzie sprzyjał organizowaniu długich weekendów, a za dwa święta przypadające w soboty pracodawcy będą musieli wyznaczyć dodatkowe dni wolne."
+      "summary": "Polska osiągnęła historyczny sukces, ale teraz zaczynają się schody. Stoimy przed kilkoma potężnymi wyzwaniami i żadnego z nich nie da się rozwiązać w rok. Jednym z nich są polskie finanse."
     },
     {
       "title": "DI VOLIO SA (54/2026) Podjęcie przez Zarząd uchwały w sprawie zamiaru ubiegania się o dopuszczenie akcji Spółki do obrotu na rynku regulowanym GPW - BiznesRadar",
@@ -2140,20 +2044,28 @@
       "summary": "POLIMEX MOSTOSTAL SA (73/2026) Zawarcie istotnych umów dostawy przez spółkę zależną Emitenta. BiznesRadar."
     },
     {
-      "title": "Oszuści nie będą musieli oszukiwać ludzi. Co przyniesie kolejny rok w cyberbezpieczeństwie?",
-      "url": "https://300gospodarka.pl/news/oszusci-nie-beda-musieli-oszukiwac-ludzi-co-przyniesie-kolejny-rok-w-cyberbezpieczenstwie",
-      "date": "2026-12-28T21:03:55Z",
-      "source": "300Gospodarka",
+      "title": "Czy owocowe czwartki mają sens w 2027 r.? Sprawdziliśmy to! - BiznesRadar",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQX1ZLaTA3REZoaVhJaVdBR3NIUmVwTVozLUZPWW52X0FUOHhpTmN5TDRzcTVTdnY1YThiaHdaMG9jMWNZUXREVHlRYkdoMnRRa0tWNE1OaUl2Q0xqYWVNVGpHY3JueXZjcXpQMG5IcW95Uk9zUU9GS2NjVms0VC1Ycm90QmFRc05RSHNVZUgtdE1hWURacVlr?oc=5",
+      "date": "2026-12-28T21:00:00Z",
+      "source": "Biznesradar",
       "confirmed_by": 1,
-      "summary": "Zakłócenia dostaw prądu i wody wywołane działaniem sztucznej inteligencji, cyberataki na europejski przemysł oraz oszustwa wymierzone w cyfrowych asystentów – to część zagrożeń, których w 2027 r. spodziewają się analitycy ESET. Eksperci przedstawili sześć prognoz dotyczących cyberbezpieczeństwa na nadchodzący rok."
+      "summary": "Czy owocowe czwartki mają sens w 2027 r.? Sprawdziliśmy to! BiznesRadar."
     },
     {
-      "title": "Co czwarty Polak kończy rok w gorszej sytuacji. Młodzi zmagają się z innym problemem",
-      "url": "https://300gospodarka.pl/news/co-czwarty-polak-konczy-rok-w-gorszej-sytuacji-mlodzi-zmagaja-sie-z-innym-problemem",
-      "date": "2026-12-28T17:35:39Z",
-      "source": "300Gospodarka",
+      "title": "Trendy Acadia Healthcare Company, Inc. (ACHC.XNGS) - BiznesRadar",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQMkRQVzRKaTFJZ2otVW1iTWhTYzBIOVBiaEU0T1F4MXV1OW9RZlI2M19DOTd4dk1tbmIzQzFMcF96dmptQVhCdUkyeUpURmdkUzYyTlhLeDJ2Z2JycDVWUFlNSDAxQW1pd080UDBFMEtqRUNiNlNwSUdncVpmUjJaQVJLdEtDck40alFTbmxzVjFxMml0bnE3VHM3X2RuWkRS?oc=5",
+      "date": "2026-12-28T20:59:00Z",
+      "source": "Biznesradar",
       "confirmed_by": 1,
-      "summary": "Blisko 24 proc. Polaków kończy 2026 r. w gorszej sytuacji finansowej, niż go zaczynało, a poprawę odczuło niespełna 20 proc."
+      "summary": "Trendy Acadia Healthcare Company, Inc. (ACHC.XNGS) BiznesRadar."
+    },
+    {
+      "title": "MONNARI TRADE SA (174/2026) Skup akcji własnych - BiznesRadar",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSWY0OTBUc09vWUNWSzVHdFlGSjBGQUg5bVV6a3p6R1FpejhyRUYxZmp6NEpFeFRoYVdhYW9WTTMyQXJ5MnU3elphbGdSMVh1WnUtVHowaDd3RUpXSDBnaGVOb2Q0QzdqQWhiaFlUdTFhZFA1TGJiRXNEMlB0N2g3NWlOME1mQk9x?oc=5",
+      "date": "2026-12-28T18:13:00Z",
+      "source": "Biznesradar",
+      "confirmed_by": 1,
+      "summary": "MONNARI TRADE SA (174/2026) Skup akcji własnych BiznesRadar."
     },
     {
       "title": "Holistyczny Wietnam i Bali. Gdzie na Dalekim Wschodzie szukać dziś głębokiej regeneracji? - Forbes",
@@ -2164,12 +2076,12 @@
       "summary": "Holistyczny Wietnam i Bali. Gdzie na Dalekim Wschodzie szukać dziś głębokiej regeneracji? Forbes."
     },
     {
-      "title": "Jak bank uruchamia płatności internetowe dla firm pod własną marką",
-      "url": "https://300gospodarka.pl/material-partnera/jak-bank-uruchamia-platnosci-internetowe-dla-firm-pod-wlasna-marka",
-      "date": "2026-12-28T11:57:31Z",
-      "source": "300Gospodarka",
+      "title": "UE uszczelnia rynek paliw odnawialnych. \"Wzrost kosztów dla Orlenu\"",
+      "url": "https://strefainwestorow.pl/w-zielonej-strefie/paliwa-i-surowce/paliwa-odnawialne-orlen-legislacja",
+      "date": "2026-12-28T09:21:12Z",
+      "source": "Strefa Inwestorów",
       "confirmed_by": 1,
-      "summary": "Bank, który chce zaoferować sklepom internetowym przyjmowanie płatności pod własną marką, musi połączyć dwa procesy. Pierwszy to obsługa przedsiębiorcy, od złożenia wniosku do uruchomienia sklepu. Drugi obejmuje techniczną obsługę transakcji, zwroty, raporty i rozliczenia."
+      "summary": "UE uszczelnia rynek paliw odnawialnych. \"Wzrost kosztów dla Orlenu\" Michał Partyka pon., 28.12.2026 Kanał W Zielonej Strefie notowania orlen orlen paliwa odnawialne legislacja legislacja europejska RED III Treść Komisja Europejska rozpoczęła rewizję zasad certyfikacji paliw odnawialnych. Projekt nowych przepisów przewiduje zaostrzenie wymogów audytowych, zwiększenie przejrzystości łańcuchów dostaw oraz skuteczniejsze przeciwdziałanie nadużyciom."
     }
   ],
   "critical_alerts": [
@@ -2540,81 +2452,81 @@
       28294.39,
       28203.83,
       28555.17,
-      31574.68,
+      31575.36,
       28590.53,
       28538.61,
       28515.01,
       28464.47,
-      31084.1,
+      31084.77,
       28242.11,
       28493.29,
       28421.66,
       28189.4,
-      30893.58,
+      30894.24,
       28165.64,
       28207.97,
       27574.93,
       27784.38,
-      31217.6,
+      31218.28,
       28457.79,
       28810.03,
       28721.02,
       28756.22,
-      32334.31,
+      32335.01,
       28863.51,
       28775.88,
       28927.16,
       29131.49,
-      32451.51,
+      32452.21,
       28817.05,
       28699.19,
       28479.44,
       28209.41,
-      31987.23,
+      31987.93,
       28224.82,
       28283.18,
       28365.78,
       28731.45,
-      32143.08,
+      32143.77,
       28617.88,
       28533.69,
       28624.79,
       28783.13,
-      32171.59,
+      32172.28,
       28449.73,
       28313.03,
       28272.33,
-      31914.75,
+      31915.44,
       28610.74,
       28516.81,
       28689.18,
       28973.08,
-      31887.74,
+      31888.43,
       29405.7,
       29484.82,
       29623.98,
       29635.24,
-      32275.0,
+      32275.69,
       29519.82,
       29522.76,
       29455.9,
       29822.64,
-      32188.76,
+      32189.46,
       30354.09,
       30351.68,
       30482.76,
       30296.55,
-      32558.97,
+      32559.67,
       30665.59,
       30447.58,
       30132.97,
       30153.2,
-      31925.0,
+      31925.69,
       29945.78,
       29988.32,
       30052.05,
       29865.61,
-      31775.96,
+      31776.64,
       30100.92,
       30418.01,
       30609.55,
@@ -2659,7 +2571,7 @@
       30591.53,
       30822.01,
       30625.8,
-      30808.8
+      30808.92
     ],
     "currency": "PLN"
   }
