@@ -1,6 +1,14 @@
 {
-  "last_updated": "2026-12-29T05:24:27Z",
+  "last_updated": "2026-12-29T05:25:16Z",
   "poland": [
+    {
+      "title": "Stworzyliśmy drabinę dochodową Polaków. Tak zarabiamy naprawdę [KWOTY]",
+      "url": "https://businessinsider.com.pl/gospodarka/oto-pensje-1-proc-najbogatszych-polakow-sprawdz-czy-zarabiasz-duzo/rcge2ge",
+      "date": "2026-12-29T05:15:00Z",
+      "source": "Business Insider Polska",
+      "confirmed_by": 1,
+      "summary": "Czy 10 tys. zł miesięcznie to dużo, czy mało? Co naprawdę oznacza średnia krajowa?"
+    },
     {
       "title": "Różnice w cenie ładowania elektryka i tankowania mogą być zaskakujące. Mamy nowe wyliczenia",
       "url": "https://businessinsider.com.pl/technologie/motoryzacja/samochody-elektryczne-a-ceny-benzyny-oto-roznice-w-kosztach-ladowania/q6dgp8v",
@@ -250,14 +258,6 @@
       "summary": "Prezydent USA Donald Trump nakazał w nocy z niedzieli na poniedziałek zaatakować cele na Kubie: myśliwce F-35 niewidzialne dla radarów ostrzelały cztery magazyny wojskowe w porcie w Hawanie. Według władz USA w magazynach znajdowały się drony uderzeniowe i rakiety. Trump argumentował, że obecność takiej broni tak blisko USA jest niedopuszczalna."
     },
     {
-      "title": "Rosyjski wywiad ostrzega Polskę. Chodzi o plany współpracy z Niemcami",
-      "url": "https://businessinsider.com.pl/wiadomosci/rosyjski-wywiad-ostrzega-polske-chodzi-o-plany-wspolpracy-z-niemcami/8ydnbj5",
-      "date": "2026-12-28T16:57:07Z",
-      "source": "Business Insider Polska",
-      "confirmed_by": 1,
-      "summary": "Rosja ponownie kieruje groźby pod adresem Polski i Rumunii. Tym razem powodem są doniesienia o rozmowach z Niemcami dotyczących rozmieszczenia nowoczesnych radarów. Rosyjski wywiad przekonuje, że ich instalacja narazi oba kraje na atak w przypadku bezpośredniego starcia Rosji z NATO."
-    },
-    {
       "title": "Euro w EBC: 1,0677 USD i 173,58 JPY - PAP Biznes",
       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOTFVHOEpCXzNBdlRDM29IOHE4WlVQRGFKTXRTbXhJV0xlNTR6dlh6dmMtZ3Y5NG5uLUZKc2VPM29pY1Jkcmc1Vk9kaEhMcEJqRGNtYW5HV0pNR2x6MzJKNUlQWVExaTRtVnlpUWdFMlhTejlySEtyeEh5eHZuRjMxY2Jn?oc=5",
       "date": "2026-12-28T16:02:00Z",
@@ -412,12 +412,36 @@
       "summary": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched."
     },
     {
+      "title": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict",
+      "url": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-29T05:11:42Z",
+      "source": "BBC News",
+      "confirmed_by": 1,
+      "summary": "UN Humanitarian Chief raises concerns over casualties and thousands of people fleeing fighting near Ethiopia border."
+    },
+    {
       "title": "Gold rises on bargain-hunting; Fed minutes in focus - Reuters",
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOMzlOR0lBbU9PZ1ppODd2R3BRalNsU0VkRUtUNDNPYzNFSWhRREVuVlA4YklzZ3l5UEtDQzRCREcta0dmTUhoR21WMlBPSUpKSFo1UHJsTGlQNlJkRW5TRENJT2pKbWljSjltSzBTVnRZcXc5Q3B6Z0tabXdjQlJ6SnY0cVpncjNlQ1d5LVVuVkpleV8xOVhjaDFNTWZXVjBxT3A2cW8wSVU?oc=5",
       "date": "2026-12-29T05:08:26Z",
       "source": "Reuters",
       "confirmed_by": 1,
       "summary": "Gold rises on bargain-hunting; Fed minutes in focus Reuters."
+    },
+    {
+      "title": "Asia shares rise as Cuba refrains from retaliation - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVzdtTGxvbzF3R25xM0d0MUgwSGgwNVdhYkcxQU1tdjJvN3pMMFFzNk5NbEJQUHlYbFI0aGRFMUdCQVJtRGw4eWJqMWNfSW1yTW1ONVl6ZzNQTGZ4ekNhcDdOMWN4RDktRDBvOWZVb293Y21ZQmZtMC1LZGRpdGFWN3VEOA?oc=5",
+      "date": "2026-12-29T05:03:17Z",
+      "source": "Reuters",
+      "confirmed_by": 1,
+      "summary": "Asia shares rise as Cuba refrains from retaliation Reuters."
+    },
+    {
+      "title": "US hits Cuban military plant that officials said in April made fuel-saving stoves, repaired fishing boats - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQaURMUXZ6NHYtWVo2V0FLSGljYXh2cXR6MXNMaVVYY3NCLXctTTBUWjBEdEVvNVF0RFNEdE5JVUtqcDdMNGFSQXNFVXFPZjZkcjdnak5MOENlQlc0WXJBbVZSWXBaYTJtR2ZhQnlINnkzbF9wQndRMzhmUkpFWWdUMHVmWGdnWTM2YXpQdUVqd2c2Y015VEk0N2xiZkNqdUdlOUVZVzBhbmVpc3NYaXA0SUlxYTZRclEwai1wMEcxWQ?oc=5",
+      "date": "2026-12-29T05:02:35Z",
+      "source": "Reuters",
+      "confirmed_by": 1,
+      "summary": "US hits Cuban military plant that officials said in April made fuel-saving stoves, repaired fishing boats Reuters."
     },
     {
       "title": "US prepared for Cuba retaliation that never came - Reuters",
@@ -492,14 +516,6 @@
       "summary": "Police forced entry into Cooma home where body of a 92-year-old man was discovered on SundayGet our breaking news email, free app or daily news podcastA New South Wales man has been charged with domestic violence murder after the body of a 92-year-old man was allegedly found in a freezer in the state’s south.NSW police said they were called to a home in Cooma at about 6.30pm on Sunday for a welfare check. Continue reading..."
     },
     {
-      "title": "US hits Cuban military plant that officials said in April made fuel-saving stoves, repaired fishing boats - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQaURMUXZ6NHYtWVo2V0FLSGljYXh2cXR6MXNMaVVYY3NCLXctTTBUWjBEdEVvNVF0RFNEdE5JVUtqcDdMNGFSQXNFVXFPZjZkcjdnak5MOENlQlc0WXJBbVZSWXBaYTJtR2ZhQnlINnkzbF9wQndRMzhmUkpFWWdUMHVmWGdnWTM2YXpQdUVqd2c2Y015VEk0N2xiZkNqdUdlOUVZVzBhbmVpc3NYaXA0SUlxYTZRclEwai1wMEcxWQ?oc=5",
-      "date": "2026-12-29T02:34:54Z",
-      "source": "Reuters",
-      "confirmed_by": 1,
-      "summary": "US hits Cuban military plant that officials said in April made fuel-saving stoves, repaired fishing boats Reuters."
-    },
-    {
       "title": "Trump’s Cuba allegations revive Cold War-era accusations against civil rights groups - Reuters",
       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOeDBIR3BzcDJpdlFiMHN0dHdPUlRXU2VhTE5fWjEtQUtlUjBycjNIRnVGdTBIMUxCQU9KLVU5ZmdmaXJnVDh4TmIzU2pWVENLN3l1Nm8wTjM3RHN5U0V1bExKc2E3dUc3TWFackZRQ0JUMzdOX1c3SGNfMlpSUk1pb3JldUpuUkxvZnE0VGdnNzJYX3J0QXdtX0NJOWF1clNoMmtDa1prZmVnMDJaUWF5LWhQTWRPS2I3WmVnV3I2aDVudjVxbVNtdQ?oc=5",
       "date": "2026-12-29T02:23:45Z",
@@ -548,14 +564,6 @@
       "summary": "Dollar stands strong as strikes on Cuba lift safe-haven demand, yen lingers Reuters."
     },
     {
-      "title": "Asia shares gain on hopes Cuba tensions will be brief - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVzdtTGxvbzF3R25xM0d0MUgwSGgwNVdhYkcxQU1tdjJvN3pMMFFzNk5NbEJQUHlYbFI0aGRFMUdCQVJtRGw4eWJqMWNfSW1yTW1ONVl6ZzNQTGZ4ekNhcDdOMWN4RDktRDBvOWZVb293Y21ZQmZtMC1LZGRpdGFWN3VEOA?oc=5",
-      "date": "2026-12-29T00:48:40Z",
-      "source": "Reuters",
-      "confirmed_by": 1,
-      "summary": "Asia shares gain on hopes Cuba tensions will be brief Reuters."
-    },
-    {
       "title": "US ‘may go all the way’, says Trump as world leaders condemn strikes on Cuba",
       "url": "https://www.theguardian.com/world/2026/dec/28/cuba-president-miguel-diaz-canel-accuses-us-unjustified-attack-world-leaders-condemn-strike",
       "date": "2026-12-29T00:42:34Z",
@@ -596,6 +604,14 @@
       "summary": "Premier Jess Wilson says deaths are ‘devastating’ and promises to look at restrictions on the use of jetskisGet our breaking news email, free app or daily news podcastPolice are investigating the deaths of two swimmers after they were struck by a jetski at a beach in a Melbourne suburb as Victoria’s premier hinted at a crackdown on the use of the powerful leisure vessels.A group of people were in the ocean near Altona pier when two of them were struck at about 5.30pm on Monday, Victoria police said in a statement. Continue reading..."
     },
     {
+      "title": "Putin admits Russian cruise missile entered Finnish airspace",
+      "url": "https://www.bbc.co.uk/news/articles/c9m223jg817po?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-28T20:03:17Z",
+      "source": "BBC News",
+      "confirmed_by": 1,
+      "summary": "The Russian president claimed a technical error was responsible for the incursion after a phone call with Finnish President Alexander Stubb."
+    },
+    {
       "title": "Protest rallies planned across Australia and calls to end Aukus after US strikes on Cuba",
       "url": "https://www.theguardian.com/australia-news/2026/dec/28/pro-cuba-rallies-planned-across-australia-after-us-strikes-on-havana-amid-calls-to-end-aukus-in-retaliation",
       "date": "2026-12-28T20:02:43Z",
@@ -618,6 +634,14 @@
       "source": "The Guardian",
       "confirmed_by": 1,
       "summary": "There is little to suggest Havana poses an imminent danger to the US, the argument behind pre-emptive attackUS attacks Cuba - live updatesWhy has the US attacked Cuba, and what might happen next?Donald Trump’s justification for the overnight bombing of a naval shipyard in Cuba was, he posted, Havana’s “offensive drone and missile program”, which he described as posing a potential maritime and aerial threat to the US.A series of less than convincing images followed: a couple of missiles, a few dozen small sea drones of uncertain viability, and a handful of small, flimsy delta-winged drones that would do minimal damage on the battlefields of Ukraine. Continue reading..."
+    },
+    {
+      "title": "How a tragic crash bonded an outback cop and an Italian dog named Grinch McFly",
+      "url": "https://www.bbc.co.uk/news/articles/c81dvdnxgwelo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-28T19:00:14Z",
+      "source": "BBC News",
+      "confirmed_by": 1,
+      "summary": "David Worcester was determined to save the injured dog after witnessing the Malamute's devotion to its dead owner."
     },
     {
       "title": "Iran dismisses leaked US talks proposal as spin before ‘another attack’",
@@ -684,14 +708,6 @@
       "summary": "In the hours before the attack, Cuba had accused the US of \"dangerously\" presenting the country as a security threat."
     },
     {
-      "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
-      "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-28T08:29:23Z",
-      "source": "BBC News",
-      "confirmed_by": 1,
-      "summary": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature."
-    },
-    {
       "title": "Japan executes man who stabbed 19 people to death in a care home",
       "url": "https://www.bbc.co.uk/news/articles/cv5yyewknr3go?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-28T07:15:27Z",
@@ -708,14 +724,6 @@
       "summary": "In today’s newsletter: Behind the headlines about Israel’s three-year military offensive are ordinary people trying to survive. Here, one resident tells their storyGood morning. Israel’s three-year military campaign has made daily life in Gaza nearly impossible."
     },
     {
-      "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
-      "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-28T03:37:58Z",
-      "source": "BBC News",
-      "confirmed_by": 1,
-      "summary": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang."
-    },
-    {
       "title": "Serbia's student-led movement declares victory in presidential election",
       "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-28T03:10:33Z",
@@ -730,14 +738,6 @@
       "source": "BBC News",
       "confirmed_by": 2,
       "summary": "Far more concertgoers arrived at the Ngoa-Ekelle military stadium than the venue had capacity for, a government minister says."
-    },
-    {
-      "title": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
-      "url": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-27T23:05:52Z",
-      "source": "BBC News",
-      "confirmed_by": 1,
-      "summary": "Ukraine's leader says the country has achieved its goal of putting its home-made ballistic missiles into operational use before the end of the year."
     },
     {
       "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
@@ -926,6 +926,14 @@
       "summary": "Here’s what to know about the US military strikes on Cuba AP News."
     },
     {
+      "title": "What to know about how new US chip export curbs would impact China and the world - AP News",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNcTQwa0FVWFBuR2tyZWNGYjlxSWNiaW8zTFJmbUprVkN3T3V0SFFZalhVNzBiMkt5c280U1BMdU1FZG1EUUNFLVNLYUR1ZWJVX21xc193MVBnTUN0UEhDZFE5WTRjT1FmUXEtVTlXekZWa3NYTU0tcjZsVzZhdWwwWTNiLWpKbVhfWUI3NmpoNHo4S0k?oc=5",
+      "date": "2026-12-28T18:38:00Z",
+      "source": "Associated Press",
+      "confirmed_by": 1,
+      "summary": "What to know about how new US chip export curbs would impact China and the world AP News."
+    },
+    {
       "title": "Russian strikes on Ukraine kill 4 and bring new blackouts ahead of planned ceasefire - AP News",
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQUmN6S19qZW5tanA2emt4RmJ0UXc3X1p5ZFBJSDloRmRQSjJhOHUzQUxxWnpUcHlFTWMzYzY1Y3hsbXM0WEVKb1pwT3lpZUx0R1RMRnROOUNEZWI4M1gteHpXM1YtdGk3aGNVX1BxbF8yY1lKZWZGZUoxUkdoYlppMUZFNlg4cldDNWQwUWtLQnhBRGVXdVo0?oc=5",
       "date": "2026-12-28T18:28:00Z",
@@ -934,12 +942,28 @@
       "summary": "Russian strikes on Ukraine kill 4 and bring new blackouts ahead of planned ceasefire AP News."
     },
     {
+      "title": "The US strike on Cuba was almost certainly a violation of international law, experts say - AP News",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPakxmbjlXYi1sU1c3OE1FM1Q5V1NHa0cxeGxSZ0FLR3FFRWdaV0Jpd0tfQWY4eEtwMWh4VGdKWDJMOGhQaWUwel9ES09OZGwtdWxDdThHYU9JY2R5RTNLX0ltVm5kTTNYN2lFZTFxb0UwU20zY1RfTXNUQWo4NGIzVHdkclBuQnZ5czNmR1EtaVBPTWM3X1hwUVJXdnJxS3NVRnBWNjZOVnM?oc=5",
+      "date": "2026-12-28T14:58:49Z",
+      "source": "Associated Press",
+      "confirmed_by": 1,
+      "summary": "The US strike on Cuba was almost certainly a violation of international law, experts say AP News."
+    },
+    {
       "title": "Japan’s education minister resigns over fundraising scandal in blow to Takaichi - AP News",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOLVNjSjhBUG9wVVItc3NMbTAxMk5KTUNtTDAzR2prRkNZYzdidjJ5WWdjZDM2YWNHcXI4RHRkblNZak13akdtdWRxVllRd1huU2VYV3hBTjl2WUwzZUZOWTh3Nkd2RnJHU1lRSlhoQjZfckpVb1NWaS1iM1BXZ3B5dkc2T0FNNHJrUTh1S1lMTWp3WmpCWElfLURBYmlQazNFUzIyVDhsLU52WU0?oc=5",
       "date": "2026-12-28T14:17:00Z",
       "source": "Associated Press",
       "confirmed_by": 1,
       "summary": "Japan’s education minister resigns over fundraising scandal in blow to Takaichi AP News."
+    },
+    {
+      "title": "New AI guardrails and pet-custody disputes top a list of new laws taking effect in US states - AP News",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOVHA4VXFfNFltOUpscXIySVliVXBVOFBhRVpnZGdvTVVpemF0MTktQVpfOHl4VXVGTmJpSFFNUGpIMWFnQ1BnYzFiMzdHUEtUTVRXVmFHN3o3dFBSaHg3MXZJb3FoTWVaOGUzVHoySF92enA4eFlsdWNLY3RZbTRVTkd5TG5JbFVmSmdqRHhXRE0?oc=5",
+      "date": "2026-12-28T11:00:00Z",
+      "source": "Associated Press",
+      "confirmed_by": 1,
+      "summary": "New AI guardrails and pet-custody disputes top a list of new laws taking effect in US states AP News."
     },
     {
       "title": "Bangladesh bars former Prime Minister Sheikh Hasina’s return as deadly violence erupts - AP News",
@@ -980,30 +1004,6 @@
       "source": "Associated Press",
       "confirmed_by": 1,
       "summary": "Singapore charges Megaspeed over alleged illegal transfers of Nvidia AI chips AP News."
-    },
-    {
-      "title": "Pirates ace Paul Skenes and gymnast turned actress/influencer Livvy Dunne announce their engagement - AP News",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVjFxcU5VY0pJbzZfNVBRamtNX01CZ0ZxdVYteGdnalJoSHljU1c4VFJuQUIxWFdoMnU3aVd0am5tbUZ2dk1nalNmbmxsdHVWYlVHQXBzbElJdzFxeDFZT3FTTHpnMmg2WWtpSTNXVUFYc1RnLWYtbWVwVjBtM3l1YmZNbHpEeFNZN01F?oc=5",
-      "date": "2026-12-28T00:32:00Z",
-      "source": "Associated Press",
-      "confirmed_by": 1,
-      "summary": "Pirates ace Paul Skenes and gymnast turned actress/influencer Livvy Dunne announce their engagement AP News."
-    },
-    {
-      "title": "A stampede ahead of French rapper Tiakola’s concert in Cameroon kills at least 21 people - AP News",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQVW5FaU16ZGNmVmFxbm9DOUFtbk5wYnBmWEQ0TTluWVIzNGgzamdXcFlyTEpBSkdaSElhOHF3NHFGMHlrbzVIekowandJNDNGd3dJZjhmbFl1ckhiSFh1UjUtUG41V1lVbm1YZGVrTm9zS2Y2b09UMkJKUmcyX2dsX2ZuQnhFRGRHQ0lNOGJVbFBZY3VxY2hsQnR6c1NyanU3eDB4NXc2S1lraEtXdXVVSnlqOVQ?oc=5",
-      "date": "2026-12-28T00:04:00Z",
-      "source": "Associated Press",
-      "confirmed_by": 2,
-      "summary": "A stampede ahead of French rapper Tiakola’s concert in Cameroon kills at least 21 people AP News."
-    },
-    {
-      "title": "Jets soar past Patriots 34-0 as Cade Klubnik steps in after Geno Smith injures knee - AP News",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPaHcwYU5WajVnaGJPbjAtVThoQ1lUQUVzUTBtQW5yMzNBdmRJZVZDcGF5WDduRzFsT24tRDN3WlhWWEtkQzBmVE1iRWZ5eWlCOUk4Nkw5WkVfc0VEV052NkYyWWZENm5NMEhIcVlRUXFQWWt4b3JKWGRkOUIyRUNHQXliMFduQXlLNTBrSXRvN1k?oc=5",
-      "date": "2026-12-28T00:01:00Z",
-      "source": "Associated Press",
-      "confirmed_by": 1,
-      "summary": "Jets soar past Patriots 34-0 as Cade Klubnik steps in after Geno Smith injures knee AP News."
     }
   ],
   "technology": [
@@ -1892,6 +1892,14 @@
       "summary": "Komunikat ESPI ABS INVESTMENT ALTERNATYWNA SPÓŁKA INWESTYCYJNA SPÓŁKA AKCYJNA (absinvest): Ogłoszenie o zwołaniu Nadzwyczajnego Walnego Zgromadzenia na dzień 25 stycznia 2027 r. StockWatch.pl."
     },
     {
+      "title": "Cztery dni urlopu sumują się na dziesięć dni odpoczynku. Pierwsza okazja na dłuższy weekend pojawi się już w styczniu",
+      "url": "https://300gospodarka.pl/news/cztery-dni-urlopu-sumuja-sie-na-dziesiec-dni-odpoczynku-pierwsza-okazja-na-dluzszy-weekend-pojawi-sie-juz-w-styczniu",
+      "date": "2026-12-28T22:39:12Z",
+      "source": "300Gospodarka",
+      "confirmed_by": 1,
+      "summary": "W 2027 r. pracownicy zatrudnieni na pełny etat i pracujący od poniedziałku do piątku będą mogli odpoczywać nawet przez 140 dni, jeśli wykorzystają wszystkie 26 dni przysługującego im urlopu wypoczynkowego. Kalendarz będzie sprzyjał organizowaniu długich weekendów, a za dwa święta przypadające w soboty pracodawcy będą musieli wyznaczyć dodatkowe dni wolne."
+    },
+    {
       "title": "DI VOLIO SA (54/2026) Podjęcie przez Zarząd uchwały w sprawie zamiaru ubiegania się o dopuszczenie akcji Spółki do obrotu na rynku regulowanym GPW - BiznesRadar",
       "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQVTZlSVMxYU5oWmtsRmF0NkRuWlNrX1dRYTdET09XaHRFMHV6eG1nQ3RTWnN2dnZFZ0NzV2gybVNKaDNkb1JGXzc5MEs0Y1FLRzl0SVRkZkJIQ3dQa21xUnBkcEx4b0h1TERxX0tjRnM0YzlDWVFhLXphT3QwOUVxU1RQa1hqWmRraGxaSGJMdUhFcWpQTlo3Y2tVR2ZWQnJKdTZXY2xRTEVuSFVITkx0eldUZm4yR0ZKNjZaSVUyRmdkX0FjM3VtWHZYa29JNmYtNkdzRmV0bW9XbDhHdkZDSk9BWU9pVWhKeC1nWkJUNzQxUWh6Y1RnYzl5cGw0TkFDWjRFMldTNlJTU1FW?oc=5",
       "date": "2026-12-28T22:24:00Z",
@@ -1932,12 +1940,28 @@
       "summary": "Poniedziałkowa sesja na Wall Street przyniosła niewielkie spadki głównych indeksów w reakcji na atak sił amerykańskich na Kubę. Dodatkowo inwestorzy obawiają się ograniczeń w eksporcie chipów do Chin."
     },
     {
+      "title": "Oszuści nie będą musieli oszukiwać ludzi. Co przyniesie kolejny rok w cyberbezpieczeństwie?",
+      "url": "https://300gospodarka.pl/news/oszusci-nie-beda-musieli-oszukiwac-ludzi-co-przyniesie-kolejny-rok-w-cyberbezpieczenstwie",
+      "date": "2026-12-28T21:03:55Z",
+      "source": "300Gospodarka",
+      "confirmed_by": 1,
+      "summary": "Zakłócenia dostaw prądu i wody wywołane działaniem sztucznej inteligencji, cyberataki na europejski przemysł oraz oszustwa wymierzone w cyfrowych asystentów – to część zagrożeń, których w 2027 r. spodziewają się analitycy ESET. Eksperci przedstawili sześć prognoz dotyczących cyberbezpieczeństwa na nadchodzący rok."
+    },
+    {
       "title": "Czy owocowe czwartki mają sens w 2027 r.? Sprawdziliśmy to! - BiznesRadar",
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQX1ZLaTA3REZoaVhJaVdBR3NIUmVwTVozLUZPWW52X0FUOHhpTmN5TDRzcTVTdnY1YThiaHdaMG9jMWNZUXREVHlRYkdoMnRRa0tWNE1OaUl2Q0xqYWVNVGpHY3JueXZjcXpQMG5IcW95Uk9zUU9GS2NjVms0VC1Ycm90QmFRc05RSHNVZUgtdE1hWURacVlr?oc=5",
       "date": "2026-12-28T21:00:00Z",
       "source": "Biznesradar",
       "confirmed_by": 1,
       "summary": "Czy owocowe czwartki mają sens w 2027 r.? Sprawdziliśmy to! BiznesRadar."
+    },
+    {
+      "title": "Formacje analizy technicznej VICI Properties Inc. (VICI.XNYS) - BiznesRadar",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQbzlVZlg1bWlkYzJ5Y2FGVEF2WlIyNW5ObU9hRVQxSHVCMENVUXhaUHBSWTJ2QkdRNzZRM05SelhVSnlJdG1oS0VJWTUzRkxHOUxRUGVsVk9oMmY2SHg1X2xTUTgxMEFwTjRneXRLV01oTG1BS0tRS1VtVG9ESG9yOUhGN2tIcGk2c3RpWllXSTdkNDJDREdBWVJnS21ZWDFUeGg0?oc=5",
+      "date": "2026-12-28T20:59:00Z",
+      "source": "Biznesradar",
+      "confirmed_by": 1,
+      "summary": "Formacje analizy technicznej VICI Properties Inc. (VICI.XNYS) BiznesRadar."
     },
     {
       "title": "Miliarder nie pokazuje twarzy. Zatrudnia 3 tysiące osób",
@@ -1964,6 +1988,14 @@
       "summary": "MONNARI TRADE SA (174/2026) Skup akcji własnych BiznesRadar."
     },
     {
+      "title": "Co czwarty Polak kończy rok w gorszej sytuacji. Młodzi zmagają się z innym problemem",
+      "url": "https://300gospodarka.pl/news/co-czwarty-polak-konczy-rok-w-gorszej-sytuacji-mlodzi-zmagaja-sie-z-innym-problemem",
+      "date": "2026-12-28T17:35:39Z",
+      "source": "300Gospodarka",
+      "confirmed_by": 1,
+      "summary": "Blisko 24 proc. Polaków kończy 2026 r. w gorszej sytuacji finansowej, niż go zaczynało, a poprawę odczuło niespełna 20 proc."
+    },
+    {
       "title": "Holistyczny Wietnam i Bali. Gdzie na Dalekim Wschodzie szukać dziś głębokiej regeneracji? - Forbes",
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOaHUyTTJlZjMyWHgwWFM5dlpIeVJSWFVYZmx1Szkybkhvb2pCM1c5Y1NXLUFsdGZfRUZkUHBBaEpVNnF4VHZ2aVhwWnItTVRkWUhfZnlsOWQ0ZnNxVzVYZTdpalJCbW4wR0ViWHl5LVNLcWFyY0RZSi1ndFBtVTU5YXpYckMtM3djRVFXV3lTSDU1cjI0am9hTkp3ZHgtMWNoQ3d3UXA3THRZVkt6R1JNeXg5aEs0Sjha?oc=5",
       "date": "2026-12-28T17:24:31Z",
@@ -1978,22 +2010,6 @@
       "source": "Biznesradar",
       "confirmed_by": 1,
       "summary": "mWIG40 - król polskich indeksów BiznesRadar."
-    },
-    {
-      "title": "ANSWEAR.COM SA (22/2026) Podpisanie umowy kredytu inwestycyjnego z PKO Bank Polski SA - BiznesRadar",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNenZnQ0tEX1hzM2VKdUZUWHZDNXVPVmUzeG1YSU1aSjhnNFBZTDJLcE5TeVdWR2FMRnpOb3FZSUpJUXFHX1EtQWtCVTRYdVBkR2YwcWgxSUJYTVJaajBSY25vRWVDTHJOeC1KTUlXd2VFeG5UTDNXQWxaZnEweUI1QmQ4N2JIS01DeWRsVWV5amxIOWU1YzhaSk94bXc3d2NhdEtDZmVCT3ZPcUs4bTF6bjRVdzI3WFFralZr?oc=5",
-      "date": "2026-12-28T17:06:00Z",
-      "source": "Biznesradar",
-      "confirmed_by": 1,
-      "summary": "ANSWEAR.COM SA (22/2026) Podpisanie umowy kredytu inwestycyjnego z PKO Bank Polski SA BiznesRadar."
-    },
-    {
-      "title": "ED INVEST SA (19/2026) Rezygnacja Członka Rady Nadzorczej ED Invest S.A. - BiznesRadar",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxORklqLVI5RWZrb0hjbHZ4d1o0YWYtSWhlQU9oZGwzcWZWcmd1RFE5dHB5ZTg0cjRjNlNkd20yZ0EtUFZYWU9GSG43NTJXVTV4b0tJMTRCWHJlV19HUk9fWXlHUHNOZnc5WDJDQ3h6VWhYSU1ObXRhcmRNM05hcUdtOUZBcF95ZEs2WkNHSHEyVDlEbnRGdzZVMXVfTmd6enJTTEFEX3FUczM?oc=5",
-      "date": "2026-12-28T17:03:00Z",
-      "source": "Biznesradar",
-      "confirmed_by": 1,
-      "summary": "ED INVEST SA (19/2026) Rezygnacja Członka Rady Nadzorczej ED Invest S.A. BiznesRadar."
     },
     {
       "title": "Ile kosztują dolar, euro i frank? Kursy walut 28.12.2026 - Forsal.pl",
@@ -2060,20 +2076,12 @@
       "summary": "Robert Fico znów spotkał się z Władimirem Putinem w Moskwie. Opozycja grzmi o „całowaniu pierścienia” Forsal.pl."
     },
     {
-      "title": "Atak USA na Kubę. Ekspert przewiduje, co to oznacza dla Polski - Forsal.pl",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNSU1SdHlhVFBXZ2tWTTdJWER2MVplNkE5QlZEclhDa2hMYzFEeG9vcm96d1RtS0FOTE1kLVA5dGUzY3hmN05XM2N5T2FXZjVBQWtCcjBjMElXRDlqbzQwUG5QVkVRZ0hZSnM5RjFMVEFIVVZjcFc2ZzVzTVYzSi1IdkxhNTZ5WVZlZldiMTdmV1BNbXB5MWpkbUR2MnlraGU2b0xxdDU5UnJham9DS09PTGFRczZla3ZvSE41emRMSHdiUQ?oc=5",
-      "date": "2026-12-28T12:36:40Z",
-      "source": "Forsal.pl",
+      "title": "Jak bank uruchamia płatności internetowe dla firm pod własną marką",
+      "url": "https://300gospodarka.pl/material-partnera/jak-bank-uruchamia-platnosci-internetowe-dla-firm-pod-wlasna-marka",
+      "date": "2026-12-28T11:57:31Z",
+      "source": "300Gospodarka",
       "confirmed_by": 1,
-      "summary": "Atak USA na Kubę. Ekspert przewiduje, co to oznacza dla Polski Forsal.pl."
-    },
-    {
-      "title": "Nie ma świata równych szans. Klasa średnia marzy o społecznym awansie [WYWIAD] - Forbes",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPbFczRktYajdhRDhhY0thUVEzSndLV3VhMjBhdGpMNjhnU1lWSlNDcE9kSzlWU1J3MHY5TmxCNjRpRnp6LW81N1dDaHpYYi1TdENNR1NTamE5RzhyR19ac29hS3NKcG9vQ09RUEk4cW1HNnVxSzYweTNfREJHVmFNbjF3Y2k2UTBSQnFPVm9ha0ROYjk2VEU2MnowQVI4cHE3U21UbDFzaE42TkEtS09pVzhtTkhMOUxsWThMTzFoNUt1Q0U?oc=5",
-      "date": "2026-12-28T11:48:00Z",
-      "source": "Forbes Polska",
-      "confirmed_by": 1,
-      "summary": "Nie ma świata równych szans. Klasa średnia marzy o społecznym awansie [WYWIAD] Forbes."
+      "summary": "Bank, który chce zaoferować sklepom internetowym przyjmowanie płatności pod własną marką, musi połączyć dwa procesy. Pierwszy to obsługa przedsiębiorcy, od złożenia wniosku do uruchomienia sklepu. Drugi obejmuje techniczną obsługę transakcji, zwroty, raporty i rozliczenia."
     },
     {
       "title": "UE uszczelnia rynek paliw odnawialnych. \"Wzrost kosztów dla Orlenu\"",
@@ -2154,14 +2162,6 @@
       "source": "Strefa Inwestorów",
       "confirmed_by": 1,
       "summary": "Strategia inwestycyjna na 2027: akcje, obligacje, a może złoto? - Sebastian Buczek | Procent Składany Paweł Biedrzycki ndz., 27.12.2026 Kanał Strefa Inwestorów Kanał Strefa Inwestorów Podcast Podcast Procent Składany Treść Rok temu Sebastian Buczek ostrzegał przed bańką na złocie i srebrze i miał rację. Pomylił się co do obligacji, a siły GPW nie docenił, podobnie jak prawie cały rynek."
-    },
-    {
-      "title": "Podsumowanie tygodnia - mWIG40 najwyżej w historii",
-      "url": "https://strefainwestorow.pl/blog/podsumowanie-sesji/podsumowanie-tygodnia-mwig40-najwyzej-w-historii",
-      "date": "2026-12-27T16:34:34Z",
-      "source": "Strefa Inwestorów",
-      "confirmed_by": 1,
-      "summary": "Podsumowanie tygodnia - mWIG40 najwyżej w historii Paweł Biedrzycki ndz., 27.12.2026 Nasdaq DAX WIG swig80 mwig40 wigbanki wiggames USDPLN Wstęp do wpisu Podsumowanie tygodnia 21 - 25 grudnia 2026: #Nasdaq, #DAX, WIG, mWIG40, #sWIG80, #WIGBanki, #WIGGames, #USDPLN, spółki portfelowe, spółki godne uwagi, nowa spółka na celowniku Podsumowanie tygodnia - mWIG40 najwyżej w historii Paweł Biedrzycki."
     }
   ],
   "critical_alerts": [
@@ -2225,8 +2225,8 @@
       "lng": 30.22,
       "type": "conflict",
       "region": "Sudan",
-      "description": "The attack followed weeks of warnings about a military buildup by the Sudanese paramilitaries, known as the Rapid Support Forces, inside Ethiopia’s border.",
-      "url": "https://www.nytimes.com/2026/12/27/world/africa/sudan-rsf-ethiopia.html"
+      "description": "UN Humanitarian Chief raises concerns over casualties and thousands of people fleeing fighting near Ethiopia border.",
+      "url": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss"
     },
     {
       "lat": -24.8,
@@ -2515,81 +2515,81 @@
       28294.39,
       28203.83,
       28555.17,
-      31516.27,
+      31516.65,
       28590.53,
       28538.61,
       28515.01,
       28464.47,
-      31026.6,
+      31026.97,
       28242.11,
       28493.29,
       28421.66,
       28189.4,
-      30836.43,
+      30836.8,
       28165.64,
       28207.97,
       27574.93,
       27784.38,
-      31159.86,
+      31160.23,
       28457.79,
       28810.03,
       28721.02,
       28756.22,
-      32274.5,
+      32274.89,
       28863.51,
       28775.88,
       28927.16,
       29131.49,
-      32391.48,
+      32391.87,
       28817.05,
       28699.19,
       28479.44,
       28209.41,
-      31928.06,
+      31928.45,
       28224.82,
       28283.18,
       28365.78,
       28731.45,
-      32083.62,
+      32084.0,
       28617.88,
       28533.69,
       28624.79,
       28783.13,
-      32112.08,
+      32112.46,
       28449.73,
       28313.03,
       28272.33,
-      31855.72,
+      31856.1,
       28610.74,
       28516.81,
       28689.18,
       28973.08,
-      31828.76,
+      31829.14,
       29405.7,
       29484.82,
       29623.98,
       29635.24,
-      32215.3,
+      32215.68,
       29519.82,
       29522.76,
       29455.9,
       29822.64,
-      32129.22,
+      32129.6,
       30354.09,
       30351.68,
       30482.76,
       30296.55,
-      32498.74,
+      32499.13,
       30665.59,
       30447.58,
       30132.97,
       30153.2,
-      31865.95,
+      31866.33,
       29945.78,
       29988.32,
       30052.05,
       29865.61,
-      31717.18,
+      31717.56,
       30100.92,
       30418.01,
       30609.55,
