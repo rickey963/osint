@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-29T21:49:29Z",
+  "last_updated": "2026-12-29T21:55:19Z",
   "poland": [
     {
       "title": "Amerykanie przeciwko Trumpowi. Nie chcą wojny z Kubą i nie uznają jej za zagrożenie",
@@ -1008,6 +1008,14 @@
   ],
   "technology": [
     {
+      "title": "Researchers detail a now-patched 26-year-old glibc bug that lets local users exploit UTF-7 text encoding to get root on major Linux distros without a password (glib*hit)",
+      "url": "https://www.techmeme.com/261229/p19#a261229p19",
+      "date": "2026-12-29T21:50:00Z",
+      "source": "Techmeme",
+      "confirmed_by": 2,
+      "summary": "glib*hit: Researchers detail a now-patched 26-year-old glibc bug that lets local users exploit UTF-7 text encoding to get root on major Linux distros without a password &mdash; For 26 years, any user on most Linux systems could pick the character set su uses for its error messages."
+    },
+    {
       "title": "Tworzenie aplikacji na iPhone'a nigdy nie było wygodniejsze. ChatGPT zmienia zasady gry",
       "url": "https://www.benchmark.pl/tworzenie-aplikacji-na-iphonea-nigdy-nie-bylo-wygodniejsze-chatgpt-zmienia-zasady-gry-7366977670334944a",
       "date": "2026-12-29T21:34:54Z",
@@ -1088,14 +1096,6 @@
       "summary": "Article URL: https://tech.marksblogg.com/american-solar-farms-v3.html Comments URL: https://news.ycombinator.com/item?id=51109261 Points: 30 # Comments: 4."
     },
     {
-      "title": "A 26-year-old glibc bug that gives you root without a password",
-      "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
-      "date": "2026-12-29T20:01:30Z",
-      "source": "Hacker News",
-      "confirmed_by": 1,
-      "summary": "Article URL: https://wakefield.co/research/glibc-local-privilege-escalation Comments URL: https://news.ycombinator.com/item?id=51109070 Points: 235 # Comments: 60."
-    },
-    {
       "title": "An anonymous GitHub user posts a claimed AI-assisted proof of part of the Langlands program, math's \"grand unified theory\"; an ongoing audit has found no errors (Joseph Howlett/Scientific American)",
       "url": "https://www.techmeme.com/261229/p16#a261229p16",
       "date": "2026-12-29T19:45:11Z",
@@ -1118,6 +1118,14 @@
       "source": "Hacker News",
       "confirmed_by": 1,
       "summary": "Article URL: https://sbcl.org/news.html#2.7.0 Comments URL: https://news.ycombinator.com/item?id=51108402 Points: 88 # Comments: 22."
+    },
+    {
+      "title": "We have forgotten that privacy is a means, not a goal [video]",
+      "url": "https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal",
+      "date": "2026-12-29T19:14:09Z",
+      "source": "Hacker News",
+      "confirmed_by": 1,
+      "summary": "Article URL: https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal Comments URL: https://news.ycombinator.com/item?id=51108394 Points: 69 # Comments: 20."
     },
     {
       "title": "Experts call the Google hack the first publicly known code theft from a leading AI company; it was disclosed days after Mistral announced a \"security incident\" (Reuters)",
@@ -1398,14 +1406,6 @@
       "source": "Benchmark.pl",
       "confirmed_by": 1,
       "summary": "Karty graficzne GeForce RTX 40 mogą być wydajniejsze niż zakłada specyfikacja. Modderzy znaleźli sposób na odblokowanie części wyłączonych jednostek obliczeniowych. Pierwsze testy pokazują niewielki, ale darmowy wzrost wydajności."
-    },
-    {
-      "title": "Reżyser o AI w \"Diunie\". Wyraził się jasno",
-      "url": "https://www.benchmark.pl/rezyser-o-ai-w-diunie-wyrazil-sie-jasno-7366526245054944a",
-      "date": "2026-12-28T14:50:29Z",
-      "source": "Benchmark.pl",
-      "confirmed_by": 1,
-      "summary": "Denis Villeneuve powiedział, że w filmie \"Diuna: Część trzecia\" nie wykorzystano sztucznej inteligencji. Jak odnotował TechCrunch, reżyser mówił o tym w rozmowie z amerykańskim dziennikiem \"Los Angeles Times\", wyraźnie oddzielając AI od tradycyjnych efektów komputerowych."
     }
   ],
   "cybersecurity": [
@@ -1916,6 +1916,14 @@
       "summary": "Ekspert: Możemy odwrócić starzenie. Tak możesz wykorzystać przelom w medycynie Forbes."
     },
     {
+      "title": "\"Pora powstrzymać nieobliczalnego prezydenta\". Senator USA uderza w Trumpa",
+      "url": "https://www.bankier.pl/wiadomosc/pora-powstrzymac-nieobliczalnego-prezydenta-senator-usa-uderza-w-trumpa-9244468.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+      "date": "2026-12-29T16:11:00Z",
+      "source": "Bankier.pl",
+      "confirmed_by": 1,
+      "summary": "Mark Kelly, szef komisji sił zbrojnych Senatu USA, napisał we wtorek na łamach „New York Timesa”, że nadeszła pora, by „powstrzymać tego nieobliczalnego prezydenta”. Kelly, były pilot wojskowy ocenił, że Donald Trump, atakując Kubę, naraża bezpieczeństwo obywateli i amerykańskich żołnierzy."
+    },
+    {
       "title": "BIO PLANET SA (43/2026) Zawiadomienia o transakcjach - BiznesRadar",
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPRnloakZOUGVQTTZJOFMtNUo1cm14TWxDNmJJSDdyd2ljbmpUbm4yc2lWVEgwNHFQV05iQk9NU2llLVh6ajc0Ry1PUkhzV1llc2h0ZWQ1MHZHMlpkZGJwVW1FaVB5dWpHVC1XZktNeHBrNzVGZm9hbnFYX2w3MTQxSjFIV0w4M3E2NUgyeW5nRQ?oc=5",
       "date": "2026-12-29T16:09:00Z",
@@ -2004,12 +2012,20 @@
       "summary": "Opcja OW20L274500 - Analiza techniczna StockWatch.pl."
     },
     {
-      "title": "Nie wydali telefonów na czas. Właściciel RTV Euro AGD dostał 10 mln zł kary",
-      "url": "https://300gospodarka.pl/news/nie-wydali-telefonow-na-czas-wlasciciel-rtv-euro-agd-dostal-10-mln-zl-kary",
-      "date": "2026-12-29T13:35:49Z",
-      "source": "300Gospodarka",
+      "title": "Komunikat ESPI QUBICGAMES SPÓŁKA AKCYJNA (qubicgms): Powiadomienie o transakcjach na akcjach Spółki w trybie art. 19 ust. 1 Rozporządzenia MAR - StockWatch.pl",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNc3RVeVZrT2xweEtvVmNCbjJDdVNicUZ0R3ZKM1FEVUhFNVNtX25mX1ZIOXNDc1pvTUlfWDR4RVVQM0p1a21KT3RnNE5mRHEyTUpDcTBDMy1QS3pZbzBaZjMzZWVMWXI1QXJlVUpYcXdvQ1o2a3FPaXBCV2VtRGFXNDE3d28tNWIwOFdUSXh4VFg4NWFDTmtXMG9JbzhxUllOb1FyRm5hZk9DVjRleW9yNXdwak9RclNMZllReFZsM054MUItNkpvV3NDNWlnMGNWSEpWMEd1OEQ?oc=5",
+      "date": "2026-12-29T14:18:45Z",
+      "source": "StockWatch.pl",
+      "confirmed_by": 3,
+      "summary": "Komunikat ESPI QUBICGAMES SPÓŁKA AKCYJNA (qubicgms): Powiadomienie o transakcjach na akcjach Spółki w trybie art. 19 ust. 1 Rozporządzenia MAR StockWatch.pl."
+    },
+    {
+      "title": "PUŁAWY SA (54/2026) Rejestracja zmian Statutu Grupy Azoty Zakłady Azotowe \"Puławy\" S.A. - BiznesRadar",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQNWo4U2lhRjFxNUwtcTgtZTNCaURPNGw3NGNPOEo4Wnk3RWdMM2EyWjdDU2ZXVS1FQ2ctejU3MUdHcWZ4QUZyajNkM3N6anFLYjBnczJZUi12bExnejFYNFFqcXI3NkRobDdGRnpGX2d2MHk4ZTA4T2FZbkJ6Nk1ueFU4NVhXOGs3Tjk1OTNlTG9MRjdKY1owZFlpcWFLU0ZnU1ZTZ2FzNHBDdVhRRjI4MldCZkFLV3JPSUE?oc=5",
+      "date": "2026-12-29T14:05:00Z",
+      "source": "Biznesradar",
       "confirmed_by": 1,
-      "summary": "Urząd Ochrony Konkurencji i Konsumentów (UOKiK) nałożył 10 mln zł kary na spółkę Euro-net, która posiada sieć sklepów RTV Euro AGD. Przedsiębiorca utrudniał przeszukanie UOKiK, które odbyło się w związku z podejrzeniem niedozwolonego ustalania cen produktów marki Electrolux i AEG, co mogło zakłócić zebranie dowodów w toczącym się postępowaniu. Firma zwlekała z wydaniem telefonów „Przeszukujący, wchodząc do biura w asyście policji, pouczyli przedstawicieli przedsiębiorcy o ich prawach i obowiązkach w toku przeszukania."
+      "summary": "PUŁAWY SA (54/2026) Rejestracja zmian Statutu Grupy Azoty Zakłady Azotowe \"Puławy\" S.A. BiznesRadar."
     },
     {
       "title": "Sylwestra 2026 można świętować 24 razy. Poland przywita pierwszy Nowy Rok - Forsal.pl",
@@ -2140,28 +2156,12 @@
       "summary": "Indeks MSCI China może zakończyć 2026 r. spadkiem o ponad 20 proc., największym od czterech lat. Jak pisze \"Financial Times\", chińskim giełdom zaszkodziły pesymizm wobec krajowej gospodarki i gwałtowna przecena spółek technologicznych."
     },
     {
-      "title": "Cztery dni urlopu sumują się na dziesięć dni odpoczynku. Pierwsza okazja na dłuższy weekend pojawi się już w styczniu",
-      "url": "https://300gospodarka.pl/news/cztery-dni-urlopu-sumuja-sie-na-dziesiec-dni-odpoczynku-pierwsza-okazja-na-dluzszy-weekend-pojawi-sie-juz-w-styczniu",
-      "date": "2026-12-28T22:39:12Z",
-      "source": "300Gospodarka",
+      "title": "Dziura na 300 mld zł. \"Nie chciałbym być w skórze rządzących\" [OPINIA]",
+      "url": "https://www.money.pl/gospodarka/osiagnelismy-historyczny-sukces-a-teraz-zaczynaja-sie-schody-opinia-7364477746051552a.html",
+      "date": "2026-12-29T04:41:10Z",
+      "source": "Money.pl",
       "confirmed_by": 1,
-      "summary": "W 2027 r. pracownicy zatrudnieni na pełny etat i pracujący od poniedziałku do piątku będą mogli odpoczywać nawet przez 140 dni, jeśli wykorzystają wszystkie 26 dni przysługującego im urlopu wypoczynkowego. Kalendarz będzie sprzyjał organizowaniu długich weekendów, a za dwa święta przypadające w soboty pracodawcy będą musieli wyznaczyć dodatkowe dni wolne."
-    },
-    {
-      "title": "Oszuści nie będą musieli oszukiwać ludzi. Co przyniesie kolejny rok w cyberbezpieczeństwie?",
-      "url": "https://300gospodarka.pl/news/oszusci-nie-beda-musieli-oszukiwac-ludzi-co-przyniesie-kolejny-rok-w-cyberbezpieczenstwie",
-      "date": "2026-12-28T21:03:55Z",
-      "source": "300Gospodarka",
-      "confirmed_by": 1,
-      "summary": "Zakłócenia dostaw prądu i wody wywołane działaniem sztucznej inteligencji, cyberataki na europejski przemysł oraz oszustwa wymierzone w cyfrowych asystentów – to część zagrożeń, których w 2027 r. spodziewają się analitycy ESET. Eksperci przedstawili sześć prognoz dotyczących cyberbezpieczeństwa na nadchodzący rok."
-    },
-    {
-      "title": "Co czwarty Polak kończy rok w gorszej sytuacji. Młodzi zmagają się z innym problemem",
-      "url": "https://300gospodarka.pl/news/co-czwarty-polak-konczy-rok-w-gorszej-sytuacji-mlodzi-zmagaja-sie-z-innym-problemem",
-      "date": "2026-12-28T17:35:39Z",
-      "source": "300Gospodarka",
-      "confirmed_by": 1,
-      "summary": "Blisko 24 proc. Polaków kończy 2026 r. w gorszej sytuacji finansowej, niż go zaczynało, a poprawę odczuło niespełna 20 proc."
+      "summary": "Polska osiągnęła historyczny sukces, ale teraz zaczynają się schody. Stoimy przed kilkoma potężnymi wyzwaniami i żadnego z nich nie da się rozwiązać w rok. Jednym z nich są polskie finanse."
     },
     {
       "title": "Holistyczny Wietnam i Bali. Gdzie na Dalekim Wschodzie szukać dziś głębokiej regeneracji? - Forbes",
@@ -2180,12 +2180,12 @@
       "summary": "Zarządzają gigantycznym kapitałem. Mówią, w co inwestować w 2027 r. Forbes."
     },
     {
-      "title": "Jak bank uruchamia płatności internetowe dla firm pod własną marką",
-      "url": "https://300gospodarka.pl/material-partnera/jak-bank-uruchamia-platnosci-internetowe-dla-firm-pod-wlasna-marka",
-      "date": "2026-12-28T11:57:31Z",
-      "source": "300Gospodarka",
+      "title": "UE uszczelnia rynek paliw odnawialnych. \"Wzrost kosztów dla Orlenu\"",
+      "url": "https://strefainwestorow.pl/w-zielonej-strefie/paliwa-i-surowce/paliwa-odnawialne-orlen-legislacja",
+      "date": "2026-12-28T09:21:12Z",
+      "source": "Strefa Inwestorów",
       "confirmed_by": 1,
-      "summary": "Bank, który chce zaoferować sklepom internetowym przyjmowanie płatności pod własną marką, musi połączyć dwa procesy. Pierwszy to obsługa przedsiębiorcy, od złożenia wniosku do uruchomienia sklepu. Drugi obejmuje techniczną obsługę transakcji, zwroty, raporty i rozliczenia."
+      "summary": "UE uszczelnia rynek paliw odnawialnych. \"Wzrost kosztów dla Orlenu\" Michał Partyka pon., 28.12.2026 Kanał W Zielonej Strefie notowania orlen orlen paliwa odnawialne legislacja legislacja europejska RED III Treść Komisja Europejska rozpoczęła rewizję zasad certyfikacji paliw odnawialnych. Projekt nowych przepisów przewiduje zaostrzenie wymogów audytowych, zwiększenie przejrzystości łańcuchów dostaw oraz skuteczniejsze przeciwdziałanie nadużyciom."
     }
   ],
   "critical_alerts": [
@@ -2554,81 +2554,81 @@
       28294.39,
       28203.83,
       28555.17,
-      31592.64,
+      31593.09,
       28590.53,
       28538.61,
       28515.01,
       28464.47,
-      31101.78,
+      31102.22,
       28242.11,
       28493.29,
       28421.66,
       28189.4,
-      30911.15,
+      30911.59,
       28165.64,
       28207.97,
       27574.93,
       27784.38,
-      31235.36,
+      31235.8,
       28457.79,
       28810.03,
       28721.02,
       28756.22,
-      32352.7,
+      32353.16,
       28863.51,
       28775.88,
       28927.16,
       29131.49,
-      32469.97,
+      32470.43,
       28817.05,
       28699.19,
       28479.44,
       28209.41,
-      32005.42,
+      32005.88,
       28224.82,
       28283.18,
       28365.78,
       28731.45,
-      32161.36,
+      32161.82,
       28617.88,
       28533.69,
       28624.79,
       28783.13,
-      32189.88,
+      32190.34,
       28449.73,
       28313.03,
       28272.33,
-      31932.9,
+      31933.36,
       28610.74,
       28516.81,
       28689.18,
       28973.08,
-      31905.88,
+      31906.33,
       29405.7,
       29484.82,
       29623.98,
       29635.24,
-      32293.35,
+      32293.81,
       29519.82,
       29522.76,
       29455.9,
       29822.64,
-      32207.07,
+      32207.53,
       30354.09,
       30351.68,
       30482.76,
       30296.55,
-      32577.48,
+      32577.95,
       30665.59,
       30447.58,
       30132.97,
       30153.2,
-      31943.16,
+      31943.62,
       29945.78,
       29988.32,
       30052.05,
       29865.61,
-      31794.03,
+      31794.48,
       30100.92,
       30418.01,
       30609.55,
@@ -2673,7 +2673,7 @@
       30591.53,
       30822.01,
       30625.8,
-      30833.66
+      30834.1
     ],
     "currency": "PLN"
   }
