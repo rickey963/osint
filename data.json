@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-30T22:08:11Z",
+  "last_updated": "2026-12-30T22:09:00Z",
   "poland": [
     {
       "title": "Trump stwierdził, że Putin pragnie pokoju. Zełenski: Chodzi mu jedynie o zadawanie bólu Ukrainie",
@@ -460,6 +460,14 @@
       "summary": "EXCLUSIVE: Anthropic saw unsuccessful hacking attempts around same time as Google AI breach, source says Reuters."
     },
     {
+      "title": "Watch: On the ground in Cuba after US strikes",
+      "url": "https://www.bbc.co.uk/news/videos/c83vv9ry3v1ro?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-30T19:59:03Z",
+      "source": "BBC News",
+      "confirmed_by": 1,
+      "summary": "The BBC's Will Grant has landed on the island just days after the US attacked a warehouse in the Port of Havana, claiming it was an \"attack drone\" facility."
+    },
+    {
       "title": "‘The focus on the family is intentional’: the Castros who could be key to how Cuba crisis plays out",
       "url": "https://www.theguardian.com/world/2026/dec/30/the-focus-on-the-family-is-intentional-the-castros-who-could-be-key-to-how-cuba-crisis-plays-out",
       "date": "2026-12-30T19:58:33Z",
@@ -562,14 +570,6 @@
       "source": "Reuters",
       "confirmed_by": 1,
       "summary": "EXCLUSIVE: Cyberattack on IT provider affects dozens of Italian financial firms, sources say Reuters."
-    },
-    {
-      "title": "Ukrainians hope for respite ahead of new year ceasefire",
-      "url": "https://www.bbc.co.uk/news/videos/c6233085kvjpo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-30T18:33:47Z",
-      "source": "BBC News",
-      "confirmed_by": 2,
-      "summary": "Russia and Ukraine have traded deadly strikes before a two-day ceasefire comes into effect to mark the new year."
     },
     {
       "title": "California reels from another winter storm as New Year's parade faces uncertainty",
@@ -748,20 +748,20 @@
       "summary": "There have been several deadly crowd-related incidents in Nigeria during the festive season."
     },
     {
+      "title": "Sydney swelters ahead of cool change as BoM forecasts chilly ‘jacket’ weather for many on New Year’s Eve",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/30/sydney-swelters-ahead-of-cool-change-as-bom-forecasts-chilly-jacket-weather-for-many-on-new-years-eve",
+      "date": "2026-12-30T07:41:27Z",
+      "source": "The Guardian",
+      "confirmed_by": 1,
+      "summary": "Bureau of Meteorology records 36.4C at Sydney’s Observatory Hill weather station at about 11am on WednesdayGet our Change by Degrees email, free app or daily news podcastResidents along Australia’s east coast have been warned to brace for severe storms driven by hot, humid air that is providing “ample energy needed for thunderstorms”.The alert came as a southerly change moved up the coast and inland, bringing potentially severe thunderstorms. Continue reading..."
+    },
+    {
       "title": "Dune: Part Three gets China release despite row over Dalai Lama remarks",
       "url": "https://www.theguardian.com/world/2026/dec/30/dune-part-three-shows-china-despite-row-dalai-lama-remarks",
       "date": "2026-12-30T05:40:44Z",
       "source": "The Guardian",
       "confirmed_by": 1,
       "summary": "Early screenings cancelled after a costume designer cited the Tibetan spiritual leader as inspiration for a robe worn by Timothée ChalametScreenings in China of Dune: Part Three will go ahead from Thursday, an official notice and ticket platforms showed, despite the recent cancellation of its local premiere after a row involving the Dalai Lama.Earlier this month, the film’s costume designer was quoted as saying that a robe worn by lead actor Timothée Chalamet, who plays Paul Atreides, was inspired by a garment worn by the Tibetan spiritual leader. Continue reading..."
-    },
-    {
-      "title": "Lebanon’s video game developers on a quest to remake their country",
-      "url": "https://www.theguardian.com/world/2026/dec/30/lebanon-video-game-developers-quest-remake-happily-never-after-al-zaim",
-      "date": "2026-12-30T05:00:11Z",
-      "source": "The Guardian",
-      "confirmed_by": 1,
-      "summary": "A new generation hopes to kickstart a Lebanese indie games industry – and help the world discover more about their beleaguered nationA fog rolls over Beirut. The city’s downtown, usually thronged with traffic and joggers, is empty. A streetlight flickers, a monster moans – something is rotten in the heart of Beirut.In another scene, a pixelated version of the Lebanese prime minister, Nawaf Salam, laughs while roadblocks, burning tyres and careening delivery drivers clog the streets."
     }
   ],
   "world_politics": [
@@ -1008,6 +1008,22 @@
   ],
   "technology": [
     {
+      "title": "Cryptography's Main-Character-Syndrome Problem",
+      "url": "https://www.metzdowd.com/pipermail/cryptography/2026-December/039869.html",
+      "date": "2026-12-30T21:55:29Z",
+      "source": "Hacker News",
+      "confirmed_by": 1,
+      "summary": "Article URL: https://www.metzdowd.com/pipermail/cryptography/2026-December/039869.html Comments URL: https://news.ycombinator.com/item?id=51125003 Points: 3 # Comments: 0."
+    },
+    {
+      "title": "Grace: a systems language that proves its own code",
+      "url": "https://grace.egoist.dev/",
+      "date": "2026-12-30T21:11:31Z",
+      "source": "Hacker News",
+      "confirmed_by": 1,
+      "summary": "Article URL: https://grace.egoist.dev/ Comments URL: https://news.ycombinator.com/item?id=51124433 Points: 8 # Comments: 1."
+    },
+    {
       "title": "Do drummers face higher death risk? An analysis of the Spinal Tap curse",
       "url": "https://arstechnica.com/science/2026/12/do-drummers-face-higher-death-risk-an-analysis-of-the-spinal-tap-curse/",
       "date": "2026-12-30T21:07:58Z",
@@ -1037,7 +1053,7 @@
       "date": "2026-12-30T20:14:05Z",
       "source": "Hacker News",
       "confirmed_by": 1,
-      "summary": "Article URL: https://www.natesilver.net/p/nobody-asked-for-this-ai-future Comments URL: https://news.ycombinator.com/item?id=51123733 Points: 90 # Comments: 54."
+      "summary": "Article URL: https://www.natesilver.net/p/nobody-asked-for-this-ai-future Comments URL: https://news.ycombinator.com/item?id=51123733 Points: 125 # Comments: 89."
     },
     {
       "title": "The Trump Administration doesn't have a science policy; it has four",
@@ -1053,7 +1069,7 @@
       "date": "2026-12-30T20:12:23Z",
       "source": "Hacker News",
       "confirmed_by": 1,
-      "summary": "Article URL: https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html Comments URL: https://news.ycombinator.com/item?id=51123718 Points: 164 # Comments: 54."
+      "summary": "Article URL: https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html Comments URL: https://news.ycombinator.com/item?id=51123718 Points: 184 # Comments: 60."
     },
     {
       "title": "Terminal Graphics Kit",
@@ -1061,7 +1077,7 @@
       "date": "2026-12-30T19:51:05Z",
       "source": "Hacker News",
       "confirmed_by": 1,
-      "summary": "Article URL: https://www.tgk.dev/ Comments URL: https://news.ycombinator.com/item?id=51123381 Points: 25 # Comments: 16."
+      "summary": "Article URL: https://www.tgk.dev/ Comments URL: https://news.ycombinator.com/item?id=51123381 Points: 34 # Comments: 19."
     },
     {
       "title": "Galaxy S27 Ultra z dużą zmianą. Jeden aparat musi zniknąć",
@@ -1077,7 +1093,7 @@
       "date": "2026-12-30T19:38:51Z",
       "source": "Hacker News",
       "confirmed_by": 1,
-      "summary": "Article URL: https://massr.net/maths/two-synthetic-rh/ Comments URL: https://news.ycombinator.com/item?id=51123175 Points: 42 # Comments: 22."
+      "summary": "Article URL: https://massr.net/maths/two-synthetic-rh/ Comments URL: https://news.ycombinator.com/item?id=51123175 Points: 53 # Comments: 31."
     },
     {
       "title": "Gemini offline w drodze. Google szykuje rozmowy z AI bez dostępu do sieci",
@@ -1093,7 +1109,7 @@
       "date": "2026-12-30T19:22:42Z",
       "source": "Hacker News",
       "confirmed_by": 1,
-      "summary": "Article URL: https://yalereview.org/article/yiyun-li-past-imperfect Comments URL: https://news.ycombinator.com/item?id=51122943 Points: 20 # Comments: 4."
+      "summary": "Article URL: https://yalereview.org/article/yiyun-li-past-imperfect Comments URL: https://news.ycombinator.com/item?id=51122943 Points: 22 # Comments: 4."
     },
     {
       "title": "Show HN: Strict – Peer-to-peer Mac screen sharing powered by Tailscale",
@@ -1101,15 +1117,7 @@
       "date": "2026-12-30T19:16:35Z",
       "source": "Hacker News",
       "confirmed_by": 1,
-      "summary": "Article URL: https://strict.ai/blog/peer-to-peer-mac-screen-sharing Comments URL: https://news.ycombinator.com/item?id=51122864 Points: 35 # Comments: 13."
-    },
-    {
-      "title": "My Dinner with Rasputin (1924)",
-      "url": "https://longreads.com/2016/05/03/my-dinner-with-rasputin-2/",
-      "date": "2026-12-30T19:16:23Z",
-      "source": "Hacker News",
-      "confirmed_by": 1,
-      "summary": "Article URL: https://longreads.com/2016/05/03/my-dinner-with-rasputin-2/ Comments URL: https://news.ycombinator.com/item?id=51122861 Points: 31 # Comments: 7."
+      "summary": "Article URL: https://strict.ai/blog/peer-to-peer-mac-screen-sharing Comments URL: https://news.ycombinator.com/item?id=51122864 Points: 38 # Comments: 13."
     },
     {
       "title": "Source: Anthropic detected and foiled attempts to break into its systems similar to those disclosed by Google, and has no indication that anything was stolen (A.J. Vicens/Reuters)",
@@ -1398,14 +1406,6 @@
       "source": "Ars Technica",
       "confirmed_by": 1,
       "summary": "There's plenty to look forward to, despite RFK Jr.'s anti-vaccine agenda."
-    },
-    {
-      "title": "Film Technica: Our top picks for the best films of 2026",
-      "url": "https://arstechnica.com/culture/2026/12/film-technica-our-top-picks-for-the-best-films-of-2026/",
-      "date": "2026-12-29T12:00:15Z",
-      "source": "Ars Technica",
-      "confirmed_by": 1,
-      "summary": "Comedy, drama, romcom, biopic, documentary, sci-fi, horror... 2026 gave us a little bit of everything."
     }
   ],
   "cybersecurity": [
@@ -1812,6 +1812,22 @@
   ],
   "finance": [
     {
+      "title": "ONZ nie obejmie planem pomocy 86 mln potrzebujących. El Niño może pogorszyć sytuację",
+      "url": "https://300gospodarka.pl/news/onz-nie-obejmie-planem-pomocy-86-mln-potrzebujacych-el-nino-moze-pogorszyc-sytuacje",
+      "date": "2026-12-30T21:42:25Z",
+      "source": "300Gospodarka",
+      "confirmed_by": 1,
+      "summary": "Organizacja Narodów Zjednoczonych planuje w 2027 r. objąć pomocą humanitarną 148 mln osób, choć według jej prognoz wsparcia będzie potrzebować 234 mln ludzi. Ograniczone fundusze zmuszają organizacje do ustalania priorytetów."
+    },
+    {
+      "title": "Ponad 1,6 mln firm wciąż ma stare kody PKD. Automatyczna aktualizacja może przysporzyć im problemów",
+      "url": "https://300gospodarka.pl/news/748201",
+      "date": "2026-12-30T20:37:02Z",
+      "source": "300Gospodarka",
+      "confirmed_by": 1,
+      "summary": "Ponad 1,6 mln firm nadal korzysta ze starych kodów PKD – wynika z danych Ministerstwa Rozwoju i Technologii przytoczonych przez IFIRMA. Przedsiębiorcy mają czas do 31 grudnia 2026 r., aby samodzielnie dostosować wpisy do nowej klasyfikacji, zanim ruszy automatyczna aktualizacja. Jej skutki mogą zaskoczyć niektórych właścicieli firm: internetowa księgarnia może figurować w urzędowym rejestrze jako sklep odzieżowy, a salon stylizacji paznokci jako zakład fryzjerski."
+    },
+    {
       "title": "Gospodarka - Forsal.pl",
       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE51ZEpsdVloYm4ybzRlREw3RGdIV3FkRVB5dDNBdjl3TXp1cmdsU1g3VkFYbDdFSk1LOVdfVHFEMlFGMXFuZzVlVVpZRDhMUQ?oc=5",
       "date": "2026-12-30T20:30:18Z",
@@ -1908,14 +1924,6 @@
       "summary": "Notowania BNPPSH00 BNP PARIBAS ARBITRAGE ISSUANCE BiznesRadar."
     },
     {
-      "title": "Rosyjski atom na orbicie? Szef NATO: Także w kosmosie zrobimy to, co konieczne",
-      "url": "https://www.bankier.pl/wiadomosc/rosyjski-atom-na-orbicie-szef-nato-takze-w-kosmosie-zrobimy-to-co-konieczne-9244720.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
-      "date": "2026-12-30T17:10:00Z",
-      "source": "Bankier.pl",
-      "confirmed_by": 1,
-      "summary": "Dla NATO kluczowe jest to, by zawsze być o krok przed Rosją. I mogę zapewnić, że dokładnie to robimy - powiedział sekretarz generalny NATO Mark Rutte w opublikowanym w środę wywiadzie dla niemieckiej agencji dpa, pytany o oznaki rozmieszczenia przez Rosję broni atomowej w kosmosie."
-    },
-    {
       "title": "IPOPEMA SECURITIES SA (17/2026) Zawiadomienie o zmianie liczby akcji i głosów na walnym zgromadzeniu - BiznesRadar",
       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQempZYW00c1FwUTY3QTdXZVRGMmpaS0g0WUpJUUVMVjJ5MVVqc1hNd1ZGSnhSbEw1MzlobHkzMkctcmZGdGpobVUxdHVVS1dFb3JOcnBwbTBvZnQxSGs3bHpaVWNWTjNSZmE0MkNtMGV0bVhNbjRiVU02bkJjTXNveHFmNW52by1MdVdoM2pmSlhYWXNlaTBlajZaa3lISjRMcmZ3emJFcVM4WDFKd0YtdWdYRE8ydE1SNFNmNEp3SUJaOWJZVXVyRzlvUWVoYlk?oc=5",
       "date": "2026-12-30T17:03:00Z",
@@ -1930,6 +1938,14 @@
       "source": "Forsal.pl",
       "confirmed_by": 1,
       "summary": "Gospodarka Forsal.pl."
+    },
+    {
+      "title": "Polacy stracili ponad 194 mln zł w dziewięć miesięcy. To tylko oficjalne dane",
+      "url": "https://300gospodarka.pl/news/polacy-stracili-ponad-194-mln-zl-w-dziewiec-miesiecy-to-tylko-oficjalne-dane",
+      "date": "2026-12-30T16:55:55Z",
+      "source": "300Gospodarka",
+      "confirmed_by": 1,
+      "summary": "W trzech kwartałach 2026 roku liczba przestępstw na tzw. legendę wzrosła o blisko 16 proc. w skali roku."
     },
     {
       "title": "MPAY SA (28/2026) Odwołanie lub rezygnacja osoby zarządzającej lub nadzorującej - BiznesRadar",
@@ -1962,14 +1978,6 @@
       "source": "Biznesradar",
       "confirmed_by": 1,
       "summary": "BUMECH DEFENSE PARTNERS SA (42/2026) Informacja o otrzymaniu korekty powiadomienia o transakcji na akcjach serii E BiznesRadar."
-    },
-    {
-      "title": "PLOT TWIST SA (8/2026) Zawarcie umowy o dofinansowanie projektu VoxelBridge z Polską Agencją Przedsiębiorczości - BiznesRadar",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOem1yMnpFWVY0LXVSM1RBd2dIOWVqUC00c0FDWWs2Q1JUMTN6aFgtOGxGd3lNcTBDSHRrakxJMHNxY0dTb3AwX1Jzck1GX2RfTEprYzZrRHY3dGhjQ0JzajBnX0pXQlJ0SkxqZmt1Q2V2TUJ1UmM2d0pXZjhYZEtmUXg5cGlnV3lJQW9IdnBsTlRlZGpSeVQ2YmFjLTZ6NHQzNmFxLS00MW44OHNSTTdtTC1OZWVLaXZISF9sMElBTzlqb3Q3UHV4S2NBRTNuS3hpcDV6LXpfbVpDNmtsS0E?oc=5",
-      "date": "2026-12-30T15:26:00Z",
-      "source": "Biznesradar",
-      "confirmed_by": 1,
-      "summary": "PLOT TWIST SA (8/2026) Zawarcie umowy o dofinansowanie projektu VoxelBridge z Polską Agencją Przedsiębiorczości BiznesRadar."
     },
     {
       "title": "Rosja - Forbes - wiadomości gospodarcze i finansowe - Forbes",
@@ -2018,14 +2026,6 @@
       "source": "Forbes Polska",
       "confirmed_by": 1,
       "summary": "Rozwój wszerz czy w głąb? Tak firmy tracą pieniądze, realizując zbyt wiele celów [KOMENTARZ] Forbes."
-    },
-    {
-      "title": "Jeden z najcenniejszych zabytków Łodzi niszczeje od lat. Ponad 120-letnią willę czeka wielka metamorfoza. Co w niej powstanie? - Forsal.pl",
-      "url": "https://news.google.com/rss/articles/CBMitgJBVV95cUxQUFN0ZGZaeWR1cnRWRElvMHdBeWFzV01hR2YtQnBvaVY1d00xcDdUMXVwVnd5djBDamVBcWpCSnQycFdRd09lYVJ0akYwRlZldFNZQ0NGSWVRQW1ZX1RhMUV2ZHNrLWFFR1ZVQ0hZU3pqbzRxVWJYeWRKajJxLXhoOEZ5UUtZUlE2bVNFd29DbE93S21yX1VpSERUNVAyV3o1aXF5dWhlVjZ6VUMwXzVMQlJ4MVVLLUdhcDZ2Z0luUjczN2ZnaEs0N1Q2Ym1ZUmRHSUIxcmRIOVJmSVFvdExnNFpKS1Q3UjVrOG1EYllSaDl3ajdUSjRwSVhIc1phb0Eyc0hmRC1QLUxBaXlUejhlcUN0MUpaVmNBckxmcU9iTTRsZDFVUnB0NFM5NmRqdjN5TE5faEpR?oc=5",
-      "date": "2026-12-30T13:11:14Z",
-      "source": "Forsal.pl",
-      "confirmed_by": 1,
-      "summary": "Jeden z najcenniejszych zabytków Łodzi niszczeje od lat. Ponad 120-letnią willę czeka wielka metamorfoza. Co w niej powstanie?"
     },
     {
       "title": "PORTFEL konkursowy STOCKWATCH 2027 - Indywidualne kroniki giełdowe - Forum StockWatch.pl - StockWatch.pl",
@@ -2082,14 +2082,6 @@
       "source": "Forbes Polska",
       "confirmed_by": 1,
       "summary": "Jak chcą mieszkać Polacy? Nie zadowalają nas już tylko metraż i lokalizacja Forbes."
-    },
-    {
-      "title": "Jak spędzić czas między świętami a Nowym Rokiem? Podrzucamy garść inspiracji - Forbes",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOdk54MnlYSWV2bVpIbG8ydFVfWjB6eHVqNUdieUk2MWF6RmFmT08xYVZkY1JiTllCd3Y3VnV1aVpLS1ZvQTBSdGZ4T2FzR1NjTjFrRW1ZTFpzQnpYa1pFZ2ptRTAyQ1JuX20wY3lmY0RSNGNnRkVMc1UtMzBqdmVXaWFLOHgybEZ1MHoyeXBoMTRZSVJtSGRzdzRTZHdLNDBwcE9LS0plaGJMY09naFRr?oc=5",
-      "date": "2026-12-30T10:50:00Z",
-      "source": "Forbes Polska",
-      "confirmed_by": 1,
-      "summary": "Jak spędzić czas między świętami a Nowym Rokiem? Podrzucamy garść inspiracji Forbes."
     },
     {
       "title": "Zobaczyli się dopiero na ślubie. Biznesmen opowiada historię swoich rodziców",
@@ -2164,14 +2156,6 @@
       "summary": "Kurs franka szwajcarskiego - 30.12.2026. W środę za jednego franka (CHF) trzeba zapłacić 4.806 zł."
     },
     {
-      "title": "Ile kosztuje euro? Kurs euro do złotego PLN/EUR 30.12.2026",
-      "url": "https://www.money.pl/pieniadze/ile-kosztuje-euro-kurs-euro-do-zlotego-pln-eur-30-12-2026-7367109092051360a.html",
-      "date": "2026-12-30T06:03:41Z",
-      "source": "Money.pl",
-      "confirmed_by": 1,
-      "summary": "Kurs euro - 30.12.2026. W środę za jedno euro (EUR) trzeba zapłacić 4.4289 zł."
-    },
-    {
       "title": "Środa z Siłą Relatywną (SzSR): 30 grudnia 2026 r. - rotacja portfela",
       "url": "https://strefainwestorow.pl/blog/sroda-z-sila-relatywna/sroda-z-sila-relatywna-szsr-30-grudnia-2026-r-rotacja-portfela",
       "date": "2026-12-30T06:00:00Z",
@@ -2180,12 +2164,36 @@
       "summary": "Środa z Siłą Relatywną (SzSR): 30 grudnia 2026 r. - rotacja portfela Piotr Kwestarz śr., 30.12.2026 Treść Zapraszam do lektury kolejnego wpisu z cyklu Środy z Siłą Relatywną (SzSR). Środa z Siłą Relatywną (SzSR): 30 grudnia 2026 r."
     },
     {
-      "title": "Bank Pekao SA - obligacje serii PEO01PERP-K - ISIN: PLPEKAO00396 - StockWatch.pl",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE91X1ZrRUFteER0RHpKREZ3c2FjeGJwdEtEU2RZVUNXUFo3Sk5kQ2dxOENhLUxSWU9ubjlwN0VoUUNJaVNzVXR0MGU0TlZSd0xMQ1lkSTZGTlROd3lfMXAzcTh5emJiVWRfNHZ3WTNR?oc=5",
-      "date": "2026-12-30T01:28:10Z",
-      "source": "StockWatch.pl",
+      "title": "System kaucyjny działa, ale wielu Polaków odchodzi z butelkami. Powody się powtarzają",
+      "url": "https://300gospodarka.pl/news/system-kaucyjny-dziala-ale-wielu-polakow-odchodzi-z-butelkami-powody-sie-powtarzaja",
+      "date": "2026-12-29T22:49:29Z",
+      "source": "300Gospodarka",
       "confirmed_by": 1,
-      "summary": "Bank Pekao SA - obligacje serii PEO01PERP-K - ISIN: PLPEKAO00396 StockWatch.pl."
+      "summary": "Od uruchomienia systemu kaucyjnego do końca listopada 2026 r. Polacy zwrócili ponad 6,2 mld butelek i puszek. Jednak w ciągu trzech miesięcy przed sierpniowym badaniem aż 43 proc."
+    },
+    {
+      "title": "UE planuje skończyć z tanim importem. Polskie sklepy internetowe mogą na tym zyskać",
+      "url": "https://300gospodarka.pl/news/ue-chce-skonczyc-z-tanim-importem-polskie-sklepy-internetowe-moga-na-tym-zyskac",
+      "date": "2026-12-29T22:05:37Z",
+      "source": "300Gospodarka",
+      "confirmed_by": 1,
+      "summary": "10 grudnia 2026 r. Komisja Europejska przedstawiła projekt rozporządzenia European Product Act, które ma uprościć zasady wprowadzania produktów na unijny rynek i ograniczyć napływ towarów niespełniających europejskich norm. Na zmianach mogą skorzystać polskie sklepy internetowe."
+    },
+    {
+      "title": "Polska chce poznać skalę najmu krótkoterminowego. Koniec szacowania na podstawie ogłoszeń",
+      "url": "https://300gospodarka.pl/news/polska-chce-poznac-skale-najmu-krotkoterminowego-koniec-szacowania-na-podstawie-ogloszen",
+      "date": "2026-12-29T21:52:03Z",
+      "source": "300Gospodarka",
+      "confirmed_by": 1,
+      "summary": "Przyszły rok będzie ważny dla branży turystycznej w Polsce – uważają eksperci Polskiego Instytutu Ekonomicznego. Największą zmianą, którą przyniesie 2027 rok, będzie Centralny Wykaz Turystycznych Obiektów Noclegowych (CWTON), który rozpocznie działalność. Obowiązek rejestracji lokali będą mieli wszyscy właściciele lokali wynajmowanych w celach turystycznych, czyli na najem krótkoterminowy."
+    },
+    {
+      "title": "Nie wydali telefonów na czas. Właściciel RTV Euro AGD dostał 10 mln zł kary",
+      "url": "https://300gospodarka.pl/news/nie-wydali-telefonow-na-czas-wlasciciel-rtv-euro-agd-dostal-10-mln-zl-kary",
+      "date": "2026-12-29T13:35:49Z",
+      "source": "300Gospodarka",
+      "confirmed_by": 1,
+      "summary": "Urząd Ochrony Konkurencji i Konsumentów (UOKiK) nałożył 10 mln zł kary na spółkę Euro-net, która posiada sieć sklepów RTV Euro AGD. Przedsiębiorca utrudniał przeszukanie UOKiK, które odbyło się w związku z podejrzeniem niedozwolonego ustalania cen produktów marki Electrolux i AEG, co mogło zakłócić zebranie dowodów w toczącym się postępowaniu. Firma zwlekała z wydaniem telefonów „Przeszukujący, wchodząc do biura w asyście policji, pouczyli przedstawicieli przedsiębiorcy o ich prawach i obowiązkach w toku przeszukania."
     },
     {
       "title": "Hiperskalerzy wydadzą w 2026 blisko 800 mld USD na centra danych. Wyniki roczne Mety, Amazona i Alphabet będą testem dla boom-u na AI",
@@ -2202,14 +2210,6 @@
       "source": "Strefa Inwestorów",
       "confirmed_by": 1,
       "summary": "W poszukiwaniu sygnałów -29 grudnia 2026 - Końcowe sesje bieżącego roku na indeksach zagranicznych Ewa wt., 29.12.2026 Wstęp #DAX, #Nasdaq, #Nikkei , #Shanghai, Spółki wcześniej sygnalizowane, Kącik życzeń W poszukiwaniu sygnałów -29 grudnia 2026 - Końcowe sesje bieżącego roku na indeksach zagranicznych Ewa."
-    },
-    {
-      "title": "8 spółek, które zaczęły wypłacać dywidendę w 2026 r. Sprawdzamy czy wypłacą następną",
-      "url": "https://strefainwestorow.pl/dywidendy/spolki-pierwsza-dywidenda",
-      "date": "2026-12-29T07:54:54Z",
-      "source": "Strefa Inwestorów",
-      "confirmed_by": 1,
-      "summary": "8 spółek, które zaczęły wypłacać dywidendę w 2026 r. Sprawdzamy czy wypłacą następną Piotr Kwestarz wt., 29.12.2026 Kanał Strefa Inwestorów Treść W 2026 r. część spółek z GPW podzieliła się zyskiem po raz pierwszy w historii ale też są takie, które wróciły do wypłat po kilkuletniej przerwie."
     }
   ],
   "critical_alerts": [
@@ -2564,81 +2564,81 @@
       28294.39,
       28203.83,
       28555.17,
-      31740.13,
+      31719.67,
       28590.53,
       28538.61,
       28515.01,
       28464.47,
-      31246.97,
+      31226.84,
       28242.11,
       28493.29,
       28421.66,
       28189.4,
-      31055.45,
+      31035.44,
       28165.64,
       28207.97,
       27574.93,
       27784.38,
-      31381.18,
+      31360.96,
       28457.79,
       28810.03,
       28721.02,
       28756.22,
-      32503.74,
+      32482.79,
       28863.51,
       28775.88,
       28927.16,
       29131.49,
-      32621.55,
+      32600.53,
       28817.05,
       28699.19,
       28479.44,
       28209.41,
-      32154.84,
+      32134.12,
       28224.82,
       28283.18,
       28365.78,
       28731.45,
-      32311.5,
+      32290.68,
       28617.88,
       28533.69,
       28624.79,
       28783.13,
-      32340.16,
+      32319.32,
       28449.73,
       28313.03,
       28272.33,
-      32081.98,
+      32061.31,
       28610.74,
       28516.81,
       28689.18,
       28973.08,
-      32054.83,
+      32034.17,
       29405.7,
       29484.82,
       29623.98,
       29635.24,
-      32444.11,
+      32423.21,
       29519.82,
       29522.76,
       29455.9,
       29822.64,
-      32357.42,
+      32336.57,
       30354.09,
       30351.68,
       30482.76,
       30296.55,
-      32729.57,
+      32708.48,
       30665.59,
       30447.58,
       30132.97,
       30153.2,
-      32092.29,
+      32071.61,
       29945.78,
       29988.32,
       30052.05,
       29865.61,
-      31942.46,
+      31921.87,
       30100.92,
       30418.01,
       30609.55,
@@ -2684,7 +2684,7 @@
       30822.01,
       30625.8,
       30690.15,
-      30718.0
+      30698.21
     ],
     "currency": "PLN"
   }
