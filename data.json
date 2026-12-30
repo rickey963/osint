@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-30T09:09:56Z",
+  "last_updated": "2026-12-30T09:10:45Z",
   "poland": [
     {
       "title": "Sąd apelacyjny podtrzymał wyrok. Bartoszewski musi oddać kilkanaście milionów",
@@ -808,7 +808,7 @@
     {
       "title": "Cuba’s Military Suffers From Fuel Shortages and Old Equipment",
       "url": "https://www.nytimes.com/2026/12/30/world/americas/cuba-military-weaknesses.html",
-      "date": "2026-12-30T05:01:05Z",
+      "date": "2026-12-30T05:01:06Z",
       "source": "The New York Times",
       "confirmed_by": 1,
       "summary": "The Cubans used to send troops across the globe to challenge the U.S. Now, one veteran intelligence officer said, “their boats don’t float, their planes don’t fly.”."
@@ -832,7 +832,7 @@
     {
       "title": "After U.S. Strike on Cuba, Kim Jong-un Vows North Korea Will Deploy More Long-Range Missiles",
       "url": "https://www.nytimes.com/2026/12/29/world/asia/north-korea-missiles-trump-cuba.html",
-      "date": "2026-12-30T03:59:05Z",
+      "date": "2026-12-30T03:59:06Z",
       "source": "The New York Times",
       "confirmed_by": 1,
       "summary": "The North Korean leader said the American attack on Cuba provided his country with a fresh incentive to defend his country with a nuclear arsenal against U.S. “savagery.”."
@@ -1410,6 +1410,14 @@
   ],
   "cybersecurity": [
     {
+      "title": "Czy wektorem ataku mogą być pliki konfiguracyjne agentów AI? Kulisy kampanii AI Hulud.",
+      "url": "https://sekurak.pl/czy-wektorem-ataku-moga-byc-pliki-konfiguracyjne-agentow-ai-kulisy-kampanii-ai-hulud/",
+      "date": "2026-12-30T09:10:24Z",
+      "source": "Sekurak",
+      "confirmed_by": 1,
+      "summary": "Badacze bezpieczeństwa z laboratorium AIR (AIR Research Lab) zaobserwowali nową kampanię typu wormable z rodziny Shai-Hulud. Podobnie jak w przypadku jej wcześniejszej odsłony, o której pisaliśmy tutaj, na celowniku cyberprzestępców ponownie znaleźli się programiści. Tym razem jednak wektor ataku nie prowadził przez zatrute paczki w rejestrach pakietów, lecz bezpośrednio przez..."
+    },
+    {
       "title": "Uniwersytet Arizony odciął dostęp do części swoich systemów. Trwa dochodzenie w sprawie incydentu",
       "url": "https://sekurak.pl/uniwersytet-arizony-odcial-dostep-do-czesci-swoich-systemow-trwa-dochodzenie-w-sprawie-incydentu/",
       "date": "2026-12-30T09:05:25Z",
@@ -1714,14 +1722,6 @@
       "summary": "An attacker broke into Citrix Endpoint Management (CEM), a cloud service that companies use to manage employee devices, and copied customer data last Thursday, Citrix said on Monday. The theft affected some customers, but the advice is for all of them: rotate every credential configured through the service, even at organizations the company has not contacted. The service stores secrets that."
     },
     {
-      "title": "PaperCut Ships Urgent Patches After Attackers Chain Up to 4 Flaws for Remote Code Execution",
-      "url": "https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html",
-      "date": "2026-12-29T03:36:54Z",
-      "source": "The Hacker News",
-      "confirmed_by": 1,
-      "summary": "PaperCut has released security updates for its NG and MF print management software after attackers chained up to four vulnerabilities to run code remotely on internet-facing servers, the company said. The updates, versions 26.0.8 and 25.0.15, went out today and address seven vulnerabilities, two of them rated critical. The company is aware of a small number of targeted attacks and has not."
-    },
-    {
       "title": "AWS has a new way to hike prices, and GPUs may just be the beginning",
       "url": "https://www.theregister.com/columnists/2026/12/29/aws-has-a-new-way-to-hike-prices-and-gpus-may-just-be-the-beginning/5318535",
       "date": "2026-12-29T01:28:51Z",
@@ -1820,22 +1820,6 @@
       "summary": "Cena euro, dolara i franka. Kursy walut 30.12.2026 Forsal.pl."
     },
     {
-      "title": "Kryzys w Gucci. Szef Kering o klientach: „krowy do dojenia”",
-      "url": "https://www.bankier.pl/wiadomosc/kryzys-w-gucci-szef-kering-o-klientach-krowy-do-dojenia-9244535.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
-      "date": "2026-12-30T09:00:00Z",
-      "source": "Bankier.pl",
-      "confirmed_by": 1,
-      "summary": "W biznesie dóbr luksusowych marża budowana jest na emocjach, prestiżu i zaufaniu. Najnowszy wyciek nagrań ze spotkania pracowniczego Gucci we Włoszech pokazuje jednak, co dzieje się w momencie, gdy kulisy myślenia zarządu stają się publiczne – i jak łatwo podważyć fundamenty marki odpowiadającej za ponad 40% sprzedaży całej grupy Kering."
-    },
-    {
-      "title": "Apelacja Bartoszewskiego odrzucona. Wiceszef MSZ musi zwrócić ponad 13 mln zł",
-      "url": "https://www.bankier.pl/wiadomosc/apelacja-bartoszewskiego-odrzucona-wiceszef-msz-musi-zwrocic-ponad-13-mln-zl-9244532.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
-      "date": "2026-12-30T08:41:00Z",
-      "source": "Bankier.pl",
-      "confirmed_by": 1,
-      "summary": "Sąd Apelacyjny w Warszawie podtrzymał w środę w przeważającej części wyrok zasądzający od wiceszefa MSZ Władysława Teofila Bartoszewskiego w sumie kilkanaście milionów zł z odsetkami na rzecz Fundacji Zbiorów im. Ciechanowieckich w Zamku Królewskim w Warszawie."
-    },
-    {
       "title": "Nowy rok, wyższe ceny. Kurierzy pokazują cenniki na 2027",
       "url": "https://www.bankier.pl/wiadomosc/nowy-rok-wyzsze-ceny-kurierzy-pokazuja-cenniki-na-2027-9244524.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
       "date": "2026-12-30T08:30:00Z",
@@ -1900,6 +1884,14 @@
       "summary": "KE wyciąga wnioski z cyberataku na Orlen Michał Partyka śr., 30.12.2026 Kanał W Zielonej Strefie notowania orlen legislacja europejska scenariusze kryzysowe ke Treść Organ wykonawczy UE opublikował 9 grudnia 2026 r. opinie dotyczące zaktualizowanych krajowych planów gotowości na wypadek zagrożeń w sektorze elektroenergetycznym. Bruksela kładzie szczególny nacisk na odporność systemów energetycznych, skuteczność mechanizmów reagowania kryzysowego oraz współpracę transgraniczną."
     },
     {
+      "title": "Cyberatak na Prometeusz Finanse. PESEL, numery dowodów i zarobki w rękach przestępców",
+      "url": "https://www.bankier.pl/wiadomosc/cyberatak-na-prometeusz-finanse-pesel-numery-dowodow-i-zarobki-w-rekach-przestepcow-9244513.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+      "date": "2026-12-30T07:20:00Z",
+      "source": "Bankier.pl",
+      "confirmed_by": 1,
+      "summary": "Poważny wyciek danych w serwisie pożyczkowym profimo.pl – w niepowołane ręce mogły trafić m.in. numery PESEL, dane z dowodów osobistych, numery rachunków bankowych oraz informacje o pracodawcy i wysokości dochodów. Spółka Prometeusz Finanse ostrzega klientów oraz wszystkie osoby składające wcześniej wnioski w serwisie, wskazując na konieczność pilnego zabezpieczenia swojej tożsamości, w tym natychmiastowego zastrzeżenia numeru PESEL."
+    },
+    {
       "title": "Hanging Gardens of Bali. Wiszący raj za 4 lata pracy 4 tysięcy osób - Forbes",
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQbFlHWGFaTnZ6VTBBT1dvYWNPa3R0WVltTTl4YkV4TmdVc2xYR3dZN25aRXZBRDBBaGp3YzE3VGdkQ2tmVndSbzdOZ1dPUXFNYzVSTWl3M2QxeFlvTklmbkctTXp0dFR5Z0U3OFNsQ1lYelY5eGxRUW81ZEV5b1hkV3RjQWpwSy1Ec3J3N3Q2bGo5U3htMmZRNVlNcTgycG9hQS1YNHgyNkNqVFU0VEpCaDRwVV96MVE?oc=5",
       "date": "2026-12-30T07:13:31Z",
@@ -1914,6 +1906,14 @@
       "source": "Strefa Inwestorów",
       "confirmed_by": 1,
       "summary": "Rok 2026 przyniósł dalsze rozwarstwienie w polskim gamingu. CD PROJEKT RED we własnej lidze, ambitne średniaki szykują premiery, reszta szuka pomysłu na siebie Seb Seb śr., 30.12.2026 Kanał Strefa Inwestorów gaming GPW CD Projekt model biznesowy hossa CI Games PlayWay Bloober Team gry games Treść Jeśli ktoś jeszcze łudzi się, że polski gaming giełdowy to jednorodnie wzrostowy sektor to niech porzuci naiwne złudzenia. Uniwersum elektronicznej rozrywki z GPW wykształciło trzy coraz bardziej odległe od siebie światy."
+    },
+    {
+      "title": "MAP szykuje zmiany w państwowych spółkach. Ruszył przegląd całego portfela",
+      "url": "https://www.bankier.pl/wiadomosc/map-szykuje-zmiany-w-panstwowych-spolkach-ruszyl-przeglad-calego-portfela-9244510.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+      "date": "2026-12-30T06:54:00Z",
+      "source": "Bankier.pl",
+      "confirmed_by": 1,
+      "summary": "Minister aktywów państwowych powołał zespół, którego zadaniem będzie analiza portfela spółek z udziałem Skarbu Państwa nadzorowanych przez resort oraz opracowanie programu zwiększenia ich efektywności, w tym ewentualnych zmian w strukturze właścicielskiej spółek - wynika z zarządzenia ministra."
     },
     {
       "title": "Warszawa w USA ma ponad 16 tys. mieszkańców. Kraków jest też w Australii, a Częstochowa w Teksasie - Forsal.pl",
@@ -1988,6 +1988,14 @@
       "summary": "Fajerwerki uszkodziły twój dach lub elewację? Sprawdź, kto zapłaci za naprawę Forsal.pl."
     },
     {
+      "title": "Gospodarka - Forsal.pl",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5fdVFHQVBGYWlaRFN0MEdQMTdyUmtzTmJ0YVBNNnctaUJ3QXpzdFRWaEJIdFpUNkVzS2hEeElLMWNEdjlhN1FDelN0ZHV0UkEteXc?oc=5",
+      "date": "2026-12-30T01:45:01Z",
+      "source": "Forsal.pl",
+      "confirmed_by": 1,
+      "summary": "Gospodarka Forsal.pl."
+    },
+    {
       "title": "Bank Pekao SA - obligacje serii PEO01PERP-K - ISIN: PLPEKAO00396 - StockWatch.pl",
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE91X1ZrRUFteER0RHpKREZ3c2FjeGJwdEtEU2RZVUNXUFo3Sk5kQ2dxOENhLUxSWU9ubjlwN0VoUUNJaVNzVXR0MGU0TlZSd0xMQ1lkSTZGTlROd3lfMXAzcTh5emJiVWRfNHZ3WTNR?oc=5",
       "date": "2026-12-30T01:28:10Z",
@@ -1996,28 +2004,12 @@
       "summary": "Bank Pekao SA - obligacje serii PEO01PERP-K - ISIN: PLPEKAO00396 StockWatch.pl."
     },
     {
-      "title": "Opcja OW20N273500 - Analiza techniczna - StockWatch.pl",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE8xN2JWd3ljUGVwWjN2NS1QZWpvTi1hQnRzODJwbGt4ZXNhMjBtSENzdEN3UXhHQWhLV2IzR0V3RjhQUTRWNmdsVHhibFV3bk83UjJRUDJTQVNWdHV1Vm1OSTYySGVrdEhIcXBFendlMWxXczN6Z1E2OXVzYw?oc=5",
-      "date": "2026-12-30T00:55:20Z",
-      "source": "StockWatch.pl",
-      "confirmed_by": 1,
-      "summary": "Opcja OW20N273500 - Analiza techniczna StockWatch.pl."
-    },
-    {
       "title": "Ekspert: Możemy odwrócić starzenie. Tak możesz wykorzystać przelom w medycynie - Forbes",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOYjdvVW5qbUZsYVF5b1lnNXR2ZENiRktQeTBzdVAyWGE3cnhjVnNLYUw2aGlqUWQ0dHRTWlhHVXBVWXFUWTk4VlhnRER2eHl5a1BqZGdYdnI2SGY4dEUyWXZhUUsteEFVejB1bTdwckJ2Sl9ZY1BJMUZZMGNhVEo0M2tQZ1cxVWFfR3JpWE91VDEwMS1uYlU4dFg3Z094Z3lXc3hDOUtxVmdmNTViTEE?oc=5",
       "date": "2026-12-30T00:53:41Z",
       "source": "Forbes Polska",
       "confirmed_by": 1,
       "summary": "Ekspert: Możemy odwrócić starzenie. Tak możesz wykorzystać przelom w medycynie Forbes."
-    },
-    {
-      "title": "Gospodarka - Forsal.pl",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBKd2YzeTJtUW5TYWg1R01CM0VjRUFOeUszcFVWTnk4LXE2enVEbWZDa2xNcUdwMmZ4c2gxOWF2M2FDZnZiSUx4UVp0Q2FkaGRYY05xa3hDSXZvYnZKbjVpYUtDTUtVQ295OHc?oc=5",
-      "date": "2026-12-29T23:32:51Z",
-      "source": "Forsal.pl",
-      "confirmed_by": 1,
-      "summary": "Gospodarka Forsal.pl."
     },
     {
       "title": "System kaucyjny działa, ale wielu Polaków odchodzi z butelkami. Powody się powtarzają",
@@ -2138,6 +2130,14 @@
       "source": "StockWatch.pl",
       "confirmed_by": 1,
       "summary": "SEVENET [SEV] StockWatch.pl."
+    },
+    {
+      "title": "Forum giełdowe StockWatch.pl: MPAY - StockWatch.pl",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBBZUFleXRrc3FYaEk2blA0cGJmTC0ydC1oS1UyeDJmNURjWWNLU2s2ZmFhOFE3cVdWLXVYcEhKSDZMWks5SmJwWVdDMU5NNTVabVFXd3h5a0xCMHlsdVo4R2Q1VUpUbFRaVFE0Y0QwN0Y?oc=5",
+      "date": "2026-12-29T15:59:00Z",
+      "source": "StockWatch.pl",
+      "confirmed_by": 1,
+      "summary": "Forum giełdowe StockWatch.pl: MPAY StockWatch.pl."
     },
     {
       "title": "Rynki nie zareagowały na atak. Czy Trump zrobi z Kuby drugą Wenezuelę? [OPINIA]",
@@ -2611,81 +2611,81 @@
       28294.39,
       28203.83,
       28555.17,
-      31681.42,
+      31679.52,
       28590.53,
       28538.61,
       28515.01,
       28464.47,
-      31189.18,
+      31187.31,
       28242.11,
       28493.29,
       28421.66,
       28189.4,
-      30998.01,
+      30996.16,
       28165.64,
       28207.97,
       27574.93,
       27784.38,
-      31323.13,
+      31321.26,
       28457.79,
       28810.03,
       28721.02,
       28756.22,
-      32443.61,
+      32441.68,
       28863.51,
       28775.88,
       28927.16,
       29131.49,
-      32561.21,
+      32559.27,
       28817.05,
       28699.19,
       28479.44,
       28209.41,
-      32095.37,
+      32093.45,
       28224.82,
       28283.18,
       28365.78,
       28731.45,
-      32251.74,
+      32249.81,
       28617.88,
       28533.69,
       28624.79,
       28783.13,
-      32280.34,
+      32278.41,
       28449.73,
       28313.03,
       28272.33,
-      32022.64,
+      32020.72,
       28610.74,
       28516.81,
       28689.18,
       28973.08,
-      31995.54,
+      31993.63,
       29405.7,
       29484.82,
       29623.98,
       29635.24,
-      32384.1,
+      32382.17,
       29519.82,
       29522.76,
       29455.9,
       29822.64,
-      32297.57,
+      32295.64,
       30354.09,
       30351.68,
       30482.76,
       30296.55,
-      32669.03,
+      32667.08,
       30665.59,
       30447.58,
       30132.97,
       30153.2,
-      32032.93,
+      32031.01,
       29945.78,
       29988.32,
       30052.05,
       29865.61,
-      31883.37,
+      31881.47,
       30100.92,
       30418.01,
       30609.55,
