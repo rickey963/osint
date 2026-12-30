@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-30T22:40:17Z",
+  "last_updated": "2026-12-30T22:42:37Z",
   "poland": [
     {
       "title": "Święczkowski pisze do Korwin-Piotrowskiej. Nowy ruch w sprawie TK",
@@ -1016,6 +1016,14 @@
       "summary": "Raphael Satter / Reuters: The NSA names cryptographic algorithms vulnerable to AI-assisted discoveries, including P-256-based ones and Ed25519, and urges a faster shift to PQC standards &mdash; The US National Security Agency on Wednesday publicly identified the set of cryptographic algorithms it saw as vulnerable &hellip;."
     },
     {
+      "title": "USG Follow-Up Joint Statement on Post Quantum Cryptography",
+      "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/",
+      "date": "2026-12-30T22:10:02Z",
+      "source": "Hacker News",
+      "confirmed_by": 1,
+      "summary": "Article URL: https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/ Comments URL: https://news.ycombinator.com/item?id=51125217 Points: 22 # Comments: 1."
+    },
+    {
       "title": "The Alexandr Wang backlash is only the start: AI labs promise a future unwanted by most people, frame it as inevitable, and likely won't suffer the consequences (Nate Silver/Silver Bulletin)",
       "url": "https://www.techmeme.com/261230/p31#a261230p31",
       "date": "2026-12-30T22:10:00Z",
@@ -1024,20 +1032,20 @@
       "summary": "Nate Silver / Silver Bulletin: The Alexandr Wang backlash is only the start: AI labs promise a future unwanted by most people, frame it as inevitable, and likely won't suffer the consequences &mdash; Few people outside the bubble want the world the AI labs are promising, even if everything goes right. Expect 2027 to bring a massive backlash."
     },
     {
+      "title": "BBB(3, 3) > 10 ↑↑↑ 3",
+      "url": "https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html",
+      "date": "2026-12-30T22:09:49Z",
+      "source": "Hacker News",
+      "confirmed_by": 1,
+      "summary": "Article URL: https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html Comments URL: https://news.ycombinator.com/item?id=51125212 Points: 6 # Comments: 0."
+    },
+    {
       "title": "Cryptography's Main-Character-Syndrome Problem",
       "url": "https://www.metzdowd.com/pipermail/cryptography/2026-December/039869.html",
       "date": "2026-12-30T21:55:29Z",
       "source": "Hacker News",
       "confirmed_by": 1,
-      "summary": "Article URL: https://www.metzdowd.com/pipermail/cryptography/2026-December/039869.html Comments URL: https://news.ycombinator.com/item?id=51125003 Points: 20 # Comments: 0."
-    },
-    {
-      "title": "Grace: a systems language that proves its own code",
-      "url": "https://grace.egoist.dev/",
-      "date": "2026-12-30T21:11:31Z",
-      "source": "Hacker News",
-      "confirmed_by": 1,
-      "summary": "Article URL: https://grace.egoist.dev/ Comments URL: https://news.ycombinator.com/item?id=51124433 Points: 10 # Comments: 6."
+      "summary": "Article URL: https://www.metzdowd.com/pipermail/cryptography/2026-December/039869.html Comments URL: https://news.ycombinator.com/item?id=51125003 Points: 41 # Comments: 3."
     },
     {
       "title": "Do drummers face higher death risk? An analysis of the Spinal Tap curse",
@@ -1077,7 +1085,7 @@
       "date": "2026-12-30T20:12:23Z",
       "source": "Hacker News",
       "confirmed_by": 1,
-      "summary": "Article URL: https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html Comments URL: https://news.ycombinator.com/item?id=51123718 Points: 201 # Comments: 71."
+      "summary": "Article URL: https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html Comments URL: https://news.ycombinator.com/item?id=51123718 Points: 221 # Comments: 77."
     },
     {
       "title": "Terminal Graphics Kit",
@@ -1085,7 +1093,7 @@
       "date": "2026-12-30T19:51:05Z",
       "source": "Hacker News",
       "confirmed_by": 1,
-      "summary": "Article URL: https://www.tgk.dev/ Comments URL: https://news.ycombinator.com/item?id=51123381 Points: 43 # Comments: 20."
+      "summary": "Article URL: https://www.tgk.dev/ Comments URL: https://news.ycombinator.com/item?id=51123381 Points: 46 # Comments: 25."
     },
     {
       "title": "Galaxy S27 Ultra z dużą zmianą. Jeden aparat musi zniknąć",
@@ -1101,7 +1109,7 @@
       "date": "2026-12-30T19:38:51Z",
       "source": "Hacker News",
       "confirmed_by": 1,
-      "summary": "Article URL: https://massr.net/maths/two-synthetic-rh/ Comments URL: https://news.ycombinator.com/item?id=51123175 Points: 58 # Comments: 35."
+      "summary": "Article URL: https://massr.net/maths/two-synthetic-rh/ Comments URL: https://news.ycombinator.com/item?id=51123175 Points: 59 # Comments: 41."
     },
     {
       "title": "Gemini offline w drodze. Google szykuje rozmowy z AI bez dostępu do sieci",
@@ -1117,15 +1125,7 @@
       "date": "2026-12-30T19:22:42Z",
       "source": "Hacker News",
       "confirmed_by": 1,
-      "summary": "Article URL: https://yalereview.org/article/yiyun-li-past-imperfect Comments URL: https://news.ycombinator.com/item?id=51122943 Points: 22 # Comments: 5."
-    },
-    {
-      "title": "Show HN: Strict – Peer-to-peer Mac screen sharing powered by Tailscale",
-      "url": "https://strict.ai/blog/peer-to-peer-mac-screen-sharing",
-      "date": "2026-12-30T19:16:35Z",
-      "source": "Hacker News",
-      "confirmed_by": 1,
-      "summary": "Article URL: https://strict.ai/blog/peer-to-peer-mac-screen-sharing Comments URL: https://news.ycombinator.com/item?id=51122864 Points: 40 # Comments: 14."
+      "summary": "Article URL: https://yalereview.org/article/yiyun-li-past-imperfect Comments URL: https://news.ycombinator.com/item?id=51122943 Points: 25 # Comments: 5."
     },
     {
       "title": "Source: Anthropic detected and foiled attempts to break into its systems similar to those disclosed by Google, and has no indication that anything was stolen (A.J. Vicens/Reuters)",
@@ -1844,14 +1844,6 @@
       "summary": "Gospodarka Forsal.pl."
     },
     {
-      "title": "Gospodarka - Forsal.pl",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBUYngycVZEajZ6TDRGek5rUnFob3lmRkVoblFiSmtGajZCWGtldlFRZVZOZ3ZEXzNWX2JYaUpqZ2RJbGJsd2JkT0UwRTJVcW9KV0ZZUVNB?oc=5",
-      "date": "2026-12-30T20:27:08Z",
-      "source": "Forsal.pl",
-      "confirmed_by": 1,
-      "summary": "Gospodarka Forsal.pl."
-    },
-    {
       "title": "Jastrzębie „minutki” Fedu. Kilku członków FOMC chciało podwyżki stóp o 50 pb",
       "url": "https://www.bankier.pl/wiadomosc/jastrzebie-minutki-fedu-kilku-czlonkow-fomc-chcialo-podwyzki-stop-o-50-pb-9244740.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
       "date": "2026-12-30T19:43:00Z",
@@ -1874,6 +1866,14 @@
       "source": "Forsal.pl",
       "confirmed_by": 1,
       "summary": "Ponad 22 mln osób. Polska diaspora większa niż ludność 2 krajów UE razem. Z mieszkańcami Polski to blisko 60 mln Forsal.pl."
+    },
+    {
+      "title": "Gospodarka - Forsal.pl",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBYRTdwYkVZWHdQUXZNSk5oNmVMcFlYQVM5OTd6MURlTndSRkFKRzNHa2x2ZC1fMGpkZmpkeGVobFMzc0t0eERQdTNqTGJORkJHRjZzdWQtc2NEdHJmNlIzem9n?oc=5",
+      "date": "2026-12-30T18:47:27Z",
+      "source": "Forsal.pl",
+      "confirmed_by": 1,
+      "summary": "Gospodarka Forsal.pl."
     },
     {
       "title": "MONNARI TRADE SA (177/2026) Skup akcji własnych - BiznesRadar",
@@ -1956,6 +1956,14 @@
       "summary": "MPAY SA (28/2026) Odwołanie lub rezygnacja osoby zarządzającej lub nadzorującej BiznesRadar."
     },
     {
+      "title": "Forum giełdowe StockWatch.pl: XTB - StockWatch.pl",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5jSlNMRW5qYmJoLWU0dFZGZ29aNk5fZEVNWjZYcG9lNmZvcVJBcF9lNjhSYzBNUFlyYjN0SVl3cDBrTFZGMGF2ZmRQcHA3ZUtnVDdKb0hrRTZRRGdTN1VYNjJTem4zTkNENFlkdG1xUQ?oc=5",
+      "date": "2026-12-30T15:59:00Z",
+      "source": "StockWatch.pl",
+      "confirmed_by": 1,
+      "summary": "Forum giełdowe StockWatch.pl: XTB StockWatch.pl."
+    },
+    {
       "title": "POLENERGIA SA (44/2026) UCHWAŁY PODJĘTE PRZEZ NADZWYCZAJNE WALNE ZGROMADZENIE POLENERGIA S.A. - BiznesRadar",
       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPbDg1Y05lZ0VYZTlJVlB2WUtYNjJpRnNKOGNnMUQzQUZ3VlVGUlhCY2hFeUdiSkhpUkx0dG9PYzlKd2VqalRBNnhkakQzbkx2bjlZWmpRd1JfSkFPSmd0NkJ0eThEWnBabm5Rakh1NW80Z1BFYmxwZ2hqejNkMmp4bERKRWlfX1p1UVJQNy02VzUxYVcwRWsyOGtuRE94ck9xQW4xdmtvWFhVMl9PMnN2d2xvVHcwX2JaQWJKeEU3amxlc0Rn?oc=5",
       "date": "2026-12-30T15:55:00Z",
@@ -2004,20 +2012,20 @@
       "summary": "Fundusze spekulacyjne najsłabiej od października 2024 r. wierzą we wzrost cen surowców. Na większości rynków przeważają sygnały spadkowe."
     },
     {
-      "title": "Forum giełdowe StockWatch.pl: XTB - StockWatch.pl",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAyZWF4R3BJNFBXODc5eURpX3RhLWloTlNFT1dhM0VuVndkaW9yNldfMXVjOUowaElsNkYwWlJSMmFOaVZFcTUwYVY4LUEyTVF5M3NlU3NJQU5veGt2OWhtdF90WmlqUngxMkxNMkx6QQ?oc=5",
-      "date": "2026-12-30T14:54:00Z",
-      "source": "StockWatch.pl",
-      "confirmed_by": 1,
-      "summary": "Forum giełdowe StockWatch.pl: XTB StockWatch.pl."
-    },
-    {
       "title": "Popularny nadmorski kurort znacznie się powiększy. Zmiany już od 1 stycznia 2027 roku - Forsal.pl",
       "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQMUlSSjVWbGRHV0R6MTJIcEMtaDYzZTF3SUxTOUdSNkJ4aTBDVkRYblhvUzgxbWJkVFhna3lobmdSNFJNbmJVVWtPNjBFTWxKVDNwdDZjeXV4NTJSM0p0NEdVdW1uSE9yTlNsaUN5eXAxNW9PUjBKLXpCa1M1TmdQV1YxekpxcVFPVEtudDdGUmgtYnMwM2dzZ3ZwTnFXQkZmckpMWnN4emxVVk9uZ05vaWcwalZSOFlXblFYYVJyRnJta3pUV2V1OE1ncDZUNTREclFQZHJfUDBrdw?oc=5",
       "date": "2026-12-30T13:59:15Z",
       "source": "Forsal.pl",
       "confirmed_by": 1,
       "summary": "Popularny nadmorski kurort znacznie się powiększy. Zmiany już od 1 stycznia 2027 roku Forsal.pl."
+    },
+    {
+      "title": "Opcja OW20L274600 - Analiza techniczna - StockWatch.pl",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBhRTRxTnE1U2VwNEFPM3dWOEFwMVVNWjlyR3RjNzlNMHJnUDBsSWZqa1kwaC1xRy0wUzBHaTlieEZlUEh2cUxZTzk1aVQzZlBad0MzVnpPeUU1a0lRNmRNdnBwd3luSHBtUTBxSHhHYURmWk0yRkhjUzRlWQ?oc=5",
+      "date": "2026-12-30T13:54:29Z",
+      "source": "StockWatch.pl",
+      "confirmed_by": 1,
+      "summary": "Opcja OW20L274600 - Analiza techniczna StockWatch.pl."
     },
     {
       "title": "Rozwój wszerz czy w głąb? Tak firmy tracą pieniądze, realizując zbyt wiele celów [KOMENTARZ] - Forbes",
@@ -2052,14 +2060,6 @@
       "summary": "Nawet 3 mln Polek i Polaków mogą wpaść w tym roku w tzw. drugi próg podatkowy. W niektórych przypadkach zwiększonego przelewu do fiskusa można jednak uniknąć, jeśli do końca grudnia zasilą odpowiednią kwotą Indywidualne Konto Zabezpieczenia Emerytalnego (IKZE)."
     },
     {
-      "title": "Opcja OW20X274600 - Analiza techniczna - StockWatch.pl",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBxa0FVRVpIY3BUOE5feDkzR0ZrX0JXR2Vabzd0SlI4VWJhbFpxa09aRk9hNkctRnhnazNuNmoxZEd3aFZ5bVRxcWtJcEItNE9pOGgxZDVKeGlnYUNGQTgzMUl0QXhKYUhQaFRMVjhza0h1YTFmTlNiR21oUQ?oc=5",
-      "date": "2026-12-30T11:52:29Z",
-      "source": "StockWatch.pl",
-      "confirmed_by": 1,
-      "summary": "Opcja OW20X274600 - Analiza techniczna StockWatch.pl."
-    },
-    {
       "title": "Larry Ellison stracił lwią część fortuny. Nie porzucił strategii \"kupuj, pożyczaj, umieraj\" - Forbes",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQ0k5VXVqZ3lOZnh0VmkycWRvUVBBNjNlX0RidEhpZVQ1QnFvSUFLa2U5UmVnaUFSZHpEcm5PMUNUcGZxY0dKTXBJQ2dQVTlmV2dpWlRRS1Q3am1TYmNaNHlmRXBvczFBT0ljQmswd0NMM2JoMW51dmJZZ292MC1tM1gxcjN5a2NaNkFTbzJEcFlhM2Y4QU5XMExsMUdKUk5wa3JxY1hPb2VORzY3MUJXb1Z3?oc=5",
       "date": "2026-12-30T11:40:09Z",
@@ -2084,20 +2084,20 @@
       "summary": "Jak chcą mieszkać Polacy? Nie zadowalają nas już tylko metraż i lokalizacja Forbes."
     },
     {
+      "title": "Wojciech Kosiński (wraz z FMWK Fundacja Rodzinna) - Portfel inwestora - StockWatch.pl",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQc2pqd3NtQ3hiVGFmM01uSW9DY1M5UmVtOFJVQkZncDBMcFZHM3V2ejJ2UDFYTXRDM0llZHRfMzlOWFdGRnpFajdibm81REFOMF9LMTlyU0piQUZuN1lSbXl5cEFjQVltQjd6dE1sY2c4OW5DRjAtbHNkQUNLZm93OVVxQW1oNGN6TWxRendsLWk?oc=5",
+      "date": "2026-12-30T09:58:56Z",
+      "source": "StockWatch.pl",
+      "confirmed_by": 1,
+      "summary": "Wojciech Kosiński (wraz z FMWK Fundacja Rodzinna) - Portfel inwestora StockWatch.pl."
+    },
+    {
       "title": "Zobaczyli się dopiero na ślubie. Biznesmen opowiada historię swoich rodziców",
       "url": "https://www.money.pl/pieniadze/zobaczyli-sie-dopiero-na-slubie-opowiada-historie-swoich-rodzicow-7367162512931232v.html",
       "date": "2026-12-30T09:56:27Z",
       "source": "Money.pl",
       "confirmed_by": 1,
       "summary": "Poznali się w więzieniu, stukając alfabetem Morse'a, a zobaczyli dopiero na ślubie. 1 stycznia 2027 r. do kin wchodzi film \"Przez ścianę\", nagrodzony Złotymi Lwami w Gdyni."
-    },
-    {
-      "title": "Krzysztof Borusowski (wraz z Virtus Unita Fortior Fundacja Rodzinna w organizacji) - Portfel inwestora - StockWatch.pl",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPTGo5YzEwWFVlYktNX3U4T1dOdVI0bXJ3cnhYX2tDdVRCWElrYVN2SVlvQ1o3b29ieWxlMXFPQWNBX1V1dUcwTmNCU25mRzlyRUtqbmtwc0VnZTNWdzJseWNOU0VqRDhrOThCYWNvZmI0OUdGbE12NDJEQnRFa09malFXYjF4a0lXLUx2eVRjN3RuWlZ0VVhWaGdFX2RhdFdLOW1mSGVscEp6aTNZSlBfbkxaMGNEeXJmX1AySg?oc=5",
-      "date": "2026-12-30T09:56:03Z",
-      "source": "StockWatch.pl",
-      "confirmed_by": 1,
-      "summary": "Krzysztof Borusowski (wraz z Virtus Unita Fortior Fundacja Rodzinna w organizacji) - Portfel inwestora StockWatch.pl."
     },
     {
       "title": "Osobiste Konto Inwestycyjne (OKI) - najważniejsze fakty, mity i pytania",
@@ -2564,81 +2564,81 @@
       28294.39,
       28203.83,
       28555.17,
-      31726.49,
+      31719.67,
       28590.53,
       28538.61,
       28515.01,
       28464.47,
-      31233.55,
+      31226.84,
       28242.11,
       28493.29,
       28421.66,
       28189.4,
-      31042.11,
+      31035.44,
       28165.64,
       28207.97,
       27574.93,
       27784.38,
-      31367.7,
+      31360.96,
       28457.79,
       28810.03,
       28721.02,
       28756.22,
-      32489.77,
+      32482.79,
       28863.51,
       28775.88,
       28927.16,
       29131.49,
-      32607.54,
+      32600.53,
       28817.05,
       28699.19,
       28479.44,
       28209.41,
-      32141.03,
+      32134.12,
       28224.82,
       28283.18,
       28365.78,
       28731.45,
-      32297.62,
+      32290.68,
       28617.88,
       28533.69,
       28624.79,
       28783.13,
-      32326.27,
+      32319.32,
       28449.73,
       28313.03,
       28272.33,
-      32068.2,
+      32061.31,
       28610.74,
       28516.81,
       28689.18,
       28973.08,
-      32041.06,
+      32034.17,
       29405.7,
       29484.82,
       29623.98,
       29635.24,
-      32430.18,
+      32423.21,
       29519.82,
       29522.76,
       29455.9,
       29822.64,
-      32343.52,
+      32336.57,
       30354.09,
       30351.68,
       30482.76,
       30296.55,
-      32715.51,
+      32708.48,
       30665.59,
       30447.58,
       30132.97,
       30153.2,
-      32078.5,
+      32071.61,
       29945.78,
       29988.32,
       30052.05,
       29865.61,
-      31928.73,
+      31921.87,
       30100.92,
       30418.01,
       30609.55,
@@ -2684,7 +2684,7 @@
       30822.01,
       30625.8,
       30690.15,
-      30704.8
+      30698.21
     ],
     "currency": "PLN"
   }
