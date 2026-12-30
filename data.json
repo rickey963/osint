@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-30T15:14:24Z",
+  "last_updated": "2026-12-30T15:19:48Z",
   "poland": [
     {
       "title": "Na tych trasach pociągi pojadą z rekordową prędkością. Port Polska pokazał mapy",
@@ -1410,22 +1410,6 @@
   ],
   "cybersecurity": [
     {
-      "title": "Airport departure board has lost the GPS plot",
-      "url": "https://www.theregister.com/offbeat/2026/12/30/airport-departure-board-has-lost-the-gps-plot/5318595",
-      "date": "2026-12-30T14:40:59Z",
-      "source": "The Register",
-      "confirmed_by": 1,
-      "summary": "Chrome wants Windows services while passengers just want to get away."
-    },
-    {
-      "title": "International Space Station chills out during the holidays",
-      "url": "https://www.theregister.com/science/2026/12/30/international-space-station-chills-out-during-the-holidays/5318603",
-      "date": "2026-12-30T14:36:40Z",
-      "source": "The Register",
-      "confirmed_by": 1,
-      "summary": "Three spacewalks = one restored cooling loop."
-    },
-    {
       "title": "Ukraina rozbiła fałszywe call center. Oszuści obrali za cel Polaków",
       "url": "https://cyberdefence24.pl/armia-i-sluzby/policja/ukraina-rozbila-falszywe-call-center-oszusci-obrali-za-cel-polakow",
       "date": "2026-12-30T14:34:12Z",
@@ -1442,28 +1426,12 @@
       "summary": "Białoruś działa na rzecz pokoju, a Wielka Brytania destabilizuje Bałkany – takie narracje rozpowszechniały rosyjska i białoruska propaganda tuż przed świętami Bożego Narodzenia. Według Centrum Walki z Dezinformacją, dystrybuowane treści sugerowały ocenę sytuacji międzynarodowej i kształtowały wizerunek uczestników wydarzeń zgodnie z interesami państw wschodnich. Przyznano jednak, że działania skupiły się na znanych już przekazach."
     },
     {
-      "title": "Less power, less complexity, less latency: Lambda sings praise for CPO switching",
-      "url": "https://www.theregister.com/networks/2026/12/30/less-power-less-complexity-less-latency-lambda-sings-praise-for-cpo-switching/5318365",
-      "date": "2026-12-30T13:11:00Z",
-      "source": "The Register",
-      "confirmed_by": 1,
-      "summary": "OG rent-a-GPU racket is one of the first neoclouds to embrace Nvidia's co-packaged optical switching tech."
-    },
-    {
       "title": "Donald Trump zarabia na Truth Social. Co z wolnością słowa?",
       "url": "https://cyberdefence24.pl/social-media/donald-trump-zarabia-na-truth-social-co-z-wolnoscia-slowa",
       "date": "2026-12-30T12:11:42Z",
       "source": "CyberDefence24",
       "confirmed_by": 1,
       "summary": "Truth Social, stworzone przez Donalda Trumpa w odpowiedzi na zarzucaną największym platformom społecznościowym cenzurę, samo znalazło się w centrum sporu o wolność słowa. Zdaniem amerykańskiego sądu federalnego sprzedaż wcześniejszego dostępu do oficjalnych komunikatów prezydenta może naruszać konstytucję USA. Wątpliwości budzą też osobiste korzyści finansowe, jakie Trump czerpie z tego modelu biznesowego."
-    },
-    {
-      "title": "MariaDB welcomes AI-assisted contributions, but wants humans accountable",
-      "url": "https://www.theregister.com/databases/2026/12/30/mariadb-welcomes-ai-assisted-contributions-but-wants-humans-accountable/5317036",
-      "date": "2026-12-30T11:59:00Z",
-      "source": "The Register",
-      "confirmed_by": 1,
-      "summary": "Open source database community takes cues from PostgreSQL as it courts developers."
     },
     {
       "title": "New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions",
@@ -1482,14 +1450,6 @@
       "summary": "ZGK w Zawierciu poinformował o włamaniu do Punktu Selektywnego Zbierania Odpadów Komunalnych (PSZOK), podczas którego skradziono sprzęt z niezaszyfrowanymi danymi. Informacje mogą posłużyć m.in. do prób oszustwa."
     },
     {
-      "title": "Freenet, a decentralized web alternative, goes 1.0 without flagship privacy guarantee",
-      "url": "https://www.theregister.com/networks/2026/12/30/freenet-a-decentralized-web-alternative-goes-10-without-flagship-privacy-guarantee/5318588",
-      "date": "2026-12-30T10:41:00Z",
-      "source": "The Register",
-      "confirmed_by": 1,
-      "summary": "The vision has changed in the last 27 years."
-    },
-    {
       "title": "Kradzież kodu modeli Gemini. Atakujący włamali się do chmury Google'a",
       "url": "https://cyberdefence24.pl/cyberbezpieczenstwo/cyberataki/kradziez-kodu-modeli-gemini-atakujacy-wlamali-sie-do-chmury-googlea",
       "date": "2026-12-30T09:37:12Z",
@@ -1504,14 +1464,6 @@
       "source": "Sekurak",
       "confirmed_by": 1,
       "summary": "18 grudnia 2026 Gmina Wieluń poinformowała (a ściślej: opublikowała komunikat w Biuletynie Informacji Publicznej) o naruszeniu ochrony danych osobowych użytkowników gminnych parkingów. Wskazano, że 24 listopada 2026 r. doszło do ataku na systemy firmy Paymove Sp."
-    },
-    {
-      "title": "Many are queued, few are chosen in the scrap for public supercomputer time",
-      "url": "https://www.theregister.com/hpc/2026/12/30/many-are-queued-few-are-chosen-in-the-scrap-for-public-supercomputer-time/5312374",
-      "date": "2026-12-30T09:26:00Z",
-      "source": "The Register",
-      "confirmed_by": 1,
-      "summary": "Take a number and put your name on the list – yes, it'll be a long wait."
     },
     {
       "title": "Włamanie do infrastruktury Alwaysdata. Atakujący uzyskał dostęp do danych klientów",
@@ -1594,28 +1546,12 @@
       "summary": "An intruder gained access to some of the Apache Software Foundation's internal systems, backups, and the credentials stored there, the foundation said in a security notice posted last week. The way in was a public demo of Apache Syncope, the foundation's own identity management software, and the intrusion was identified on December 8. The demo gave visitors administrator credentials for."
     },
     {
-      "title": "Google cries thief as attacker steals code from two AI models",
-      "url": "https://www.theregister.com/cyber-crime/2026/12/29/google-cries-thief-as-attacker-steals-code-from-two-ai-models/5318581",
-      "date": "2026-12-29T23:24:30Z",
-      "source": "The Register",
-      "confirmed_by": 1,
-      "summary": "The FBI is reportedly on the case."
-    },
-    {
       "title": "Happy 17th Birthday to KrebsOnSecurity.com",
       "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
       "date": "2026-12-29T23:17:21Z",
       "source": "Krebs on Security",
       "confirmed_by": 1,
       "summary": "KrebsOnSecurity celebrates its 17th anniversary today! Congratulations on making it through a rather tumultuous year that ceaselessly tested us on nearly everything we've learned about security. Despite featuring far fewer stories than ever before, somehow this blog attracted a record number of eyeballs in 2026."
-    },
-    {
-      "title": "AI-free Haiku OS seeing lots of AI-related activity",
-      "url": "https://www.theregister.com/os-platforms/2026/12/29/ai-free-haiku-os-seeing-lots-of-ai-related-activity/5318553",
-      "date": "2026-12-29T19:58:57Z",
-      "source": "The Register",
-      "confirmed_by": 1,
-      "summary": "Plus it has a whole new family of LLM-assisted forks."
     },
     {
       "title": "Niezidentyfikowani atakujący wykradli kod modeli AI od Google (Gemini 4 Hydrogen oraz Gemini 4 Carbon).",
@@ -1682,20 +1618,28 @@
       "summary": "Użytkownik WildVariable01 poinformował na X o odkryciu w aplikacji Claude Desktop modułu kontroli/telemetrii o nazwie Umber Finch. Podczas testów w systemie operacyjnym Windows, moduł ten wykonał 153 zapytania i wygenerował raport zawierający 136 pól dotyczących konfiguracji urządzenia użytkownika. Gromadzone były podstawowe informacje, takie jak wersja klienta Claude i kanał instalacji,..."
     },
     {
-      "title": "HPE boss says there's no AI bubble, just a possible shortage of bottomless money",
-      "url": "https://www.theregister.com/ai-and-ml/2026/12/29/hpe-boss-says-theres-no-ai-bubble-just-a-possible-shortage-of-bottomless-money/5317461",
-      "date": "2026-12-29T14:47:00Z",
-      "source": "The Register",
-      "confirmed_by": 1,
-      "summary": "CEO Antonio Neri sees strong demand through 2030, provided someone keeps paying for it."
-    },
-    {
       "title": "Ludzie pozwoliliby AI na zarządzanie pieniędzmi. Brytyjski regulator apeluje o ostrożność",
       "url": "https://cyberdefence24.pl/biznes-i-finanse/ludzie-pozwoliliby-ai-na-zarzadzanie-pieniedzmi-brytyjski-regulator-apeluje-o-ostroznosc",
       "date": "2026-12-29T13:58:01Z",
       "source": "CyberDefence24",
       "confirmed_by": 1,
       "summary": "Użytkownicy nie powinni udostępniać swoich danych logowania agentom AI – ostrzega brytyjski regulator finansowy. Przeprowadzone w grudniu badanie wykazało, że jedna piąta dorosłych pozwoliłaby sztucznej inteligencji na przeprowadzenie działań związanych z finansami. Zdaniem przedstawicielki Financial Conduct Authority, AI może pomóc w szybszym zarządzaniu pieniędzmi, ale „jest różnica” między zezwoleniem na działanie i prośbą o poradę."
+    },
+    {
+      "title": "Kraków przywraca kolejne usługi po cyberataku",
+      "url": "https://cyberdefence24.pl/cyberbezpieczenstwo/cyberataki/krakow-przywraca-kolejne-uslugi-po-cyberataku",
+      "date": "2026-12-29T13:53:05Z",
+      "source": "CyberDefence24",
+      "confirmed_by": 1,
+      "summary": "Mieszkańcy Krakowa mogą korzystać z kolejnych usług Urzędu Miasta. Po cyberataku, do którego doszło tuż przed świętami Bożego Narodzenia, podjęto decyzję o odłączeniu infrastruktury od internetu. Według zastępcy prezydenta miasta, prace mają na celu jak najszybsze przywrócenie działania wszystkich funkcji."
+    },
+    {
+      "title": "Cyberatak na Springer Nature. Naukowcy z ograniczonym dostępem do wiedzy",
+      "url": "https://cyberdefence24.pl/cyberbezpieczenstwo/cyberataki/cyberatak-na-springer-nature-naukowcy-z-ograniczonym-dostepem-do-wiedzy",
+      "date": "2026-12-29T13:13:53Z",
+      "source": "CyberDefence24",
+      "confirmed_by": 1,
+      "summary": "Springer Nature, jedno z największych wydawnictw naukowych na świecie, padło ofiarą cyberataku. Firma zdecydowała się na wyłączenie części swojej infrastruktury informatycznej. Problemy dotknęły głównie środowisko akademickie, ograniczając dostęp do publikacji i zakłócając proces wydawania nowych prac naukowych."
     },
     {
       "title": "New \"BunkerBuster\" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules",
@@ -1714,14 +1658,6 @@
       "summary": "Livewire, a full-stack framework for Laravel, has released patches for a critical security flaw that, if successfully exploited, could result in remote code execution. The vulnerability, which does not have a CVE identifier, is tracked by the GitHub Security Advisories (GHSA) identifier GHSA-cj62-77f8-5j8p. It has been described as a shortcoming arising from the use of unvalidated external."
     },
     {
-      "title": "How I vibe-coded local replacements to several important work apps to save hundreds of dollars a year",
-      "url": "https://www.theregister.com/ai-and-ml/2026/12/29/how-i-vibe-coded-local-replacements-to-several-important-work-apps-to-save-hundreds-of-dollars-a-year/5316195",
-      "date": "2026-12-29T12:24:00Z",
-      "source": "The Register",
-      "confirmed_by": 1,
-      "summary": "Don't think SaaSpocalypse. Think Excel macros, on steroids, for every conceivable workflow."
-    },
-    {
       "title": "A Defensive Framework to Mitigate Agentic Attacks",
       "url": "https://thehackernews.com/2026/12/a-defensive-framework-to-mitigate.html",
       "date": "2026-12-29T12:15:11Z",
@@ -1736,14 +1672,6 @@
       "source": "The Hacker News",
       "confirmed_by": 1,
       "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added three security flaws impacting Six Apart Movable Type, SonicWall Secure Mobile Access 1000 (SMA 1000) series appliances, and Rocket Software Rocket Terminal Emulator to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerabilities are listed below -."
-    },
-    {
-      "title": "Efficiency, economics, and physics: 3 reasons for the mini-boom in HPC cooling systems",
-      "url": "https://www.theregister.com/hpc/2026/12/29/efficiency-economics-and-physics-3-reasons-for-the-mini-boom-in-hpc-cooling-systems/5312472",
-      "date": "2026-12-29T09:28:00Z",
-      "source": "The Register",
-      "confirmed_by": 1,
-      "summary": "Supply chains and vendors need plentiful standards and flexible access to several technologies."
     },
     {
       "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
@@ -1762,28 +1690,20 @@
       "summary": "Halo has disclosed that it's seeing limited exploitation associated with a newly disclosed critical security flaw in the HaloPSA Professional Services Automation (PSA) platform. \"Exploitation of the zero-day vulnerability published yesterday has now been observed in some unpatched self-hosted instances,\" the company said in an update. \"Hosted instances are all patched and show no evidence of."
     },
     {
-      "title": "AWS has a new way to hike prices, and GPUs may just be the beginning",
-      "url": "https://www.theregister.com/columnists/2026/12/29/aws-has-a-new-way-to-hike-prices-and-gpus-may-just-be-the-beginning/5318535",
-      "date": "2026-12-29T01:28:51Z",
-      "source": "The Register",
+      "title": "Lantern VPN Breach Exposed Android and Linux Signing Keys, Direct APK Downloads Still Use One",
+      "url": "https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html",
+      "date": "2026-12-29T04:07:44Z",
+      "source": "The Hacker News",
       "confirmed_by": 1,
-      "summary": "How many ineligible services fit on the head of a pin?"
+      "summary": "Lantern, a nonprofit VPN built to get around internet censorship, kept signing the Android app on its own download channel with a key exposed in its December breach. A test build released on Sunday still carries that signature, a check by The Hacker News confirmed today. There is no public evidence that anyone has used the key to push a fake update."
     },
     {
-      "title": "Anthropic under fire for hoovering up metadata on Claude users",
-      "url": "https://www.theregister.com/security/2026/12/28/anthropic-under-fire-for-hoovering-up-metadata-on-claude-users/5318502",
-      "date": "2026-12-28T22:03:09Z",
-      "source": "The Register",
+      "title": "Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation",
+      "url": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html",
+      "date": "2026-12-29T03:48:40Z",
+      "source": "The Hacker News",
       "confirmed_by": 1,
-      "summary": "The Claudefather is watching."
-    },
-    {
-      "title": "Starlink praised for quick patch of RCE vuln in Dishy terminal",
-      "url": "https://www.theregister.com/security/2026/12/28/starlink-praised-for-quick-patch-of-rce-vuln-in-dishy-terminal/5318495",
-      "date": "2026-12-28T20:40:38Z",
-      "source": "The Register",
-      "confirmed_by": 1,
-      "summary": "Researchers gained full control of the device without needing physical access."
+      "summary": "An attacker broke into Citrix Endpoint Management (CEM), a cloud service that companies use to manage employee devices, and copied customer data last Thursday, Citrix said on Monday. The theft affected some customers, but the advice is for all of them: rotate every credential configured through the service, even at organizations the company has not contacted. The service stores secrets that."
     },
     {
       "title": "Sekurak cyberbooster. Wbijaj na zamknięte spotkanie o ARTEX oraz innych autonomicznych atakach AI [spotkanie dla CISO/CIO/zarządzających]",
@@ -2012,6 +1932,14 @@
       "summary": "PZU TFI (224/2026) BiznesRadar."
     },
     {
+      "title": "New Balance stawia na lokalną produkcję. Made in UK to filozofia - Forbes",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNNjE3U3BfYURKX0Q2X3YtcXI3Zkpra1hUV3R3QUhQNnU4dm9aWHlwbzdoalJjTGVEalFpUnBBYUlMc0hJSVlUTnFlcVJQUmRjSjVNU0lfWUNEWGxVV0c2NGhkOGJWc0F1UjBfX1dsZFRxRWt5elVMSXlMOG9UajJiSDFwUncxdUFFNURtUXA5akU3bkNSdk1ldmhNWlhMRm1URkROOWhDTW5TTUZoS1pr?oc=5",
+      "date": "2026-12-30T08:20:00Z",
+      "source": "Forbes Polska",
+      "confirmed_by": 1,
+      "summary": "New Balance stawia na lokalną produkcję. Made in UK to filozofia Forbes."
+    },
+    {
       "title": "Osobiste Konto Inwestycyjne (OKI) - najważniejsze fakty, mity i pytania",
       "url": "https://strefainwestorow.pl/analizy/oki-fakty-i-mity",
       "date": "2026-12-30T08:01:01Z",
@@ -2092,12 +2020,28 @@
       "summary": "Kurs euro - 30.12.2026. W środę za jedno euro (EUR) trzeba zapłacić 4.4289 zł."
     },
     {
+      "title": "Gospodarka - Forsal.pl",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9LYVV5ZEVPQmRNanhiRzFTWHUxMEt2ZHU0WVNzRkJ3emV4N213dS1CVDllQ3lHNjg4YXIxN1A4bWxMRlFMNHdEblNodE5nNXJ6eTFyLVZ4RzNPMk1FUmdFaw?oc=5",
+      "date": "2026-12-30T06:02:23Z",
+      "source": "Forsal.pl",
+      "confirmed_by": 1,
+      "summary": "Gospodarka Forsal.pl."
+    },
+    {
       "title": "Środa z Siłą Relatywną (SzSR): 30 grudnia 2026 r. - rotacja portfela",
       "url": "https://strefainwestorow.pl/blog/sroda-z-sila-relatywna/sroda-z-sila-relatywna-szsr-30-grudnia-2026-r-rotacja-portfela",
       "date": "2026-12-30T06:00:00Z",
       "source": "Strefa Inwestorów",
       "confirmed_by": 1,
       "summary": "Środa z Siłą Relatywną (SzSR): 30 grudnia 2026 r. - rotacja portfela Piotr Kwestarz śr., 30.12.2026 Treść Zapraszam do lektury kolejnego wpisu z cyklu Środy z Siłą Relatywną (SzSR). Środa z Siłą Relatywną (SzSR): 30 grudnia 2026 r."
+    },
+    {
+      "title": "Imigranci biorą kredyty, chcą zostać na dłużej. Pożyczają więcej niż Polacy",
+      "url": "https://www.money.pl/banki/imigranci-biora-kredyty-chca-zostac-na-dluzej-pozyczaja-wiecej-niz-polacy-7367099204237792a.html",
+      "date": "2026-12-30T05:41:20Z",
+      "source": "Money.pl",
+      "confirmed_by": 1,
+      "summary": "Wartość hipotek udzielonych zagranicznym klientom rośnie o kilkadziesiąt procent rocznie. Zmienia się też profil imigracji: przybywa osób dobrze zarabiających, planujących zostać w Polsce na dłużej – pisze w środę \"Rzeczpospolita\"."
     },
     {
       "title": "Bank Pekao SA - obligacje serii PEO01PERP-K - ISIN: PLPEKAO00396 - StockWatch.pl",
@@ -2116,28 +2060,12 @@
       "summary": "Opcja OW20A274100 - Analiza techniczna StockWatch.pl."
     },
     {
-      "title": "System kaucyjny działa, ale wielu Polaków odchodzi z butelkami. Powody się powtarzają",
-      "url": "https://300gospodarka.pl/news/system-kaucyjny-dziala-ale-wielu-polakow-odchodzi-z-butelkami-powody-sie-powtarzaja",
-      "date": "2026-12-29T22:49:29Z",
-      "source": "300Gospodarka",
+      "title": "Opcja OW20M274275 - Analiza techniczna - StockWatch.pl",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBUdU5ZWnFsN3lWZnhBZ05KQTQyREdGWTVlZDBSRnNvelBjdzBUc09JYUt3SmVzNVhMT0NqR01fNTYySnM1X1JHRjRpVWdDZDNacVVTOUdYSTEzT3FzUHU5amhtUjN3T3N5bDlfRmNiczZ3aHpzYlAtTmIzSQ?oc=5",
+      "date": "2026-12-29T22:25:51Z",
+      "source": "StockWatch.pl",
       "confirmed_by": 1,
-      "summary": "Od uruchomienia systemu kaucyjnego do końca listopada 2026 r. Polacy zwrócili ponad 6,2 mld butelek i puszek. Jednak w ciągu trzech miesięcy przed sierpniowym badaniem aż 43 proc."
-    },
-    {
-      "title": "UE planuje skończyć z tanim importem. Polskie sklepy internetowe mogą na tym zyskać",
-      "url": "https://300gospodarka.pl/news/ue-chce-skonczyc-z-tanim-importem-polskie-sklepy-internetowe-moga-na-tym-zyskac",
-      "date": "2026-12-29T22:05:37Z",
-      "source": "300Gospodarka",
-      "confirmed_by": 1,
-      "summary": "10 grudnia 2026 r. Komisja Europejska przedstawiła projekt rozporządzenia European Product Act, które ma uprościć zasady wprowadzania produktów na unijny rynek i ograniczyć napływ towarów niespełniających europejskich norm. Na zmianach mogą skorzystać polskie sklepy internetowe."
-    },
-    {
-      "title": "Polska chce poznać skalę najmu krótkoterminowego. Koniec szacowania na podstawie ogłoszeń",
-      "url": "https://300gospodarka.pl/news/polska-chce-poznac-skale-najmu-krotkoterminowego-koniec-szacowania-na-podstawie-ogloszen",
-      "date": "2026-12-29T21:52:03Z",
-      "source": "300Gospodarka",
-      "confirmed_by": 1,
-      "summary": "Przyszły rok będzie ważny dla branży turystycznej w Polsce – uważają eksperci Polskiego Instytutu Ekonomicznego. Największą zmianą, którą przyniesie 2027 rok, będzie Centralny Wykaz Turystycznych Obiektów Noclegowych (CWTON), który rozpocznie działalność. Obowiązek rejestracji lokali będą mieli wszyscy właściciele lokali wynajmowanych w celach turystycznych, czyli na najem krótkoterminowy."
+      "summary": "Opcja OW20M274275 - Analiza techniczna StockWatch.pl."
     },
     {
       "title": "IMS SA (31/2026) Przedłużenie współpracy ze znaną międzynarodową siecią handlową - BiznesRadar",
@@ -2172,12 +2100,12 @@
       "summary": "Dwucyfrowa dynamika sprzedaży Rainbow Tours w listopadzie BiznesRadar."
     },
     {
-      "title": "Nie wydali telefonów na czas. Właściciel RTV Euro AGD dostał 10 mln zł kary",
-      "url": "https://300gospodarka.pl/news/nie-wydali-telefonow-na-czas-wlasciciel-rtv-euro-agd-dostal-10-mln-zl-kary",
-      "date": "2026-12-29T13:35:49Z",
-      "source": "300Gospodarka",
+      "title": "Stopa zwrotu Shell plc (SHELL-NA.NL) - BiznesRadar",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB1ZVNIOFlxeTRvSjI0V0x2ZXcyQWEwZkFnUC1lNzQ1QnRVdXE5S3VSdVROeHlDbXpDdE9TX2p5MGtiaWllSUFXcVFZZnBMRTFIQzNqRENMV00yM2VkYVZtZ3RBRnpkUQ?oc=5",
+      "date": "2026-12-29T16:31:00Z",
+      "source": "Biznesradar",
       "confirmed_by": 1,
-      "summary": "Urząd Ochrony Konkurencji i Konsumentów (UOKiK) nałożył 10 mln zł kary na spółkę Euro-net, która posiada sieć sklepów RTV Euro AGD. Przedsiębiorca utrudniał przeszukanie UOKiK, które odbyło się w związku z podejrzeniem niedozwolonego ustalania cen produktów marki Electrolux i AEG, co mogło zakłócić zebranie dowodów w toczącym się postępowaniu. Firma zwlekała z wydaniem telefonów „Przeszukujący, wchodząc do biura w asyście policji, pouczyli przedstawicieli przedsiębiorcy o ich prawach i obowiązkach w toku przeszukania."
+      "summary": "Stopa zwrotu Shell plc (SHELL-NA.NL) BiznesRadar."
     },
     {
       "title": "Hiperskalerzy wydadzą w 2026 blisko 800 mld USD na centra danych. Wyniki roczne Mety, Amazona i Alphabet będą testem dla boom-u na AI",
@@ -2196,20 +2124,12 @@
       "summary": "W poszukiwaniu sygnałów -29 grudnia 2026 - Końcowe sesje bieżącego roku na indeksach zagranicznych Ewa wt., 29.12.2026 Wstęp #DAX, #Nasdaq, #Nikkei , #Shanghai, Spółki wcześniej sygnalizowane, Kącik życzeń W poszukiwaniu sygnałów -29 grudnia 2026 - Końcowe sesje bieżącego roku na indeksach zagranicznych Ewa."
     },
     {
-      "title": "Cztery dni urlopu sumują się na dziesięć dni odpoczynku. Pierwsza okazja na dłuższy weekend pojawi się już w styczniu",
-      "url": "https://300gospodarka.pl/news/cztery-dni-urlopu-sumuja-sie-na-dziesiec-dni-odpoczynku-pierwsza-okazja-na-dluzszy-weekend-pojawi-sie-juz-w-styczniu",
-      "date": "2026-12-28T22:39:12Z",
-      "source": "300Gospodarka",
+      "title": "8 spółek, które zaczęły wypłacać dywidendę w 2026 r. Sprawdzamy czy wypłacą następną",
+      "url": "https://strefainwestorow.pl/dywidendy/spolki-pierwsza-dywidenda",
+      "date": "2026-12-29T07:54:54Z",
+      "source": "Strefa Inwestorów",
       "confirmed_by": 1,
-      "summary": "W 2027 r. pracownicy zatrudnieni na pełny etat i pracujący od poniedziałku do piątku będą mogli odpoczywać nawet przez 140 dni, jeśli wykorzystają wszystkie 26 dni przysługującego im urlopu wypoczynkowego. Kalendarz będzie sprzyjał organizowaniu długich weekendów, a za dwa święta przypadające w soboty pracodawcy będą musieli wyznaczyć dodatkowe dni wolne."
-    },
-    {
-      "title": "Oszuści nie będą musieli oszukiwać ludzi. Co przyniesie kolejny rok w cyberbezpieczeństwie?",
-      "url": "https://300gospodarka.pl/news/oszusci-nie-beda-musieli-oszukiwac-ludzi-co-przyniesie-kolejny-rok-w-cyberbezpieczenstwie",
-      "date": "2026-12-28T21:03:55Z",
-      "source": "300Gospodarka",
-      "confirmed_by": 1,
-      "summary": "Zakłócenia dostaw prądu i wody wywołane działaniem sztucznej inteligencji, cyberataki na europejski przemysł oraz oszustwa wymierzone w cyfrowych asystentów – to część zagrożeń, których w 2027 r. spodziewają się analitycy ESET. Eksperci przedstawili sześć prognoz dotyczących cyberbezpieczeństwa na nadchodzący rok."
+      "summary": "8 spółek, które zaczęły wypłacać dywidendę w 2026 r. Sprawdzamy czy wypłacą następną Piotr Kwestarz wt., 29.12.2026 Kanał Strefa Inwestorów Treść W 2026 r. część spółek z GPW podzieliła się zyskiem po raz pierwszy w historii ale też są takie, które wróciły do wypłat po kilkuletniej przerwie."
     }
   ],
   "critical_alerts": [
@@ -2614,81 +2534,81 @@
       28294.39,
       28203.83,
       28555.17,
-      31682.18,
+      31683.76,
       28590.53,
       28538.61,
       28515.01,
       28464.47,
-      31189.92,
+      31191.49,
       28242.11,
       28493.29,
       28421.66,
       28189.4,
-      30998.75,
+      31000.31,
       28165.64,
       28207.97,
       27574.93,
       27784.38,
-      31323.88,
+      31325.45,
       28457.79,
       28810.03,
       28721.02,
       28756.22,
-      32444.39,
+      32446.02,
       28863.51,
       28775.88,
       28927.16,
       29131.49,
-      32561.99,
+      32563.63,
       28817.05,
       28699.19,
       28479.44,
       28209.41,
-      32096.13,
+      32097.74,
       28224.82,
       28283.18,
       28365.78,
       28731.45,
-      32252.51,
+      32254.13,
       28617.88,
       28533.69,
       28624.79,
       28783.13,
-      32281.12,
+      32282.73,
       28449.73,
       28313.03,
       28272.33,
-      32023.4,
+      32025.01,
       28610.74,
       28516.81,
       28689.18,
       28973.08,
-      31996.3,
+      31997.91,
       29405.7,
       29484.82,
       29623.98,
       29635.24,
-      32384.88,
+      32386.5,
       29519.82,
       29522.76,
       29455.9,
       29822.64,
-      32298.35,
+      32299.97,
       30354.09,
       30351.68,
       30482.76,
       30296.55,
-      32669.81,
+      32671.45,
       30665.59,
       30447.58,
       30132.97,
       30153.2,
-      32033.69,
+      32035.3,
       29945.78,
       29988.32,
       30052.05,
       29865.61,
-      31884.14,
+      31885.74,
       30100.92,
       30418.01,
       30609.55,
@@ -2734,7 +2654,7 @@
       30822.01,
       30625.8,
       30690.15,
-      30912.39
+      30918.83
     ],
     "currency": "PLN"
   }
