@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-31T20:36:20Z",
+  "last_updated": "2026-12-31T20:41:33Z",
   "poland": [
     {
       "title": "15 krajów z najwyższym wskaźnikiem urodzeń na świecie i 15 z najniższym. Tak wypada Polska [RANKING]",
@@ -1008,6 +1008,14 @@
   ],
   "technology": [
     {
+      "title": "Explosions, Fires, and Toxic Ethylene Oxide Release at Dow Louisiana [pdf]",
+      "url": "https://www.csb.gov/assets/1/20/dow_investigation_report-final_(002).pdf",
+      "date": "2026-12-31T20:11:10Z",
+      "source": "Hacker News",
+      "confirmed_by": 1,
+      "summary": "Article URL: https://www.csb.gov/assets/1/20/dow_investigation_report-final_(002).pdf Comments URL: https://news.ycombinator.com/item?id=51138194 Points: 3 # Comments: 0."
+    },
+    {
       "title": "The FCC authorizes Nvidia-backed Starcloud to deploy up to 88K satellites for orbital data centers, after approving up to 1M satellites for SpaceX in November (Summer Maxwell/Bloomberg)",
       "url": "https://www.techmeme.com/261231/p19#a261231p19",
       "date": "2026-12-31T20:10:01Z",
@@ -1037,7 +1045,15 @@
       "date": "2026-12-31T19:27:22Z",
       "source": "Hacker News",
       "confirmed_by": 1,
-      "summary": "Article URL: https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent Comments URL: https://news.ycombinator.com/item?id=51137617 Points: 23 # Comments: 9."
+      "summary": "Article URL: https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent Comments URL: https://news.ycombinator.com/item?id=51137617 Points: 28 # Comments: 13."
+    },
+    {
+      "title": "Humans will walk on the Moon again before HS2 is finished",
+      "url": "https://keithbradnam.com/posts/humans-will-walk-on-the-moon-again-before-hs2-is-finished",
+      "date": "2026-12-31T19:26:24Z",
+      "source": "Hacker News",
+      "confirmed_by": 1,
+      "summary": "Article URL: https://keithbradnam.com/posts/humans-will-walk-on-the-moon-again-before-hs2-is-finished Comments URL: https://news.ycombinator.com/item?id=51137603 Points: 8 # Comments: 0."
     },
     {
       "title": "Anchorsort: Simple Stable In-Place O(n log n) Sorting",
@@ -1045,7 +1061,7 @@
       "date": "2026-12-31T19:20:25Z",
       "source": "Hacker News",
       "confirmed_by": 1,
-      "summary": "Article URL: https://orlp.net/blog/anchorsort/ Comments URL: https://news.ycombinator.com/item?id=51137522 Points: 17 # Comments: 3."
+      "summary": "Article URL: https://orlp.net/blog/anchorsort/ Comments URL: https://news.ycombinator.com/item?id=51137522 Points: 24 # Comments: 5."
     },
     {
       "title": "OpenAI says a bug from June caused the Codex app to send local code changes to its servers even when analytics was off, and it has disabled the related feature (Tibo/@thsottiaux)",
@@ -1069,7 +1085,7 @@
       "date": "2026-12-31T19:00:34Z",
       "source": "Hacker News",
       "confirmed_by": 1,
-      "summary": "Article URL: https://github.com/kevinnbass/anthropic-political-money-and-network/tree/main/figures/every_new_house_democrat_and_anthropic Comments URL: https://news.ycombinator.com/item?id=51137223 Points: 231 # Comments: 142."
+      "summary": "Article URL: https://github.com/kevinnbass/anthropic-political-money-and-network/tree/main/figures/every_new_house_democrat_and_anthropic Comments URL: https://news.ycombinator.com/item?id=51137223 Points: 243 # Comments: 145."
     },
     {
       "title": "xAI co-founder Igor Babuschkin's River AI releases River-1-Base, an open-weight model with 2.66T total and 52.8B active parameters and a 1M-token context window (River AI)",
@@ -1085,7 +1101,7 @@
       "date": "2026-12-31T18:04:40Z",
       "source": "Hacker News",
       "confirmed_by": 1,
-      "summary": "Article URL: https://packages.ubuntu.com/ Comments URL: https://news.ycombinator.com/item?id=51136376 Points: 80 # Comments: 31."
+      "summary": "Article URL: https://packages.ubuntu.com/ Comments URL: https://news.ycombinator.com/item?id=51136376 Points: 84 # Comments: 34."
     },
     {
       "title": "One UI 9.5 samo ogarnie mi rezerwacje z maili. Odkryto nową funkcję w telefonach Samsunga",
@@ -1112,20 +1128,12 @@
       "summary": "Stephanie Palazzolo / The Information: In a security notice sent to a partner, Datadog says hackers breached a Datadog system earlier this week and accessed sensitive information, including API keys &mdash; An unauthorized party gained access to a Datadog system earlier this week and was able to obtain sensitive information &hellip;."
     },
     {
-      "title": "Ethereum researcher Justin Drake urges users to \"safely\" exit Tornado Cash, RAILGUN, and Privacy Pools, saying the BN254 curve they rely on is vulnerable to AI (Justin Drake/@drakefjustin)",
-      "url": "https://www.techmeme.com/261231/p12#a261231p12",
-      "date": "2026-12-31T17:35:02Z",
-      "source": "Techmeme",
-      "confirmed_by": 1,
-      "summary": "Justin Drake / @drakefjustin: Ethereum researcher Justin Drake urges users to &ldquo;safely&rdquo; exit Tornado Cash, RAILGUN, and Privacy Pools, saying the BN254 curve they rely on is vulnerable to AI &mdash; Disclaimer: this is a personal take, not an EF one. I am posting it because I feel doing so is the responsible and moral thing to do. The evidence boils down to &ldquo;trust me bro&rdquo;."
-    },
-    {
       "title": "Most frontier labs are tracking you, and you cannot stop them",
       "url": "https://awfulaitools.com/blog",
       "date": "2026-12-31T17:22:05Z",
       "source": "Hacker News",
       "confirmed_by": 1,
-      "summary": "Article URL: https://awfulaitools.com/blog Comments URL: https://news.ycombinator.com/item?id=51135759 Points: 358 # Comments: 164."
+      "summary": "Article URL: https://awfulaitools.com/blog Comments URL: https://news.ycombinator.com/item?id=51135759 Points: 365 # Comments: 172."
     },
     {
       "title": "Test Lenovo IdeaPad Slim 5 Ultra. Ponad 32 godziny pracy na jednym ładowaniu",
@@ -1165,7 +1173,7 @@
       "date": "2026-12-31T16:39:45Z",
       "source": "Hacker News",
       "confirmed_by": 1,
-      "summary": "Article URL: https://nimony.org/version_6_0_0.html Comments URL: https://news.ycombinator.com/item?id=51135159 Points: 100 # Comments: 23."
+      "summary": "Article URL: https://nimony.org/version_6_0_0.html Comments URL: https://news.ycombinator.com/item?id=51135159 Points: 102 # Comments: 27."
     },
     {
       "title": "Stanowski ogłasza potężny sukces. Miliardowe wyświetlenia Kanału Zero",
@@ -1174,14 +1182,6 @@
       "source": "Antyweb",
       "confirmed_by": 1,
       "summary": "To zdecydowanie jeden z największych sukcesów komercyjnych w historii polskiego internetu. Liczby, którymi właśnie pochwalił się Krzysztof Stanowski mogą wprawiać w osłupienie. Już wkrótce Kanał Zero przekroczy okrągłą, wielomiliardową liczbę wyświetleń."
-    },
-    {
-      "title": "Claude Sift Beacon Evidence",
-      "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
-      "date": "2026-12-31T16:22:24Z",
-      "source": "Hacker News",
-      "confirmed_by": 1,
-      "summary": "https://x.com/DavidRBellamy/status/2138458339247833340Claude Desktop sent plaintext chat titles to third-party tracker Sift through a cloaked subdomain:https://www.tomshardware.com/tech-industry/cyber-security/cl... Comments URL: https://news.ycombinator.com/item?id=51134890 Points: 302 # Comments: 478."
     },
     {
       "title": "Chińczycy rzucają wyzwanie Nvidii. Takiej konkurencji potrzebujemy jak tlenu",
@@ -2551,81 +2551,81 @@
       28294.39,
       28203.83,
       28555.17,
-      31855.27,
+      31856.79,
       28590.53,
       28538.61,
       28515.01,
       28464.47,
-      31360.33,
+      31361.82,
       28242.11,
       28493.29,
       28421.66,
       28189.4,
-      31168.12,
+      31169.6,
       28165.64,
       28207.97,
       27574.93,
       27784.38,
-      31495.02,
+      31496.52,
       28457.79,
       28810.03,
       28721.02,
       28756.22,
-      32621.65,
+      32623.2,
       28863.51,
       28775.88,
       28927.16,
       29131.49,
-      32739.9,
+      32741.45,
       28817.05,
       28699.19,
       28479.44,
       28209.41,
-      32271.49,
+      32273.03,
       28224.82,
       28283.18,
       28365.78,
       28731.45,
-      32428.72,
+      32430.26,
       28617.88,
       28533.69,
       28624.79,
       28783.13,
-      32457.49,
+      32459.03,
       28449.73,
       28313.03,
       28272.33,
-      32198.37,
+      32199.9,
       28610.74,
       28516.81,
       28689.18,
       28973.08,
-      32171.12,
+      32172.65,
       29405.7,
       29484.82,
       29623.98,
       29635.24,
-      32561.81,
+      32563.36,
       29519.82,
       29522.76,
       29455.9,
       29822.64,
-      32474.81,
+      32476.35,
       30354.09,
       30351.68,
       30482.76,
       30296.55,
-      32848.31,
+      32849.87,
       30665.59,
       30447.58,
       30132.97,
       30153.2,
-      32208.71,
+      32210.24,
       29945.78,
       29988.32,
       30052.05,
       29865.61,
-      32058.34,
+      32059.86,
       30100.92,
       30418.01,
       30609.55,
@@ -2672,7 +2672,7 @@
       30625.8,
       30690.15,
       30558.25,
-      30534.62
+      30528.08
     ],
     "currency": "PLN"
   }
