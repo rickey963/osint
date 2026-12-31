@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-31T13:59:30Z",
+  "last_updated": "2026-12-31T14:00:43Z",
   "poland": [
     {
       "title": "Turcja spełniła żądania USA. Teraz oczekuje tego samego od Trumpa",
@@ -1008,6 +1008,22 @@
   ],
   "technology": [
     {
+      "title": "9,502 programming languages in one self-reproducing loop",
+      "url": "https://ghuntley.com/quine/",
+      "date": "2026-12-31T13:55:13Z",
+      "source": "Hacker News",
+      "confirmed_by": 1,
+      "summary": "Article URL: https://ghuntley.com/quine/ Comments URL: https://news.ycombinator.com/item?id=51132740 Points: 6 # Comments: 0."
+    },
+    {
+      "title": "Kimi 3.2 Flash (332B)",
+      "url": "https://twitter.com/casper_hansen_/status/2138353458055131327",
+      "date": "2026-12-31T13:13:51Z",
+      "source": "Hacker News",
+      "confirmed_by": 1,
+      "summary": "Article URL: https://twitter.com/casper_hansen_/status/2138353458055131327 Comments URL: https://news.ycombinator.com/item?id=51132311 Points: 9 # Comments: 1."
+    },
+    {
       "title": "Amazon's “indigenous breads,” thought to be a fungus, were actually bread",
       "url": "https://arstechnica.com/science/2026/12/amazons-indigenous-breads-thought-to-be-a-fungus-were-actually-bread/",
       "date": "2026-12-31T13:00:55Z",
@@ -1069,7 +1085,7 @@
       "date": "2026-12-31T12:16:33Z",
       "source": "Hacker News",
       "confirmed_by": 1,
-      "summary": "Article URL: https://www.gnu.org/philosophy/tentative-no-llm-code.html Comments URL: https://news.ycombinator.com/item?id=51131794 Points: 18 # Comments: 8."
+      "summary": "Article URL: https://www.gnu.org/philosophy/tentative-no-llm-code.html Comments URL: https://news.ycombinator.com/item?id=51131794 Points: 33 # Comments: 14."
     },
     {
       "title": "Performance Prompts",
@@ -1077,7 +1093,7 @@
       "date": "2026-12-31T12:15:39Z",
       "source": "Hacker News",
       "confirmed_by": 1,
-      "summary": "Article URL: https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html Comments URL: https://news.ycombinator.com/item?id=51131787 Points: 45 # Comments: 5."
+      "summary": "Article URL: https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html Comments URL: https://news.ycombinator.com/item?id=51131787 Points: 53 # Comments: 9."
     },
     {
       "title": "Nowe zasady przewozu powerbanków w samolotach. Wchodzą w życie od jutra",
@@ -1125,7 +1141,7 @@
       "date": "2026-12-31T11:11:00Z",
       "source": "Hacker News",
       "confirmed_by": 1,
-      "summary": "Article URL: https://fedia.io/m/fediverse@lemmy.world/t/4716636 Comments URL: https://news.ycombinator.com/item?id=51131263 Points: 107 # Comments: 13."
+      "summary": "Article URL: https://fedia.io/m/fediverse@lemmy.world/t/4716636 Comments URL: https://news.ycombinator.com/item?id=51131263 Points: 113 # Comments: 14."
     },
     {
       "title": "Garmin Forerunner 165 tego nie umie. Ten smartwatch za 251 zł już tak",
@@ -1197,7 +1213,7 @@
       "date": "2026-12-31T10:11:24Z",
       "source": "Hacker News",
       "confirmed_by": 1,
-      "summary": "from sympy import nextprimeprint(nextprime(2017)) Comments URL: https://news.ycombinator.com/item?id=51130763 Points: 276 # Comments: 96."
+      "summary": "from sympy import nextprimeprint(nextprime(2017)) Comments URL: https://news.ycombinator.com/item?id=51130763 Points: 295 # Comments: 104."
     },
     {
       "title": "Sąd nie pomógł Mecie, Google’owi i TikTokowi. Koniec autoodtwarzania i \"uzależniających\" feedów dla dzieci",
@@ -1214,14 +1230,6 @@
       "source": "Hacker News",
       "confirmed_by": 1,
       "summary": "Inflation is coming early in 2027, at least if you pay Google for tokens. On January 1 the paid API prices for Gemini 3.8 Flash and 3.6 Flash go up by a modest 100%: input from $0.75 to $1.50 and output from $3.75 to $7.50 per 1M tokens. Caching, Batch and Priority double too, as do the Gemini 3.8 TTS models.Yes, the date has been sitting on the pricing page for months, so technically we were warned."
-    },
-    {
-      "title": "ARTEX attacks and how to stop them",
-      "url": "https://stopartex.com/ttps",
-      "date": "2026-12-31T09:42:04Z",
-      "source": "Hacker News",
-      "confirmed_by": 1,
-      "summary": "Article URL: https://stopartex.com/ttps Comments URL: https://news.ycombinator.com/item?id=51130541 Points: 67 # Comments: 49."
     },
     {
       "title": "Epic Games rozpieszcza graczy. Za te gry nie zapłacisz ani grosza",
@@ -1398,14 +1406,6 @@
       "source": "Ars Technica",
       "confirmed_by": 1,
       "summary": "Reading people info on RFK Jr.'s statements makes an existing polarization worse."
-    },
-    {
-      "title": "Eggs survive 13-meter drop thanks to sponge soaked in hydrogel",
-      "url": "https://arstechnica.com/science/2026/12/eggs-survive-13-meter-drop-thanks-to-sponge-soaked-in-hydrogel/",
-      "date": "2026-12-29T18:10:01Z",
-      "source": "Ars Technica",
-      "confirmed_by": 1,
-      "summary": "Five out of six times, the egg (including the yolk) was still intact after impact."
     }
   ],
   "cybersecurity": [
@@ -2535,81 +2535,81 @@
       28294.39,
       28203.83,
       28555.17,
-      31809.06,
+      31814.74,
       28590.53,
       28538.61,
       28515.01,
       28464.47,
-      31314.84,
+      31320.43,
       28242.11,
       28493.29,
       28421.66,
       28189.4,
-      31122.9,
+      31128.46,
       28165.64,
       28207.97,
       27574.93,
       27784.38,
-      31449.33,
+      31454.95,
       28457.79,
       28810.03,
       28721.02,
       28756.22,
-      32574.33,
+      32580.15,
       28863.51,
       28775.88,
       28927.16,
       29131.49,
-      32692.4,
+      32698.24,
       28817.05,
       28699.19,
       28479.44,
       28209.41,
-      32224.68,
+      32230.44,
       28224.82,
       28283.18,
       28365.78,
       28731.45,
-      32381.68,
+      32387.46,
       28617.88,
       28533.69,
       28624.79,
       28783.13,
-      32410.4,
+      32416.19,
       28449.73,
       28313.03,
       28272.33,
-      32151.66,
+      32157.4,
       28610.74,
       28516.81,
       28689.18,
       28973.08,
-      32124.45,
+      32130.19,
       29405.7,
       29484.82,
       29623.98,
       29635.24,
-      32514.58,
+      32520.39,
       29519.82,
       29522.76,
       29455.9,
       29822.64,
-      32427.7,
+      32433.49,
       30354.09,
       30351.68,
       30482.76,
       30296.55,
-      32800.66,
+      32806.51,
       30665.59,
       30447.58,
       30132.97,
       30153.2,
-      32161.99,
+      32167.73,
       29945.78,
       29988.32,
       30052.05,
       29865.61,
-      32011.83,
+      32017.55,
       30100.92,
       30418.01,
       30609.55,
