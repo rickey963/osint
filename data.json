@@ -1,5 +1,5 @@
 {
-  "last_updated": "2027-01-01T07:31:39Z",
+  "last_updated": "2027-01-01T07:32:22Z",
   "poland": [
     {
       "title": "Nawrocki zostawił konkurencję w tyle. Polacy wskazali człowieka roku 2026",
@@ -1008,6 +1008,14 @@
   ],
   "technology": [
     {
+      "title": "Many longtime skeptics now say AI can create new ideas, like \"tensor geometry\", which OpenAI's agents used to solve the Riemann hypothesis and other problems (Cade Metz/New York Times)",
+      "url": "https://www.techmeme.com/270101/p4#a270101p4",
+      "date": "2027-01-01T07:30:01Z",
+      "source": "Techmeme",
+      "confirmed_by": 1,
+      "summary": "Cade Metz / New York Times: Many longtime skeptics now say AI can create new ideas, like &ldquo;tensor geometry&rdquo;, which OpenAI's agents used to solve the Riemann hypothesis and other problems &mdash; - - 1.2k &mdash; This fall, researchers inside OpenAI changed the way they explored some of the biggest questions in math and computer science."
+    },
+    {
       "title": "Na te jabłka czekałem od lat. Jedno najdroższe, drugie najtańsze",
       "url": "https://spidersweb.pl/2027/01/apple-topowe-sprzety-2026-iphone-duo-macbook-neo.html",
       "date": "2027-01-01T07:30:00Z",
@@ -1190,14 +1198,6 @@
       "source": "Hacker News",
       "confirmed_by": 1,
       "summary": "Suddenly Opus 5.5 is aggressively checking licenses and refuses to violate any licenses. For example it refuses to touch minimax h3 since its license states its not allowed in the USA.I removed any potential steering that might be causing this but it still happens and code and steering (AGENTS.md / CLAUDE.md) is being written that causes other agents to enforce this.I didn't ask for these updates to steering or code but it aggressively makes them. I use Kiro and I have it set to opus-5.5 NOT opus-5.6Pretty much untrustable now..."
-    },
-    {
-      "title": "One UI 9.5 samo ogarnie mi rezerwacje z maili. Odkryto nową funkcję w telefonach Samsunga",
-      "url": "https://spidersweb.pl/2026/12/one-ui-9-5-personal-data-intelligence.html",
-      "date": "2026-12-31T18:02:00Z",
-      "source": "Spider's Web",
-      "confirmed_by": 1,
-      "summary": "One UI 9.5 samo ogarnie mi rezerwacje z maili. Odkryto nową funkcję w telefonach Samsunga."
     },
     {
       "title": "Kosztuje poniżej 1 tys. zł, a robi robotę jak sprzęt za ułamek fortuny. Test Hollyland Lark M3",
@@ -1932,12 +1932,20 @@
       "summary": "Ukraina chce pozbawić Rosję Krymu. Dowódca ujawnia plan na 2027 rok Forsal.pl."
     },
     {
-      "title": "Opcja OW20M273650 - Analiza techniczna - StockWatch.pl",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5lR0k0T1k0RnNxS2dKZmJHcVotb3Y5ZjgtOEUyMld0OS1PdnlUdnNtN0RYRTF1Y0UxOWpDeDd3cXRNVjAzSXFVWWJMUFNfdUcwb00yZ1EwNlpHQ1llakp5a0VHMVBHTjBDdE5iMDFLbWtyNy1jTHNiSHdaYw?oc=5",
-      "date": "2027-01-01T04:24:38Z",
+      "title": "Certyfikat RBIFL5OPL2 - Analiza techniczna - StockWatch.pl",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNRG5FMS1VaVI3b2hvTl9xNThtRFVXd2RST3hTVTBJUGhpdXJKdE1zRllwbmdteER5akQwYURwdVlMV3haekNRa2lBTzA3ODc1SnVkUjRic1JvUVJCWllRb19SVjBYMEdTbnhXZjZabG53aVRLQ3JVam0wcHFMemdJWQ?oc=5",
+      "date": "2027-01-01T03:56:02Z",
       "source": "StockWatch.pl",
       "confirmed_by": 1,
-      "summary": "Opcja OW20M273650 - Analiza techniczna StockWatch.pl."
+      "summary": "Certyfikat RBIFL5OPL2 - Analiza techniczna StockWatch.pl."
+    },
+    {
+      "title": "Certyfikat INTSGOG04375 - Analiza techniczna - StockWatch.pl",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPbVh2R2pPcVlpVFpxUjBmeEdYdkRheHAxdS05cWVpSzlUdndnZWpOdExmeVNZRllFWUFDZllMWGpKOWJmM0tfU3M5VFZuTkJreHl4MEZYRGNtbWZiUjFrVl9zQldHd294VGktc3lNNFRUdmFJRUV3XzFYNjZvdDNCQ0ltYw?oc=5",
+      "date": "2027-01-01T03:25:22Z",
+      "source": "StockWatch.pl",
+      "confirmed_by": 1,
+      "summary": "Certyfikat INTSGOG04375 - Analiza techniczna StockWatch.pl."
     },
     {
       "title": "Słynna polska marka MISBHV w dołku. Tak nowa właścicielka chce ją ratować - Forbes",
@@ -1946,6 +1954,14 @@
       "source": "Forbes Polska",
       "confirmed_by": 1,
       "summary": "Słynna polska marka MISBHV w dołku. Tak nowa właścicielka chce ją ratować Forbes."
+    },
+    {
+      "title": "Gospodarka - Forsal.pl",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5BblpXVWNGcXR1RmJOTWZfYjhaajc0Z3p6cjBqZGZqVDJrclMzdGo3dnZXUG12bUJrNUNsdDZ3ZXRvZHhEaklNWHRSVVltNVBTdFh1UA?oc=5",
+      "date": "2027-01-01T01:47:09Z",
+      "source": "Forsal.pl",
+      "confirmed_by": 1,
+      "summary": "Gospodarka Forsal.pl."
     },
     {
       "title": "Biznes, Gospodarka, Świat - Forsal.pl",
@@ -1964,36 +1980,36 @@
       "summary": "Biznes, Gospodarka, Świat Forsal.pl."
     },
     {
-      "title": "Certyfikat RBIFS9OIL11 - Analiza techniczna - StockWatch.pl",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNNkNMN1FfcTViVkxXZjcwRG9jOENhWl9FRGM5T2VWTC1acHlvbDVwNzNsaml0OXZFQkRrT2JyM3ViN0hib2tvTG1PeV9iaUJMdFJRT2tlY0pkWXNMYVlBYzZaX1U0YklkZ1hMNGg4QUJINFNqWWRlWDhiVnRiT0ZKSkFn?oc=5",
-      "date": "2026-12-31T22:23:10Z",
+      "title": "Gospodarka - Forsal.pl",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9pSEI2U0VNdDgyMnVNRVdDMkFOSTdvZXhGZUFhRmJrRU05LXY0THgwekhxcGxhRm5UTkZEWVZCQXIzUTh5QXNGa1JiM3N4UVNJenNncHZR?oc=5",
+      "date": "2026-12-31T22:23:12Z",
+      "source": "Forsal.pl",
+      "confirmed_by": 1,
+      "summary": "Gospodarka Forsal.pl."
+    },
+    {
+      "title": "Gospodarka - Forsal.pl",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9kcWgyVmRSMWwxTWhPd2tWYzVhay16M090bVlfSmppeEdHSkYyYWo5bnY0S3I4eEwxWUFVaWx0ckpJMEdLNzdCRllSOEVubGhqbDZwUFI2TFU3VU9kNkdZUQ?oc=5",
+      "date": "2026-12-31T21:17:55Z",
+      "source": "Forsal.pl",
+      "confirmed_by": 1,
+      "summary": "Gospodarka Forsal.pl."
+    },
+    {
+      "title": "Stopa zwrotu American Electric Power Company, Inc. (AEP.US) - BiznesRadar",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE96cExLZmlxNDFOQmNKNzRPZ1I2eWcyOW9HMlhBN2hHajAxVzJ4djdabWFUbnNnTUJhQjhWcUROaGU0VGlxQjlCZFhPcEtVd2w1UEppdzAwOVZrX0tW?oc=5",
+      "date": "2026-12-31T21:00:00Z",
+      "source": "Biznesradar",
+      "confirmed_by": 1,
+      "summary": "Stopa zwrotu American Electric Power Company, Inc. (AEP.US) BiznesRadar."
+    },
+    {
+      "title": "Certyfikat RBIWP0327PKO - Analiza techniczna - StockWatch.pl",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQWDhlTnU2ZGh0N1FMX2VMMmJvcExUd1VwQnVEZy1wMlFWbXVfaWtHdS1tWlZJMXJnRXU2ZHJhSlowLVZqdHBSYU83SkF1eU9OZDRMN1N4VXVUTkxZekVMcFlXYWZzeDQxS0tvelRISU8zMDdseGJjM1ZZUmt2T25nWmRMTQ?oc=5",
+      "date": "2026-12-31T20:53:23Z",
       "source": "StockWatch.pl",
       "confirmed_by": 1,
-      "summary": "Certyfikat RBIFS9OIL11 - Analiza techniczna StockWatch.pl."
-    },
-    {
-      "title": "Gospodarka - Forsal.pl",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1uNGxCMXQ2M0ZUWUlORTE1WE8xRGxXdU56TWI0VFB0TzBLY1h1Z2tYS2JrUFZkRGFkeU9lQjBOVGNsd05CUFRYZVUya3FnaDhwaU8xNmZWOA?oc=5",
-      "date": "2026-12-31T21:32:25Z",
-      "source": "Forsal.pl",
-      "confirmed_by": 1,
-      "summary": "Gospodarka Forsal.pl."
-    },
-    {
-      "title": "Gospodarka - Forsal.pl",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5YMS11aXdNcDZkV29OaUhHZWpVUHZvXzZ6QmZiUUtoWS1OTVlILWdqUG1BdHU5dWlaQVIzMDlXcTBRcXMzdEU0NUhzeXlvRjJVSmVnZ2s0TjMwR3JK?oc=5",
-      "date": "2026-12-31T20:54:08Z",
-      "source": "Forsal.pl",
-      "confirmed_by": 1,
-      "summary": "Gospodarka Forsal.pl."
-    },
-    {
-      "title": "Gospodarka - Forsal.pl",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE52YXZWcS1LR1Uwa3l5QVRlZms1b0VEeUJlVmR0ekdldTJEdnRPNGh4TjZUZWN2QjA4SDRfbGtDMC1SOFBoYXM2b1YwSUdsZDVRdTN5ZkN3dDFyLUxSZlJxSA?oc=5",
-      "date": "2026-12-31T20:45:10Z",
-      "source": "Forsal.pl",
-      "confirmed_by": 1,
-      "summary": "Gospodarka Forsal.pl."
+      "summary": "Certyfikat RBIWP0327PKO - Analiza techniczna StockWatch.pl."
     },
     {
       "title": "Polacy chcą wydawać mniej. Z odkładaniem pieniędzy jest jednak pewien problem",
@@ -2018,14 +2034,6 @@
       "source": "StockWatch.pl",
       "confirmed_by": 1,
       "summary": "WIG20 2027 - konkurs StockWatch.pl."
-    },
-    {
-      "title": "Komunikat ESPI BTCS SPÓŁKA AKCYJNA (btcs): Decyzja o niekontynuowaniu planowanej współpracy z Nomad Fulcrum Builders OÜ - StockWatch.pl",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPV0xiUFY5VTgxVmE0Z2daUUlLY0ZzaXExMk41NTZMX0Q0OVZ0SUYwN3hNOF9iZV9tYm80OWdCWkMtVTh3OWNUTWt0RVdrbHpMQ0J2Yk8za0VSd0t5RVVadDUyaFRrd0tSMFNzLVJ2YXhrUlVocXRmSVhfY3BSUXNhcEtjMXhLb3V2emY3alpjb3Q3VXpWODVTZUgyWlByN3pHT2FnQnJtWDJWbHFUQjVEUW9EQWRpRnNST0RNYkhZVFZ1Nk1GbEdUbXBrOWpVaGllam1J?oc=5",
-      "date": "2026-12-31T18:40:40Z",
-      "source": "StockWatch.pl",
-      "confirmed_by": 1,
-      "summary": "Komunikat ESPI BTCS SPÓŁKA AKCYJNA (btcs): Decyzja o niekontynuowaniu planowanej współpracy z Nomad Fulcrum Builders OÜ StockWatch.pl."
     },
     {
       "title": "Zmiany podatkowe dla Kowalskiego w 2027 r. Oto co warto wiedzieć",
@@ -2116,12 +2124,20 @@
       "summary": "Po dwóch dobrych latach na warszawskiej giełdzie inwestorów może czekać znacznie trudniejszy okres. Dr Kamil Gemra ze Szkoły Głównej Handlowej spodziewa się, że stopa zwrotu w 2027 r. będzie bliska zera."
     },
     {
-      "title": "Notowania historyczne INTLAMD05380 INGBANK - BiznesRadar",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9yWFNfY1ZwNUVNUHgzdG5BMnNJV25seWRPSWNBMlBNZUQ0RC1PeHRQMEZkWnpHbGVtZWZpRkR4a0Y3QXZzaTJndDJweDlZNExlVWVlTVp4c2pVeEppUkF2aEVrRGxocE9EZzA4Z29R?oc=5",
-      "date": "2026-12-31T06:32:41Z",
+      "title": "Analiza techniczna PEOH931 PEKAO BANK HIPOTECZNY - BiznesRadar",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8wcldpckFTWHZnMGJvdkxWV0FLSGN6MzJQQjI4R1hoQlQ3SWl6c19CN0pJVS1CNXl4U2xkdV9TQ2NfZFlObVdRMm5ySmd1Xzl0UU1fd3duZ0dscGdteW5zWFNxQmVobkVDRnhsN1lITG8?oc=5",
+      "date": "2026-12-31T06:38:39Z",
       "source": "Biznesradar",
       "confirmed_by": 1,
-      "summary": "Notowania historyczne INTLAMD05380 INGBANK BiznesRadar."
+      "summary": "Analiza techniczna PEOH931 PEKAO BANK HIPOTECZNY BiznesRadar."
+    },
+    {
+      "title": "Notowania OW20M274325 GPW - ORGANIZATOR OBROTU - BiznesRadar",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5yY0EycFlpRFBlcTR2UzNnVTZreTU2Q0NJbXotbkc0TS1aQVNuN1g0UmQxREh4T0FWX01xTlR3WWFBQzF2ZFpydW1UbkJDRnFPWFhvNTc3Y3BXU3Zm?oc=5",
+      "date": "2026-12-31T06:08:11Z",
+      "source": "Biznesradar",
+      "confirmed_by": 1,
+      "summary": "Notowania OW20M274325 GPW - ORGANIZATOR OBROTU BiznesRadar."
     },
     {
       "title": "Przeszli z korpo do biznesowego piekła. \"Straciłem 200 tys. zł\" - Forbes",
@@ -2140,28 +2156,12 @@
       "summary": "Analiza techniczna OW20A274675 GPW - ORGANIZATOR OBROTU BiznesRadar."
     },
     {
-      "title": "Notowania OW20C273550 GPW - ORGANIZATOR OBROTU - BiznesRadar",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1yY25laE9QQlZqSWYtY2x1QzFyRy00dTFyQWVwWUxuNGdmTVVwMkdtY1lVSWlBMjhrUzJSbk9UVlJfZjhOYjFoWWliYmNlbTg1RS0tbENiRm0xaUdQ?oc=5",
-      "date": "2026-12-31T05:20:36Z",
+      "title": "Notowania historyczne RBIWC0327XTB4 RAIFFEISEN BANK INTERNATIONAL - BiznesRadar",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE02NDdCaVpXMzdiVnVEYVhBOU1HM19rY0lGeGJDVThmeGI0ZWZLVXFDek15WlY3SmdMUHJDVzJleXZfbkJvRnlaLUJFSkk0Z1R0SVF6U2p0WTJiVUI4NUF2U2NyVmQyeFJ4OXVaemtQYw?oc=5",
+      "date": "2026-12-31T04:02:22Z",
       "source": "Biznesradar",
       "confirmed_by": 1,
-      "summary": "Notowania OW20C273550 GPW - ORGANIZATOR OBROTU BiznesRadar."
-    },
-    {
-      "title": "Notowania historyczne OW20C272950 GPW - ORGANIZATOR OBROTU - BiznesRadar",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1PaVZvdVdsdGJESlBQdkZpVlBZSFA5OVJDcHppeTdwYnAxaHhobWk3ZVdTT2Z0aEE1NncteUIyTjhqTmh3Ql9SOUVhUHEtNnNLOTIxSXdSdURUNXVRY3hUSWZ1cGt2Wjk2TGZmMg?oc=5",
-      "date": "2026-12-31T04:09:17Z",
-      "source": "Biznesradar",
-      "confirmed_by": 1,
-      "summary": "Notowania historyczne OW20C272950 GPW - ORGANIZATOR OBROTU BiznesRadar."
-    },
-    {
-      "title": "Wiadomości RBIWC0627PZU1 RAIFFEISEN BANK INTERNATIONAL - BiznesRadar",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBuTUJJWlg5dHNleUxvM0ZwWTJPVmVJajVDbFk4XzAtZG0yUEM2Z2NHbjJFd0hxTTAzSEYxTXZFQWVIaktfeHhfTExRM05OR1N1dGQ0ZS1EbFlDbkc5Y255Yw?oc=5",
-      "date": "2026-12-31T02:46:34Z",
-      "source": "Biznesradar",
-      "confirmed_by": 1,
-      "summary": "Wiadomości RBIWC0627PZU1 RAIFFEISEN BANK INTERNATIONAL BiznesRadar."
+      "summary": "Notowania historyczne RBIWC0327XTB4 RAIFFEISEN BANK INTERNATIONAL BiznesRadar."
     },
     {
       "title": "Polskę czekają rekordowe inwestycje infrastrukturalne. Warszawska giełda może na tym zyskać",
