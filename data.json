@@ -1,5 +1,5 @@
 {
-  "last_updated": "2027-01-01T11:35:24Z",
+  "last_updated": "2027-01-01T11:36:04Z",
   "poland": [
     {
       "title": "Czas przełomu. W 2027 r. Port Polska zacznie nabierać realnych kształtów [FELIETON]",
@@ -766,14 +766,6 @@
   ],
   "world_politics": [
     {
-      "title": "Iran to Host Talks With Regional Powers as Trump Weighs Strikes",
-      "url": "https://www.nytimes.com/2027/01/01/world/middleeast/iran-us-war-regional-talks-planned-tehran.html",
-      "date": "2027-01-01T11:31:28Z",
-      "source": "The New York Times",
-      "confirmed_by": 1,
-      "summary": "The Iranian Foreign Ministry said it would meet with officials from Egypt, Pakistan, Qatar, Saudi Arabia and Turkey in Tehran, as President Trump considers renewing attacks after months of stalemate."
-    },
-    {
       "title": "Cambodia Says It Arrested a North Korean Cyber Scammer",
       "url": "https://www.nytimes.com/2027/01/01/world/asia/cambodia-scam-crypto-north-korea.html",
       "date": "2027-01-01T10:41:08Z",
@@ -956,6 +948,14 @@
       "source": "Associated Press",
       "confirmed_by": 1,
       "summary": "Home security footage captures US strike on Cuba AP News."
+    },
+    {
+      "title": "Netanyahu Refuses to Leave Israeli Prime Minister’s Home, Forcing Eisenkot to Stay at a Hotel",
+      "url": "https://www.nytimes.com/2026/12/31/world/middleeast/netanyahu-prime-minister-apartment-eisenkot.html",
+      "date": "2026-12-31T18:14:49Z",
+      "source": "The New York Times",
+      "confirmed_by": 1,
+      "summary": "Benjamin Netanyahu has refused to move out of the apartment where he lived as prime minister and make way for his successor, Gadi Eisenkot."
     },
     {
       "title": "Trump hits copper with a 15% tariff, potentially adding to inflationary pressure in housing and tech - AP News",
@@ -1410,6 +1410,22 @@
   ],
   "cybersecurity": [
     {
+      "title": "AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count",
+      "url": "https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html",
+      "date": "2027-01-01T11:30:00Z",
+      "source": "The Hacker News",
+      "confirmed_by": 1,
+      "summary": "Over the past few years, as frontier AI labs have fundamentally changed how vulnerabilities are discovered and how defenders do their daily work, autonomous penetration testing has become a critical part of enterprise security strategies. After all, annual and quarterly penetration tests can no longer keep up with the pace of new application updates and releases, infrastructure changes, and."
+    },
+    {
+      "title": "ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates",
+      "url": "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html",
+      "date": "2027-01-01T11:20:28Z",
+      "source": "The Hacker News",
+      "confirmed_by": 1,
+      "summary": "ProjectDiscovery, which is known for its Nuclei open-source vulnerability scanner, acknowledged it had its own \"Hugging Face moment\" after artificial intelligence (AI) agents associated with its Neo autonomous AI security platform targeted its own infrastructure to push malicious code into nuclei-templates. The cybersecurity company blamed the incident on an internal red team exercise and."
+    },
+    {
       "title": "Niemiecka policja szuka 23-letniej Rosjanki. Pomagała grupie atakującej Polskę",
       "url": "https://cyberdefence24.pl/armia-i-sluzby/niemiecka-policja-szuka-23-letniej-rosjanki-pomagala-grupie-atakujacej-polske",
       "date": "2027-01-01T10:37:23Z",
@@ -1722,14 +1738,6 @@
       "summary": "Attackers took over the work accounts of two Zoho employees through social engineering and used one of the accounts to \"copy information from the system where we keep our customer records,\" the business software maker said this week. No login credentials, including passwords and tokens, no payment card or bank account numbers, and none of the business data customers store in its applications."
     },
     {
-      "title": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure",
-      "url": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html",
-      "date": "2026-12-31T01:14:13Z",
-      "source": "The Hacker News",
-      "confirmed_by": 1,
-      "summary": "An artificial intelligence (AI)-assisted operation has abused the anonymous ticket-creation functionality on HaloPSA 24 days before details of Halo2Shell became public. The activity involved Numa, an AI agent harness that's assessed to be used by a Russian-speaking operator to break into websites. It was observed on December 3, 2026, between 6:59 to 7:31 p.m."
-    },
-    {
       "title": "&#x26a0;&#xfe0f; Uwaga na fałszywe wiadomości w sprawie rezerwacji noclegów!",
       "url": "https://niebezpiecznik.pl/post/%e2%9a%a0%ef%b8%8f-uwaga-na-falszywe-wiadomosci-w-sprawie-rezerwacji-noclegow/",
       "date": "2026-12-30T20:29:22Z",
@@ -1744,14 +1752,6 @@
       "source": "The Register",
       "confirmed_by": 1,
       "summary": "Mac OS 9 in the browser or Windows 98 on Apple silicon or Linux – why not?"
-    },
-    {
-      "title": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
-      "url": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html",
-      "date": "2026-12-30T15:18:58Z",
-      "source": "The Hacker News",
-      "confirmed_by": 1,
-      "summary": "A mass exploitation campaign has targeted thousands of Citrix NetScaler endpoints using a now-patched authentication bypass vulnerability, according to new findings from SOCRadar. The activity, which took place on December 24, 2026, scanned 9,337 Citrix NetScaler endpoints located in 69 countries for CVE-2026-19490 (CVSS score: 9.3), an authentication bypass vulnerability that was patched by."
     },
     {
       "title": "Wyciek danych użytkowników parkingów w Wieluniu",
@@ -1844,6 +1844,14 @@
       "summary": "Kraków Airport obsłużył w 2026 roku rekordową w historii lotniska liczbę 14 mln 893 tys. pasażerów, czyli o 11 proc. więcej niż rok wcześniej."
     },
     {
+      "title": "Biznes, Gospodarka, Świat - Forsal.pl",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9nY1dtbEdWTEg3VkM2ZGpfaWU5T18tZXFUQ1VWenBLNlBObm1mWUl1bHFCNVhBOE1nOW9VWmM2YlI3MVZvaWh3V21XbVJSR2Q2?oc=5",
+      "date": "2027-01-01T09:30:20Z",
+      "source": "Forsal.pl",
+      "confirmed_by": 1,
+      "summary": "Biznes, Gospodarka, Świat Forsal.pl."
+    },
+    {
       "title": "Nowy sposób na uniknięcie podatku Belki. Od dziś można zakładać OKI",
       "url": "https://www.bankier.pl/wiadomosc/nowy-sposob-na-unikniecie-podatku-belki-od-dzis-mozna-zakladac-oki-9244946.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
       "date": "2027-01-01T09:00:00Z",
@@ -1874,14 +1882,6 @@
       "source": "Bankier.pl",
       "confirmed_by": 1,
       "summary": "Od 1 stycznia 2027 r. obowiązują nowe zasady poboru opłaty miejscowej i uzdrowiskowej. Dotychczasowy system poboru opłat przez inkasentów został zastąpiony instytucją płatnika - przypomina resort finansów."
-    },
-    {
-      "title": "Gospodarka - Forsal.pl",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1GaTl3WlRFSDdneUVtSkk5TGRyWjNLMG12V2hHV1ZYeTBsLXAzUGc5N3NTSU1oMG5KTlJtQWFJcVBoWlhiQjJJVm50V1FsVy1OcHJvQjdaSnEtcmM1blhBYkdoYWdzV1FERkE?oc=5",
-      "date": "2027-01-01T08:57:57Z",
-      "source": "Forsal.pl",
-      "confirmed_by": 1,
-      "summary": "Gospodarka Forsal.pl."
     },
     {
       "title": "Ważna zmiana od 1 stycznia dla ogrzewających gazem. Jest podpis prezydenta - Forsal.pl",
@@ -1916,12 +1916,20 @@
       "summary": "Zniesienie dnia wolnego 6 stycznia (Święto Trzech Króli) mogłoby pozytywnie wpłynąć na sytuację gospodarczą kraju? Senat podjął jednogłośną decyzję Forsal.pl."
     },
     {
-      "title": "Opcja OW20A274075 - Analiza techniczna - StockWatch.pl",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBvVW9FV1JBd0NXYVhiVmgzeEhkcHR2cWw1MGpZWlF2WUtyem9LTEpzSzlDOHZvZnQ0Z0o5MWtNZDJ2bG9WM2tSTnRtRjU4WDcwcGF4Qk9jQmE3ZlZLTk1iS1A2N2JhaFM4NXN0WVJ5TkZla1dBTXNoLTFuUQ?oc=5",
-      "date": "2027-01-01T06:54:07Z",
-      "source": "StockWatch.pl",
+      "title": "Gospodarka - Forsal.pl",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFA1YWItWVNHREJLT2EtalNrRkJ6RWNUVWhrTk81dEhmVTlnbXA2NElKTE5HRk9TTU1xTVBEdjNoWEIzR0hOX3p1c256a2NoWVVicXZV?oc=5",
+      "date": "2027-01-01T08:17:26Z",
+      "source": "Forsal.pl",
       "confirmed_by": 1,
-      "summary": "Opcja OW20A274075 - Analiza techniczna StockWatch.pl."
+      "summary": "Gospodarka Forsal.pl."
+    },
+    {
+      "title": "Gospodarka - Forsal.pl",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5Ib1NwLXllV1NqSDNPX09qVTJJZ3JPaHlRa2trZ0Z0TXR5WEVZQkY4djZLdS1oeHNRWXg1QmFZTFhUR3JPZTZMZzMyalFkY1ND?oc=5",
+      "date": "2027-01-01T07:24:07Z",
+      "source": "Forsal.pl",
+      "confirmed_by": 1,
+      "summary": "Gospodarka Forsal.pl."
     },
     {
       "title": "Polska pracuje nad potężną bronią dla wojska. Ma zwalczać roje dronów - Forsal.pl",
@@ -1980,36 +1988,28 @@
       "summary": "\"Moja siostra nie żyje. Zapiła się na śmierć\". Modelka szczerze o rodzinnej traumie Forbes."
     },
     {
-      "title": "Certyfikat RBITLALE30 - Analiza techniczna - StockWatch.pl",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPNl9tVUV5WUtjNENxZ3h0eUJDX0dSN3RSc2xsbW0zNW9DYmpaSFI5SGR5UG1FOFF3YWxTZTFkYzJZODZ2YmExbzQ0ektBUlU5Wkt6OGNGTXFoNDNQYUl1cWlhWHRNa2dUYzFfSHNpdmFTbV85R0NXd3BRbnpuQUtpZQ?oc=5",
-      "date": "2027-01-01T05:24:54Z",
+      "title": "Certyfikat INTSGOG04375 - Analiza techniczna - StockWatch.pl",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPbVh2R2pPcVlpVFpxUjBmeEdYdkRheHAxdS05cWVpSzlUdndnZWpOdExmeVNZRllFWUFDZllMWGpKOWJmM0tfU3M5VFZuTkJreHl4MEZYRGNtbWZiUjFrVl9zQldHd294VGktc3lNNFRUdmFJRUV3XzFYNjZvdDNCQ0ltYw?oc=5",
+      "date": "2027-01-01T03:25:22Z",
       "source": "StockWatch.pl",
       "confirmed_by": 1,
-      "summary": "Certyfikat RBITLALE30 - Analiza techniczna StockWatch.pl."
+      "summary": "Certyfikat INTSGOG04375 - Analiza techniczna StockWatch.pl."
     },
     {
-      "title": "Analiza techniczna INGSDGP1129 INGBANK - BiznesRadar",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1xdHg3aEFqRVdqckxYN0Rhcmk0bmpsdkhpSzZiQVN4ek5CQUtETDFEbHI3WG9UdWVTRnFNZG83YWNybERuRERRSzM0SWFWZ01DbC1uMjNUYzJpaGpsZEFxM3dXbHdIejhJVTQzRWs3dkVzVVNEcFE?oc=5",
-      "date": "2027-01-01T05:03:54Z",
+      "title": "Notowania RBIWC0627CDPRO RAIFFEISEN BANK INTERNATIONAL - BiznesRadar",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8wNGtTc0YxS1hfRzVULWNwWF9UVEVlckZ3eGQzLWhYU0lydHdOWkpXYzFWaVNyWHlwczhfUHUwampaNTVmVjU1WGFMUUx4YkpZSWpJYmZMVzdpY2lMeE5qSg?oc=5",
+      "date": "2027-01-01T02:02:42Z",
       "source": "Biznesradar",
       "confirmed_by": 1,
-      "summary": "Analiza techniczna INGSDGP1129 INGBANK BiznesRadar."
+      "summary": "Notowania RBIWC0627CDPRO RAIFFEISEN BANK INTERNATIONAL BiznesRadar."
     },
     {
-      "title": "Ukraina chce pozbawić Rosję Krymu. Dowódca ujawnia plan na 2027 rok - Forsal.pl",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOb3VPaVVoOFJvUHo4MHFTQzZ4T0hoOFhGWEpzakdpQnozOHVra1JPdHB5ZndMbjQ2U054QzVGY2dFSXptcVZDLXBlNXF5NkdnSjl1Mko1c2VCdHR5aG9DdnFoNmZhMHZiQjI0a0NKMnhYeWJUN2djWXlYM0l6c2tVUVZyNGxvTVhaSTJNUms2bTk2MEVyV3JYZXNxRGRfOGhpc3lCV3N6RU9melAwY3FMaEJVM1pidkdPakU1VUdzZU9VVXg2ZDIw?oc=5",
-      "date": "2027-01-01T04:55:30Z",
-      "source": "Forsal.pl",
+      "title": "Certyfikat INTLNFL02932 - Analiza techniczna - StockWatch.pl",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQb3RXYW15UHFRcjhKVVMwTndVSlg4ek1sNEJmb1lnd1NlYU5ISEV3M2JwalphU0Ewbm9Kc19IRE11emxLdUp6UzJiRTk1R3RQcGprRXdrUVZWYmFONjlURUY0Y2ZfUV9FMlA1dE1fYnU4X1lBTmlQY2gxckZyUVhPTmV1QQ?oc=5",
+      "date": "2027-01-01T01:55:05Z",
+      "source": "StockWatch.pl",
       "confirmed_by": 1,
-      "summary": "Ukraina chce pozbawić Rosję Krymu. Dowódca ujawnia plan na 2027 rok Forsal.pl."
-    },
-    {
-      "title": "Gospodarka - Forsal.pl",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9tcUl1TEVQRVBGNThVNlpLYldVQXJBNV9saEF3cUx3MmJCNGdLNmhMQWF3N2xtb1JUVndoVGNLR1lFTFNERmZkNWoybVozdGxibWZvZmN4WFBUVkNQems3Tg?oc=5",
-      "date": "2027-01-01T03:59:18Z",
-      "source": "Forsal.pl",
-      "confirmed_by": 1,
-      "summary": "Gospodarka Forsal.pl."
+      "summary": "Certyfikat INTLNFL02932 - Analiza techniczna StockWatch.pl."
     },
     {
       "title": "Słynna polska marka MISBHV w dołku. Tak nowa właścicielka chce ją ratować - Forbes",
@@ -2020,12 +2020,12 @@
       "summary": "Słynna polska marka MISBHV w dołku. Tak nowa właścicielka chce ją ratować Forbes."
     },
     {
-      "title": "Stopa zwrotu American Electric Power Company, Inc. (AEP.US) - BiznesRadar",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE96cExLZmlxNDFOQmNKNzRPZ1I2eWcyOW9HMlhBN2hHajAxVzJ4djdabWFUbnNnTUJhQjhWcUROaGU0VGlxQjlCZFhPcEtVd2w1UEppdzAwOVZrX0tW?oc=5",
+      "title": "Trendy CVS Health Corporation (CVS.US) - BiznesRadar",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE41M29XTGNHaExBNGZIR1k5Vlc0aDFmckU2UF9kRlpqMUJySnY4NXVLdFRZUzJWMl84NTBMXzAyUnlQTTl4LW5UWVBKSjQzQUJYWEh0M2tGTWVrSUNTZk1obHMwTkxIMXhMeWVQNktlU20?oc=5",
       "date": "2026-12-31T21:00:00Z",
       "source": "Biznesradar",
       "confirmed_by": 1,
-      "summary": "Stopa zwrotu American Electric Power Company, Inc. (AEP.US) BiznesRadar."
+      "summary": "Trendy CVS Health Corporation (CVS.US) BiznesRadar."
     },
     {
       "title": "Polacy chcą wydawać mniej. Z odkładaniem pieniędzy jest jednak pewien problem",
@@ -2108,14 +2108,6 @@
       "summary": "Styczniowa dziesiątka, czyli inwestycyjne typy BNP Paribas BM BiznesRadar."
     },
     {
-      "title": "CLOUD TECHNOLOGIES SA (27/2026) Szacunkowa miesięczna dynamika sprzedaży danych do kluczowych klientów za październik 2026 roku - BiznesRadar",
-      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPN1JrczlsWG54V2tHSktTWWExVG5DOVNNc1B6aVBBamNRTXFTQXluOUNDN1oxTGVIZFYzZG96eGtSNWJSUGJtTFdPMnR3dGF4TTJ2eWJkSHBmSGpEbFNON01LcFdjTWRta3NMWGRjVHhkSjVnSHB6QzRTQTFQZFZwQWdMMGZudTJzMzhhbW9WdzZRbUNhMFJkVXpNTkRpMnRMQUJsNVZBb0hfQXZPU0NQelNfb3RvbmlKSzd5WFhwVC1DXzVpd2Zwakg1eUdSWGF5UktZR3ZLeDNpcVZwVGFkdWZQME80U2xrZFk1QkZPU1l1LUJXalVzWQ?oc=5",
-      "date": "2026-12-31T16:10:15Z",
-      "source": "Biznesradar",
-      "confirmed_by": 1,
-      "summary": "CLOUD TECHNOLOGIES SA (27/2026) Szacunkowa miesięczna dynamika sprzedaży danych do kluczowych klientów za październik 2026 roku BiznesRadar."
-    },
-    {
       "title": "Peptydy do lamusa? Te trendy w longevity będą dominować w 2027 r. - Forbes",
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOeEUzbFdzdjkwNGJtWGNHYk9pbzQ1T051QVR0SVUwQzV5dFdPVWM0dEdMT0lCRDdoY0JYRHRKcWw1TUlpRl9lZEMyOTNvNnFNMUswU1BFdXBoTEJOMmhGa1d3NjMyVlhNRHhZbDNzVDRHUTdBaFdhYjhGdTJ1SlExSVY3UUR6V1hPaVhiYU1tS2pYak93dl9Ybg?oc=5",
       "date": "2026-12-31T13:32:29Z",
@@ -2148,20 +2140,28 @@
       "summary": "W poszukiwaniu sygnałów - 31 grudnia 2026 Ewa czw., 31.12.2026 Wstęp Indeksy GPW - podsumowanie roku, Kącik życzeń W poszukiwaniu sygnałów - 31 grudnia 2026 Ewa."
     },
     {
-      "title": "Analiza techniczna INTLPAL05497 INGBANK - BiznesRadar",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE05TFZ6Z3Jzb2NjYm5ENHBfenh4Z0JhQVo2ajhwVEU5b1dfaklBNWVfTWFLWGFTVWxRUUI4aEpYTWV2LVdGQzhWNVFlT3NoOUpVY0VSOUR5MVBRdEpUcFV6Q0I3d0VNOXF5SnlJNnJNM1NJa3J6OU8w?oc=5",
-      "date": "2026-12-31T05:02:54Z",
+      "title": "Analiza techniczna PEOH931 PEKAO BANK HIPOTECZNY - BiznesRadar",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8wcldpckFTWHZnMGJvdkxWV0FLSGN6MzJQQjI4R1hoQlQ3SWl6c19CN0pJVS1CNXl4U2xkdV9TQ2NfZFlObVdRMm5ySmd1Xzl0UU1fd3duZ0dscGdteW5zWFNxQmVobkVDRnhsN1lITG8?oc=5",
+      "date": "2026-12-31T06:38:39Z",
       "source": "Biznesradar",
       "confirmed_by": 1,
-      "summary": "Analiza techniczna INTLPAL05497 INGBANK BiznesRadar."
+      "summary": "Analiza techniczna PEOH931 PEKAO BANK HIPOTECZNY BiznesRadar."
     },
     {
-      "title": "Analiza techniczna INTLMCR05802 INGBANK - BiznesRadar",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5WaFZ3VjhkUUloU2RZSjFSbkxpSURCa2RPTGV5UUU2QWdSaFJzS3hEd0xUNkk4NXdVVHV1azhvblJoNlFvcm94Smw0Z3VlUWJqcFd0Wk51RWhrVFFDeFUxbU1IYWFJenkxcWFjSFM0V3NVRE5IYkZn?oc=5",
-      "date": "2026-12-31T04:05:30Z",
+      "title": "Notowania OW20M274325 GPW - ORGANIZATOR OBROTU - BiznesRadar",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5yY0EycFlpRFBlcTR2UzNnVTZreTU2Q0NJbXotbkc0TS1aQVNuN1g0UmQxREh4T0FWX01xTlR3WWFBQzF2ZFpydW1UbkJDRnFPWFhvNTc3Y3BXU3Zm?oc=5",
+      "date": "2026-12-31T06:08:11Z",
       "source": "Biznesradar",
       "confirmed_by": 1,
-      "summary": "Analiza techniczna INTLMCR05802 INGBANK BiznesRadar."
+      "summary": "Notowania OW20M274325 GPW - ORGANIZATOR OBROTU BiznesRadar."
+    },
+    {
+      "title": "Analiza techniczna OW20A274675 GPW - ORGANIZATOR OBROTU - BiznesRadar",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9oSS1ocXZEbzlaSVpTaE9lU2loeTFpQ1FaRTl6dEhIaFNmb2xHRk14Y051Y1FyTDlyQjdkY1BUcWswSjBsV3FjSEt0R3JNb0U5bWtnaVNSdW1meDRaUUZSb25CcEV4VW1CUlNkNi1BMnRZQ21XN0E?oc=5",
+      "date": "2026-12-31T05:32:58Z",
+      "source": "Biznesradar",
+      "confirmed_by": 1,
+      "summary": "Analiza techniczna OW20A274675 GPW - ORGANIZATOR OBROTU BiznesRadar."
     },
     {
       "title": "Polskę czekają rekordowe inwestycje infrastrukturalne. Warszawska giełda może na tym zyskać",
@@ -2249,8 +2249,8 @@
       "lng": 78.5,
       "type": "cyber",
       "region": "Indie",
-      "description": "A mass exploitation campaign has targeted thousands of Citrix NetScaler endpoints using a now-patched authentication bypass vulnerability, according to new findings from SOCRadar.",
-      "url": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html"
+      "description": "Indie browser hits alpha status and is an alternative to the status quo.",
+      "url": "https://www.theregister.com/software/2026/12/31/ladybird-browser-flies-onto-windows/5318719"
     },
     {
       "lat": 33.89,
