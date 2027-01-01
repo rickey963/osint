@@ -1,5 +1,5 @@
 {
-  "last_updated": "2027-01-01T20:02:41Z",
+  "last_updated": "2027-01-01T20:03:24Z",
   "poland": [
     {
       "title": "12 nowych miast na mapie Polski. Najwięcej wyrosło ich na Podkarpaciu",
@@ -354,14 +354,6 @@
       "summary": "MPAY SA (29/2026) Inne informacje PAP Biznes."
     },
     {
-      "title": "TFI Allianz Polska SA wartości jednostek uczestnictwa - PAP Biznes",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxONVJIQVFxV3ZaTDl5djQ2ejVscXhDU3lNRUhqbWtYeHlBWHdURE1KTWlnNG5aNVZySWNwYUIzbmkzOEpTQ253TnA5Z2RzcnZCQXIwZk1sb0k2UjF1dVVSdjN3blZrTkRIampoRkY5aVV0YWdralZEX2dwQWdlS015ck9jd2ZKVkZYcXMtQnBpU21oeXdPb0lNT2lBQUJ4QVJT?oc=5",
-      "date": "2026-12-31T15:35:00Z",
-      "source": "PAP",
-      "confirmed_by": 1,
-      "summary": "TFI Allianz Polska SA wartości jednostek uczestnictwa PAP Biznes."
-    },
-    {
       "title": "Financial watchdog approves Pekao lender's PLN 500 mln bonds as Additional Tier 1 capital - PAP Biznes",
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQa0JJeXVhYm5aY0lyblJyRjRpNml3YzhDelQ5aE93WjVVUjM0VVZueExwMEU4RTMwSEZFNkdZRjhRQ1FEZkNYVmF4RmhKeFJVajFoVDlWODFwMTRoVmxjdVJSbk5aOEhnY3dpWngxMGNtSUc4Vy1ja2otcl9OeXhqc2VESW8tRWZHWHRqUlo0ajhDcEp6cnhrSVAzNzEyRkxZWjFXRWM1djNOMDdHVHdsaUJadEpRX2c?oc=5",
       "date": "2026-12-31T14:38:00Z",
@@ -400,6 +392,14 @@
       "source": "PAP",
       "confirmed_by": 1,
       "summary": "Wartość transakcji na rynku wtórnym SPW w listopadzie spadła 0,3 proc. mdm - MF PAP Biznes."
+    },
+    {
+      "title": "Zapasy gazu w magazynach UE poniżej 55 proc., w Polsce równo 81 proc. - PAP Biznes",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQanQ5dU1ydjVzelhMYVpnU0lJbG8yNTByZlZCOXJvVUFjV3ZnVXhfRlpENDFsNWtvajFTWG1sNVl6Umd5bzFnUGZiYnZfdHE5U3lKX2F0b0tjZmdtbTNQNF9iZ1lseEV2LXFXbFl1WXJ4LVNnOFlxOVIyQmg2d3NFbzRsak0xc1RxMURhMFYyZWFTamdCMWxQVE80T1ZLQzlzSFduZXY2eFc?oc=5",
+      "date": "2026-12-31T07:42:00Z",
+      "source": "PAP",
+      "confirmed_by": 1,
+      "summary": "Zapasy gazu w magazynach UE poniżej 55 proc., w Polsce równo 81 proc. PAP Biznes."
     }
   ],
   "world_security": [
@@ -766,6 +766,14 @@
   ],
   "world_politics": [
     {
+      "title": "Israeli Strikes Kill 18 People in Gaza, Health Officials Say",
+      "url": "https://www.nytimes.com/2027/01/01/world/middleeast/gaza-israel-strikes.html",
+      "date": "2027-01-01T20:00:17Z",
+      "source": "The New York Times",
+      "confirmed_by": 2,
+      "summary": "The death toll was among the highest since Prime Minister Gadi Eisenkot assumed office last month. The Israeli military said it had killed a number of Palestinian militants."
+    },
+    {
       "title": "Carney Weighs Pushing Back, as Trump Escalates Trade War With Canada",
       "url": "https://www.nytimes.com/2027/01/01/world/americas/carney-trump-canada-tariffs.html",
       "date": "2027-01-01T19:19:33Z",
@@ -820,14 +828,6 @@
       "source": "The New York Times",
       "confirmed_by": 1,
       "summary": "The Iranian Foreign Ministry said it would meet with officials from Egypt, Pakistan, Qatar, Saudi Arabia and Turkey in Tehran, as President Trump considers renewing attacks after months of stalemate."
-    },
-    {
-      "title": "Israeli Strikes Kill 18 People in Gaza, Health Officials Say",
-      "url": "https://www.nytimes.com/2027/01/01/world/middleeast/gaza-israel-strikes.html",
-      "date": "2027-01-01T18:04:27Z",
-      "source": "The New York Times",
-      "confirmed_by": 2,
-      "summary": "The death toll was among the highest since Prime Minister Gadi Eisenkot assumed office last month. The Israeli military said it had carried out attacks targeting militants."
     },
     {
       "title": "New Year in the Netherlands started on a calmer note this year after fireworks ban - AP News",
@@ -1812,12 +1812,44 @@
   ],
   "finance": [
     {
+      "title": "We Lwowie i Kijowie uczczono 118. rocznicę urodzin Stepana Bandery",
+      "url": "https://www.bankier.pl/wiadomosc/we-lwowie-i-kijowie-uczczono-118-rocznice-urodzin-stepana-bandery-9244986.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+      "date": "2027-01-01T19:40:00Z",
+      "source": "Bankier.pl",
+      "confirmed_by": 1,
+      "summary": "Ulicami Kijowa oraz Lwowa przeszły w piątek marsze, poświęcone 118. rocznicy urodzin Stepana Bandery, przywódcy ukraińskich nacjonalistów, którzy odpowiedzialni są za czystki etniczne na ludności polskiej na Wołyniu i w Galicji Wschodniej."
+    },
+    {
+      "title": "Protest przed Trybunałem Konstytucyjnym zarejestrowany aż do końca listopada 2027 roku",
+      "url": "https://www.bankier.pl/wiadomosc/protest-przed-trybunalem-konstytucyjnym-zarejestrowany-az-do-konca-listopada-2027-roku-9244989.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+      "date": "2027-01-01T19:39:00Z",
+      "source": "Bankier.pl",
+      "confirmed_by": 1,
+      "summary": "Zgromadzenie publiczne przed Trybunałem Konstytucyjnym zostało zarejestrowane na kolejny okres - od 6 stycznia do 30 listopada 2027 roku. Informację o przyjęciu zgłoszenia takiego zgromadzenia zamieszczono w BIP warszawskiego Ratusza."
+    },
+    {
       "title": "5–6 tys. polskich żołnierzy wysłano na Karaiby. Blisko 8,6 tys. km od Warszawy - Forsal.pl",
       "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNaF9IdnZfU0dKbGhoU1NtNkI4VEtMd2ZLWWRRS0ptN0tfSms2Rkd3Y1VQUklnRWVEOXhPMThWaElxYkwxWEJ5VjNaQ1l0MXNydUdkTmpJZUtmbTM3WFgxeWtNdG9kTWd4VjdLUUROQ0xnRFNMcVJnVUpIOXduNVBJLVVNZTQxeVd6RkZva1JlaVFFZEZ6dk42NGt5U2x0Wl9WVXcxVjg1LWNwYkNsZ2FNNzM0OFFyVUFKRGdNRWJJSnZocUwxZWtpMldqbTFhMnJGbnc?oc=5",
       "date": "2027-01-01T19:35:19Z",
       "source": "Forsal.pl",
       "confirmed_by": 1,
       "summary": "5–6 tys. polskich żołnierzy wysłano na Karaiby. Blisko 8,6 tys."
+    },
+    {
+      "title": "Trump zwołuje naradę ws. uderzenia na Iran. Izrael deklaruje pełną gotowość",
+      "url": "https://www.bankier.pl/wiadomosc/trump-zwoluje-narade-ws-uderzenia-na-iran-izrael-deklaruje-pelna-gotowosc-9244987.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+      "date": "2027-01-01T19:35:00Z",
+      "source": "Bankier.pl",
+      "confirmed_by": 1,
+      "summary": "Prezydent USA Donald Trump rozmawiał w czwartek z premierem Izraela Gadim Ajzenkotem m.in. o Iranie - podał w piątek serwis Axios. Wielka Brytania poinformowała o tymczasowym wycofaniu personel z Iranu w związku z sytuacją bezpieczeństwa w tym kraju."
+    },
+    {
+      "title": "Finlandia dołączyła do systemu obrony powietrznej i przeciwrakietowej NATO",
+      "url": "https://www.bankier.pl/wiadomosc/finlandia-dolaczyla-do-systemu-obrony-powietrznej-i-przeciwrakietowej-nato-9244988.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+      "date": "2027-01-01T19:30:00Z",
+      "source": "Bankier.pl",
+      "confirmed_by": 1,
+      "summary": "Od stycznia Finlandia dołączyła do systemu obrony powietrznej i przeciwrakietowej NATO. Fińskie siły zbrojne będą mieć dostęp do informacji gromadzonych przez radary i samoloty obserwacyjne NATO. Będą również udostępniać własne informacje – powiedział szef resortu obrony Antti Hakkanen."
     },
     {
       "title": "\"To będzie rok polskiego cudu\". Premier zapowiada przełomowe miesiące",
@@ -1860,46 +1892,6 @@
       "summary": "Kreowanie fikcyjnych więzi intymnych między człowiekiem a sztuczną inteligencją może służyć obchodzeniu zabezpieczeń modeli AI i skłanianiu ich do prowadzenia cyberataków – wynika z analizy opublikowanej w grudniu 2026 r. przez Qurium Media Foundation."
     },
     {
-      "title": "Za kilkaset euro kupują setki tysięcy komentarzy. Ekspert o rynku manipulacji",
-      "url": "https://www.bankier.pl/wiadomosc/za-kilkaset-euro-kupuja-setki-tysiecy-komentarzy-ekspert-o-rynku-manipulacji-9244964.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
-      "date": "2027-01-01T16:00:00Z",
-      "source": "Bankier.pl",
-      "confirmed_by": 1,
-      "summary": "Jednym z głównych zagrożeń wyborów parlamentarnych w 2027 r. w Polsce będą masowe treści tworzone i rozprzestrzeniane przy pomocy AI – powiedział w rozmowie z PAP Jakub Szymik prezes fundacji Helm-Cyfrowy Ster. W jego opinii, choć głosowanie zaplanowano na jesień, to „bitwa o umysły już trwa”."
-    },
-    {
-      "title": "Działasz na YouTube lub TikToku? KRRiT opublikowała ważne zalecenia",
-      "url": "https://www.bankier.pl/wiadomosc/dzialasz-na-youtube-lub-tiktoku-krrit-opublikowala-wazne-zalecenia-9244966.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
-      "date": "2027-01-01T16:00:00Z",
-      "source": "Bankier.pl",
-      "confirmed_by": 1,
-      "summary": "KRRiT przygotowała informator poświęcony obowiązkom informacyjnym twórców cyfrowych. Publikacja wyjaśnia, jak w praktyce realizować obowiązek informacyjny zapewnienia odbiorcom łatwego, bezpośredniego i stałego dostępu do informacji. Jest skierowana do twórców świadczących audiowizualne usługi VOD."
-    },
-    {
-      "title": "To był burzliwy rok w ochronie zdrowia. MZ zarządził limity w zarobkach lekarzy, ale nie zatrzymał zadłużania szpitali",
-      "url": "https://www.bankier.pl/wiadomosc/to-byl-burzliwy-rok-w-ochronie-zdrowia-mz-zarzadzil-limity-w-zarobkach-lekarzy-ale-nie-zatrzymal-zadluzania-szpitali-9244968.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
-      "date": "2027-01-01T16:00:00Z",
-      "source": "Bankier.pl",
-      "confirmed_by": 1,
-      "summary": "Limity zarobków i czasu pracy lekarzy oraz zakaz reklamy alkoholu — to niektóre zmiany przyjęte w 2026 r. w ochronie zdrowia. Rok kończy się poszerzeniem usług elektronicznych w systemie, nierozwiązanym problemem zadłużenia szpitali i dymisją wiceminister zdrowia Katarzyny Kęckiej."
-    },
-    {
-      "title": "Renifery wciągnięte w rosyjską propagandę. Kreml znalazł kolejny sposób na atak na Zachód",
-      "url": "https://www.bankier.pl/wiadomosc/renifery-wciagniete-w-rosyjska-propagande-kreml-znalazl-kolejny-sposob-na-atak-na-zachod-9244970.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
-      "date": "2027-01-01T16:00:00Z",
-      "source": "Bankier.pl",
-      "confirmed_by": 1,
-      "summary": "Wędrówki reniferów przez granice Norwegii i Finlandii z Rosją są od lat przedmiotem sporów między tymi państwami, wykorzystywanych również przez rosyjską propagandę. Zdaniem politologa prof. Romana Baeckera sprawa reniferów „odbija jak w soczewce” sposób traktowania Zachodu przez rosyjskich urzędników."
-    },
-    {
-      "title": "Opcja OW20M274225 - Analiza techniczna - StockWatch.pl",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE8wWU9MY1RmNWlNUEt6ZzZaT2Yzb25wczV2QUVva0h4Q0l6WTRfYmQzZ0d1X0drWTlDOTFzM1ZNNlVXQld3WTE5bnlER21ocTF5QTJVZkRpNW94eTJFODFzUW9HckhKZ0hsNExGWlluNVFNTEdIS2FocTZHYw?oc=5",
-      "date": "2027-01-01T14:52:48Z",
-      "source": "StockWatch.pl",
-      "confirmed_by": 1,
-      "summary": "Opcja OW20M274225 - Analiza techniczna StockWatch.pl."
-    },
-    {
       "title": "Nowości dla firm. Oto co się zmienia w 2027 roku",
       "url": "https://www.money.pl/biznes/malgorzata-samborska/nowosci-dla-firm-oto-co-sie-zmienia-w-2027-roku-7367914988157344a.html",
       "date": "2027-01-01T13:52:02Z",
@@ -1916,12 +1908,20 @@
       "summary": "Gospodarka Forsal.pl."
     },
     {
-      "title": "Certyfikat RBITSBME28 - Analiza techniczna - StockWatch.pl",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOS1lkVFVWbWpoUklta3dzdUVENm9RUW84dE5WUmMzM3BJcVgwMVQ3M19tS19xUmh1SXB0M1NDV0ZuYTE2ekZ2OEFoYUtiQ2J4YUJFY2p0Y053SGhhUkMwd09OZDI4bG9xMkFHeW0zS0R6M0hRVmtOemNhR0ZnQ1pjNw?oc=5",
-      "date": "2027-01-01T12:23:44Z",
+      "title": "Biznes, Gospodarka, Świat - Forsal.pl",
+      "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTFBXYjNycTh6WGlxU3NIcG5Wei1GUHFJZ0NNbGFpQm55M1p6ODByUENLX0poMXNTRnB0bjMxM1lERGc?oc=5",
+      "date": "2027-01-01T10:25:04Z",
+      "source": "Forsal.pl",
+      "confirmed_by": 1,
+      "summary": "Biznes, Gospodarka, Świat Forsal.pl."
+    },
+    {
+      "title": "Certyfikat INTSALE04029 - Analiza techniczna - StockWatch.pl",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPQzhxU1J4VnVqdUlncU5GTXN1NG1CWi16RTcwLWdiU3dNQjZyUVdkVUdNUGVVbjA3SHp0M3lIeEFQV05BbG90dlpvbVBRb1lublJGZlExZzE2eVY5Rmk5X0JxQXlncG5vY0t3OFNxdXE0TFpCMHdPX0cwQWwza0g4SXh6cw?oc=5",
+      "date": "2027-01-01T10:24:14Z",
       "source": "StockWatch.pl",
       "confirmed_by": 1,
-      "summary": "Certyfikat RBITSBME28 - Analiza techniczna StockWatch.pl."
+      "summary": "Certyfikat INTSALE04029 - Analiza techniczna StockWatch.pl."
     },
     {
       "title": "Zakłady bukmacherskie w sieci są zagrożeniem dla bezpieczeństwa państw. Wywiady osi zła całodobowo monitorują internet. A urzędnicy i wojskowi, co raz częściej obstawiając wykorzystują posiadane tajne informacje - Forsal.pl",
@@ -1940,28 +1940,20 @@
       "summary": "Biznes, Gospodarka, Świat Forsal.pl."
     },
     {
+      "title": "Wiadomości o spółce: Best Fashion Media SA - StockWatch.pl",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE55bTFnUGVkbGZUUnZJRTNzcTNBMHpIb1BjQ2NPVC14bHlxX2N3c3E5UjR5LVNxOFZZYjNucGZkazZlSUZfcDBzYkl5YXpzU19uX2tPRzE0MA?oc=5",
+      "date": "2027-01-01T09:28:26Z",
+      "source": "StockWatch.pl",
+      "confirmed_by": 1,
+      "summary": "Wiadomości o spółce: Best Fashion Media SA StockWatch.pl."
+    },
+    {
       "title": "Krótki blog poświęcony IKE/IKZE - StockWatch.pl",
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNbEZrTkt2bEJvUFRoemVTQWtFNW5RbkZQZmhCVUJ1RTc0Sl9BdnZrMUE0Q3ZSYnFMeGFxc09mZVp1bjJva1c1WEhWeEZGd2lRMWlxVkpwdGtWVDZRRzNyT1pfM1VUVmdlYjJkUzlValg1dVIwWWp5eHlDVGNnSEEySU1tc2xtQ1lvNXBnX2x5TjdtQmc?oc=5",
       "date": "2027-01-01T09:27:12Z",
       "source": "StockWatch.pl",
       "confirmed_by": 1,
       "summary": "Krótki blog poświęcony IKE/IKZE StockWatch.pl."
-    },
-    {
-      "title": "Opcja OW20L274100 - Analiza techniczna - StockWatch.pl",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9qZHczVGZKS1I5QkJJbm5LdHAtVUI4dWZiRlFjclZ0LVVHZnJtREs3TFFyVnN3OE41bGFsdDlDSnpCUzRLc3hoQ0xwTkdsN2Z3QWoxemc1N2E3Y18yTy1EWjF4RTkxOVRZMEllWWt6REp0cl96ZGdJNWN3Yw?oc=5",
-      "date": "2027-01-01T09:25:53Z",
-      "source": "StockWatch.pl",
-      "confirmed_by": 1,
-      "summary": "Opcja OW20L274100 - Analiza techniczna StockWatch.pl."
-    },
-    {
-      "title": "Certyfikat INTSGLD03955 - Analiza techniczna - StockWatch.pl",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNend2T0xvRm1hcEZka2xWb19KMTJ4MDFLc3NyMmR5LTlCdzR6WWtfLWlSMXZ2Z19QUThDU29nSVhfU1I2aVBTelQwOEhPeFh1djBqWExqOWNoQ2JROU91S0JkTXU4VlEzQnh6bUJPaXVUbjZRbUx5akRyVlVWamJKSVZEUQ?oc=5",
-      "date": "2027-01-01T09:01:49Z",
-      "source": "StockWatch.pl",
-      "confirmed_by": 1,
-      "summary": "Certyfikat INTSGLD03955 - Analiza techniczna StockWatch.pl."
     },
     {
       "title": "Ważna zmiana od 1 stycznia dla ogrzewających gazem. Jest podpis prezydenta - Forsal.pl",
@@ -1988,12 +1980,20 @@
       "summary": "Zniesienie dnia wolnego 6 stycznia (Święto Trzech Króli) mogłoby pozytywnie wpłynąć na sytuację gospodarczą kraju? Senat podjął jednogłośną decyzję Forsal.pl."
     },
     {
-      "title": "Gospodarka - Forsal.pl",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFA1YWItWVNHREJLT2EtalNrRkJ6RWNUVWhrTk81dEhmVTlnbXA2NElKTE5HRk9TTU1xTVBEdjNoWEIzR0hOX3p1c256a2NoWVVicXZV?oc=5",
-      "date": "2027-01-01T08:17:26Z",
-      "source": "Forsal.pl",
+      "title": "Komunikat ESPI Wildlands Interactive Spółka Akcyjna (wildint): Popremierowy raport sprzedażowy gry Ultimate Hunting w formule Early Access na PC Steam - StockWatch.pl",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNMXpZX2VBbnpLNzlSV3J5RzZwc0I2YmpUb2lHM18tTHd2X2Z3S043YmpBR01SZHpNeFp6UDNVSlYwUlJlTGZ2OUhiN3U1VlAwemRuOVI2cEhLeDhsVnJrMGg3ZEtReDc3N1hGMlR2azluR0U2TVVTODRPdUM0eFhrR2NWbDVuY2NqZEl2YllOQzZEVVAtNXR6R2tYTFNJMDZQbFdZZWFLMEVfaFlSSTVjOThJdVlrNWc0VWgwSDllZDN5bTA1VTVuaVk3emxMdzZ1cHByNDF3?oc=5",
+      "date": "2027-01-01T08:07:11Z",
+      "source": "StockWatch.pl",
       "confirmed_by": 1,
-      "summary": "Gospodarka Forsal.pl."
+      "summary": "Komunikat ESPI Wildlands Interactive Spółka Akcyjna (wildint): Popremierowy raport sprzedażowy gry Ultimate Hunting w formule Early Access na PC Steam StockWatch.pl."
+    },
+    {
+      "title": "Opcja OW20A274075 - Analiza techniczna - StockWatch.pl",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBvVW9FV1JBd0NXYVhiVmgzeEhkcHR2cWw1MGpZWlF2WUtyem9LTEpzSzlDOHZvZnQ0Z0o5MWtNZDJ2bG9WM2tSTnRtRjU4WDcwcGF4Qk9jQmE3ZlZLTk1iS1A2N2JhaFM4NXN0WVJ5TkZla1dBTXNoLTFuUQ?oc=5",
+      "date": "2027-01-01T06:54:07Z",
+      "source": "StockWatch.pl",
+      "confirmed_by": 1,
+      "summary": "Opcja OW20A274075 - Analiza techniczna StockWatch.pl."
     },
     {
       "title": "Mikroświaty Europy. Dlaczego najmniejsze kierunki oferują największą różnorodność doświadczeń? - Forbes",
@@ -2044,12 +2044,12 @@
       "summary": "\"Moja siostra nie żyje. Zapiła się na śmierć\". Modelka szczerze o rodzinnej traumie Forbes."
     },
     {
-      "title": "Opcja OW20M273650 - Analiza techniczna - StockWatch.pl",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5lR0k0T1k0RnNxS2dKZmJHcVotb3Y5ZjgtOEUyMld0OS1PdnlUdnNtN0RYRTF1Y0UxOWpDeDd3cXRNVjAzSXFVWWJMUFNfdUcwb00yZ1EwNlpHQ1llakp5a0VHMVBHTjBDdE5iMDFLbWtyNy1jTHNiSHdaYw?oc=5",
-      "date": "2027-01-01T04:24:38Z",
+      "title": "Certyfikat RBITLALE30 - Analiza techniczna - StockWatch.pl",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPNl9tVUV5WUtjNENxZ3h0eUJDX0dSN3RSc2xsbW0zNW9DYmpaSFI5SGR5UG1FOFF3YWxTZTFkYzJZODZ2YmExbzQ0ektBUlU5Wkt6OGNGTXFoNDNQYUl1cWlhWHRNa2dUYzFfSHNpdmFTbV85R0NXd3BRbnpuQUtpZQ?oc=5",
+      "date": "2027-01-01T05:24:54Z",
       "source": "StockWatch.pl",
       "confirmed_by": 1,
-      "summary": "Opcja OW20M273650 - Analiza techniczna StockWatch.pl."
+      "summary": "Certyfikat RBITLALE30 - Analiza techniczna StockWatch.pl."
     },
     {
       "title": "Słynna polska marka MISBHV w dołku. Tak nowa właścicielka chce ją ratować - Forbes",
@@ -2365,12 +2365,12 @@
       "instrument": "np. ETF iShares Global Aerospace & Defense (ITA)"
     },
     {
-      "sector": "Sektor energetyczny/surowcowy",
-      "instrument": "np. ETF Energy Select Sector (XLE)"
-    },
-    {
       "sector": "Złoto i obligacje skarbowe",
       "instrument": "np. ETF na złoto (GLD) lub obligacje skarbowe"
+    },
+    {
+      "sector": "Sektor cyberbezpieczeństwa",
+      "instrument": "np. ETF Global X Cybersecurity (BUG)"
     }
   ],
   "sp500_trend": {
