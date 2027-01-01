@@ -1,5 +1,5 @@
 {
-  "last_updated": "2027-01-01T13:01:56Z",
+  "last_updated": "2027-01-01T13:07:06Z",
   "poland": [
     {
       "title": "Od 2027 r. rośnie nie tylko pensja minimalna. Sprawdź, co się zmieni dla pracowników",
@@ -1008,6 +1008,14 @@
   ],
   "technology": [
     {
+      "title": "Strange prehistoric squid was the chunkiest of its kind",
+      "url": "https://arstechnica.com/science/2027/01/strange-prehistoric-squid-was-the-chonkiest-of-its-kind/",
+      "date": "2027-01-01T13:00:00Z",
+      "source": "Ars Technica",
+      "confirmed_by": 1,
+      "summary": "A \"relict branch\" of the squid family tree bulked up in a new environment."
+    },
+    {
       "title": "Tell HN: You can't ever change your Anthropic email",
       "url": "https://news.ycombinator.com/item?id=51145835",
       "date": "2027-01-01T12:02:37Z",
@@ -1280,14 +1288,6 @@
       "summary": "@anthropicai: Anthropic's Rahul Patil apologizes for &ldquo;two privacy incidents&rdquo; and lists privacy measures, including audits of vendors and Anthropic's data collection practices &mdash; Hi, I am Rahul Patil and I lead engineering here at Anthropic. I've been going deep with the team on all the questions around user privacy and our anti-fraud systems the past few days. It's been a tough process, and we've found some mistakes."
     },
     {
-      "title": "Keeping SSH keys off my laptop",
-      "url": "https://gavin.carothers.name/2026/12/31/keeping-ssh-keys-off-my-laptop/",
-      "date": "2027-01-01T01:13:03Z",
-      "source": "Hacker News",
-      "confirmed_by": 1,
-      "summary": "Article URL: https://gavin.carothers.name/2026/12/31/keeping-ssh-keys-off-my-laptop/ Comments URL: https://news.ycombinator.com/item?id=51141224 Points: 152 # Comments: 63."
-    },
-    {
       "title": "Test Lenovo IdeaPad Slim 5 Ultra. Ponad 32 godziny pracy na jednym ładowaniu",
       "url": "https://www.instalki.pl/testy/hardware/test-lenovo-ideapad-slim-5-ultra-ponad-32-godziny-pracy-na-jednym-ladowaniu/",
       "date": "2026-12-31T17:05:51Z",
@@ -1450,14 +1450,6 @@
       "summary": "Mnożenie przepisów nie zwiększa ochrony danych w praktyce – stwierdziła Joanna Karczewska w rozmowie z CyberDefence24. Podsumowując rok pod kątem prywatności, jako największy sukces ekspertka określiła pracę tysięcy osób odpowiedzialnych za ochronę danych w internecie. Pozytywnie oceniła również rosnące wymogi obywateli co do egzekwowania prawa."
     },
     {
-      "title": "The rise of the alt AI accelerators",
-      "url": "https://www.theregister.com/hpc/2027/01/01/the-rise-of-the-alt-ai-accelerators/5313280",
-      "date": "2027-01-01T09:14:00Z",
-      "source": "The Register",
-      "confirmed_by": 1,
-      "summary": "Nothing like a GPU shortage to focus minds and open pockets."
-    },
-    {
       "title": "Cyberatak na francuską agencję rządową. Możliwy wyciek danych",
       "url": "https://cyberdefence24.pl/cyberbezpieczenstwo/cyberataki/cyberatak-na-francuska-agencje-rzadowa-mozliwy-wyciek-danych",
       "date": "2027-01-01T09:04:02Z",
@@ -1522,14 +1514,6 @@
       "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that threat actors are actively exploiting a newly patched security flaw in the HaloPSA platform. The agency, on Thursday, added CVE-2026-160777 (CVSS v4 score: 9.3), referred to as Halo2Shell, to its Known Exploited Vulnerabilities (KEV) catalog, requiring federal agencies to apply the fixes by January 3, 2027."
     },
     {
-      "title": "Linux Mint and Deepin both turn 27 amid distro release flurry",
-      "url": "https://www.theregister.com/os-platforms/2027/01/01/linux-mint-and-deepin-both-turn-27-amid-distro-release-flurry/5318731",
-      "date": "2027-01-01T03:55:00Z",
-      "source": "The Register",
-      "confirmed_by": 1,
-      "summary": "Plus other end-of-year releases from EndeavourOS, Kali Linux, Salix, Zorin OS, and more."
-    },
-    {
       "title": "ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories",
       "url": "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html",
       "date": "2027-01-01T02:03:26Z",
@@ -1538,36 +1522,12 @@
       "summary": "Some of the software showing up in this week's crime reports is stuff you'd happily pay for. Remote support tools, for one. The people using them to break into networks have little reason to build their own."
     },
     {
-      "title": "No needle needed! Play your records with an iPhone camera and GPT instead",
-      "url": "https://www.theregister.com/offbeat/2026/12/31/no-needle-needed-play-your-records-with-an-iphone-camera-and-gpt-instead/5318770",
-      "date": "2026-12-31T19:42:50Z",
-      "source": "The Register",
-      "confirmed_by": 1,
-      "summary": "Does vinyl still sound better when the music comes from pixels?"
-    },
-    {
-      "title": "NSA names the crypto algos AI has weakened, ruins NYE plans everywhere",
-      "url": "https://www.theregister.com/security/2026/12/31/nsa-names-the-crypto-algos-ai-has-weakened-ruins-nye-plans-everywhere/5318764",
-      "date": "2026-12-31T17:17:01Z",
-      "source": "The Register",
-      "confirmed_by": 1,
-      "summary": "Sorry, security teams: You've got a lot of work to do."
-    },
-    {
       "title": "Wybory, rosyjska propaganda i AI. Nadchodzi trudny rok w walce z dezinformacją",
       "url": "https://cyberdefence24.pl/cyberbezpieczenstwo/dezinformacja/wybory-rosyjska-propaganda-i-ai-nadchodzi-trudny-rok-w-walce-z-dezinformacja",
       "date": "2026-12-31T17:02:00Z",
       "source": "CyberDefence24",
       "confirmed_by": 1,
       "summary": "2027 rok może okazać się jednym z największych testów odporności polskiego społeczeństwa na dezinformację. Wybory parlamentarne, rozwój sztucznej inteligencji oraz utrzymujące się zagrożenie ze strony Rosji stworzą warunki sprzyjające manipulowaniu opinią publiczną. Szczególnym wyzwaniem będzie rozpoznawanie coraz bardziej przekonujących fałszywych treści oraz przeciwdziałanie próbom manipulowania decyzjami wyborców."
-    },
-    {
-      "title": "ManxOS steps onto the stage to honor the Isle of Man",
-      "url": "https://www.theregister.com/os-platforms/2026/12/31/manxos-steps-onto-the-stage-to-honor-the-isle-of-man/5318738",
-      "date": "2026-12-31T16:30:00Z",
-      "source": "The Register",
-      "confirmed_by": 1,
-      "summary": "Whole new digital sovereignty-focused remix of Kubuntu with added AI."
     },
     {
       "title": "Służby zwlekały z pomocą po cyberataku w Krakowie? NASK i CBZC zaprzeczają",
@@ -1594,44 +1554,12 @@
       "summary": "Sztuczna inteligencja przyspieszy wykrywanie i wykorzystywanie podatności w oprogramowaniu, a cyberprzestępcy coraz częściej będą koncentrować się na wywoływaniu błędów u osób odpowiedzialnych za bezpieczeństwo organizacji. Dodatkowym wyzwaniem dla Polski będą wybory parlamentarne i związane z nimi ryzyko nasilenia działań dezinformacyjnych."
     },
     {
-      "title": "Ladybird browser flies onto Windows",
-      "url": "https://www.theregister.com/software/2026/12/31/ladybird-browser-flies-onto-windows/5318719",
-      "date": "2026-12-31T14:09:47Z",
-      "source": "The Register",
-      "confirmed_by": 1,
-      "summary": "Indie browser hits alpha status and is an alternative to the status quo."
-    },
-    {
-      "title": "Pushing 50, Voyager 1 returns to science operations",
-      "url": "https://www.theregister.com/science/2026/12/31/pushing-50-voyager-1-returns-to-science-operations/5318713",
-      "date": "2026-12-31T14:02:31Z",
-      "source": "The Register",
-      "confirmed_by": 1,
-      "summary": "Veteran probes get ready for a half century since launch."
-    },
-    {
-      "title": "Acorn A3000 finds new life in a modern desktop companion",
-      "url": "https://www.theregister.com/offbeat/2026/12/31/acorn-a3000-finds-new-life-in-a-modern-desktop-companion/5318707",
-      "date": "2026-12-31T13:44:59Z",
-      "source": "The Register",
-      "confirmed_by": 1,
-      "summary": "\"There's something rather satisfying about a modern Arm microcontroller emulating its 1980s ancestor.\"."
-    },
-    {
       "title": "Ważne zmiany dotyczące powerbanków w samolotach od 1 stycznia. Nowy limit",
       "url": "https://cyberdefence24.pl/technologie/wazne-zmiany-dotyczace-powerbankow-w-samolotach-od-1-stycznia-nowy-limit",
       "date": "2026-12-31T13:26:24Z",
       "source": "CyberDefence24",
       "confirmed_by": 1,
       "summary": "Od Nowego Roku pojawią się zmiany w przewozie powerbanków na pokładzie samolotu. Pasażerowie będą mogli przewozić maksymalnie dwa powerbanki, jednak ich pojemność będzie ograniczona do 100 Wh. Nowe zasady są efektem zmian w regulacjach wprowadzonych przez IATA."
-    },
-    {
-      "title": "Ruby 4.1.0 addresses the RAMpocalypse",
-      "url": "https://www.theregister.com/devops/2026/12/31/ruby-410-addresses-the-rampocalypse/5318658",
-      "date": "2026-12-31T12:30:00Z",
-      "source": "The Register",
-      "confirmed_by": 1,
-      "summary": "The latest release cuts memory usage by 16% on railsbench, adds per-Ractor garbage collection, readies ZJIT for production, and expands post-quantum crypto support."
     },
     {
       "title": "GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions",
@@ -1648,14 +1576,6 @@
       "source": "CyberDefence24",
       "confirmed_by": 1,
       "summary": "Minister infrastruktury Dariusz Klimczak ogłosił osiągnięcie zdolności operacyjnej przez CSIRT Infrastruktura. Zespół Reagowania na Incydenty Bezpieczeństwa Komputerowego odpowiada za trzy sektory: transport, wodę pitną oraz odprowadzanie ścieków."
-    },
-    {
-      "title": "Microsoft Windows woefully behind the times at keeping time",
-      "url": "https://www.theregister.com/offbeat/2026/12/31/microsoft-windows-woefully-behind-the-times-at-keeping-time/5313847",
-      "date": "2026-12-31T11:33:00Z",
-      "source": "The Register",
-      "confirmed_by": 1,
-      "summary": "Microsoft serves single-source timekeeping to over a billion devices like it was 1992."
     },
     {
       "title": "Migracja do kryptografii postkwantowej musi przyspieszyć. Agencje alarmują",
@@ -1682,14 +1602,6 @@
       "summary": "W wyniku cyberataku na platformę randkową dla dorosłych mogło dojść do wycieku wrażliwych danych na temat użytkowników. Mowa o np. orientacji seksualnej oraz hasłach."
     },
     {
-      "title": "Airbus wings it to French cloud, but leaves plenty of baggage at AWS",
-      "url": "https://www.theregister.com/paas-and-iaas/2026/12/31/airbus-wings-it-to-french-cloud-but-leaves-plenty-of-baggage-at-aws/5316442",
-      "date": "2026-12-31T09:15:00Z",
-      "source": "The Register",
-      "confirmed_by": 1,
-      "summary": "Planemaker lays groundwork to shift sensitive workloads off US provider by end of 2028."
-    },
-    {
       "title": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft",
       "url": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
       "date": "2026-12-31T08:51:31Z",
@@ -1714,12 +1626,12 @@
       "summary": "Google has announced that it's upgrading Android's network stack to be quantum-resistant to combat the threat posed by the advent of a future quantum computer. To that end, the tech giant said it's rolling out hybrid post-quantum key exchange X25519MLKEM768, which pairs classical X25519 with NIST's ML-KEM-768, as the preferred TLS 1.3 key exchange mechanism on supported Android 12 and higher."
     },
     {
-      "title": "Phishers created fake video conference to fool CEO into giving up his password",
-      "url": "https://www.theregister.com/security/2026/12/31/phishers-created-fake-video-conference-to-fool-ceo-into-giving-up-his-password/5318643",
-      "date": "2026-12-31T08:30:00Z",
-      "source": "The Register",
+      "title": "Dezinformacja w 2026 roku: podzielić społeczeństwo, zdestabilizować kraj",
+      "url": "https://cyberdefence24.pl/cyberbezpieczenstwo/dezinformacja/dezinformacja-w-2026-roku-podzielic-spoleczenstwo-zdestabilizowac-kraj",
+      "date": "2026-12-31T08:08:46Z",
+      "source": "CyberDefence24",
       "confirmed_by": 1,
-      "summary": "Be wary when someone asks you to download an update over Telegram."
+      "summary": "Dezinformacja nie tylko ma wprowadzać w błąd, ale też ma osłabiać zaufanie do państwa, instytucji publicznych oraz pogłębiać podziały społeczne – stwierdziło Centrum Walki z Dezinformacją. W podsumowaniu roku 2026 organ wskazał, że autorzy przekazów uczynili ze sztucznej inteligencji, strachu i niepewności podstawowe narzędzia mających wpływ na skalę fałszywych narracji."
     },
     {
       "title": "NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries",
@@ -1738,20 +1650,20 @@
       "summary": "Attackers took over the work accounts of two Zoho employees through social engineering and used one of the accounts to \"copy information from the system where we keep our customer records,\" the business software maker said this week. No login credentials, including passwords and tokens, no payment card or bank account numbers, and none of the business data customers store in its applications."
     },
     {
+      "title": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure",
+      "url": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html",
+      "date": "2026-12-31T01:14:13Z",
+      "source": "The Hacker News",
+      "confirmed_by": 1,
+      "summary": "An artificial intelligence (AI)-assisted operation has abused the anonymous ticket-creation functionality on HaloPSA 24 days before details of Halo2Shell became public. The activity involved Numa, an AI agent harness that's assessed to be used by a Russian-speaking operator to break into websites. It was observed on December 3, 2026, between 6:59 to 7:31 p.m."
+    },
+    {
       "title": "&#x26a0;&#xfe0f; Uwaga na fałszywe wiadomości w sprawie rezerwacji noclegów!",
       "url": "https://niebezpiecznik.pl/post/%e2%9a%a0%ef%b8%8f-uwaga-na-falszywe-wiadomosci-w-sprawie-rezerwacji-noclegow/",
       "date": "2026-12-30T20:29:22Z",
       "source": "Niebezpiecznik",
       "confirmed_by": 1,
       "summary": "Otrzymujemy informacje o masowej akcji wysyłek fałszywych wiadomości, które dotyczą Waszych faktycznych (!) przyszłych rezerwacji noclegów zarówno w Polsce jak i zagranicą. Oszuści cytują w nich poprawne dane osobowe, poprawne nazwy obiektów, poprawne daty noclegów i poprawne numery rezerwacji, a następnie &#8212; pod różnymi pretekstami &#8212; proszą o dodatkowe potwierdzenie noclegu strasząc unieważnieniem rezerwacji i [&#8230;]."
-    },
-    {
-      "title": "Bringing old OSes back to life on modern hardware",
-      "url": "https://www.theregister.com/on-prem/2026/12/30/bringing-old-oses-back-to-life-on-modern-hardware/5318633",
-      "date": "2026-12-30T20:01:59Z",
-      "source": "The Register",
-      "confirmed_by": 1,
-      "summary": "Mac OS 9 in the browser or Windows 98 on Apple silicon or Linux – why not?"
     },
     {
       "title": "Wyciek danych użytkowników parkingów w Wieluniu",
@@ -1884,14 +1796,6 @@
       "summary": "W 2026 r. odnotowano rekordy zapotrzebowania na moc, do sieci dołączyły się pierwsze morskie turbiny wiatrowe - powiedział PAP wiceprezes Polskich Sieci Elektroenergetycznych Konrad Purchała. W 2027 r."
     },
     {
-      "title": "Gospodarka - Forsal.pl",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1GaTl3WlRFSDdneUVtSkk5TGRyWjNLMG12V2hHV1ZYeTBsLXAzUGc5N3NTSU1oMG5KTlJtQWFJcVBoWlhiQjJJVm50V1FsVy1OcHJvQjdaSnEtcmM1blhBYkdoYWdzV1FERkE?oc=5",
-      "date": "2027-01-01T08:57:57Z",
-      "source": "Forsal.pl",
-      "confirmed_by": 1,
-      "summary": "Gospodarka Forsal.pl."
-    },
-    {
       "title": "Ważna zmiana od 1 stycznia dla ogrzewających gazem. Jest podpis prezydenta - Forsal.pl",
       "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOSFJvdE95enl1TnF6ZUN5N1hVVk4wY0g0aWJWMVdNczluN0xVcEdXZ1pTeklSLWQwYW03VXVYTnFBZEw3VW5waWEwb25fSVo0dnp6WGRxS04tbThPRGdNZHdFTnc0VmgwOHFrUnFtMk1yTVd1XzR2TkdzMkRSUGN5aHBySDRhRnItOXZRNnpOdlNHenBSX1QyZzB3SFh0bmVhOFBXZjlmYTQ3Um9OajRlbkxuZXJLdUdoZTRQQlJpSVF3akxWWndRMzNjVjJZdUd2alNn?oc=5",
       "date": "2027-01-01T08:49:59Z",
@@ -1922,6 +1826,14 @@
       "source": "Forsal.pl",
       "confirmed_by": 1,
       "summary": "Zniesienie dnia wolnego 6 stycznia (Święto Trzech Króli) mogłoby pozytywnie wpłynąć na sytuację gospodarczą kraju? Senat podjął jednogłośną decyzję Forsal.pl."
+    },
+    {
+      "title": "Opcja OW20A274075 - Analiza techniczna - StockWatch.pl",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBvVW9FV1JBd0NXYVhiVmgzeEhkcHR2cWw1MGpZWlF2WUtyem9LTEpzSzlDOHZvZnQ0Z0o5MWtNZDJ2bG9WM2tSTnRtRjU4WDcwcGF4Qk9jQmE3ZlZLTk1iS1A2N2JhaFM4NXN0WVJ5TkZla1dBTXNoLTFuUQ?oc=5",
+      "date": "2027-01-01T06:54:07Z",
+      "source": "StockWatch.pl",
+      "confirmed_by": 1,
+      "summary": "Opcja OW20A274075 - Analiza techniczna StockWatch.pl."
     },
     {
       "title": "Polska pracuje nad potężną bronią dla wojska. Ma zwalczać roje dronów - Forsal.pl",
@@ -1988,6 +1900,14 @@
       "summary": "\"Moja siostra nie żyje. Zapiła się na śmierć\". Modelka szczerze o rodzinnej traumie Forbes."
     },
     {
+      "title": "Certyfikat RBITLALE30 - Analiza techniczna - StockWatch.pl",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPNl9tVUV5WUtjNENxZ3h0eUJDX0dSN3RSc2xsbW0zNW9DYmpaSFI5SGR5UG1FOFF3YWxTZTFkYzJZODZ2YmExbzQ0ektBUlU5Wkt6OGNGTXFoNDNQYUl1cWlhWHRNa2dUYzFfSHNpdmFTbV85R0NXd3BRbnpuQUtpZQ?oc=5",
+      "date": "2027-01-01T05:24:54Z",
+      "source": "StockWatch.pl",
+      "confirmed_by": 1,
+      "summary": "Certyfikat RBITLALE30 - Analiza techniczna StockWatch.pl."
+    },
+    {
       "title": "Analiza techniczna INGSDGP1129 INGBANK - BiznesRadar",
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1xdHg3aEFqRVdqckxYN0Rhcmk0bmpsdkhpSzZiQVN4ek5CQUtETDFEbHI3WG9UdWVTRnFNZG83YWNybERuRERRSzM0SWFWZ01DbC1uMjNUYzJpaGpsZEFxM3dXbHdIejhJVTQzRWs3dkVzVVNEcFE?oc=5",
       "date": "2027-01-01T05:03:54Z",
@@ -1996,12 +1916,12 @@
       "summary": "Analiza techniczna INGSDGP1129 INGBANK BiznesRadar."
     },
     {
-      "title": "Opcja OW20M273650 - Analiza techniczna - StockWatch.pl",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5lR0k0T1k0RnNxS2dKZmJHcVotb3Y5ZjgtOEUyMld0OS1PdnlUdnNtN0RYRTF1Y0UxOWpDeDd3cXRNVjAzSXFVWWJMUFNfdUcwb00yZ1EwNlpHQ1llakp5a0VHMVBHTjBDdE5iMDFLbWtyNy1jTHNiSHdaYw?oc=5",
-      "date": "2027-01-01T04:24:38Z",
-      "source": "StockWatch.pl",
+      "title": "Ukraina chce pozbawić Rosję Krymu. Dowódca ujawnia plan na 2027 rok - Forsal.pl",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOb3VPaVVoOFJvUHo4MHFTQzZ4T0hoOFhGWEpzakdpQnozOHVra1JPdHB5ZndMbjQ2U054QzVGY2dFSXptcVZDLXBlNXF5NkdnSjl1Mko1c2VCdHR5aG9DdnFoNmZhMHZiQjI0a0NKMnhYeWJUN2djWXlYM0l6c2tVUVZyNGxvTVhaSTJNUms2bTk2MEVyV3JYZXNxRGRfOGhpc3lCV3N6RU9melAwY3FMaEJVM1pidkdPakU1VUdzZU9VVXg2ZDIw?oc=5",
+      "date": "2027-01-01T04:55:30Z",
+      "source": "Forsal.pl",
       "confirmed_by": 1,
-      "summary": "Opcja OW20M273650 - Analiza techniczna StockWatch.pl."
+      "summary": "Ukraina chce pozbawić Rosję Krymu. Dowódca ujawnia plan na 2027 rok Forsal.pl."
     },
     {
       "title": "Słynna polska marka MISBHV w dołku. Tak nowa właścicielka chce ją ratować - Forbes",
@@ -2012,12 +1932,12 @@
       "summary": "Słynna polska marka MISBHV w dołku. Tak nowa właścicielka chce ją ratować Forbes."
     },
     {
-      "title": "Certyfikat RBIFS9OIL11 - Analiza techniczna - StockWatch.pl",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNNkNMN1FfcTViVkxXZjcwRG9jOENhWl9FRGM5T2VWTC1acHlvbDVwNzNsaml0OXZFQkRrT2JyM3ViN0hib2tvTG1PeV9iaUJMdFJRT2tlY0pkWXNMYVlBYzZaX1U0YklkZ1hMNGg4QUJINFNqWWRlWDhiVnRiT0ZKSkFn?oc=5",
-      "date": "2026-12-31T22:23:10Z",
-      "source": "StockWatch.pl",
+      "title": "Stopa zwrotu American Electric Power Company, Inc. (AEP.US) - BiznesRadar",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE96cExLZmlxNDFOQmNKNzRPZ1I2eWcyOW9HMlhBN2hHajAxVzJ4djdabWFUbnNnTUJhQjhWcUROaGU0VGlxQjlCZFhPcEtVd2w1UEppdzAwOVZrX0tW?oc=5",
+      "date": "2026-12-31T21:00:00Z",
+      "source": "Biznesradar",
       "confirmed_by": 1,
-      "summary": "Certyfikat RBIFS9OIL11 - Analiza techniczna StockWatch.pl."
+      "summary": "Stopa zwrotu American Electric Power Company, Inc. (AEP.US) BiznesRadar."
     },
     {
       "title": "Polacy chcą wydawać mniej. Z odkładaniem pieniędzy jest jednak pewien problem",
@@ -2108,6 +2028,14 @@
       "summary": "CLOUD TECHNOLOGIES SA (27/2026) Szacunkowa miesięczna dynamika sprzedaży danych do kluczowych klientów za październik 2026 roku BiznesRadar."
     },
     {
+      "title": "Wiadomości RBIWP0627PKO RAIFFEISEN BANK INTERNATIONAL - BiznesRadar",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA0X2s1WGYzNldCcHlKTnRTbnhGd0ZGSzIxVHdyZG84dnhJc1EwM3pUMXlEYXlndEE2OU5BOVh2TkNVV0tCUmlYSlFSeEdYQ2pNaEVkRC1SY0Z4QjQ4VGo4?oc=5",
+      "date": "2026-12-31T14:32:38Z",
+      "source": "Biznesradar",
+      "confirmed_by": 1,
+      "summary": "Wiadomości RBIWP0627PKO RAIFFEISEN BANK INTERNATIONAL BiznesRadar."
+    },
+    {
       "title": "Peptydy do lamusa? Te trendy w longevity będą dominować w 2027 r. - Forbes",
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOeEUzbFdzdjkwNGJtWGNHYk9pbzQ1T051QVR0SVUwQzV5dFdPVWM0dEdMT0lCRDdoY0JYRHRKcWw1TUlpRl9lZEMyOTNvNnFNMUswU1BFdXBoTEJOMmhGa1d3NjMyVlhNRHhZbDNzVDRHUTdBaFdhYjhGdTJ1SlExSVY3UUR6V1hPaVhiYU1tS2pYak93dl9Ybg?oc=5",
       "date": "2026-12-31T13:32:29Z",
@@ -2140,28 +2068,12 @@
       "summary": "W poszukiwaniu sygnałów - 31 grudnia 2026 Ewa czw., 31.12.2026 Wstęp Indeksy GPW - podsumowanie roku, Kącik życzeń W poszukiwaniu sygnałów - 31 grudnia 2026 Ewa."
     },
     {
-      "title": "Analiza techniczna INTLMCR05802 INGBANK - BiznesRadar",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5WaFZ3VjhkUUloU2RZSjFSbkxpSURCa2RPTGV5UUU2QWdSaFJzS3hEd0xUNkk4NXdVVHV1azhvblJoNlFvcm94Smw0Z3VlUWJqcFd0Wk51RWhrVFFDeFUxbU1IYWFJenkxcWFjSFM0V3NVRE5IYkZn?oc=5",
-      "date": "2026-12-31T04:05:30Z",
+      "title": "Wiadomości INTLNVD05752 INGBANK - BiznesRadar",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5pdlNhUmszcnhoaElZSHVqSUNKRU1BZW10RlhCT2MtdFdBYU1sOTFGcXlYYkNneTVDcmZWQ283R2p4cTV5azV1N05oUjFNaHlsb09idGVEVF84NUwtWmNZ?oc=5",
+      "date": "2026-12-31T02:44:57Z",
       "source": "Biznesradar",
       "confirmed_by": 1,
-      "summary": "Analiza techniczna INTLMCR05802 INGBANK BiznesRadar."
-    },
-    {
-      "title": "Wiadomości OW20A273825 GPW - ORGANIZATOR OBROTU - BiznesRadar",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBMaG5NSGM4aXlQREx5VHE2VUFBcTNiVldSRmtLcUFOelhSUnNDRW9IRUo4elFoWk5XbkZjMmxCQ3h0V3p2M3Q4dWQyWGdBaXBBUGxTNTdwY0xFNXc4bGc?oc=5",
-      "date": "2026-12-31T03:35:42Z",
-      "source": "Biznesradar",
-      "confirmed_by": 1,
-      "summary": "Wiadomości OW20A273825 GPW - ORGANIZATOR OBROTU BiznesRadar."
-    },
-    {
-      "title": "Analiza techniczna EBP1136-K ERSTE BANK POLSKA - BiznesRadar",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5WYkV1SWhFcVpvWC1zWFNuZUZDSnBfYWVEVzRiOXE0b1ljbFdUd0FwakszR3U1cm4tRnRSNWtLRFhvQllQT3cxT3p3SW04Y25IMUJOOVZXWVpQV3FONmp0bHdDLVVIeGtaOEUzNEFsYjZuNmM?oc=5",
-      "date": "2026-12-31T03:06:25Z",
-      "source": "Biznesradar",
-      "confirmed_by": 1,
-      "summary": "Analiza techniczna EBP1136-K ERSTE BANK POLSKA BiznesRadar."
+      "summary": "Wiadomości INTLNVD05752 INGBANK BiznesRadar."
     },
     {
       "title": "Polskę czekają rekordowe inwestycje infrastrukturalne. Warszawska giełda może na tym zyskać",
