@@ -1,6 +1,14 @@
 {
-  "last_updated": "2027-01-01T17:05:14Z",
+  "last_updated": "2027-01-01T17:05:56Z",
   "poland": [
+    {
+      "title": "Zamykanie świątyń i mniej mszy w parafiach. Abp Wojda o przyszłości Kościoła",
+      "url": "https://wiadomosci.gazeta.pl/polska/7,198072,33200826,zamykanie-swiatyn-i-mniej-mszy-w-parafiach-abp-wojda-o-przyszlosci.html?utm_source=RSS&utm_medium=RSS&utm_campaign=10199882",
+      "date": "2027-01-01T17:00:00Z",
+      "source": "Gazeta Wyborcza",
+      "confirmed_by": 1,
+      "summary": "Łączenie parafii, ograniczanie liczby mszy świętych, a nawet zamykanie świątyń w mniejszych miejscowościach - taki scenariusz dla Kościoła katolickiego w Polsce nakreślił przewodniczący Konferencji Episkopatu Polski abp Tadeusz Wojda."
+    },
     {
       "title": "Zawieszenie broni w Ukrainie nie wstrzymało walk. Zginęło sześcioro cywili",
       "url": "https://wiadomosci.gazeta.pl/swiat/7,198077,33200830,zawieszenie-broni-w-ukrainie-nie-wstrzymalo-walk-zginelo-szescioro.html?utm_source=RSS&utm_medium=RSS&utm_campaign=10199882",
@@ -272,14 +280,6 @@
       "source": "Polskie Radio 24",
       "confirmed_by": 1,
       "summary": "Ustawą z czasów Eisenhowera w prokubańskie organizacje. Nowe zarządzenie Trumpa Polskie Radio 24."
-    },
-    {
-      "title": "Silny wiatr, śnieg, a nawet zamiecie. IMGW wydał alerty",
-      "url": "https://wiadomosci.gazeta.pl/polska/7,198073,33200640,silny-wiatr-snieg-a-nawet-zamiecie-imgw-wydal-alerty.html?utm_source=RSS&utm_medium=RSS&utm_campaign=10199882",
-      "date": "2027-01-01T08:19:00Z",
-      "source": "Gazeta Wyborcza",
-      "confirmed_by": 1,
-      "summary": "Instytut Meteorologii i Gospodarki Wodnej wydał alerty I i II stopnia przed silnym wiatrem oraz I stopnia przed intensywnymi opadami śniegu w południowej części kraju."
     },
     {
       "title": "Tak bawiła się Polska w Sylwestra. W niektórych miastach zabrakło miejsc dla chętnych - Polskie Radio 24",
@@ -1008,6 +1008,22 @@
   ],
   "technology": [
     {
+      "title": "Bacterial debris can reset cells' internal clocks",
+      "url": "https://arstechnica.com/science/2027/01/bacterial-debris-can-reset-cells-internal-clocks/",
+      "date": "2027-01-01T17:01:02Z",
+      "source": "Ars Technica",
+      "confirmed_by": 1,
+      "summary": "Different cells respond differently, and we don't know what mediates the effect."
+    },
+    {
+      "title": "Statular (YC S23) Is Hiring a Founding Legal Engineer",
+      "url": "https://www.workatastartup.com/jobs/130666",
+      "date": "2027-01-01T17:00:54Z",
+      "source": "Hacker News",
+      "confirmed_by": 1,
+      "summary": "Article URL: https://www.workatastartup.com/jobs/130666 Comments URL: https://news.ycombinator.com/item?id=51148842 Points: 0 # Comments: 0."
+    },
+    {
       "title": "Kupili elektryki za 300 tys. zł. Zakaz jazdy przyszedł na telefon",
       "url": "https://www.instalki.pl/news/motoryzacja/alpine-a390-akcja-serwisowa-0fj2-ryzyko-pozaru/",
       "date": "2027-01-01T16:53:46Z",
@@ -1029,7 +1045,15 @@
       "date": "2027-01-01T16:32:13Z",
       "source": "Hacker News",
       "confirmed_by": 1,
-      "summary": "Article URL: https://shellzine.net/chongqing-on-cyberpunk-35mm/ Comments URL: https://news.ycombinator.com/item?id=51148479 Points: 10 # Comments: 0."
+      "summary": "Article URL: https://shellzine.net/chongqing-on-cyberpunk-35mm/ Comments URL: https://news.ycombinator.com/item?id=51148479 Points: 26 # Comments: 1."
+    },
+    {
+      "title": "Crusader Kings III and AI Use",
+      "url": "https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809/",
+      "date": "2027-01-01T16:24:32Z",
+      "source": "Hacker News",
+      "confirmed_by": 1,
+      "summary": "Article URL: https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809/ Comments URL: https://news.ycombinator.com/item?id=51148392 Points: 7 # Comments: 0."
     },
     {
       "title": "Meet the NSA's top secret hidden figures: the Queens of Code",
@@ -1061,7 +1085,7 @@
       "date": "2027-01-01T16:00:09Z",
       "source": "Hacker News",
       "confirmed_by": 1,
-      "summary": "Article URL: https://vitez.me/functor-applicative-monad Comments URL: https://news.ycombinator.com/item?id=51148099 Points: 17 # Comments: 5."
+      "summary": "Article URL: https://vitez.me/functor-applicative-monad Comments URL: https://news.ycombinator.com/item?id=51148099 Points: 27 # Comments: 11."
     },
     {
       "title": "Wystarczy wejść na zhakowaną stronę. Hakerzy na żywo budują atak na iPhone’y z iOS 27, który kradnie zalogowane sesje",
@@ -1085,7 +1109,7 @@
       "date": "2027-01-01T15:43:45Z",
       "source": "Hacker News",
       "confirmed_by": 1,
-      "summary": "Article URL: https://thrl.ing/ Comments URL: https://news.ycombinator.com/item?id=51147927 Points: 13 # Comments: 1."
+      "summary": "Article URL: https://thrl.ing/ Comments URL: https://news.ycombinator.com/item?id=51147927 Points: 16 # Comments: 1."
     },
     {
       "title": "What If the Bottleneck Is Software Demand, Not Supply?",
@@ -1093,7 +1117,7 @@
       "date": "2027-01-01T15:43:02Z",
       "source": "Hacker News",
       "confirmed_by": 1,
-      "summary": "Article URL: https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/ Comments URL: https://news.ycombinator.com/item?id=51147917 Points: 3 # Comments: 0."
+      "summary": "Article URL: https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/ Comments URL: https://news.ycombinator.com/item?id=51147917 Points: 25 # Comments: 4."
     },
     {
       "title": "The frustrations of Show HN in the AI age",
@@ -1101,7 +1125,7 @@
       "date": "2027-01-01T15:42:20Z",
       "source": "Hacker News",
       "confirmed_by": 1,
-      "summary": "Article URL: https://timjansen.id/p/feed/post/21 Comments URL: https://news.ycombinator.com/item?id=51147905 Points: 77 # Comments: 41."
+      "summary": "Article URL: https://timjansen.id/p/feed/post/21 Comments URL: https://news.ycombinator.com/item?id=51147905 Points: 99 # Comments: 55."
     },
     {
       "title": "WhatsApp nie musi czytać twoich wiadomości. Wie o tobie znacznie więcej",
@@ -1128,28 +1152,12 @@
       "summary": "Apple uśmierca ostatniego MacBooka Pro 15\". Trudno nie dostrzec ironii."
     },
     {
-      "title": "We exposed customer account details on December 30",
-      "url": "https://37signals.com/notice/2026-12-30/post-mortem",
-      "date": "2027-01-01T15:11:12Z",
-      "source": "Hacker News",
-      "confirmed_by": 1,
-      "summary": "Article URL: https://37signals.com/notice/2026-12-30/post-mortem Comments URL: https://news.ycombinator.com/item?id=51147603 Points: 54 # Comments: 18."
-    },
-    {
       "title": "Tesla w końcu pokazała nowego Optimusa. Roboty grają w piłkę i noszą kanapę, a firma zapewnia, że nikt nimi nie steruje",
       "url": "https://spidersweb.pl/2027/01/tesla-optimus-gen-3-gra-w-pilke.html",
       "date": "2027-01-01T15:10:00Z",
       "source": "Spider's Web",
       "confirmed_by": 1,
       "summary": "Tesla w końcu pokazała nowego Optimusa. Roboty grają w piłkę i noszą kanapę, a firma zapewnia, że nikt nimi nie steruje."
-    },
-    {
-      "title": "Public Domain Day 2027 in Literature",
-      "url": "https://standardebooks.org/blog/public-domain-day-2027",
-      "date": "2027-01-01T15:09:29Z",
-      "source": "Hacker News",
-      "confirmed_by": 1,
-      "summary": "Article URL: https://standardebooks.org/blog/public-domain-day-2027 Comments URL: https://news.ycombinator.com/item?id=51147592 Points: 51 # Comments: 9."
     },
     {
       "title": "Afera z ukrytym skanerem w Claudzie trafia do sądu. Użytkownicy pozywają Anthropic za sprawdzanie ich komputerów",
@@ -1270,14 +1278,6 @@
       "source": "Instalki.pl",
       "confirmed_by": 1,
       "summary": "Quizy różnego rodzaju od zawsze cieszą się sporą popularnością wśród graczy w różnym wieku. Nic dziwnego &#8211; to prosta i uniwersalna rozrywka intelektualna, która bawi i uczy. Udzielenie poprawnej odpowiedzi na pytanie daje też po prostu sporo satysfakcji."
-    },
-    {
-      "title": "Nowy rok, dwie darmowe gry. Zaoszczędzicie nawet 160 zł",
-      "url": "https://www.instalki.pl/news/gry/darmowe-gry-payday-3-annas-quest/",
-      "date": "2027-01-01T09:26:36Z",
-      "source": "Instalki.pl",
-      "confirmed_by": 1,
-      "summary": "PAYDAY 3 na Epic Games Store i Anna’s Quest na GOG za darmo. Sprawdź, do kiedy można odebrać obie gry i dodać je do biblioteki. Artykuł Nowy rok, dwie darmowe gry."
     },
     {
       "title": "Trump straszy III wojną światową wywołaną z powodu chipów. Po czym robi krok w jej kierunku",
@@ -1901,8 +1901,16 @@
     },
     {
       "title": "Biznes, Gospodarka, Świat - Forsal.pl",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1FR2JNejFJODhWVmJQUUxudGdoRlVreHNlNEJRbXlLNmkyVllPSFE5ZFJxNUkwQnJjS3JsRlMxMmRyVTJqaUJOd2dhcHZGaXRobUtZVklFbmw0MERISnNGQTh2aw?oc=5",
-      "date": "2027-01-01T11:38:44Z",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE8yWGM2N2Z6VG8tTHRMcEhrRUEwVjZuX3EyaXNRM1MzNGVFUTdLb2JKaU9GaEtCV3lLMTAzRWJQMmtldnZmOGhRZzQ5b1hGX3BQ?oc=5",
+      "date": "2027-01-01T11:56:00Z",
+      "source": "Forsal.pl",
+      "confirmed_by": 1,
+      "summary": "Biznes, Gospodarka, Świat Forsal.pl."
+    },
+    {
+      "title": "Biznes, Gospodarka, Świat - Forsal.pl",
+      "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTFBXYjNycTh6WGlxU3NIcG5Wei1GUHFJZ0NNbGFpQm55M1p6ODByUENLX0poMXNTRnB0bjMxM1lERGc?oc=5",
+      "date": "2027-01-01T10:25:04Z",
       "source": "Forsal.pl",
       "confirmed_by": 1,
       "summary": "Biznes, Gospodarka, Świat Forsal.pl."
@@ -1954,14 +1962,6 @@
       "source": "Money.pl",
       "confirmed_by": 1,
       "summary": "Od stycznia banki rozliczają się według niższej stawki podatku dochodowego. W tym roku wynosi ona 26 proc., wobec 30 proc. w 2026 r."
-    },
-    {
-      "title": "Zniesienie dnia wolnego 6 stycznia (Święto Trzech Króli) mogłoby pozytywnie wpłynąć na sytuację gospodarczą kraju? Senat podjął jednogłośną decyzję - Forsal.pl",
-      "url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxOUEJraGtPdHRlWFhkNnM1QmVXT0tpOXR3OVQ2NTc2cG1JeUpyMHo4OEdaSWlOQmNuUDJscldYX2RFUndsOGhhM2ZtaHh6Yms4WnJubXN2SXNJQTlsS0dsREdBbUdSYkdMYnVDS3haa2hFaE01cFU4cGs1c0FhUkFMU19WcXVGMUgwZVpjUXg3Szgtd2ozZmlvMGlTT1VtcXV3cW1aNmEzcDhmdlVCMEJJZFRSM29aVnNMRzFIcHVHYmpsQkplaW1sZzFVWEVnQVNGUHhEQll3bWN3Q3ZJMWhqOU4yd3hZakFXQkN2RlAtR2ZIaldEYU9DZEx1U2E4cGs2S1F0RWRycGd5eF9HazFFWVprREdKWmYzeENSVkg0NGtnWl94QldzekdIS3FoWWJsOXc?oc=5",
-      "date": "2027-01-01T08:18:39Z",
-      "source": "Forsal.pl",
-      "confirmed_by": 1,
-      "summary": "Zniesienie dnia wolnego 6 stycznia (Święto Trzech Króli) mogłoby pozytywnie wpłynąć na sytuację gospodarczą kraju? Senat podjął jednogłośną decyzję Forsal.pl."
     },
     {
       "title": "Mikroświaty Europy. Dlaczego najmniejsze kierunki oferują największą różnorodność doświadczeń? - Forbes",
