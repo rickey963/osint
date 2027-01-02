@@ -1,5 +1,5 @@
 {
-  "last_updated": "2027-01-02T00:46:58Z",
+  "last_updated": "2027-01-02T00:52:10Z",
   "poland": [
     {
       "title": "USA i Izrael zaatakowały Iran. Doradcy próbowali odwieść Trumpa od tego pomysłu",
@@ -766,6 +766,14 @@
   ],
   "world_politics": [
     {
+      "title": "Flights are suspended at Tehran’s main international airport.",
+      "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/flights-are-suspended-at-tehrans-main-international-airport",
+      "date": "2027-01-02T00:42:20Z",
+      "source": "The New York Times",
+      "confirmed_by": 1,
+      "summary": ""
+    },
+    {
       "title": "Hours ago, the de facto Saudi leader tried to stop Trump from resuming major strikes.",
       "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/hours-ago-the-de-facto-saudi-leader-tried-to-stop-trump-from-resuming-major-strikes",
       "date": "2027-01-02T00:42:05Z",
@@ -783,7 +791,7 @@
     },
     {
       "title": "Airstrikes on Tehran target Iran’s senior leadership.",
-      "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/airstrikes-on-tehran-targeted-irans-senior-leadership",
+      "url": "https://www.nytimes.com/2027/01/01/world/middleeast/airstrikes-on-tehran-targeted-irans-senior-leadership.html",
       "date": "2027-01-02T00:40:24Z",
       "source": "The New York Times",
       "confirmed_by": 1,
@@ -881,14 +889,6 @@
       "title": "U.S. targets include Iran’s nuclear sites and military facilities.",
       "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/us-targets-include-irans-nuclear-sites-and-military-facilities",
       "date": "2027-01-01T23:56:29Z",
-      "source": "The New York Times",
-      "confirmed_by": 1,
-      "summary": ""
-    },
-    {
-      "title": "Jeffries promises ‘binding legislation’ to end U.S. attacks on Iran.",
-      "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/jeffries-promises-binding-legislation-to-end-us-attacks-on-iran",
-      "date": "2027-01-01T23:55:57Z",
       "source": "The New York Times",
       "confirmed_by": 1,
       "summary": ""
@@ -1410,14 +1410,6 @@
   ],
   "cybersecurity": [
     {
-      "title": "Meet Blood, an agent-first programming language coders actually enjoy",
-      "url": "https://www.theregister.com/devops/2027/01/01/meet-blood-an-agent-first-programming-language-coders-actually-enjoy/5318776",
-      "date": "2027-01-01T16:30:00Z",
-      "source": "The Register",
-      "confirmed_by": 1,
-      "summary": "Anomaly's agent-first Blood draws 31k GitHub stars despite pre-alpha growing pains."
-    },
-    {
       "title": "Weekendowa Lektura: odcinek 709 [2027-01-01]. Bierzcie i czytajcie",
       "url": "https://zaufanatrzeciastrona.pl/post/weekendowa-lektura-odcinek-709-2027-01-01-bierzcie-i-czytajcie/",
       "date": "2027-01-01T16:04:12Z",
@@ -1472,14 +1464,6 @@
       "source": "CyberDefence24",
       "confirmed_by": 1,
       "summary": "Mnożenie przepisów nie zwiększa ochrony danych w praktyce – stwierdziła Joanna Karczewska w rozmowie z CyberDefence24. Podsumowując rok pod kątem prywatności, jako największy sukces ekspertka określiła pracę tysięcy osób odpowiedzialnych za ochronę danych w internecie. Pozytywnie oceniła również rosnące wymogi obywateli co do egzekwowania prawa."
-    },
-    {
-      "title": "The rise of the alt AI accelerators",
-      "url": "https://www.theregister.com/hpc/2027/01/01/the-rise-of-the-alt-ai-accelerators/5313280",
-      "date": "2027-01-01T09:14:00Z",
-      "source": "The Register",
-      "confirmed_by": 1,
-      "summary": "Nothing like a GPU shortage to focus minds and open pockets."
     },
     {
       "title": "Cyberatak na francuską agencję rządową. Możliwy wyciek danych",
@@ -1546,14 +1530,6 @@
       "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that threat actors are actively exploiting a newly patched security flaw in the HaloPSA platform. The agency, on Thursday, added CVE-2026-160777 (CVSS v4 score: 9.3), referred to as Halo2Shell, to its Known Exploited Vulnerabilities (KEV) catalog, requiring federal agencies to apply the fixes by January 3, 2027."
     },
     {
-      "title": "Linux Mint and Deepin both turn 27 amid distro release flurry",
-      "url": "https://www.theregister.com/os-platforms/2027/01/01/linux-mint-and-deepin-both-turn-27-amid-distro-release-flurry/5318731",
-      "date": "2027-01-01T03:55:00Z",
-      "source": "The Register",
-      "confirmed_by": 1,
-      "summary": "Plus other end-of-year releases from EndeavourOS, Kali Linux, Salix, Zorin OS, and more."
-    },
-    {
       "title": "ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories",
       "url": "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html",
       "date": "2027-01-01T02:03:26Z",
@@ -1562,36 +1538,12 @@
       "summary": "Some of the software showing up in this week's crime reports is stuff you'd happily pay for. Remote support tools, for one. The people using them to break into networks have little reason to build their own."
     },
     {
-      "title": "No needle needed! Play your records with an iPhone camera and GPT instead",
-      "url": "https://www.theregister.com/offbeat/2026/12/31/no-needle-needed-play-your-records-with-an-iphone-camera-and-gpt-instead/5318770",
-      "date": "2026-12-31T19:42:50Z",
-      "source": "The Register",
-      "confirmed_by": 1,
-      "summary": "Does vinyl still sound better when the music comes from pixels?"
-    },
-    {
-      "title": "NSA names the crypto algos AI has weakened, ruins NYE plans everywhere",
-      "url": "https://www.theregister.com/security/2026/12/31/nsa-names-the-crypto-algos-ai-has-weakened-ruins-nye-plans-everywhere/5318764",
-      "date": "2026-12-31T17:17:01Z",
-      "source": "The Register",
-      "confirmed_by": 1,
-      "summary": "Sorry, security teams: You've got a lot of work to do."
-    },
-    {
       "title": "Wybory, rosyjska propaganda i AI. Nadchodzi trudny rok w walce z dezinformacją",
       "url": "https://cyberdefence24.pl/cyberbezpieczenstwo/dezinformacja/wybory-rosyjska-propaganda-i-ai-nadchodzi-trudny-rok-w-walce-z-dezinformacja",
       "date": "2026-12-31T17:02:00Z",
       "source": "CyberDefence24",
       "confirmed_by": 1,
       "summary": "2027 rok może okazać się jednym z największych testów odporności polskiego społeczeństwa na dezinformację. Wybory parlamentarne, rozwój sztucznej inteligencji oraz utrzymujące się zagrożenie ze strony Rosji stworzą warunki sprzyjające manipulowaniu opinią publiczną. Szczególnym wyzwaniem będzie rozpoznawanie coraz bardziej przekonujących fałszywych treści oraz przeciwdziałanie próbom manipulowania decyzjami wyborców."
-    },
-    {
-      "title": "ManxOS steps onto the stage to honor the Isle of Man",
-      "url": "https://www.theregister.com/os-platforms/2026/12/31/manxos-steps-onto-the-stage-to-honor-the-isle-of-man/5318738",
-      "date": "2026-12-31T16:30:00Z",
-      "source": "The Register",
-      "confirmed_by": 1,
-      "summary": "Whole new digital sovereignty-focused remix of Kubuntu with added AI."
     },
     {
       "title": "Służby zwlekały z pomocą po cyberataku w Krakowie? NASK i CBZC zaprzeczają",
@@ -1618,44 +1570,12 @@
       "summary": "Sztuczna inteligencja przyspieszy wykrywanie i wykorzystywanie podatności w oprogramowaniu, a cyberprzestępcy coraz częściej będą koncentrować się na wywoływaniu błędów u osób odpowiedzialnych za bezpieczeństwo organizacji. Dodatkowym wyzwaniem dla Polski będą wybory parlamentarne i związane z nimi ryzyko nasilenia działań dezinformacyjnych."
     },
     {
-      "title": "Ladybird browser flies onto Windows",
-      "url": "https://www.theregister.com/software/2026/12/31/ladybird-browser-flies-onto-windows/5318719",
-      "date": "2026-12-31T14:09:47Z",
-      "source": "The Register",
-      "confirmed_by": 1,
-      "summary": "Indie browser hits alpha status and is an alternative to the status quo."
-    },
-    {
-      "title": "Pushing 50, Voyager 1 returns to science operations",
-      "url": "https://www.theregister.com/science/2026/12/31/pushing-50-voyager-1-returns-to-science-operations/5318713",
-      "date": "2026-12-31T14:02:31Z",
-      "source": "The Register",
-      "confirmed_by": 1,
-      "summary": "Veteran probes get ready for a half century since launch."
-    },
-    {
-      "title": "Acorn A3000 finds new life in a modern desktop companion",
-      "url": "https://www.theregister.com/offbeat/2026/12/31/acorn-a3000-finds-new-life-in-a-modern-desktop-companion/5318707",
-      "date": "2026-12-31T13:44:59Z",
-      "source": "The Register",
-      "confirmed_by": 1,
-      "summary": "\"There's something rather satisfying about a modern Arm microcontroller emulating its 1980s ancestor.\"."
-    },
-    {
       "title": "Ważne zmiany dotyczące powerbanków w samolotach od 1 stycznia. Nowy limit",
       "url": "https://cyberdefence24.pl/technologie/wazne-zmiany-dotyczace-powerbankow-w-samolotach-od-1-stycznia-nowy-limit",
       "date": "2026-12-31T13:26:24Z",
       "source": "CyberDefence24",
       "confirmed_by": 1,
       "summary": "Od Nowego Roku pojawią się zmiany w przewozie powerbanków na pokładzie samolotu. Pasażerowie będą mogli przewozić maksymalnie dwa powerbanki, jednak ich pojemność będzie ograniczona do 100 Wh. Nowe zasady są efektem zmian w regulacjach wprowadzonych przez IATA."
-    },
-    {
-      "title": "Ruby 4.1.0 addresses the RAMpocalypse",
-      "url": "https://www.theregister.com/devops/2026/12/31/ruby-410-addresses-the-rampocalypse/5318658",
-      "date": "2026-12-31T12:30:00Z",
-      "source": "The Register",
-      "confirmed_by": 1,
-      "summary": "The latest release cuts memory usage by 16% on railsbench, adds per-Ractor garbage collection, readies ZJIT for production, and expands post-quantum crypto support."
     },
     {
       "title": "GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions",
@@ -1674,14 +1594,6 @@
       "summary": "Minister infrastruktury Dariusz Klimczak ogłosił osiągnięcie zdolności operacyjnej przez CSIRT Infrastruktura. Zespół Reagowania na Incydenty Bezpieczeństwa Komputerowego odpowiada za trzy sektory: transport, wodę pitną oraz odprowadzanie ścieków."
     },
     {
-      "title": "Microsoft Windows woefully behind the times at keeping time",
-      "url": "https://www.theregister.com/offbeat/2026/12/31/microsoft-windows-woefully-behind-the-times-at-keeping-time/5313847",
-      "date": "2026-12-31T11:33:00Z",
-      "source": "The Register",
-      "confirmed_by": 1,
-      "summary": "Microsoft serves single-source timekeeping to over a billion devices like it was 1992."
-    },
-    {
       "title": "Migracja do kryptografii postkwantowej musi przyspieszyć. Agencje alarmują",
       "url": "https://cyberdefence24.pl/cyberbezpieczenstwo/migracja-do-kryptografii-postkwantowej-musi-przyspieszyc-agencje-alarmuja",
       "date": "2026-12-31T10:26:19Z",
@@ -1698,12 +1610,12 @@
       "summary": "W drugiej części raportu „Cyberbezpieczeństwo &#8211; postawy i zachowania Polaków”, opublikowanego przez Bank Pekao, odnajdujemy interesujące dane na temat postrzegania bezpieczeństwa bankowości mobilnej i internetowej przez użytkowników należących do czterech różnych grup demograficznych. Choć ich nawyki różnią się, łączy ich przywiązanie do aplikacji mobilnej banku &#8211; korzysta z niej aż... Artykuł Cyberbezpieczeństwo bankowości internetowej i mobilnej według raportu Banku Pekao pochodzi z serwisu Sekurak."
     },
     {
-      "title": "Airbus wings it to French cloud, but leaves plenty of baggage at AWS",
-      "url": "https://www.theregister.com/paas-and-iaas/2026/12/31/airbus-wings-it-to-french-cloud-but-leaves-plenty-of-baggage-at-aws/5316442",
-      "date": "2026-12-31T09:15:00Z",
-      "source": "The Register",
+      "title": "Zhakowano platformę dla dorosłych. Mogły wyciec wrażliwe dane użytkowników",
+      "url": "https://cyberdefence24.pl/cyberbezpieczenstwo/wycieki-danych/zhakowano-platforme-dla-doroslych-mogly-wyciec-wrazliwe-dane-uzytkownikow",
+      "date": "2026-12-31T09:20:02Z",
+      "source": "CyberDefence24",
       "confirmed_by": 1,
-      "summary": "Planemaker lays groundwork to shift sensitive workloads off US provider by end of 2028."
+      "summary": "W wyniku cyberataku na platformę randkową dla dorosłych mogło dojść do wycieku wrażliwych danych na temat użytkowników. Mowa o np. orientacji seksualnej oraz hasłach."
     },
     {
       "title": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft",
@@ -1730,14 +1642,6 @@
       "summary": "Google has announced that it's upgrading Android's network stack to be quantum-resistant to combat the threat posed by the advent of a future quantum computer. To that end, the tech giant said it's rolling out hybrid post-quantum key exchange X25519MLKEM768, which pairs classical X25519 with NIST's ML-KEM-768, as the preferred TLS 1.3 key exchange mechanism on supported Android 12 and higher."
     },
     {
-      "title": "Phishers created fake video conference to fool CEO into giving up his password",
-      "url": "https://www.theregister.com/security/2026/12/31/phishers-created-fake-video-conference-to-fool-ceo-into-giving-up-his-password/5318643",
-      "date": "2026-12-31T08:30:00Z",
-      "source": "The Register",
-      "confirmed_by": 1,
-      "summary": "Be wary when someone asks you to download an update over Telegram."
-    },
-    {
       "title": "NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries",
       "url": "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html",
       "date": "2026-12-31T02:17:50Z",
@@ -1754,28 +1658,20 @@
       "summary": "Attackers took over the work accounts of two Zoho employees through social engineering and used one of the accounts to \"copy information from the system where we keep our customer records,\" the business software maker said this week. No login credentials, including passwords and tokens, no payment card or bank account numbers, and none of the business data customers store in its applications."
     },
     {
+      "title": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure",
+      "url": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html",
+      "date": "2026-12-31T01:14:13Z",
+      "source": "The Hacker News",
+      "confirmed_by": 1,
+      "summary": "An artificial intelligence (AI)-assisted operation has abused the anonymous ticket-creation functionality on HaloPSA 24 days before details of Halo2Shell became public. The activity involved Numa, an AI agent harness that's assessed to be used by a Russian-speaking operator to break into websites. It was observed on December 3, 2026, between 6:59 to 7:31 p.m."
+    },
+    {
       "title": "&#x26a0;&#xfe0f; Uwaga na fałszywe wiadomości w sprawie rezerwacji noclegów!",
       "url": "https://niebezpiecznik.pl/post/%e2%9a%a0%ef%b8%8f-uwaga-na-falszywe-wiadomosci-w-sprawie-rezerwacji-noclegow/",
       "date": "2026-12-30T20:29:22Z",
       "source": "Niebezpiecznik",
       "confirmed_by": 1,
       "summary": "Otrzymujemy informacje o masowej akcji wysyłek fałszywych wiadomości, które dotyczą Waszych faktycznych (!) przyszłych rezerwacji noclegów zarówno w Polsce jak i zagranicą. Oszuści cytują w nich poprawne dane osobowe, poprawne nazwy obiektów, poprawne daty noclegów i poprawne numery rezerwacji, a następnie &#8212; pod różnymi pretekstami &#8212; proszą o dodatkowe potwierdzenie noclegu strasząc unieważnieniem rezerwacji i [&#8230;]."
-    },
-    {
-      "title": "Bringing old OSes back to life on modern hardware",
-      "url": "https://www.theregister.com/on-prem/2026/12/30/bringing-old-oses-back-to-life-on-modern-hardware/5318633",
-      "date": "2026-12-30T20:01:59Z",
-      "source": "The Register",
-      "confirmed_by": 1,
-      "summary": "Mac OS 9 in the browser or Windows 98 on Apple silicon or Linux – why not?"
-    },
-    {
-      "title": "SpaceX unveils plans to sling satellites at the Moon",
-      "url": "https://www.theregister.com/science/2026/12/30/spacex-unveils-plans-to-sling-satellites-at-the-moon/5318627",
-      "date": "2026-12-30T15:26:56Z",
-      "source": "The Register",
-      "confirmed_by": 1,
-      "summary": "Not content with filling Earth orbit with Starlinks, Musk's rocketeers want to have a go at the Moon."
     },
     {
       "title": "Wyciek danych użytkowników parkingów w Wieluniu",
@@ -1916,12 +1812,12 @@
       "summary": "Wieś pod Wadowicami lepsza od Chin i Emiratów Arabskich. Ten obiekt to będzie inwestycyjny rekord świata. Już zaczęli to budować [WIZUALIZACJE] Forsal.pl."
     },
     {
-      "title": "Opcja OW20C272800 - Analiza techniczna - StockWatch.pl",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1FbkZEbTJHUHR1VnE5ZzdkeEpLdHlYVXlJNTQtSGZDM2RpNkJ5VFFkYWx1OVFVUVZzRy1ENjkydG5PaXMtNVlLMlJZaTdXVERkcDY2bmwwU1RvWnB3OU5kTG4zdFpyWmV2U1Z4YW9WbU1sTmFCVkpmUDBqdw?oc=5",
-      "date": "2027-01-01T16:54:56Z",
+      "title": "Certyfikat INTSGOG03138 - Analiza techniczna - StockWatch.pl",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQbTN1VnE1VDktbUZDMVlCRlhwek5venBxN2NuVUVEOWF5OTNXVUhJV0JDSmpJWi1WaUpyUzZNME9Wa0xnMEd2azU5ekp3bnNsMFFPaWRrV1pKckVLVUFUbGhpaXJhbGR1QWVxWEJZa0FxbmVFLUV2R3pBc04zVHU4TEtkVQ?oc=5",
+      "date": "2027-01-01T16:55:09Z",
       "source": "StockWatch.pl",
       "confirmed_by": 1,
-      "summary": "Opcja OW20C272800 - Analiza techniczna StockWatch.pl."
+      "summary": "Certyfikat INTSGOG03138 - Analiza techniczna StockWatch.pl."
     },
     {
       "title": "Polska - Forbes - wiadomości gospodarcze i finansowe - Forbes",
@@ -1932,12 +1828,44 @@
       "summary": "Polska - Forbes - wiadomości gospodarcze i finansowe Forbes."
     },
     {
+      "title": "Waszyngton według Trumpa. Komisja zaakceptowała kolejne pomysły na przebudowę",
+      "url": "https://www.bankier.pl/wiadomosc/waszyngton-wedlug-trumpa-komisja-zaakceptowala-kolejne-pomysly-na-przebudowe-9244984.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+      "date": "2027-01-01T16:23:00Z",
+      "source": "Bankier.pl",
+      "confirmed_by": 1,
+      "summary": "Federalna komisja ds. planowania stolicy zatwierdziła w piątek nad ranem kilka projektów zgłaszanych przez prezydenta Donalda Trumpa, w tym przemalowanie na biało zabytkowego budynku przy Białym Domu, stworzenie placu przy mauzoleum Lincolna i przebudowy publicznego pola golfowego."
+    },
+    {
+      "title": "Gospodarka - Forsal.pl",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5oT28yUkRHQlAyb0h0a19lcmV0ZS1sbmI3RkFPcVlRYndZb005REV4Vl9IRnR1RUFfUTJWamZPc2xoNDYwbHM0aDVKeXRvdw?oc=5",
+      "date": "2027-01-01T15:45:49Z",
+      "source": "Forsal.pl",
+      "confirmed_by": 1,
+      "summary": "Gospodarka Forsal.pl."
+    },
+    {
+      "title": "Opcja OW20M274225 - Analiza techniczna - StockWatch.pl",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE8wWU9MY1RmNWlNUEt6ZzZaT2Yzb25wczV2QUVva0h4Q0l6WTRfYmQzZ0d1X0drWTlDOTFzM1ZNNlVXQld3WTE5bnlER21ocTF5QTJVZkRpNW94eTJFODFzUW9HckhKZ0hsNExGWlluNVFNTEdIS2FocTZHYw?oc=5",
+      "date": "2027-01-01T14:52:48Z",
+      "source": "StockWatch.pl",
+      "confirmed_by": 1,
+      "summary": "Opcja OW20M274225 - Analiza techniczna StockWatch.pl."
+    },
+    {
       "title": "Nowości dla firm. Oto co się zmienia w 2027 roku",
       "url": "https://www.money.pl/biznes/malgorzata-samborska/nowosci-dla-firm-oto-co-sie-zmienia-w-2027-roku-7367914988157344a.html",
       "date": "2027-01-01T13:52:02Z",
       "source": "Money.pl",
       "confirmed_by": 1,
       "summary": "Rok 2027 przynosi przedsiębiorcom kolejne zmiany podatkowe. Szczególne znaczenie mają zmiany dotyczące rozliczeń pomiędzy podmiotami powiązanymi oraz dalsza cyfryzacja rozliczeń podatkowych. Nie brak jednak również korzystnych dla firm rozwiązań o charakterze deregulacyjnym."
+    },
+    {
+      "title": "Opcja OW20A274500 - Analiza techniczna - StockWatch.pl",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1WUnVmQ1JLOXp4LS1COVZKUTZ6c2JoV0RXeTZfODFnYXJUM2QyQlBCem92SHVVMW9CWXBHWXJUa2h6dFc0SzNyWGgxaG5QUFFXMnZVazdBRXdZNjkzamxjLTJlRjFJeTRMMXlJYUZnZXhxWUVyeFVIT1BJaw?oc=5",
+      "date": "2027-01-01T12:59:46Z",
+      "source": "StockWatch.pl",
+      "confirmed_by": 1,
+      "summary": "Opcja OW20A274500 - Analiza techniczna StockWatch.pl."
     },
     {
       "title": "Gospodarka - Forsal.pl",
@@ -1948,28 +1876,28 @@
       "summary": "Gospodarka Forsal.pl."
     },
     {
-      "title": "Biznes, Gospodarka, Świat - Forsal.pl",
-      "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTFBXYjNycTh6WGlxU3NIcG5Wei1GUHFJZ0NNbGFpQm55M1p6ODByUENLX0poMXNTRnB0bjMxM1lERGc?oc=5",
-      "date": "2027-01-01T10:25:04Z",
+      "title": "Certyfikat RBITSBME28 - Analiza techniczna - StockWatch.pl",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOS1lkVFVWbWpoUklta3dzdUVENm9RUW84dE5WUmMzM3BJcVgwMVQ3M19tS19xUmh1SXB0M1NDV0ZuYTE2ekZ2OEFoYUtiQ2J4YUJFY2p0Y053SGhhUkMwd09OZDI4bG9xMkFHeW0zS0R6M0hRVmtOemNhR0ZnQ1pjNw?oc=5",
+      "date": "2027-01-01T12:23:44Z",
+      "source": "StockWatch.pl",
+      "confirmed_by": 1,
+      "summary": "Certyfikat RBITSBME28 - Analiza techniczna StockWatch.pl."
+    },
+    {
+      "title": "Zakłady bukmacherskie w sieci są zagrożeniem dla bezpieczeństwa państw. Wywiady osi zła całodobowo monitorują internet. A urzędnicy i wojskowi, co raz częściej obstawiając wykorzystują posiadane tajne informacje - Forsal.pl",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNMkNSUjUwNXp1UlhUR0Z5dmNSWXllb0VDcGVqUDZpSkViNEhiRTNweGsybFlILTNIR1dyZ1lEcVJEaGpGSE0zV1JFVDYzVU1hMTBiOTVLUnpsV09NNllaSElRY29rSFVtLUp0dEhqVUxSanhDYWd0emF4WXU1YUxBNWJJV2JPcHM2N1ppOVFwTXVQM0F2el9yTkUxV2RWWXVYbWhsXzl2YnNSZlA0NEJhUFdOREtWUlZa?oc=5",
+      "date": "2027-01-01T10:13:32Z",
       "source": "Forsal.pl",
       "confirmed_by": 1,
-      "summary": "Biznes, Gospodarka, Świat Forsal.pl."
+      "summary": "Zakłady bukmacherskie w sieci są zagrożeniem dla bezpieczeństwa państw. Wywiady osi zła całodobowo monitorują internet. A urzędnicy i wojskowi, co raz częściej obstawiając wykorzystują posiadane tajne informacje Forsal.pl."
     },
     {
-      "title": "Certyfikat INTSALE04029 - Analiza techniczna - StockWatch.pl",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPQzhxU1J4VnVqdUlncU5GTXN1NG1CWi16RTcwLWdiU3dNQjZyUVdkVUdNUGVVbjA3SHp0M3lIeEFQV05BbG90dlpvbVBRb1lublJGZlExZzE2eVY5Rmk5X0JxQXlncG5vY0t3OFNxdXE0TFpCMHdPX0cwQWwza0g4SXh6cw?oc=5",
-      "date": "2027-01-01T10:24:14Z",
+      "title": "Notowania kontraktu terminowego FBFTM27 - StockWatch.pl",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5zQVRub2RxeTFaZlNjQU5QQ0xiTGV5a0RMRC1QWlVuOFF6RnJxcHlrTzlOZ1haZWtkZnFGZDVTbHY5WlpMbjhMQXI4N3JMelVnS0twcGtYUEZ5MmlLUnZRMHduYzg5VzlrWWdqSFdydzZxTHNKUFRidzBn?oc=5",
+      "date": "2027-01-01T09:57:59Z",
       "source": "StockWatch.pl",
       "confirmed_by": 1,
-      "summary": "Certyfikat INTSALE04029 - Analiza techniczna StockWatch.pl."
-    },
-    {
-      "title": "Wiadomości o spółce: Best Fashion Media SA - StockWatch.pl",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE55bTFnUGVkbGZUUnZJRTNzcTNBMHpIb1BjQ2NPVC14bHlxX2N3c3E5UjR5LVNxOFZZYjNucGZkazZlSUZfcDBzYkl5YXpzU19uX2tPRzE0MA?oc=5",
-      "date": "2027-01-01T09:28:26Z",
-      "source": "StockWatch.pl",
-      "confirmed_by": 1,
-      "summary": "Wiadomości o spółce: Best Fashion Media SA StockWatch.pl."
+      "summary": "Notowania kontraktu terminowego FBFTM27 StockWatch.pl."
     },
     {
       "title": "Krótki blog poświęcony IKE/IKZE - StockWatch.pl",
@@ -2028,14 +1956,6 @@
       "summary": "Kurs franka szwajcarskiego - 01.01.2027. W piątek za jednego franka (CHF) trzeba zapłacić 4.8127 zł."
     },
     {
-      "title": "Certyfikat RBITLALE30 - Analiza techniczna - StockWatch.pl",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPNl9tVUV5WUtjNENxZ3h0eUJDX0dSN3RSc2xsbW0zNW9DYmpaSFI5SGR5UG1FOFF3YWxTZTFkYzJZODZ2YmExbzQ0ektBUlU5Wkt6OGNGTXFoNDNQYUl1cWlhWHRNa2dUYzFfSHNpdmFTbV85R0NXd3BRbnpuQUtpZQ?oc=5",
-      "date": "2027-01-01T05:24:54Z",
-      "source": "StockWatch.pl",
-      "confirmed_by": 1,
-      "summary": "Certyfikat RBITLALE30 - Analiza techniczna StockWatch.pl."
-    },
-    {
       "title": "Słynna polska marka MISBHV w dołku. Tak nowa właścicielka chce ją ratować - Forbes",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQclRWZ2R1cFhUdENoUHBwNjZ6NTJXSDkzdXFFODJmUDFlWk9peGV4SUt4b25pMTVzWWRjTEhzWWlwczNFc3JESnJJLUpxWnBOdUprRkRfc2hSSGZ5d3BIWXRneFlsRnVaaFVhclVqYjA5REt2c1RVR0dHdEZHWmVmMnlySG83X3FqLV9DMUFLSkVXQVgtc3JVaDlfWDFnUVRoVUJhLW5xbUJVbG1IdENaOC1NMWU?oc=5",
       "date": "2027-01-01T01:50:27Z",
@@ -2060,36 +1980,12 @@
       "summary": "Stopa zwrotu Valero Energy Corporation (VLO.US) BiznesRadar."
     },
     {
-      "title": "Polacy chcą wydawać mniej. Z odkładaniem pieniędzy jest jednak pewien problem",
-      "url": "https://300gospodarka.pl/news/polacy-chca-wydawac-mniej-z-odkladaniem-pieniedzy-jest-jednak-pewien-problem",
-      "date": "2026-12-31T19:53:14Z",
-      "source": "300Gospodarka",
+      "title": "Zmiany podatkowe dla Kowalskiego w 2027 r. Oto co warto wiedzieć",
+      "url": "https://www.money.pl/finanse/malgorzata-samborska/zmiany-podatkowe-dla-kowalskiego-w-2027-r-oto-te-najwazniejsze-7367614222838176a.html",
+      "date": "2026-12-31T18:18:15Z",
+      "source": "Money.pl",
       "confirmed_by": 1,
-      "summary": "Polacy zamierzają w 2027 roku zacisnąć pasa. Aż 43 proc. ankietowanych deklaruje, że ograniczy zbędne i impulsywne zakupów, jednak zaledwie 10 proc."
-    },
-    {
-      "title": "USA uderzają w chiński sektor chipów. Skutki możemy odczuć też nad Wisłą",
-      "url": "https://300gospodarka.pl/news/usa-uderzaja-w-chinski-sektor-chipow-skutki-mozemy-odczuc-tez-nad-wisla",
-      "date": "2026-12-31T19:19:39Z",
-      "source": "300Gospodarka",
-      "confirmed_by": 1,
-      "summary": "Eksport chipów do Chin będzie podlegał ostrzejszym ograniczeniom. W grudniu amerykański Kongres przyjął ustawę zaostrzającą kontrolę dostaw zaawansowanych układów AI. Wiadomości o nowych ograniczeniach wywołały spadki na azjatyckich giełdach, choć większość głównych indeksów odrobiła straty i między 17 a 29 grudnia zakończyła notowania na plusie."
-    },
-    {
-      "title": "Ponad 10 mld zł w fikcyjnych fakturach. KSeF może zmienić ekonomię oszustw podatkowych",
-      "url": "https://300gospodarka.pl/news/ponad-10-mld-zl-w-fikcyjnych-fakturach-ksef-moze-zmienic-ekonomie-oszustw-podatkowych",
-      "date": "2026-12-31T17:40:37Z",
-      "source": "300Gospodarka",
-      "confirmed_by": 1,
-      "summary": "Fikcyjne faktury ujawnione w ciągu dziewięciu miesięcy 2026 roku opiewają na ponad 10 mld zł. Uwagę zwraca jednak nie tylko ta kwota, lecz także wyraźna dysproporcja między wzrostem liczby dokumentów a ich łączną wartością. Dane mogą świadczyć o zmianie charakteru oszustw podatkowych, których opłacalność ma szansę ograniczyć Krajowy System e-Faktur."
-    },
-    {
-      "title": "Inflacja przyspieszyła na koniec roku. Ekonomiści nie spodziewają się obniżek stóp w 2027 roku",
-      "url": "https://300gospodarka.pl/news/748211",
-      "date": "2026-12-31T16:59:49Z",
-      "source": "300Gospodarka",
-      "confirmed_by": 1,
-      "summary": "Inflacja w Polsce przyspieszyła na koniec 2026 roku. Według wstępnego szacunku Głównego Urzędu Statystycznego (GUS) w grudniu ceny towarów i usług konsumpcyjnych wzrosły o 3,2 proc. w ujęciu rocznym, wobec 3,1 proc."
+      "summary": "Co przyniesie 2027 r. z perspektywy naszych portfeli? Lista nowych regulacji, które mogą wpłynąć na nasze domowe budżety, jest całkiem długa."
     },
     {
       "title": "Styczniowa dziesiątka, czyli inwestycyjne typy BNP Paribas BM - BiznesRadar",
@@ -2140,20 +2036,12 @@
       "summary": "Jak chcą mieszkać Polacy? Nie zadowalają nas już tylko metraż i lokalizacja Forbes."
     },
     {
-      "title": "Polskę czekają rekordowe inwestycje infrastrukturalne. Warszawska giełda może na tym zyskać",
-      "url": "https://300gospodarka.pl/news/polske-czekaja-rekordowe-inwestycje-infrastrukturalne-warszawska-gielda-moze-na-tym-zyskac",
-      "date": "2026-12-30T22:57:21Z",
-      "source": "300Gospodarka",
+      "title": "Rodzinny bar w Sopocie osiąga niesamowite zyski. \"To biały nosorożec” - Forbes",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQYktJeExaX1JlbFdnUHhoeHp4Y1hqTG1pYTZ4Z2U3RlBWMFBMTFNqelVVOUg3eXJHRnNDXzdwSUUydVQ5R3A0UkF2MVZiZk1rVWhaeVNZRXhRaHRvN3lKTnlfY2t1TXI1bzMyWC1GMGpHM1hJV2ZQX0N0X0REaXFCS0d6Y2tITXdqVjZIVm5IbU5hUThpbWVZckhmM3VHUy1OT0lWclRfMGp5UQ?oc=5",
+      "date": "2026-12-31T08:00:00Z",
+      "source": "Forbes Polska",
       "confirmed_by": 1,
-      "summary": "W 2027 roku wydatki Polski na drogi i kolej mają sięgnąć aż 103 mld zł – wynika z danych Ministerstwa Infrastruktury. Wielomiliardowe przedsięwzięcia czekają także sektor energetyczny. Na realizacji tych projektów mogą skorzystać polskie spółki budowlane, energetyczne i technologiczne, które w pozyskaniu pieniędzy na realizację kontraktów może wesprzeć warszawska giełda."
-    },
-    {
-      "title": "ONZ nie obejmie planem pomocy 86 mln potrzebujących. El Niño może pogorszyć sytuację",
-      "url": "https://300gospodarka.pl/news/onz-nie-obejmie-planem-pomocy-86-mln-potrzebujacych-el-nino-moze-pogorszyc-sytuacje",
-      "date": "2026-12-30T21:42:25Z",
-      "source": "300Gospodarka",
-      "confirmed_by": 1,
-      "summary": "Organizacja Narodów Zjednoczonych planuje w 2027 r. objąć pomocą humanitarną 148 mln osób, choć według jej prognoz wsparcia będzie potrzebować 234 mln ludzi. Ograniczone fundusze zmuszają organizacje do ustalania priorytetów."
+      "summary": "Rodzinny bar w Sopocie osiąga niesamowite zyski. \"To biały nosorożec” Forbes."
     },
     {
       "title": "Notowania Waters Corporation (WAT.US) - BiznesRadar",
@@ -2178,6 +2066,14 @@
       "source": "Biznesradar",
       "confirmed_by": 1,
       "summary": "Analiza techniczna Crown Castle Inc. (CCI.US) BiznesRadar."
+    },
+    {
+      "title": "Formacje analizy technicznej FW20H2720 GPW - ORGANIZATOR OBROTU - BiznesRadar",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA0dWcyUEg1MExfRHAtWTV1T2k3bVptYXRKa0dITlhkN0s1N0JrRmZpLVlHcW56RVl4MDBrM1lmNElYZzJaaWRuU0xQdGhqOU84R1BpUzJUczN4dHJOcktkTjFjVGptT3Q3TTRwZUt4T25tYnZI?oc=5",
+      "date": "2026-12-30T16:04:32Z",
+      "source": "Biznesradar",
+      "confirmed_by": 1,
+      "summary": "Formacje analizy technicznej FW20H2720 GPW - ORGANIZATOR OBROTU BiznesRadar."
     },
     {
       "title": "Osobiste Konto Inwestycyjne (OKI) - najważniejsze fakty, mity i pytania",
