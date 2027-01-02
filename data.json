@@ -1,5 +1,5 @@
 {
-  "last_updated": "2027-01-02T07:04:53Z",
+  "last_updated": "2027-01-02T07:05:41Z",
   "poland": [
     {
       "title": "Czy w niedzielę 3 stycznia sklepy będą otwarte? Oto handlowe niedziele w 2027 r.",
@@ -1410,6 +1410,14 @@
   ],
   "cybersecurity": [
     {
+      "title": "Masz zapas gotówki w domu? Atak na bank to kwestia czasu",
+      "url": "https://cyberdefence24.pl/biznes-i-finanse/masz-zapas-gotowki-w-domu-atak-na-bank-to-kwestia-czasu",
+      "date": "2027-01-02T07:01:01Z",
+      "source": "CyberDefence24",
+      "confirmed_by": 1,
+      "summary": "Banki w Europie czasowo wyłączają aplikacje, ograniczają dostęp do kont i wstrzymują część usług z powodu cyberzagrożeń. Komisja Nadzoru Finansowego ostrzega, że podobne scenariusze trzeba brać pod uwagę również w Polsce. Nie oznacza to, że pieniądze klientów są zagrożone."
+    },
+    {
       "title": "Jaki to będzie rok dla polskiego biznesu? Pieniądze, technologie, surowe obowiązki",
       "url": "https://cyberdefence24.pl/biznes-i-finanse/jaki-to-bedzie-rok-dla-polskiego-biznesu-pieniadze-technologie-surowe-obowiazki",
       "date": "2027-01-02T06:12:01Z",
@@ -1698,14 +1706,6 @@
       "summary": "Microsoft serves single-source timekeeping to over a billion devices like it was 1992."
     },
     {
-      "title": "Migracja do kryptografii postkwantowej musi przyspieszyć. Agencje alarmują",
-      "url": "https://cyberdefence24.pl/cyberbezpieczenstwo/migracja-do-kryptografii-postkwantowej-musi-przyspieszyc-agencje-alarmuja",
-      "date": "2026-12-31T10:26:19Z",
-      "source": "CyberDefence24",
-      "confirmed_by": 1,
-      "summary": "CISA, NSA oraz NIST wezwały do jak najszybszej migracji z czterech popularnych algorytmów kryptograficznych do kryptografii postkwantowej. Jest to efekt najnowszych osiągnięć laboratoriów, które zajmują się bezpieczeństwem informacji. Część z wymienionych algorytmów wykorzystywana jest w kryptowalutach, usługach VPN, podpisach cyfrowych czy HTTPS."
-    },
-    {
       "title": "Cyberbezpieczeństwo bankowości internetowej i mobilnej według raportu Banku Pekao",
       "url": "https://sekurak.pl/cyberbezpieczenstwo-bankowosci-internetowej-i-mobilnej-wedlug-raportu-banku-pekao/",
       "date": "2026-12-31T09:45:47Z",
@@ -1836,20 +1836,20 @@
       "summary": "Premier Norwegii Jonas Gahr Stoere zapowiedział w czwartek, że choć od początku rosyjskiej agresji na Ukrainę Norwegia zarobiła na wzroście cen gazu i ropy dodatkowe 4 bln koron (około 1,6 bln zł), Oslo nie przekaże Kijowowi części nadzwyczajnych dochodów. Nie możemy stracić kontroli nad własną gospodarką – wyjaśnił norweski premier."
     },
     {
-      "title": "Jawność wynagrodzeń zmienia rekrutacje. Rekruter nie zapyta już o dawne zarobki",
-      "url": "https://www.bankier.pl/wiadomosc/jawnosc-wynagrodzen-zmienia-rekrutacje-rekruter-nie-zapyta-juz-o-dawne-zarobki-9244969.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
-      "date": "2027-01-02T05:00:00Z",
-      "source": "Bankier.pl",
-      "confirmed_by": 1,
-      "summary": "Firmy będą szukać menedżerów, którzy potrafią przeprowadzić organizację przez technologiczną i biznesową transformację. Jednocześnie utrzyma się presja na juniorów, dla których wejście na rynek pracy pozostanie trudne, a kolejne regulacje dotyczące m.in. jawności wynagrodzeń będą wpływać na procesy rekrutacyjne, ocenia Executive Director, Permanent Recruitment w Devire Agnieszka Pietrasik."
-    },
-    {
       "title": "Od Saudi Aramco po Orlen: najgłośniejsze cyberataki na sektor paliwowy",
       "url": "https://www.bankier.pl/wiadomosc/od-saudi-aramco-po-orlen-najglosniejsze-cyberataki-na-sektor-paliwowy-9244982.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
       "date": "2027-01-02T05:00:00Z",
       "source": "Bankier.pl",
       "confirmed_by": 1,
       "summary": "Zainfekowanie w 2012 roku komputerów koncernu Saudi Aramco wirusem, który zastąpił dokumenty spółki obrazem płonącej flagi USA; atak w 2023 roku na koncern Suncor Energy, a w bieżącym na norweski Equinor - to niektóre z cyberataków na spółki paliwowe."
+    },
+    {
+      "title": "Jawność wynagrodzeń zmienia rekrutacje. Rekruter nie zapyta już o dawne zarobki",
+      "url": "https://www.bankier.pl/wiadomosc/jawnosc-wynagrodzen-zmienia-rekrutacje-rekruter-nie-zapyta-juz-o-dawne-zarobki-9244969.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+      "date": "2027-01-02T05:00:00Z",
+      "source": "Bankier.pl",
+      "confirmed_by": 1,
+      "summary": "Firmy będą szukać menedżerów, którzy potrafią przeprowadzić organizację przez technologiczną i biznesową transformację. Jednocześnie utrzyma się presja na juniorów, dla których wejście na rynek pracy pozostanie trudne, a kolejne regulacje dotyczące m.in. jawności wynagrodzeń będą wpływać na procesy rekrutacyjne, ocenia Executive Director, Permanent Recruitment w Devire Agnieszka Pietrasik."
     },
     {
       "title": "Rachunki za żywność znowu wzrosną. PIE ostrzega przed opóźnionym szokiem",
@@ -1860,20 +1860,28 @@
       "summary": "W 2027 r. ceny żywności w Polsce i UE będą rosły szybciej niż obecnie, głównie ze względu na opóźniony efekt nakładających się szoków: energetycznego i pogodowego - oceniają analitycy Polskiego Instytutu Ekonomicznego."
     },
     {
-      "title": "„Musimy mieć kill switch”. Premier Norwegii ostrzega przed wymknięciem się AI",
-      "url": "https://www.bankier.pl/wiadomosc/musimy-miec-kill-switch-premier-norwegii-ostrzega-przed-wymknieciem-sie-ai-9244992.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
-      "date": "2027-01-02T05:00:00Z",
-      "source": "Bankier.pl",
-      "confirmed_by": 1,
-      "summary": "Premier Norwegii Jonas Gahr Stoere wezwał do stworzenia międzynarodowego mechanizmu wyłączającego systemy sztucznej inteligencji w przypadku utraty kontroli nad nimi przez człowieka. Ostrzegł też, że bezpieczeństwo Europy będzie zagrożone, jeśli wszystkie potężne komputery, potrzebne do działania AI, znajdą się w rękach Amerykanów."
-    },
-    {
       "title": "Zarabiali na lewych zaświadczeniach dla kierowców. Śledczy zajęli 300 tys. zł",
       "url": "https://www.bankier.pl/wiadomosc/zarabiali-na-lewych-zaswiadczeniach-dla-kierowcow-sledczy-zajeli-300-tys-zl-9244990.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
       "date": "2027-01-02T05:00:00Z",
       "source": "Bankier.pl",
       "confirmed_by": 1,
       "summary": "Do sądu w Nidzicy trafił akt oskarżenia przeciwko lekarzowi medycyny pracy, psycholog oraz właścicielowi szkoły jazdy i jego żonie - cała czwórka „załatwiała” zaświadczenia lekarskie potrzebne m.in. do uzyskania specjalistycznych praw jazdy."
+    },
+    {
+      "title": "Polska w czołówce spadkowiczów. Eurostat pokazał dane o recyklingu",
+      "url": "https://www.bankier.pl/wiadomosc/polska-w-czolowce-spadkowiczow-eurostat-pokazal-dane-o-recyklingu-9244980.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+      "date": "2027-01-02T05:00:00Z",
+      "source": "Bankier.pl",
+      "confirmed_by": 1,
+      "summary": "Polska znalazła się wśród czterech państw Unii Europejskiej, w których w latach 2015-2025 zmniejszył się udział materiałów pochodzących z recyklingu w całkowitym zużyciu materiałów. W Polsce wskaźnik ten spadł o 5,1 pkt. proc., co było największym spadkiem w UE - podał w czwartek Eurostat."
+    },
+    {
+      "title": "Biznes, Gospodarka, Świat - Forsal.pl",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1lMngxMXBuUWtDVEROdjgxM0lGM3lDZWNNYkdya016UURfZlYtcXhEekR5ZGZtVXVNYkJfamJkdnh2TUpyUVBxQmZfWUIwOWNvdTl5Yg?oc=5",
+      "date": "2027-01-02T03:45:22Z",
+      "source": "Forsal.pl",
+      "confirmed_by": 1,
+      "summary": "Biznes, Gospodarka, Świat Forsal.pl."
     },
     {
       "title": "PORTFEL konkursowy STOCKWATCH 2027 - Indywidualne kroniki giełdowe - Forum StockWatch.pl - StockWatch.pl",
@@ -1892,12 +1900,20 @@
       "summary": "PORTFEL konkursowy STOCKWATCH 2027 - Indywidualne kroniki giełdowe - Forum StockWatch.pl StockWatch.pl."
     },
     {
-      "title": "Biznes, Gospodarka, Świat - Forsal.pl",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9YYUJlZzRMeDNaMy1QYmlRRm1SUUZuWndDUmF4RjBjbUNfa19CT1ZaVmJPSVJyMHJscEl3ekYtR2xodjJvQktkazc1ci00LTRyUDNoUU1MYlUwb3A5eWtlTURyVDBHc3Vp?oc=5",
-      "date": "2027-01-02T00:45:02Z",
+      "title": "Gospodarka - Forsal.pl",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5QRE8zNUM5YTFtaGVYZ1J1Q3o5RHNhXzY4YzJJSi12WEJOb1ZpZlRxZnJ4eTRoNTdoMHJfT29KYnlPZHlfZGw3RWdKRFI?oc=5",
+      "date": "2027-01-02T00:19:49Z",
       "source": "Forsal.pl",
       "confirmed_by": 1,
-      "summary": "Biznes, Gospodarka, Świat Forsal.pl."
+      "summary": "Gospodarka Forsal.pl."
+    },
+    {
+      "title": "Certyfikat INTLPAL04730 - Analiza techniczna - StockWatch.pl",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOV2p1eWtXcGtQMGdibVBzaXBUMkxPbTdQMElwRUFNU3MxN2R3aEJWNkNYTV9NV3RmMUJBYmdhTTFPNHM0aWJsbWx3UGZwd0tZaWNPYWVoX1lyVV9ENEZqRXFPU0xHMGE3eDVKUFJ5TVU1R3h4ZkszeHJtZjNlQjBkSDlMQQ?oc=5",
+      "date": "2027-01-01T23:54:26Z",
+      "source": "StockWatch.pl",
+      "confirmed_by": 1,
+      "summary": "Certyfikat INTLPAL04730 - Analiza techniczna StockWatch.pl."
     },
     {
       "title": "Menedżerowie i specjaliści miesiącami szukają pracy. \"Jest trudniej niż w pandemii\" - Praca - Forbes",
@@ -1914,6 +1930,14 @@
       "source": "Forsal.pl",
       "confirmed_by": 1,
       "summary": "Popularne laptopy z luką bezpieczeństwa. Producent odradza swoim klientom korzystanie z tych modeli [LISTA] Forsal.pl."
+    },
+    {
+      "title": "Gospodarka - Forsal.pl",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9VemY3ZGVuWF9ySTk4R3BjNEZ2X3haZ0p6RVVhQ1RZQVE0ekRzdE5YNlYwV0M1NzhEVW4ydkUxNS0yeWtOTmltbF94TkVKUQ?oc=5",
+      "date": "2027-01-01T19:47:21Z",
+      "source": "Forsal.pl",
+      "confirmed_by": 1,
+      "summary": "Gospodarka Forsal.pl."
     },
     {
       "title": "5–6 tys. polskich żołnierzy wysłano na Karaiby. Blisko 8,6 tys. km od Warszawy - Forsal.pl",
@@ -1972,44 +1996,20 @@
       "summary": "Rok 2027 przynosi przedsiębiorcom kolejne zmiany podatkowe. Szczególne znaczenie mają zmiany dotyczące rozliczeń pomiędzy podmiotami powiązanymi oraz dalsza cyfryzacja rozliczeń podatkowych. Nie brak jednak również korzystnych dla firm rozwiązań o charakterze deregulacyjnym."
     },
     {
-      "title": "Gospodarka - Forsal.pl",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBPMEFxbUF5SXZEU2RIMHA4cUZzRFVUb2Fjc21KMkItTTMxQUJyUm5UVFJIOXc2QjRIb2UzYkRua0dLZEJkekljdHExYzUyTXFsSWhoNWRlX0NjTU5Z?oc=5",
-      "date": "2027-01-01T13:44:37Z",
-      "source": "Forsal.pl",
-      "confirmed_by": 1,
-      "summary": "Gospodarka Forsal.pl."
-    },
-    {
-      "title": "Gospodarka - Forsal.pl",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5IRFFHTmEzRVB1U3Z2aDBJVXdtZGowMXZXODdwQ3E3REhCREprbTR1ZDlHdEt4UjN0WVFNdXZXTlVlUFp4TWRLdXM1M09vUFZp?oc=5",
-      "date": "2027-01-01T12:54:55Z",
-      "source": "Forsal.pl",
-      "confirmed_by": 1,
-      "summary": "Gospodarka Forsal.pl."
-    },
-    {
-      "title": "Certyfikat RBITSBME28 - Analiza techniczna - StockWatch.pl",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOS1lkVFVWbWpoUklta3dzdUVENm9RUW84dE5WUmMzM3BJcVgwMVQ3M19tS19xUmh1SXB0M1NDV0ZuYTE2ekZ2OEFoYUtiQ2J4YUJFY2p0Y053SGhhUkMwd09OZDI4bG9xMkFHeW0zS0R6M0hRVmtOemNhR0ZnQ1pjNw?oc=5",
-      "date": "2027-01-01T12:23:44Z",
+      "title": "Wiadomości o spółce: Best Fashion Media SA - StockWatch.pl",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE55bTFnUGVkbGZUUnZJRTNzcTNBMHpIb1BjQ2NPVC14bHlxX2N3c3E5UjR5LVNxOFZZYjNucGZkazZlSUZfcDBzYkl5YXpzU19uX2tPRzE0MA?oc=5",
+      "date": "2027-01-01T09:28:26Z",
       "source": "StockWatch.pl",
       "confirmed_by": 1,
-      "summary": "Certyfikat RBITSBME28 - Analiza techniczna StockWatch.pl."
+      "summary": "Wiadomości o spółce: Best Fashion Media SA StockWatch.pl."
     },
     {
-      "title": "Certyfikat INTSGLD03963 - Analiza techniczna - StockWatch.pl",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOQ2ZYZVlDS2lqa0hMZHFaWUJTeHJHOHJYdlNNUEMzUlYwVDRBeHZzTDAyMEwzcEFfTDNOSHFSa0xrdVUydHdhdXFYTTB2dVpDTk1IemxmR1IxWEpLTko5VndiOTd0VVdkMW5hUmpURXJLVTdFaXVfSVI1N1dzNkxWMDlDVQ?oc=5",
-      "date": "2027-01-01T11:23:25Z",
+      "title": "Krótki blog poświęcony IKE/IKZE - StockWatch.pl",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNbEZrTkt2bEJvUFRoemVTQWtFNW5RbkZQZmhCVUJ1RTc0Sl9BdnZrMUE0Q3ZSYnFMeGFxc09mZVp1bjJva1c1WEhWeEZGd2lRMWlxVkpwdGtWVDZRRzNyT1pfM1VUVmdlYjJkUzlValg1dVIwWWp5eHlDVGNnSEEySU1tc2xtQ1lvNXBnX2x5TjdtQmc?oc=5",
+      "date": "2027-01-01T09:27:12Z",
       "source": "StockWatch.pl",
       "confirmed_by": 1,
-      "summary": "Certyfikat INTSGLD03963 - Analiza techniczna StockWatch.pl."
-    },
-    {
-      "title": "Certyfikat INTSALE04029 - Analiza techniczna - StockWatch.pl",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPQzhxU1J4VnVqdUlncU5GTXN1NG1CWi16RTcwLWdiU3dNQjZyUVdkVUdNUGVVbjA3SHp0M3lIeEFQV05BbG90dlpvbVBRb1lublJGZlExZzE2eVY5Rmk5X0JxQXlncG5vY0t3OFNxdXE0TFpCMHdPX0cwQWwza0g4SXh6cw?oc=5",
-      "date": "2027-01-01T10:24:14Z",
-      "source": "StockWatch.pl",
-      "confirmed_by": 1,
-      "summary": "Certyfikat INTSALE04029 - Analiza techniczna StockWatch.pl."
+      "summary": "Krótki blog poświęcony IKE/IKZE StockWatch.pl."
     },
     {
       "title": "Banki zapłacą niższy CIT. Stawka spada z 30 do 26 proc.",
